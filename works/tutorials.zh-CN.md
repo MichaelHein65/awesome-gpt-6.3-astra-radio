@@ -1,19 +1,81 @@
 # 教程与指南
 
-[English](tutorials.md) · [返回清单](../README.zh-CN.md)
+[返回清单](../README.zh-CN.md)
 
 教程、迁移说明和做法笔记。
 
-- [C++ 3D 风格库：630 种代码视频画风](https://github.com/petergpt/cpp-3d-styles) by @Peter Gostev — 630 种动画风格，每种都有一段 6 秒样片、画风配方和渲染它的 C++ 代码，另附一个「代码转视频」Agent skill。
+共 7 条。本页 7 条。
 
-- [gpt-review：找第二意见的代码审查 skill](https://github.com/davidondrej/skills) by @David Ondrej — 一组 Agent skill；其中 gpt-review 会另起一个 GPT‑6.3 Astra 做独立代码审查，原样返回结果。
-
-- [指挥 GPT‑6.3 Astra 给自己做发布视频](https://x.com/dkundel/status/2131522632688291959) by @Dominik Kundel — 一位 OpenAI 开发者体验工程师的长文：创意简报、HyperFrames 动效库，以及在同一个 Codex 线程里一轮轮给反馈的过程。
-
-- [迁移到 Responses API](https://developers.openai.com/api/docs/guides/migrate-to-responses) by [@OpenAI](https://openai.com) — Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。
-
-- [6.3 官方指南速读，附一段自查提示词](https://x.com/Voxyz_ai/status/2131467351472365956) by @Vox — 把官方迁移指南浓缩成要点（持续模式、音视频、去掉的 Pro 和 Ultrafast 模式），再给一段对照它检查你现有配置的提示词。
-
-- [用 6.3 的听觉练琴](https://x.com/sound4movement/status/2131466762399162531) by @Michael Wall — 早期测试组里一位音乐人的长文：练琴反馈、他自己做的练耳工具，以及根据演奏视频做的手部和钢琴机械 Blender 动画。
-
-- [苏特罗浴场 Blender 场景背后的两句提示词](https://x.com/sharifshameem/status/2131472455046930477) by @Sharif Shameem — 作者讲做法：一句让模型复原建筑，第二句让它一直改到像照片为止。他的 X 简介写着在 OpenAI 工作。
+<table>
+<tr>
+<td width="33%" valign="top">
+<a id="cpp-3d-styles"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://github.com/petergpt/cpp-3d-styles">C++ 3D 风格库：630 种代码视频画风</a></b><br>
+630 种动画风格，每种都有一段 6 秒样片、画风配方和渲染它的 C++ 代码，另附一个「代码转视频」Agent skill。<br>
+<sub>630 animation styles, each with a six-second film, a look recipe and the C++ that rendered it, plus a Code to Video agent skill.</sub><br>
+@Peter Gostev
+<br><a href="https://github.com/petergpt/cpp-3d-styles">原帖</a>
+</td>
+<td width="33%" valign="top">
+<a id="davidondrej-gpt-review-skill"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://github.com/davidondrej/skills">gpt-review：找第二意见的代码审查 skill</a></b><br>
+一组 Agent skill；其中 gpt-review 会另起一个 GPT‑6.3 Astra 做独立代码审查，原样返回结果。<br>
+<sub>A set of agent skills; gpt-review launches an independent GPT‑6.3 Astra code review and returns it as is.</sub><br>
+@David Ondrej
+<br><a href="https://github.com/davidondrej/skills">原帖</a>
+</td>
+<td width="33%" valign="top">
+<a id="directing-a-launch-video"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/dkundel/status/2131522632688291959">指挥 GPT‑6.3 Astra 给自己做发布视频</a></b><br>
+一位 OpenAI 开发者体验工程师的长文：创意简报、HyperFrames 动效库，以及在同一个 Codex 线程里一轮轮给反馈的过程。<br>
+<sub>An article by an OpenAI developer-experience engineer: the concept brief, a HyperFrames motion library, and the rounds of feedback in one Codex thread.</sub><br>
+@Dominik Kundel
+<br><a href="https://x.com/dkundel/status/2131522632688291959">原帖</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="migrate-to-responses"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://developers.openai.com/api/docs/guides/migrate-to-responses">迁移到 Responses API</a></b><br>
+Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
+<sub>How Chat Completions maps onto Responses. The examples use gpt-6.3-astra.</sub><br>
+<a href="https://openai.com">@OpenAI</a>
+<br><a href="https://developers.openai.com/api/docs/guides/migrate-to-responses">原帖</a>
+</td>
+<td width="33%" valign="top">
+<a id="migration-guide-audit-prompt"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/Voxyz_ai/status/2131467351472365956">6.3 官方指南速读，附一段自查提示词</a></b><br>
+把官方迁移指南浓缩成要点（持续模式、音视频、去掉的 Pro 和 Ultrafast 模式），再给一段对照它检查你现有配置的提示词。<br>
+<sub>The migration guide boiled down (persistent mode, audio and video, the removed Pro and Ultrafast modes) and a prompt that checks your setup against it.</sub><br>
+@Vox
+<br><a href="https://x.com/Voxyz_ai/status/2131467351472365956">原帖</a>
+</td>
+<td width="33%" valign="top">
+<a id="music-practice-with-audio-video"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/sound4movement/status/2131466762399162531">用 6.3 的听觉练琴</a></b><br>
+早期测试组里一位音乐人的长文：练琴反馈、他自己做的练耳工具，以及根据演奏视频做的手部和钢琴机械 Blender 动画。<br>
+<sub>An article by a musician from the early test group: practice feedback, ear-training tools he built, and Blender animations of hands and piano action made from performance video.</sub><br>
+@Michael Wall
+<br><a href="https://x.com/sound4movement/status/2131466762399162531">原帖</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="two-prompts-sutro-baths"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/sharifshameem/status/2131472455046930477">苏特罗浴场 Blender 场景背后的两句提示词</a></b><br>
+作者讲做法：一句让模型复原建筑，第二句让它一直改到像照片为止。他的 X 简介写着在 OpenAI 工作。<br>
+<sub>The author explains the method: one prompt to recreate the building, a second telling the model to keep improving it until it looked photorealistic. His X bio says he works at Ope…</sub><br>
+@Sharif Shameem
+<br><a href="https://x.com/sharifshameem/status/2131472455046930477">原帖</a>
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>

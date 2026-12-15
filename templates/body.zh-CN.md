@@ -35,4 +35,4 @@ GPT-6.3 Astra 是 OpenAI 面向硬任务的旗舰模型。[模型页](https://de
 - [标题](url) by [@作者](主页) — 一句话说明。[提示词](链接)
 ```
 
-提示词链接可以不写。有预览图或 GIF 时，放在下一行，而且必须是作者自己的地址。本仓库不转存图片和视频。完整规则见 [CONTRIBUTING.zh-CN.md](CONTRIBUTING.zh-CN.md)。
+提示词可以不写。预览必须是作者自己的图片地址。页面会把这些字段画成三列带缩略图的表格，而不是项目符号列表。本仓库不转存图片和视频。完整规则见 [CONTRIBUTING.zh-CN.md](CONTRIBUTING.zh-CN.md)。

@@ -23,7 +23,7 @@ python3 scripts/add_entry.py \
 
 `scripts/add-entry` 是同一条命令。分类：`websites-ui`、`games`、`3d-webgl`、`animation-video`、`dataviz`、`agents-automation`、`creative-coding`、`use-cases`、`prompts`、`tutorials`、`benchmarks`、`comparisons`、`tools`、`official`、`community`。
 
-预览必须是作者自己托管的 https 地址。不要把别人的图片或视频放进本仓库。这条命令会拒绝 NSFW 文本和重复网址，然后重写 [README.md](README.md)、[README.zh-CN.md](README.zh-CN.md) 和 `works/`。
+`--preview` 是缩略图地址。必须是 https、放在作者自己的主机上，并且是图片（jpg、png、gif 或 webp）。视频地址只会当成链接，不会当成图片显示。没有图片的条目用文字占位，不会编一张图。不要把别人的文件放进本仓库。这条命令会拒绝 NSFW 文本和重复网址，然后重写 [README.md](README.md)、[README.zh-CN.md](README.zh-CN.md) 和 `works/`。
 
 ## 收什么
 

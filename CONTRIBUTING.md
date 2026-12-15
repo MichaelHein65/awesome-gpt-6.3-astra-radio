@@ -23,7 +23,7 @@ python3 scripts/add_entry.py \
 
 `scripts/add-entry` is the same command. Categories: `websites-ui`, `games`, `3d-webgl`, `animation-video`, `dataviz`, `agents-automation`, `creative-coding`, `use-cases`, `prompts`, `tutorials`, `benchmarks`, `comparisons`, `tools`, `official`, `community`.
 
-A preview must be an https URL on the author's host. Do not upload their image or video into this repo. The command refuses NSFW text and duplicate URLs, then rewrites [README.md](README.md), [README.zh-CN.md](README.zh-CN.md), and `works/`.
+`--preview` is the thumbnail URL. It must be https, on the author's host, and an image (jpg, png, gif, or webp). A video URL is linked, not shown as the picture. Entries with no image get a text placeholder. Do not upload their media into this repo. The command refuses NSFW text and duplicate URLs, then rewrites [README.md](README.md), [README.zh-CN.md](README.zh-CN.md), and `works/`.
 
 ## What we list
 

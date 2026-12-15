@@ -35,4 +35,4 @@ The [Using GPT-6.3](https://developers.openai.com/api/docs/guides/latest-model) 
 - [Title](url) by [@author](profile-url) — one-line description. [Prompt](link)
 ```
 
-The prompt link is optional. A preview image or GIF, when there is one, sits on the next line and must be the author's own URL. This repository does not rehost artwork or video. Rules, and what we will not list: [CONTRIBUTING.md](CONTRIBUTING.md).
+The prompt is optional. A preview must be the author's own image URL. The pages render these fields as a three-column table with a thumbnail, not as a bullet list. This repository does not rehost artwork or video. Rules: [CONTRIBUTING.md](CONTRIBUTING.md).

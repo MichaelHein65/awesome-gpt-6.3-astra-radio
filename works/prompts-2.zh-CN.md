@@ -1,0 +1,1137 @@
+# 提示词
+
+[返回清单](../README.zh-CN.md)
+
+带有公开提示词的条目。它们同时出现在各自的主题分类里。
+
+共 225 条。本页 105 条。
+
+[上一页](prompts.zh-CN.md) · 2 / 2 · [English](prompts-2.md)
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a id="hajimetwi3-399138"></a>
+<a href="https://x.com/hajimetwi3/status/2131660409761399138"><img src="https://pbs.twimg.com/amplify_video_thumb/2131660049726738432/img/q0O6gVQorT8iwQqY.jpg" width="240" alt="单个 HTML 里的 3A 级篝火"></a><br>
+<b><a href="https://x.com/hajimetwi3/status/2131660409761399138">单个 HTML 里的 3A 级篝火</a></b><br>
+一段 33 秒的 Three.js 篝火，要求 3A 级品质；作者说在 Codex Cloud 用 Max 档一次完成，共一小时，只有一个 HTML 文件。<br>
+<sub>A 33-second Three.js campfire asked for as AAA quality; the author says it took one shot and one hour in Codex Cloud on Max, in a single HTML file.</sub><br>
+<a href="https://x.com/hajimetwi3">@hajimetwi3</a>
+<br><a href="https://x.com/hajimetwi3/status/2131660409761399138">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>AAA級のたき火が見たい！！</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="thexsami-245705"></a>
+<a href="https://x.com/TheXSami/status/2131667096740245705"><img src="https://pbs.twimg.com/amplify_video_thumb/2131666918297759745/img/CfaIRZMOM7whW-Ae.jpg" width="240" alt="一个 503 KB HTML 文件里的“爱的样子”"></a><br>
+<b><a href="https://x.com/TheXSami/status/2131667096740245705">一个 503 KB HTML 文件里的“爱的样子”</a></b><br>
+一段 48 秒的作品，提示是不用文字展示爱；作者说是单个 HTML 文件、无库，WebGL 2 里有 205,200 个 GPU 粒子，配乐用 Web Audio。<br>
+<sub>A 48-second piece from the prompt to show love without words; the author says it is one HTML file, no libraries, with 205,200 GPU particles in WebGL 2 and Web Audio score.</sub><br>
+<a href="https://x.com/TheXSami">@TheXSami</a>
+<br><a href="https://x.com/TheXSami/status/2131667096740245705">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>show me what love looks like without words</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="hsprafrique-308580"></a>
+<a href="https://x.com/hsprafrique/status/2131783285118308580"><img src="https://pbs.twimg.com/amplify_video_thumb/2131783146366550016/img/_dbnfbaJ85SLAnBB.jpg" width="240" alt="猫推杯子的带声音视频"></a><br>
+<b><a href="https://x.com/hsprafrique/status/2131783285118308580">猫推杯子的带声音视频</a></b><br>
+一段 26 秒的视频，提示词是猫把杯子推下去；作者说这说明模型能感知声音。<br>
+<sub>A 26-second clip from the prompt of a cat pushing a glass; the author says it shows the model can sense audio.</sub><br>
+<a href="https://x.com/hsprafrique">@hsprafrique</a>
+<br><a href="https://x.com/hsprafrique/status/2131783285118308580">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>show a cat pushing a glass</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="majin-appsheet-584247"></a>
+<a href="https://x.com/Majin_AppSheet/status/2131646494197584247"><img src="https://pbs.twimg.com/amplify_video_thumb/2131645427934244864/img/ccX_kbnoZDlUrvkR.jpg" width="240" alt="一轮就打磨顺滑的角色动作"></a><br>
+<b><a href="https://x.com/Majin_AppSheet/status/2131646494197584247">一轮就打磨顺滑的角色动作</a></b><br>
+一段 11 秒的视频。作者把自己的 YouTube 制作工具链交给 Astra，让它打磨角色动作，说一轮就变得很流畅。<br>
+<sub>A 11-second clip. The author gave Astra their YouTube production harness and asked it to polish the avatar's motion; they say it came back smooth after one round.</sub><br>
+<a href="https://x.com/Majin_AppSheet">@Majin_AppSheet</a>
+<br><a href="https://x.com/Majin_AppSheet/status/2131646494197584247">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>アバターの動きをブラッシュアップして</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="skynet-tiantian-044427"></a>
+<a href="https://x.com/skynet_tiantian/status/2131707291863044427"><img src="https://pbs.twimg.com/amplify_video_thumb/2131706616273879041/img/jRelw2T9qF-kmZrJ.jpg" width="240" alt="Blender 里的雪后长城无人机航拍"></a><br>
+<b><a href="https://x.com/skynet_tiantian/status/2131707291863044427">Blender 里的雪后长城无人机航拍</a></b><br>
+一段 21 秒的模拟无人机航拍，雪后的万里长城；作者说一次完成、15 分钟，用了 4% 额度，素材由模型自己找。<br>
+<sub>A 21-second simulated drone flyover of the Great Wall after snowfall; the author says it took 15 minutes in one pass, used 4% of quota, and the model found its own materials.</sub><br>
+<a href="https://x.com/skynet_tiantian">@skynet_tiantian</a>
+<br><a href="https://x.com/skynet_tiantian/status/2131707291863044427">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>模拟无人机航拍，做一个下雪后万里长城的视频，使用Blender ，要求震撼一下我，惊艳一下我。</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="0chob-320481"></a>
+<a href="https://x.com/0chob/status/2130341414584320481"><img src="https://pbs.twimg.com/amplify_video_thumb/2130281503359741952/img/m7uytf3GguQsMSBX.jpg" width="240" alt="由一张照片搭出的罗马斗兽场"></a><br>
+<b><a href="https://x.com/0chob/status/2130341414584320481">由一张照片搭出的罗马斗兽场</a></b><br>
+一段 21 秒的斗兽场场景，由一张照片和一条提示词搭成，没有重试；帖子拿 Claude Opus 5.6 作对照。<br>
+<sub>A 21-second Colosseum scene built from one photo with one prompt and no second tries; the post names Claude Opus 5.6 as the comparison.</sub><br>
+<a href="https://x.com/0chob">@0chob</a>
+<br><a href="https://x.com/0chob/status/2130341414584320481">原帖</a> · 2026-12-08
+<details><summary>提示词</summary><p>build the Colosseum from a single photo, the way Rome did it in 70 AD</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="geekcatx-130929"></a>
+<a href="https://x.com/GeekCatX/status/2131616779030130929"><img src="https://pbs.twimg.com/amplify_video_thumb/2131616124492296192/img/u44sOrShz9Lb6CzJ.jpg" width="240" alt="一个提示词做的 15 秒动效作品集"></a><br>
+<b><a href="https://x.com/GeekCatX/status/2131616779030130929">一个提示词做的 15 秒动效作品集</a></b><br>
+一段 15 秒的动效作品集 MP4，一个提示词、没装本地设计技能；作者觉得动效还行，但没有惊喜。<br>
+<sub>A 15-second motion portfolio MP4 from a single prompt with no local design skills; the author finds the motion fine but not impressive.</sub><br>
+<a href="https://x.com/GeekCatX">@GeekCatX</a>
+<br><a href="https://x.com/GeekCatX/status/2131616779030130929">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>做一段 15 秒的动态设计作品集，让人看出你是一个出色的动效设计师，最后交付一个 MP4 文件。</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="hqmank-336278"></a>
+<a href="https://x.com/hqmank/status/2131965904611336278"><img src="https://pbs.twimg.com/amplify_video_thumb/2131965762927763456/img/HfHaeWgzjQ2LiLgb.jpg" width="240" alt="jev-browser-skill 的 20 秒发布视频"></a><br>
+<b><a href="https://x.com/hqmank/status/2131965904611336278">jev-browser-skill 的 20 秒发布视频</a></b><br>
+一支 20 秒的动态图形发布视频，宣传开源项目 jev-browser-skill，提示词见帖子。<br>
+<sub>A 20-second motion-graphics launch video for an open-source project, jev-browser-skill, from the prompt shown in the post.</sub><br>
+<a href="https://x.com/hqmank">@hqmank</a>
+<br><a href="https://x.com/hqmank/status/2131965904611336278">原帖</a> · 2026-12-13
+<details><summary>提示词</summary><p>Make a dynamic 20-second motion graphics launch video for my open-source project jev-browser-skill</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="ayu-ai-0912-583051"></a>
+<a href="https://x.com/Ayu_AI_0912/status/2131940923269583051"><img src="https://pbs.twimg.com/amplify_video_thumb/2131775065830424577/img/9_Tp5HCdiKGhSp1Q.jpg" width="240" alt="从太空俯冲到夜晚的东京晴空塔"></a><br>
+<b><a href="https://x.com/Ayu_AI_0912/status/2131940923269583051">从太空俯冲到夜晚的东京晴空塔</a></b><br>
+用 Three.js 做的镜头，从太空俯冲到地球，再像无人机一样绕夜晚的东京晴空塔一圈；作者说生成用了 10 分钟。<br>
+<sub>A Three.js shot that dives from space to Earth and then circles Tokyo Skytree at night like a drone; the author says generation took 10 minutes.</sub><br>
+<a href="https://x.com/Ayu_AI_0912">@Ayu_AI_0912</a>
+<br><a href="https://x.com/Ayu_AI_0912/status/2131940923269583051">原帖</a> · 2026-12-13
+<details><summary>提示词</summary><p>Three.jsで宇宙から地球にダイブして、夜の東京スカイツリーをドローンでぐるっと一周する</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="zentrixhq-955735"></a>
+<a href="https://x.com/ZentrixHQ/status/2132063253068955735"><img src="https://pbs.twimg.com/amplify_video_thumb/2132060931320336385/img/VHQOUbwbVXm0e9m8.jpg" width="240" alt="九十年代家庭录像风的恐怖短片"></a><br>
+<b><a href="https://x.com/ZentrixHQ/status/2132063253068955735">九十年代家庭录像风的恐怖短片</a></b><br>
+一支 30 秒的横屏灵异恐怖短片，仿九十年代家庭录像；账号说提示词由模型写，视频由 Seedance 2.5 在 MakeUGC 上生成。<br>
+<sub>A 30-second horizontal paranormal horror short in the look of a 1990s home video; the account says the model wrote the prompt and Seedance 2.5 made the video on MakeUGC.</sub><br>
+<a href="https://x.com/ZentrixHQ">@ZentrixHQ</a>
+<br><a href="https://x.com/ZentrixHQ/status/2132063253068955735">原帖</a> · 2026-12-13
+<details><summary>提示词</summary><p>A 30-second horizontal live-action paranormal horror film that looks like a disturbing home video from the 1990s.</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="phyrexni-579607"></a>
+<a href="https://x.com/PhyrexNi/status/2132037236413579607"><img src="https://pbs.twimg.com/amplify_video_thumb/2132035077018357760/img/4r0R1W8qLgpEXLZ3.jpg" width="240" alt="比特币价格史视频：四个模型对比"></a><br>
+<b><a href="https://x.com/PhyrexNi/status/2132037236413579607">比特币价格史视频：四个模型对比</a></b><br>
+一段 3 分 38 秒、用代码做的比特币价格史视频；作者说各模型用同一提示词和最高档，Astra 的 Ultra 最快。<br>
+<sub>A 3:38 code-made video of Bitcoin's price history from day one; the author says each model got the same prompt at top setting and Astra on Ultra finished fastest.</sub><br>
+<a href="https://x.com/PhyrexNi">@PhyrexNi</a>
+<br><a href="https://x.com/PhyrexNi/status/2132037236413579607">原帖</a> · 2026-12-13
+<details><summary>提示词</summary><p>帮我用代码生成一段视频，内容是 BTC 的价格从第一天开始一直到现在的走势，标记上重点环节</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="enesozcanileai-206089"></a>
+<a href="https://x.com/enesozcanileai/status/2131781339867206089"><img src="https://pbs.twimg.com/amplify_video_thumb/2131781294468009984/img/By2GbG7r-BTciF1Q.jpg" width="240" alt="只凭平面图生成的可漫游 3D 房屋"></a><br>
+<b><a href="https://x.com/enesozcanileai/status/2131781339867206089">只凭平面图生成的可漫游 3D 房屋</a></b><br>
+一段 15 秒的视频，可用 WASD 在房屋里行走；作者说在浏览器里实时运行，只用平面图生成。<br>
+<sub>A 15-second video of a house you walk through with WASD, which the author says runs live in the browser and was made from only a floor plan.</sub><br>
+<a href="https://x.com/enesozcanileai">@enesozcanileai</a>
+<br><a href="https://x.com/enesozcanileai/status/2131781339867206089">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>İçinde WASD ile gezilen 3B ev modelle</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="sammy-capital-992640"></a>
+<a href="https://x.com/sammy_capital/status/2132089370416992640"><img src="https://pbs.twimg.com/amplify_video_thumb/2132086266749399040/img/L4VHlWxRihFT3dPZ.jpg" width="240" alt="阿马尔菲悬崖别墅与无边泳池"></a><br>
+<b><a href="https://x.com/sammy_capital/status/2132089370416992640">阿马尔菲悬崖别墅与无边泳池</a></b><br>
+一段 24 秒的 Blender 场景：带露台和泳池的悬崖别墅，只用 Python 搭建，没有下载的模型或贴图，附代码链接。<br>
+<sub>A 24-second Blender scene of a cliffside villa with terrace and pool, built from Python only with no downloaded models or image textures, with code links.</sub><br>
+<a href="https://x.com/sammy_capital">@sammy_capital</a>
+<br><a href="https://x.com/sammy_capital/status/2132089370416992640">原帖</a> · <a href="https://github.com/FreeCAD/FreeCAD">演示</a> · 2026-12-13
+<details><summary>提示词</summary><p>Build an Amalfi cliffside villa with a terrace and pool in Blender, from Python only. No downloaded models, no image textures</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="hii-roto-078635"></a>
+<a href="https://x.com/hii_roto/status/2131618061816078635"><img src="https://pbs.twimg.com/amplify_video_thumb/2131617249278689280/img/sPJ1ec5AfClByMkP.jpg" width="240" alt="手绘感有限动画实验第二版"></a><br>
+<b><a href="https://x.com/hii_roto/status/2131618061816078635">手绘感有限动画实验第二版</a></b><br>
+一段 5 秒的 4K 翻页漫画式有限动画，保留线稿。作者说大多是二拍、三拍的动画，问是否够流畅。<br>
+<sub>A 5-second 4K flipbook-style animation that keeps the line art. The author says it is mostly animated on twos and threes and asks whether it moves smoothly.</sub><br>
+<a href="https://x.com/hii_roto">@hii_roto</a>
+<br><a href="https://x.com/hii_roto/status/2131618061816078635">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>パラパラ漫画みたいな、手書き感あるリミテッドアニメーションに仕上げて。線画を維持してください。</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="maymunakli-488561"></a>
+<a href="https://x.com/maymunakli/status/2131852518036488561"><img src="https://pbs.twimg.com/amplify_video_thumb/2131851994360868864/img/slb0IbIw9Z1gT7Hw.jpg" width="240" alt="一甩就掉糖粉的土耳其软糖盘"></a><br>
+<b><a href="https://x.com/maymunakli/status/2131852518036488561">一甩就掉糖粉的土耳其软糖盘</a></b><br>
+作者只要求做一盘扔出去会撒落糖粉的土耳其软糖，说花了 10 到 15 分钟。<br>
+<sub>Made from a one-line request for a plate of Turkish delight whose powdered sugar spills off when it is thrown; the author says it took 10 to 15 minutes.</sub><br>
+<a href="https://x.com/maymunakli">@maymunakli</a>
+<br><a href="https://x.com/maymunakli/status/2131852518036488561">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>Fırlatınca üstündeki pudra şekeri dökülen lokum tabağı yap</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="nalltama-505614"></a>
+<a href="https://x.com/nalltama/status/2131716515460505614"><img src="https://pbs.twimg.com/amplify_video_thumb/2131716476747030528/img/N1_Jjb41dObvUmqJ.jpg" width="240" alt="给抽卡上瘾的孩子的 3D 动画"></a><br>
+<b><a href="https://x.com/nalltama/status/2131716515460505614">给抽卡上瘾的孩子的 3D 动画</a></b><br>
+一段 19 秒的 3D 动画，提示词是做一条面向沉迷抽卡的小孩的 3D 动画视频。<br>
+<sub>A 19-second 3D animation from the prompt to make a 3D animated video aimed at gacha-obsessed kids.</sub><br>
+<a href="https://x.com/nalltama">@nalltama</a>
+<br><a href="https://x.com/nalltama/status/2131716515460505614">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>ドパガキ向けの3Dアニメーション動画を作って</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="wabisabi-pomo-013644"></a>
+<a href="https://x.com/WABISABI_pomo/status/2131954765324013644"><img src="https://pbs.twimg.com/amplify_video_thumb/2131924141150531584/img/l0ijqCDv-a3xL9A4.jpg" width="240" alt="只给一首 Suno 歌做出的竖屏 MV"></a><br>
+<b><a href="https://x.com/WABISABI_pomo/status/2131954765324013644">只给一首 Suno 歌做出的竖屏 MV</a></b><br>
+一支 67 秒的竖屏 MV。作者只给了 Astra 一首 Suno 歌和一句要求，并说画面与音乐贴合得很好。<br>
+<sub>A 67-second vertical music video. The author gave Astra only a Suno song and a one-line request, and says the cuts follow the music closely.</sub><br>
+<a href="https://x.com/WABISABI_pomo">@WABISABI_pomo</a>
+<br><a href="https://x.com/WABISABI_pomo/status/2131954765324013644">原帖</a> · 2026-12-13
+<details><summary>提示词</summary><p>ドパガキ向けの縦型MV作って</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="noclipepe-556637"></a>
+<a href="https://x.com/noclipepe/status/2130420357626556637"><img src="https://pbs.twimg.com/amplify_video_thumb/2130419252679069696/img/ruS6SaMRBy1i0IEg.jpg" width="240" alt="鹈鹕骑车拉雪橇：Astra 对比 Fable 5.2"></a><br>
+<b><a href="https://x.com/noclipepe/status/2130420357626556637">鹈鹕骑车拉雪橇：Astra 对比 Fable 5.2</a></b><br>
+同一提示词：圣诞老人的雪橇，驯鹿换成骑自行车的鹈鹕。作者说 Fable 5.2 用 43 分钟、17.96 美元，Astra 用 26 分钟。<br>
+<sub>Same prompt for both: Santa's sleigh with pelicans on bicycles as reindeer. The author says Fable 5.2 took 43 minutes and $17.96, Astra 26 minutes.</sub><br>
+<a href="https://x.com/noclipepe">@noclipepe</a>
+<br><a href="https://x.com/noclipepe/status/2130420357626556637">原帖</a> · 2026-12-08
+<details><summary>提示词</summary><p>Santa's sleigh, but the reindeer are pelicans on bicycles</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="cagkankantarci-508490"></a>
+<a href="https://x.com/cagkankantarci/status/2131767782492508490"><img src="https://pbs.twimg.com/amplify_video_thumb/2131737801641050112/img/1bmDZquEK5-Dqxo_.jpg" width="240" alt="15 分钟做成的大巴扎送茶游戏"></a><br>
+<b><a href="https://x.com/cagkankantarci/status/2131767782492508490">15 分钟做成的大巴扎送茶游戏</a></b><br>
+一款游戏：你是伊斯坦布尔大巴扎里端着茶盘奔跑的茶童，要把茶送到商贩手里不洒。作者说用了 15 分钟，毡帽和店招是模型自己加的。<br>
+<sub>A game where you are a tea boy running through Istanbul's Grand Bazaar with a tray, delivering tea without spilling. The author says it took 15 minutes and the model added the fez…</sub><br>
+<a href="https://x.com/cagkankantarci">@cagkankantarci</a>
+<br><a href="https://x.com/cagkankantarci/status/2131767782492508490">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>Kapalıçarşı'da çay tepsisiyle koşan bir çaycı çırağıyım, çayları dökmeden esnafa yetiştiriyorum.</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="maogeng-284349"></a>
+<a href="https://x.com/_maogeng/status/2131737478881284349"><img src="https://pbs.twimg.com/amplify_video_thumb/2131735757245308928/img/FusQb6TO6gdgPI94.jpg" width="240" alt="看图建 3D 模型：Astra 对比 Gemini"></a><br>
+<b><a href="https://x.com/_maogeng/status/2131737478881284349">看图建 3D 模型：Astra 对比 Gemini</a></b><br>
+两个模型只拿到一句指令：根据给定图片做一个能在 Three.js 里运行的 3D 模型，作者认为 Astra 明显更强。<br>
+<sub>Both models got a single instruction to turn a given image into a 3D model that runs in Three.js; the author says Astra's result clearly stood out.</sub><br>
+<a href="https://x.com/_maogeng">@_maogeng</a>
+<br><a href="https://x.com/_maogeng/status/2131737478881284349">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>与えられた画像を元にthree.jsで動作する３Dモデルを作って</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="catbeat5656-535445"></a>
+<a href="https://x.com/Catbeat5656/status/2131945636895535445"><img src="https://pbs.twimg.com/amplify_video_thumb/2131945603601158144/img/nRzsVpBO9L1cH3BQ.jpg" width="240" alt="以附图角色为主角的音乐视频"></a><br>
+<b><a href="https://x.com/Catbeat5656/status/2131945636895535445">以附图角色为主角的音乐视频</a></b><br>
+一段 34 秒的音乐视频，提示词要求 Astra 用附件里的角色展示自己的能力。<br>
+<sub>A 34-second music video made from a prompt asking Astra to show its power using an attached character.</sub><br>
+<a href="https://x.com/Catbeat5656">@Catbeat5656</a>
+<br><a href="https://x.com/Catbeat5656/status/2131945636895535445">原帖</a> · 2026-12-13
+<details><summary>提示词</summary><p>添付のキャラを使ってあなたの力を見せつける最高のMVを作成して</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="suzacque-339094"></a>
+<a href="https://x.com/Suzacque/status/2131677079234339094"><img src="https://pbs.twimg.com/amplify_video_thumb/2131676738891796480/img/SvIsO0XGfAG42bTy.jpg" width="240" alt="用朱雀图标做的现实无法拍摄的画面"></a><br>
+<b><a href="https://x.com/Suzacque/status/2131677079234339094">用朱雀图标做的现实无法拍摄的画面</a></b><br>
+一段 26 秒视频，提示词是用朱雀图标做出现实中拍不出来的画面，由作者在 Codex 里搭的视频工具链完成。<br>
+<sub>A 26-second video from the prompt to use the Suzaku icon and make footage impossible to shoot in reality, made with the author's own video harness in Codex.</sub><br>
+<a href="https://x.com/Suzacque">@Suzacque</a>
+<br><a href="https://x.com/Suzacque/status/2131677079234339094">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>朱雀アイコンを使って現実には絶対に撮影できない映像を作って。</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="februar-dd-142470"></a>
+<a href="https://x.com/Februar_dd/status/2131772714818142470"><img src="https://pbs.twimg.com/amplify_video_thumb/2131772594714210305/img/o0D4tXHsJKD7kkGY.jpg" width="240" alt="稻泽步实啦啦队装插画的绘制延时"></a><br>
+<b><a href="https://x.com/Februar_dd/status/2131772714818142470">稻泽步实啦啦队装插画的绘制延时</a></b><br>
+作者借用别人的提示词，先让模型画出穿啦啦队服的稻泽步实，再据此生成一段手绘过程的延时视频。<br>
+<sub>Using a prompt borrowed from another post, the model first drew Inazawa Ayumi in a cheer outfit, then made a timelapse of that picture being drawn by hand.</sub><br>
+<a href="https://x.com/Februar_dd">@Februar_dd</a>
+<br><a href="https://x.com/Februar_dd/status/2131772714818142470">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>まず画像生成で稲沢歩実のチア衣装の膝から上のイラストを生成してください。</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="rcyxie11-108227"></a>
+<a href="https://x.com/rcyxie11/status/2132092122237108227"><img src="https://pbs.twimg.com/amplify_video_thumb/2132092013164314624/img/aSXFywwfUehRW2zN.jpg" width="240" alt="有虎鲸和鲨鱼的浏览器潜艇游戏"></a><br>
+<b><a href="https://x.com/rcyxie11/status/2132092122237108227">有虎鲸和鲨鱼的浏览器潜艇游戏</a></b><br>
+一款在浏览器里运行的潜艇游戏，作者要求加更多海洋生物后，多了虎鲸、大白鲨和驾驶舱。<br>
+<sub>A submarine game running in the browser that gained orcas, great white sharks and a pilot cockpit after its maker asked for more sea life.</sub><br>
+<a href="https://x.com/rcyxie11">@rcyxie11</a>
+<br><a href="https://x.com/rcyxie11/status/2132092122237108227">原帖</a> · 2026-12-13
+<details><summary>提示词</summary><p>Can you add more marine life? I want to see some orcas and some great white sharks.</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="jun1228909-878417"></a>
+<a href="https://x.com/jun1228909/status/2131532279201878417"><img src="https://pbs.twimg.com/amplify_video_thumb/2131532255944404992/img/S-RKg-E1COSXjTox.jpg" width="240" alt="在 Blender 里建的圣米歇尔山"></a><br>
+<b><a href="https://x.com/jun1228909/status/2131532279201878417">在 Blender 里建的圣米歇尔山</a></b><br>
+在 Astra Max 上用 Blender 忠实复原的圣米歇尔山；作者说视频由 Opus 剪成，Astra 建模时找到了点云数据。<br>
+<sub>A faithful Blender model of Mont Saint-Michel on Astra Max; the author says Opus assembled the video and Astra found point cloud data while building.</sub><br>
+<a href="https://x.com/jun1228909">@jun1228909</a>
+<br><a href="https://x.com/jun1228909/status/2131532279201878417">原帖</a> · 2026-12-11
+<details><summary>提示词</summary><p>blenderを使ってモンサンミッシェルを忠実に再現したモデルを作って</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="aihonobono2023-818619"></a>
+<a href="https://x.com/aihonobono2023/status/2131856626298818619"><img src="https://pbs.twimg.com/amplify_video_thumb/2131762635964334080/img/OVYt279MU2wz8EP4.jpg" width="240" alt="ACE Music 做的 Shoegaze 曲目"></a><br>
+<b><a href="https://x.com/aihonobono2023/status/2131856626298818619">ACE Music 做的 Shoegaze 曲目</a></b><br>
+一首约 2.5 分钟的 Shoegaze 曲目；作者说开了自动设计、关了自动配乐，副歌强调高音人声时容易偏向日本摇滚。<br>
+<sub>A 2.5-minute shoegaze track; the author says auto-design was on and auto-score off, and that stressing high vocals in the chorus pushed it toward J-rock.</sub><br>
+<a href="https://x.com/aihonobono2023">@aihonobono2023</a>
+<br><a href="https://x.com/aihonobono2023/status/2131856626298818619">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>Each vocal phrase hangs in the silence, answered by distant slide guitar and a much quieter second harmony.</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="hajimetwi3-763812"></a>
+<a href="https://x.com/hajimetwi3/status/2131909211382763812"><img src="https://pbs.twimg.com/amplify_video_thumb/2131908233799573504/img/vJJGJ_1OEG-M5Rrb.jpg" width="240" alt="原生 C++ 的雨夜赛博朋克街道漫步"></a><br>
+<b><a href="https://x.com/hajimetwi3/status/2131909211382763812">原生 C++ 的雨夜赛博朋克街道漫步</a></b><br>
+一个原生 C++ 程序，不是 HTML，可在雨夜赛博朋克街道里漫步；作者说用 Codex Cloud 的 Astra Max 做成，没有游戏引擎或外部 3D 素材。<br>
+<sub>A native C++ app, not HTML, for walking through a rainy cyberpunk city; the author says Codex Cloud with Astra Max made it with no game engine or external 3D assets.</sub><br>
+<a href="https://x.com/hajimetwi3">@hajimetwi3</a>
+<br><a href="https://x.com/hajimetwi3/status/2131909211382763812">原帖</a> · 2026-12-13
+<details><summary>提示词</summary><p>C++で、雨の降るサイバーパンクな街を、ただ歩くだけが見たい！！</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="noclipepe-024738"></a>
+<a href="https://x.com/noclipepe/status/2131056499271024738"><img src="https://pbs.twimg.com/amplify_video_thumb/2131056397953511424/img/MHLvF9Q-b0rdoUII.jpg" width="240" alt="骑车鹈鹕拉雪橇：四模型同题对比"></a><br>
+<b><a href="https://x.com/noclipepe/status/2131056499271024738">骑车鹈鹕拉雪橇：四模型同题对比</a></b><br>
+四个模型同一提示词：雪橇由骑自行车的鹈鹕来拉；作者列出 Astra 26 分 12 秒，Gemini 4 Neon 19 分 53 秒，Fable 5.2 43 分 34 秒。<br>
+<sub>Four models got one prompt, Santa's sleigh pulled by pelicans on bicycles; the author lists Astra at 26m12s, Gemini 4 Neon 19m53s, Fable 5.2 43m34s, Qwen4-35B 41m43s.</sub><br>
+<a href="https://x.com/noclipepe">@noclipepe</a>
+<br><a href="https://x.com/noclipepe/status/2131056499271024738">原帖</a> · 2026-12-10
+<details><summary>提示词</summary><p>Santa's sleigh, but the reindeer are pelicans on bicycles</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="kotohalink-155365"></a>
+<a href="https://x.com/KOTOHAlink/status/2131880571144155365"><img src="https://pbs.twimg.com/amplify_video_thumb/2131875952850612224/img/lcV1drRhgqZPq5Hk.jpg" width="240" alt="由歌曲和一张图做成的视频，用时 14 分钟"></a><br>
+<b><a href="https://x.com/KOTOHAlink/status/2131880571144155365">由歌曲和一张图做成的视频，用时 14 分钟</a></b><br>
+一段 39 秒视频；作者说用时 14 分钟，没有外部视频 AI，素材是自己的歌、一张图和英文歌词。<br>
+<sub>A 39-second video; the author says it took 14 minutes, with no external video AI, from their own song, one image and English lyrics.</sub><br>
+<a href="https://x.com/KOTOHAlink">@KOTOHAlink</a>
+<br><a href="https://x.com/KOTOHAlink/status/2131880571144155365">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>目が白ければみんなNEMOでいい</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="lufeiadyr-240421"></a>
+<a href="https://x.com/lufeiadyr/status/2131605378228240421"><img src="https://pbs.twimg.com/amplify_video_thumb/2131605261974704128/img/AXJfYEP6HNxLgiQM.jpg" width="240" alt="一句话生成的 15 秒仙侠写实视频"></a><br>
+<b><a href="https://x.com/lufeiadyr/status/2131605378228240421">一句话生成的 15 秒仙侠写实视频</a></b><br>
+一句粗略提示生成的 15 秒写实仙侠视频，氛围缥缈神秘。作者说用了 9 分 41 秒，占 5 小时额度的 9%。<br>
+<sub>A 15-second realistic fantasy-cultivation video with a misty, mysterious feel, from one rough sentence. The author says it took 9 min 41 s and 9% of the 5-hour quota.</sub><br>
+<a href="https://x.com/lufeiadyr">@lufeiadyr</a>
+<br><a href="https://x.com/lufeiadyr/status/2131605378228240421">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>生成一个15秒长的视频，写实风格，仙侠主题，要有缥缈神秘的感觉。</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="lb1800-815340"></a>
+<a href="https://x.com/lb1800/status/2131726333952815340"><img src="https://pbs.twimg.com/amplify_video_thumb/2131725027926241281/img/Ekf0Vx7ybDWr3xEP.jpg" width="240" alt="一句话做出的重庆城市宣传片"></a><br>
+<b><a href="https://x.com/lb1800/status/2131726333952815340">一句话做出的重庆城市宣传片</a></b><br>
+一支 25 秒的重庆城市宣传片，走高级广告风格，只用了一句话提示词。<br>
+<sub>A 25-second promotional film for Chongqing in a polished ad style, made from a one-sentence prompt.</sub><br>
+<a href="https://x.com/lb1800">@lb1800</a>
+<br><a href="https://x.com/lb1800/status/2131726333952815340">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>给我做一部重庆城市宣传片，风格是高级广告感。</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="sciencedegens-001428"></a>
+<a href="https://x.com/sciencedegens/status/2131693030810001428"><img src="https://pbs.twimg.com/amplify_video_thumb/2131692748935929856/img/tCimU1BJktkZ6tcs.jpg" width="240" alt="18 分钟做成的 Dota 风格游戏"></a><br>
+<b><a href="https://x.com/sciencedegens/status/2131693030810001428">18 分钟做成的 Dota 风格游戏</a></b><br>
+作者问 Astra 能不能做 Dota，得到一款 Dota 风格游戏。作者说用了 18 分钟，模拟了 50 场对局来测平衡，并用 ChatGPT Sites 部署。<br>
+<sub>A Dota-style game made after asking whether Astra could do Dota. The author says it took 18 minutes, simulated 50 matches to test balance and was deployed with ChatGPT Sites.</sub><br>
+<a href="https://x.com/sciencedegens">@sciencedegens</a>
+<br><a href="https://x.com/sciencedegens/status/2131693030810001428">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>Dota 你能做吗？？？</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="servasyy-ai-125428"></a>
+<a href="https://x.com/servasyy_ai/status/2132018693962125428"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132018660269293568/pu/img/LJ_Brr_F0rWey39R.jpg" width="240" alt="只看一只手和笔杆、听声音读出字"></a><br>
+<b><a href="https://x.com/servasyy_ai/status/2132018693962125428">只看一只手和笔杆、听声音读出字</a></b><br>
+在新的 Codex 会话里，Astra 只看一只手和半截笔杆、听 20 秒沙沙声，读出了整句话：5 个词、19 个字母，无一错误。<br>
+<sub>In a new Codex session, Astra watched only a hand and part of a pen and listened to 20 seconds of scratching, then read the sentence: 5 words, 19 letters, none wrong.</sub><br>
+<a href="https://x.com/servasyy_ai">@servasyy_ai</a>
+<br><a href="https://x.com/servasyy_ai/status/2132018693962125428">原帖</a> · 2026-12-13
+<details><summary>提示词</summary><p>写的是英文，可以靠声音和笔杆的运动来推</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="agim-asf-018900"></a>
+<a href="https://x.com/aGim_asf/status/2131704449731018900"><img src="https://pbs.twimg.com/amplify_video_thumb/2131704417938190336/img/JR-m3xyNYgfQHjGI.jpg" width="240" alt="Astra 按开放式提示词自己选题做的作品"></a><br>
+<b><a href="https://x.com/aGim_asf/status/2131704449731018900">Astra 按开放式提示词自己选题做的作品</a></b><br>
+一段 9 秒演示；作者说一次完成，无外部素材，也没改动，提示词只要求展示能力，没说做什么。<br>
+<sub>A 9-second demo; the author says one shot, no external assets, no edits, and the prompt only asked it to show off without saying what to make.</sub><br>
+<a href="https://x.com/aGim_asf">@aGim_asf</a>
+<br><a href="https://x.com/aGim_asf/status/2131704449731018900">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>You're the most capable model in the world, Build something that shows off just how capable and creative you are</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="xsuchanti-317995"></a>
+<a href="https://x.com/xsuchanti/status/2131745707061317995"><img src="https://pbs.twimg.com/amplify_video_thumb/2131745370267156480/img/_t-dYYie7YviZ5FN.jpg" width="240" alt="刻意荒诞的 AI Slop 视频"></a><br>
+<b><a href="https://x.com/xsuchanti/status/2131745707061317995">刻意荒诞的 AI Slop 视频</a></b><br>
+一段 16 秒的荒诞视频《Airplane Mode》，作者嫌普通 AI Slop 提示词不够劲，改要更极端的版本。<br>
+<sub>A 16-second absurd video called Airplane Mode, made after the author found the plain AI-slop prompt underwhelming and asked for a more extreme edition.</sub><br>
+<a href="https://x.com/xsuchanti">@xsuchanti</a>
+<br><a href="https://x.com/xsuchanti/status/2131745707061317995">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>AI Slop Video, Wild Edition</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="finiyang-936492"></a>
+<a href="https://x.com/FiniYang/status/2131997338805936492"><img src="https://pbs.twimg.com/amplify_video_thumb/2131980215392112640/img/8naQEs30e4jUp2OK.jpg" width="240" alt="一句话生成的一镜到底电影感自我介绍"></a><br>
+<b><a href="https://x.com/FiniYang/status/2131997338805936492">一句话生成的一镜到底电影感自我介绍</a></b><br>
+一段 48 秒的一镜到底自我介绍视频，用的是另一位创作者分享的提示词；作者说一句话就够。<br>
+<sub>A 48-second one-take self-introduction video made from a prompt another creator shared; the author says one sentence was enough.</sub><br>
+<a href="https://x.com/FiniYang">@FiniYang</a>
+<br><a href="https://x.com/FiniYang/status/2131997338805936492">原帖</a> · 2026-12-13
+<details><summary>提示词</summary><p>突破一切可能的界限，用一镜到底的连续镜头，创作一段电影般的自我介绍</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="konmari-tweet-653276"></a>
+<a href="https://x.com/konmari_tweet/status/2131948388178653276"><img src="https://pbs.twimg.com/amplify_video_thumb/2131946736025505792/img/_H8nfRw9TWUR9lfi.jpg" width="240" alt="练习卷软冰淇淋的小应用"></a><br>
+<b><a href="https://x.com/konmari_tweet/status/2131948388178653276">练习卷软冰淇淋的小应用</a></b><br>
+练习卷软冰淇淋的小应用，有成功和失败的卷法、上下移动的蛋筒和要把握时机的拉杆；作者没给设计或 UI 指示。<br>
+<sub>An app for practising swirling soft serve, with good and failed swirls, a moving cone and a lever to stop at the right time, made without design or UI instructions.</sub><br>
+<a href="https://x.com/konmari_tweet">@konmari_tweet</a>
+<br><a href="https://x.com/konmari_tweet/status/2131948388178653276">原帖</a> · 2026-12-13
+<details><summary>提示词</summary><p>ソフトクリームを巻く練習ができるアプリ作って</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="airdropalchemis-808886"></a>
+<a href="https://x.com/AirdropAlchemis/status/2131770117138808886"><img src="https://pbs.twimg.com/amplify_video_thumb/2131770038302773248/img/a2qPUXKOWIpnhHBB.jpg" width="240" alt="上海雨夜的类 GTA 驾驶视频"></a><br>
+<b><a href="https://x.com/AirdropAlchemis/status/2131770117138808886">上海雨夜的类 GTA 驾驶视频</a></b><br>
+一段 16 秒的类 GTA 上海雨夜开车视频，一句话生成。作者说 6.3 出的是真视频，不像 Claude 用代码渲染的动画。<br>
+<sub>A 16-second video of GTA-style driving on Shanghai streets on a rainy night, from a one-sentence prompt. The author says 6.3 produced real video, unlike Claude's code-rendered ani…</sub><br>
+<a href="https://x.com/AirdropAlchemis">@AirdropAlchemis</a>
+<br><a href="https://x.com/AirdropAlchemis/status/2131770117138808886">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>生成一段在上海街头开车的GTA游戏视频，雨夜</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="mikewake2000-453243"></a>
+<a href="https://x.com/Mikewake2000/status/2131606608522453243"><img src="https://pbs.twimg.com/amplify_video_thumb/2131606499197952000/img/MhsPUm11EcZsS4yA.jpg" width="240" alt="烧红铁球砸进可乐冰杯"></a><br>
+<b><a href="https://x.com/Mikewake2000/status/2131606608522453243">烧红铁球砸进可乐冰杯</a></b><br>
+一段 8 秒的微距慢动作：烧红的铁球砸碎装满冰块和可乐的玻璃杯。作者说由一句话经 12 步、用代码做成。<br>
+<sub>An 8-second slow-motion macro video of a glowing iron ball shattering a glass of ice and cola, made as code from one sentence in 12 steps, the author says.</sub><br>
+<a href="https://x.com/Mikewake2000">@Mikewake2000</a>
+<br><a href="https://x.com/Mikewake2000/status/2131606608522453243">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>一颗烧红的铁球坠入装满透明冰块和可乐的玻璃杯中，玻璃杯瞬间炸裂，蒸汽四溢</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="miyayu-jp-122457"></a>
+<a href="https://x.com/miyayu_jp/status/2131553896158122457"><img src="https://pbs.twimg.com/amplify_video_thumb/2131552856008503296/img/debrdmzgWbhfCvjT.jpg" width="240" alt="Astra 自己的主题曲与 MV"></a><br>
+<b><a href="https://x.com/miyayu_jp/status/2131553896158122457">Astra 自己的主题曲与 MV</a></b><br>
+一支 56 秒的竖版 MV；作者说歌词、画面和导演都由 Astra 从一个提示词完成，音乐和人声来自 Suno v6。<br>
+<sub>A 56-second vertical music video; the author says Astra wrote the lyrics, visuals and direction from one prompt, with music and vocals from Suno v6.</sub><br>
+<a href="https://x.com/miyayu_jp">@miyayu_jp</a>
+<br><a href="https://x.com/miyayu_jp/status/2131553896158122457">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>GPT-6.3 Astra のテーマソングと縦型（9:16）MV を、調査から完成まで自律的に作り切ってください。</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="onwuh12-092308"></a>
+<a href="https://x.com/OnwUh12/status/2131605386969092308"><img src="https://pbs.twimg.com/amplify_video_thumb/2131605328378925056/img/YThogLBP9hhRMgtU.jpg" width="240" alt="《恋之铃》快速音乐视频"></a><br>
+<b><a href="https://x.com/OnwUh12/status/2131605386969092308">《恋之铃》快速音乐视频</a></b><br>
+一支 40 秒音乐视频，作者说全权交给 Astra，人声用的是 VOICEVOX 的音源 Namine Ritsu。<br>
+<sub>A 40-second music video the author says they left entirely to Astra, with vocals from the VOICEVOX voice Namine Ritsu.</sub><br>
+<a href="https://x.com/OnwUh12">@OnwUh12</a>
+<br><a href="https://x.com/OnwUh12/status/2131605386969092308">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>これで　MV　作ってみてよ　すべて任せるよ</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="ritsuto-nft-vt-605567"></a>
+<a href="https://x.com/ritsuto_NFT_Vt/status/2131932120620605567"><img src="https://pbs.twimg.com/amplify_video_thumb/2131885263312003072/img/vFo93WWk1yIhmgjP.jpg" width="240" alt="149 个镜头的日式音乐视频"></a><br>
+<b><a href="https://x.com/ritsuto_NFT_Vt/status/2131932120620605567">149 个镜头的日式音乐视频</a></b><br>
+在 ChatGPT 里用 Ultra 推理的 Astra 做的 149 个镜头日式音乐视频；作者说用 AI 分离人声来做伴奏。<br>
+<sub>A Japanese-style music video of 149 cuts made in ChatGPT with Astra at Ultra reasoning; the author says AI split the vocals to build the backing track.</sub><br>
+<a href="https://x.com/ritsuto_NFT_Vt">@ritsuto_NFT_Vt</a>
+<br><a href="https://x.com/ritsuto_NFT_Vt/status/2131932120620605567">原帖</a> · 2026-12-13
+<details><summary>提示词</summary><p>カラオケ用に全力で調整してください</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="shotatykr-636413"></a>
+<a href="https://x.com/shotatykr/status/2131972706480636413"><img src="https://pbs.twimg.com/amplify_video_thumb/2131972686532546560/img/3kJcw_RtL7Eot_9k.jpg" width="240" alt="飞越水墨山水的场景搬到涩谷"></a><br>
+<b><a href="https://x.com/shotatykr/status/2131972706480636413">飞越水墨山水的场景搬到涩谷</a></b><br>
+一段 8 秒作品；作者从开源水墨山水飞行代码出发，要求换成涩谷，说模型自己改用 Blender Cycles，没用视频生成 AI。<br>
+<sub>An 8-second piece; the author started from open-source ink-painting flythrough code and asked for Shibuya, and says the model switched to Blender Cycles on its own, with no video…</sub><br>
+<a href="https://x.com/shotatykr">@shotatykr</a>
+<br><a href="https://x.com/shotatykr/status/2131972706480636413">原帖</a> · 2026-12-13
+<details><summary>提示词</summary><p>渋谷で。</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="kleytonsolinho-868194"></a>
+<a href="https://x.com/kleytonsolinho/status/2131510568762868194"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510453738065920/img/bb0LOzqFhEThAw85.jpg" width="240" alt="在英特拉格斯追逐汉密尔顿的梅赛德斯"></a><br>
+<b><a href="https://x.com/kleytonsolinho/status/2131510568762868194">在英特拉格斯追逐汉密尔顿的梅赛德斯</a></b><br>
+一段 30 秒的视频，提示词要求追拍汉密尔顿 44 号梅赛德斯，在塞纳 S 弯切成蓝色线框，并用真实引擎声。<br>
+<sub>A 30-second video from a prompt to chase Hamilton's #44 Mercedes, switch to blue wireframe at the Senna S and use real engine audio.</sub><br>
+<a href="https://x.com/kleytonsolinho">@kleytonsolinho</a>
+<br><a href="https://x.com/kleytonsolinho/status/2131510568762868194">原帖</a> · 2026-12-11
+<details><summary>提示词</summary><p>Create a 30-second video chasing Hamilton’s #44 Mercedes. Switch to blue wireframe at the Senna S. Use real W14 engine audio and return to 3D</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="supermochi64-600355"></a>
+<a href="https://x.com/supermochi64/status/2131499999435600355"><img src="https://pbs.twimg.com/amplify_video_thumb/2131499688364834816/img/N1lxkIdpHDawy7xS.jpg" width="240" alt="搞笑《超级马里奥 64》短片"></a><br>
+<b><a href="https://x.com/supermochi64/status/2131499999435600355">搞笑《超级马里奥 64》短片</a></b><br>
+根据「做一段关于《超级马里奥 64》的搞笑短片」生成的 4 秒视频。<br>
+<sub>A 4-second clip made from the prompt asking for a funny clip about Super Mario 64.</sub><br>
+<a href="https://x.com/supermochi64">@supermochi64</a>
+<br><a href="https://x.com/supermochi64/status/2131499999435600355">原帖</a> · 2026-12-11
+<details><summary>提示词</summary><p>Create a funny clip about Super Mario 64</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="0xrhinox-497603"></a>
+<a href="https://x.com/0xRhinoX/status/2131869045238497603"><img src="https://pbs.twimg.com/amplify_video_thumb/2131868086542254081/img/4KEj2cvR64oV1lLM.jpg" width="240" alt="软糖果冻城：Astra 对比 Fable 5.2"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2131869045238497603">软糖果冻城：Astra 对比 Fable 5.2</a></b><br>
+同一提示词“用小熊软糖搭一座果冻城”交给两个模型：Astra 做出了城市，作者说 Fable 5.2 只给了一张粉彩柱状图。<br>
+<sub>Both models were asked for a jelly city made of gummy bears; Astra built the city, while the author says Fable 5.2 returned a pastel bar chart.</sub><br>
+<a href="https://x.com/0xRhinoX">@0xRhinoX</a>
+<br><a href="https://x.com/0xRhinoX/status/2131869045238497603">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>build a whole jelly city out of gummy bears</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="adefola-760353"></a>
+<a href="https://x.com/Adefola_/status/2131676620469760353"><img src="https://pbs.twimg.com/amplify_video_thumb/2131676480761417728/img/hJxhkmsEGApnO2Is.jpg" width="240" alt="从极短提示词生成的奢华手表组装动画"></a><br>
+<b><a href="https://x.com/Adefola_/status/2131676620469760353">从极短提示词生成的奢华手表组装动画</a></b><br>
+一段 12 秒的奢华手表组装动画，提示词只有一句：Animate a luxury watch being assembled。<br>
+<sub>A 12-second animation of a luxury watch being assembled, made from the one-line prompt Animate a luxury watch being assembled.</sub><br>
+<a href="https://x.com/Adefola_">@Adefola_</a>
+<br><a href="https://x.com/Adefola_/status/2131676620469760353">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>Animate a luxury watch being assembled</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="cagkankantarci-549677"></a>
+<a href="https://x.com/cagkankantarci/status/2131737344625549677"><img src="https://pbs.twimg.com/amplify_video_thumb/2131737219215810560/img/3kYYv2-GuYEFWW5U.jpg" width="240" alt="一句话做出的伊斯坦布尔小巴司机游戏"></a><br>
+<b><a href="https://x.com/cagkankantarci/status/2131737344625549677">一句话做出的伊斯坦布尔小巴司机游戏</a></b><br>
+开伊斯坦布尔小巴、放乘客下车、找零钱的游戏；作者说一句话、16 分钟就能玩，大桥、渡轮和芝麻圈小车都是模型自己加的。<br>
+<sub>You drive an Istanbul dolmuş, drop off riders and give change; the author says one sentence made it playable in 16 minutes, bridge and ferry added unasked.</sub><br>
+<a href="https://x.com/cagkankantarci">@cagkankantarci</a>
+<br><a href="https://x.com/cagkankantarci/status/2131737344625549677">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>Dolmuş şoförüyüm, 'müsait bir yerde' diyen yolcuyu indiriyorum, para üstü veriyorum.</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="isharik99-021407"></a>
+<a href="https://x.com/isharik99/status/2131675489698021407"><img src="https://pbs.twimg.com/amplify_video_thumb/2131675078060597248/img/6NIkRI4Y_6LwIm9t.jpg" width="240" alt="20 分钟做成的 ProsperTicker 发布视频"></a><br>
+<b><a href="https://x.com/isharik99/status/2131675489698021407">20 分钟做成的 ProsperTicker 发布视频</a></b><br>
+为 ProsperTicker 做的 30 秒发布视频，作者说 Astra 用了 20 分钟。<br>
+<sub>A 30-second launch video for ProsperTicker; the author says Astra made it in 20 minutes.</sub><br>
+<a href="https://x.com/isharik99">@isharik99</a>
+<br><a href="https://x.com/isharik99/status/2131675489698021407">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>Create a launch video for @ProsperTicker . Make no mistakes.</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="jamesperkins-391104"></a>
+<a href="https://x.com/jamesperkins/status/2131577434386391104"><img src="https://pbs.twimg.com/amplify_video_thumb/2131576986057224192/img/2IyDy-Yyaot3DQSl.jpg" width="240" alt="仿 Unkey 风格的发布视频"></a><br>
+<b><a href="https://x.com/jamesperkins/status/2131577434386391104">仿 Unkey 风格的发布视频</a></b><br>
+一段 30 秒发布视频，介绍应用间私有连接，风格和设计仿照 Unkey，由一条提示词做成。<br>
+<sub>A 30-second launch video for private app-to-app connections, in the same style and design as Unkey, made from one prompt.</sub><br>
+<a href="https://x.com/jamesperkins">@jamesperkins</a>
+<br><a href="https://x.com/jamesperkins/status/2131577434386391104">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>Create me a launch video in the same style and design as Unkey for our private app to app connections.</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="remoteugur-848608"></a>
+<a href="https://x.com/remoteugur/status/2131846705322848608"><img src="https://pbs.twimg.com/amplify_video_thumb/2131846146033152000/img/1e0iWkmyRjdFOAz5.jpg" width="240" alt="一句提示词做成的 30 秒短片"></a><br>
+<b><a href="https://x.com/remoteugur/status/2131846705322848608">一句提示词做成的 30 秒短片</a></b><br>
+一支讲述新国王的 30 秒短片；作者说一句提示词就让 Astra 做完场景、音乐和剪辑，用了 18 分钟。<br>
+<sub>A 30-second edit about a new king; the author says one prompt was enough for Astra to make the scenes, music and editing, in 18 minutes.</sub><br>
+<a href="https://x.com/remoteugur">@remoteugur</a>
+<br><a href="https://x.com/remoteugur/status/2131846705322848608">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>Yeni kral sensin, bunu 30 saniyelik bir edit ile anlat.</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="itnavi2022-187417"></a>
+<a href="https://x.com/itnavi2022/status/2131946430701187417"><img src="https://pbs.twimg.com/amplify_video_thumb/2131946363697197057/img/RaW2cRlj9ytIXpPm.jpg" width="240" alt="用 Python 做的隧道蒸汽朋克火车"></a><br>
+<b><a href="https://x.com/itnavi2022/status/2131946430701187417">用 Python 做的隧道蒸汽朋克火车</a></b><br>
+一支 30 秒带音效和配乐的蒸汽朋克视频：怪异火车冲出隧道；作者说耗时 19 分 39 秒，用 Python 制作，没用视频模型。<br>
+<sub>A 30-second steampunk video with sound and music: a grotesque train rushing through a tunnel; the author says it took 19 min 39 s and was built in Python, no video model.</sub><br>
+<a href="https://x.com/itnavi2022">@itnavi2022</a>
+<br><a href="https://x.com/itnavi2022/status/2131946430701187417">原帖</a> · 2026-12-13
+<details><summary>提示词</summary><p>トンネルの中をグロテスクな汽車がこちらへ向かって走ってくるスチームパンク風の30秒間の音響とBGM付き</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="densitylucky-020439"></a>
+<a href="https://x.com/Densitylucky/status/2131599931677020439"><img src="https://pbs.twimg.com/amplify_video_thumb/2131558663294984192/img/peQU_i5ShJydfxnX.jpg" width="240" alt="只说“你好”，模型自己做的 3D 宣传片"></a><br>
+<b><a href="https://x.com/Densitylucky/status/2131599931677020439">只说“你好”，模型自己做的 3D 宣传片</a></b><br>
+只发了“你好”，模型做了 42 秒 3D 宣传片：戴红围巾的小机器人阿斯特拉坐纸船漂在月光海上，台词、中文配音和钢琴曲都是它自己写的。<br>
+<sub>From just hello, a 42-second 3D film of a robot named Astra in a red scarf on a paper boat, with lines, Chinese voiceover and piano it wrote itself.</sub><br>
+<a href="https://x.com/Densitylucky">@Densitylucky</a>
+<br><a href="https://x.com/Densitylucky/status/2131599931677020439">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>你好</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="mylifcc-225139"></a>
+<a href="https://x.com/mylifcc/status/2131651436459225139"><img src="https://pbs.twimg.com/amplify_video_thumb/2131650918605377536/img/heHti6L0m76W6I3E.jpg" width="240" alt="一句话复刻并升级的视频"></a><br>
+<b><a href="https://x.com/mylifcc/status/2131651436459225139">一句话复刻并升级的视频</a></b><br>
+模型参照一段视频复刻并改进出的 130 秒视频；作者说只用了一句话，女声由三种音色混合而成，没有用付费语音 API。<br>
+<sub>A 130-second video the model recreated and improved from a reference clip; the author says it took one sentence, with a female voice mixed from three timbres and no paid voice API.</sub><br>
+<a href="https://x.com/mylifcc">@mylifcc</a>
+<br><a href="https://x.com/mylifcc/status/2131651436459225139">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>复刻并且超越这个视频</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="xeveryframe-517576"></a>
+<a href="https://x.com/xeveryframe/status/2131897862661517576"><img src="https://pbs.twimg.com/amplify_video_thumb/2131896198327930880/img/2U4mjGmXZo156KM4.jpg" width="240" alt="完全由代码生成的追日食镜头"></a><br>
+<b><a href="https://x.com/xeveryframe/status/2131897862661517576">完全由代码生成的追日食镜头</a></b><br>
+由提示词 Chase the eclipse 生成的 30 秒镜头；作者说整个镜头都是代码，角色、镜头、天空和配乐在 EveryFrame 里设置。<br>
+<sub>A 30-second shot from the prompt Chase the eclipse; the author says the whole shot is code, with cast, lens, sky and score set in EveryFrame.</sub><br>
+<a href="https://x.com/xeveryframe">@xeveryframe</a>
+<br><a href="https://x.com/xeveryframe/status/2131897862661517576">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>Chase the eclipse</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="shields-pikes-880576"></a>
+<a href="https://x.com/shields_pikes/status/2131538199503880576"><img src="https://pbs.twimg.com/amplify_video_thumb/2131538177127276544/img/9k_MkkLMo26A6Rdq.jpg" width="240" alt="为作者新书做的介绍视频"></a><br>
+<b><a href="https://x.com/shields_pikes/status/2131538199503880576">为作者新书做的介绍视频</a></b><br>
+为作者本周出版的新书做的 28 秒介绍视频，只用一句“做个好懂又吸引人、发在 X 上的介绍视频”一次生成。<br>
+<sub>A 28-second promo for a book the author published this week, made in one shot from a single request for a clear, appealing video to post on X.</sub><br>
+<a href="https://x.com/shields_pikes">@shields_pikes</a>
+<br><a href="https://x.com/shields_pikes/status/2131538199503880576">原帖</a> · 2026-12-11
+<details><summary>提示词</summary><p>わかりやすくて魅力的な紹介動画を作って。Xに投稿する目的で使います。</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="kabumira862571-456785"></a>
+<a href="https://x.com/kabumira862571/status/2131727806006456785"><img src="https://pbs.twimg.com/amplify_video_thumb/2131727773077262336/img/sKNQeu9hqkzPF2nx.jpg" width="240" alt="没用视频 AI 的 12 秒写实视频"></a><br>
+<b><a href="https://x.com/kabumira862571/status/2131727806006456785">没用视频 AI 的 12 秒写实视频</a></b><br>
+一段 12 秒竖屏写实视频；作者说没用视频生成 AI，只用两张 3×3 静帧加程序化处理。<br>
+<sub>A 12-second vertical photoreal video; the author says no video generation AI was used, only two 3x3 stills with programmatic processing.</sub><br>
+<a href="https://x.com/kabumira862571">@kabumira862571</a>
+<br><a href="https://x.com/kabumira862571/status/2131727806006456785">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>自由に動画を作って。
+題材は「＊＊＊」
+フォトリアルにして。
+12秒にして。
+アスペクト比は縦長（4:5）</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="kouketsuregalia-758973"></a>
+<a href="https://x.com/KouketsuRegalia/status/2131697519373758973"><img src="https://pbs.twimg.com/amplify_video_thumb/2131697495671738368/img/uPwtJrrxCfewC3ZD.jpg" width="240" alt="15 秒音乐视频风短片"></a><br>
+<b><a href="https://x.com/KouketsuRegalia/status/2131697519373758973">15 秒音乐视频风短片</a></b><br>
+用两张素材图和一句「这个世界没有正义，只有蹂躏」做成的 15 秒音乐视频风短片。<br>
+<sub>A 15-second music-video-style clip made from two source images and the prompt 'there is no justice here, only trampling'.</sub><br>
+<a href="https://x.com/KouketsuRegalia">@KouketsuRegalia</a>
+<br><a href="https://x.com/KouketsuRegalia/status/2131697519373758973">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>この世界に正義はない蹂躙のみ</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="furoku-570876"></a>
+<a href="https://x.com/furoku/status/2131908350170570876"><img src="https://pbs.twimg.com/amplify_video_thumb/2131906484468584449/img/t_gCBrAGg0W7BIAP.jpg" width="240" alt="由 iPhone 视频做出的 3D 换装"></a><br>
+<b><a href="https://x.com/furoku/status/2131908350170570876">由 iPhone 视频做出的 3D 换装</a></b><br>
+用作者身体和脸的 iPhone 视频做出的 10 秒 3D 换装；作者觉得效果有点土。<br>
+<sub>A 10-second 3D dress-up made from iPhone videos of the author's body and face; the author says the result looks cheap.</sub><br>
+<a href="https://x.com/furoku">@furoku</a>
+<br><a href="https://x.com/furoku/status/2131908350170570876">原帖</a> · 2026-12-13
+<details><summary>提示词</summary><p>３Dの着せ替え作っといて</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="andrei-9527-025377"></a>
+<a href="https://x.com/Andrei_9527/status/2131599932671025377"><img src="https://pbs.twimg.com/amplify_video_thumb/2131598741610405888/img/6EEq_nlW9SW52jGi.jpg" width="240" alt="SVG 胖鱼骑车动画：6.2 对比 6.3"></a><br>
+<b><a href="https://x.com/Andrei_9527/status/2131599932671025377">SVG 胖鱼骑车动画：6.2 对比 6.3</a></b><br>
+同一提示词让 6.2 和 6.3 Astra 用 SVG 画 DeepSeek 胖鱼骑自行车动画，左 6.2 右 6.3，作者调侃 6.2 变笨了。<br>
+<sub>An HTML page with an SVG animation of DeepSeek's chubby fish riding a bicycle, made by GPT-6.2 Astra (left) and 6.3 Astra (right) from one prompt.</sub><br>
+<a href="https://x.com/Andrei_9527">@Andrei_9527</a>
+<br><a href="https://x.com/Andrei_9527/status/2131599932671025377">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>生成html，内容是svg绘制 deepseek 大肥鱼骑自行车2D动画，不用进行测试</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="dami16z-657871"></a>
+<a href="https://x.com/dami16z/status/2131810044618657871"><img src="https://pbs.twimg.com/amplify_video_thumb/2131809714883411968/img/kK0wB503gr0xXHLx.jpg" width="240" alt="Three.js 做的《凡人修仙传》游戏"></a><br>
+<b><a href="https://x.com/dami16z/status/2131810044618657871">Three.js 做的《凡人修仙传》游戏</a></b><br>
+基于《凡人修仙传》的 Three.js 游戏，作者说在持久模式下一句提示词做成，场景用了一个多小时。<br>
+<sub>A playable game based on A Mortal's Journey to Immortality in Three.js, which the author says came from a one-sentence prompt in persistent mode.</sub><br>
+<a href="https://x.com/dami16z">@dami16z</a>
+<br><a href="https://x.com/dami16z/status/2131810044618657871">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>请你使用 Three JS 帮我做一个《凡人修仙传》的游戏。我不要求你的速度</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="jacksaisites-793342"></a>
+<a href="https://x.com/JacksAISites/status/2131661255370793342"><img src="https://pbs.twimg.com/amplify_video_thumb/2131537601308065792/img/QNKsp8H-LRLEH7nH.jpg" width="240" alt="《幻想即兴曲》钢琴卷帘谱视频"></a><br>
+<b><a href="https://x.com/JacksAISites/status/2131661255370793342">《幻想即兴曲》钢琴卷帘谱视频</a></b><br>
+《幻想即兴曲》的 4.5 分钟钢琴卷帘谱视频，提示词要求准确，并用物理建模模拟三角钢琴；作品由他人制作。<br>
+<sub>A 4.5-minute piano-roll video for Fantaisie-Impromptu, with the prompt asking for accuracy and a physically modelled grand piano; someone else made it.</sub><br>
+<a href="https://x.com/JacksAISites">@JacksAISites</a>
+<br><a href="https://x.com/JacksAISites/status/2131661255370793342">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>请制作一段《幻想即兴曲》的钢琴卷帘谱视频。必须准确无误。钢琴声音请使用物理建模</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="moonlitfoxlab-615760"></a>
+<a href="https://x.com/MoonlitFoxLab/status/2129786974697615760"><img src="https://pbs.twimg.com/amplify_video_thumb/2129785846782169088/img/IIVtqDbSSe2KAyS0.jpg" width="240" alt="一次生成的米兰大教堂复刻"></a><br>
+<b><a href="https://x.com/MoonlitFoxLab/status/2129786974697615760">一次生成的米兰大教堂复刻</a></b><br>
+按一句「复刻米兰大教堂」生成的 3D 复刻；作者说耗时约 40 分钟，用掉约 7% 的周额度，第二轮对话只修了小 bug。<br>
+<sub>A recreation of Milan Cathedral from a one-line request; the author says it took about 40 minutes and about 7% of a weekly quota.</sub><br>
+<a href="https://x.com/MoonlitFoxLab">@MoonlitFoxLab</a>
+<br><a href="https://x.com/MoonlitFoxLab/status/2129786974697615760">原帖</a> · 2026-12-07
+<details><summary>提示词</summary><p>复刻米兰大教堂</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="athensxbt-891809"></a>
+<a href="https://x.com/athensxbt/status/2130742302758891809"><img src="https://pbs.twimg.com/amplify_video_thumb/2130741865905377280/img/nP3Q_TFH1PWpytJG.jpg" width="240" alt="照片转 3D：Astra、Opus 5.6、Neon 4"></a><br>
+<b><a href="https://x.com/athensxbt/status/2130742302758891809">照片转 3D：Astra、Opus 5.6、Neon 4</a></b><br>
+三个模型拿到同一张照片和一句「sculpt this in 3D」；作者说 Astra 用了 58 分钟，花费 4.60 美元。<br>
+<sub>Three models given one photo and the plain prompt sculpt this in 3D; the author says Astra took 58 minutes and cost $4.60.</sub><br>
+<a href="https://x.com/athensxbt">@athensxbt</a>
+<br><a href="https://x.com/athensxbt/status/2130742302758891809">原帖</a> · 2026-12-09
+<details><summary>提示词</summary><p>sculpt this in 3D</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="0xorionvega-334262"></a>
+<a href="https://x.com/0xOrionVega/status/2131532906812334262"><img src="https://pbs.twimg.com/amplify_video_thumb/2131532829729112064/img/Oi_CSXA5UgU5UAwl.jpg" width="240" alt="春节龙：Astra 对比 Fable 5.2"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2131532906812334262">春节龙：Astra 对比 Fable 5.2</a></b><br>
+作者只对两个模型说「给我个惊喜」，各自用代码做了一条春节龙；Astra 的龙绕月飞行，Fable 的龙淹没在光里。<br>
+<sub>Both models were told only to surprise the author and each made a Spring Festival dragon in code; Astra's dragon circles the moon, Fable's sinks in light.</sub><br>
+<a href="https://x.com/0xOrionVega">@0xOrionVega</a>
+<br><a href="https://x.com/0xOrionVega/status/2131532906812334262">原帖</a> · 2026-12-11
+<details><summary>提示词</summary><p>给我个惊喜</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="ataikak-901863"></a>
+<a href="https://x.com/Ataikak/status/2131726327757901863"><img src="https://pbs.twimg.com/amplify_video_thumb/2131725830678315008/img/yyRm10Ty5IUIVN5z.jpg" width="240" alt="12 分钟 3D 彩色版清明上河图"></a><br>
+<b><a href="https://x.com/Ataikak/status/2131726327757901863">12 分钟 3D 彩色版清明上河图</a></b><br>
+12 分钟竖屏 3D 彩色版《清明上河图》，作者说只用了一句话：要 12 分钟、9:16、3D 彩色。<br>
+<sub>A 12-minute vertical 3D color take on the scroll Along the River During the Qingming Festival; the author says one sentence of prompt produced it.</sub><br>
+<a href="https://x.com/Ataikak">@Ataikak</a>
+<br><a href="https://x.com/Ataikak/status/2131726327757901863">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>给我来一个清明上河图 12分钟，9:16  3D彩色版</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="nowxono-422612"></a>
+<a href="https://x.com/nowXono/status/2131698324621422612"><img src="https://pbs.twimg.com/amplify_video_thumb/2131687764383207424/img/FJfqGhHgvT12jlzg.jpg" width="240" alt="一句提示词做出的奇幻科技写实视频"></a><br>
+<b><a href="https://x.com/nowXono/status/2131698324621422612">一句提示词做出的奇幻科技写实视频</a></b><br>
+奇幻科技风写实视频；作者说一句简单提示词跑了 38 分钟，并允许调用 Astra Ultra 子智能体。<br>
+<sub>A fantasy-tech realistic video; the author says one simple prompt ran 38 minutes and allowed Astra Ultra sub-agents. The prompt asks for maximum effort.</sub><br>
+<a href="https://x.com/nowXono">@nowXono</a>
+<br><a href="https://x.com/nowXono/status/2131698324621422612">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>用你最大的能力，做一个奇幻科技色彩写实风格的视频出来</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="pamelaaaaa1218-657664"></a>
+<a href="https://x.com/pamelaaaaa1218/status/2131762399321657664"><img src="https://pbs.twimg.com/amplify_video_thumb/2131760257986908160/img/OLJLtQcEi5mKpwpn.jpg" width="240" alt="尽量没有 AI 味的视频"></a><br>
+<b><a href="https://x.com/pamelaaaaa1218/status/2131762399321657664">尽量没有 AI 味的视频</a></b><br>
+一句「做一个尽可能没有 AI 味的视频」得到的 44 秒视频；作者说完全没生成新画面，结果像回到 120 年前。<br>
+<sub>A 44-second video from the single instruction to make the least AI-looking video possible; the author says no new frames were generated and it ended up in an era 120 years back.</sub><br>
+<a href="https://x.com/pamelaaaaa1218">@pamelaaaaa1218</a>
+<br><a href="https://x.com/pamelaaaaa1218/status/2131762399321657664">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>Make the least AI-looking video you possibly can.</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="zhu185178-646123"></a>
+<a href="https://x.com/zhu185178/status/2131888346712646123"><img src="https://pbs.twimg.com/amplify_video_thumb/2131888076326871040/img/SYKvP2gy-g0geMf7.jpg" width="240" alt="科幻短片《南天门计划·凌霄》"></a><br>
+<b><a href="https://x.com/zhu185178/status/2131888346712646123">科幻短片《南天门计划·凌霄》</a></b><br>
+一支一分钟的科幻动画短片，主题是中国航空构想「南天门计划」，追求好莱坞质感；作者说原生 4K 渲染很吃硬件。<br>
+<sub>A one-minute sci-fi animated short on a Chinese aerospace concept with a Hollywood-like look; the author says native 4K rendering demanded a lot of hardware.</sub><br>
+<a href="https://x.com/zhu185178">@zhu185178</a>
+<br><a href="https://x.com/zhu185178/status/2131888346712646123">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>制作一部以中国航空科幻构想“南天门计划”为主题的科幻动画短片</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="genex4every-283768"></a>
+<a href="https://x.com/GEneX4everY/status/2132045360923283768"><img src="https://pbs.twimg.com/amplify_video_thumb/2132028387514531840/img/NYWl_tkQWkqq1zUu.jpg" width="240" alt="六个模型的骑车鹈鹕 SVG 对比"></a><br>
+<b><a href="https://x.com/GEneX4everY/status/2132045360923283768">六个模型的骑车鹈鹕 SVG 对比</a></b><br>
+同一提示词，生成骑自行车的鹈鹕 SVG，Astra 与 Fable 5.2、Neon 4 和两个 DeepSeek 模型并列对比。<br>
+<sub>One prompt, a pelican on a bicycle drawn as SVG, run on Astra against Fable 5.2, Neon 4 and two DeepSeek models, shown side by side.</sub><br>
+<a href="https://x.com/GEneX4everY">@GEneX4everY</a>
+<br><a href="https://x.com/GEneX4everY/status/2132045360923283768">原帖</a> · 2026-12-13
+<details><summary>提示词</summary><p>Generate an SVG of a pelican riding a bicycle</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="axndy-439868"></a>
+<a href="https://x.com/axndy__/status/2131549502469439868"><img src="https://pbs.twimg.com/amplify_video_thumb/2131548518900813824/img/SBxYnSBevj7EWWfB.jpg" width="240" alt="霓虹夜城翼装飞行游戏对比 Fable 5.2"></a><br>
+<b><a href="https://x.com/axndy__/status/2131549502469439868">霓虹夜城翼装飞行游戏对比 Fable 5.2</a></b><br>
+两个模型用同一提示词做夜间霓虹城市的 3D 翼装飞行游戏；作者更喜欢 Astra 的结果。<br>
+<sub>Both models got one prompt for a 3D wingsuit game set over a neon city at night; the author prefers Astra's result.</sub><br>
+<a href="https://x.com/axndy__">@axndy__</a>
+<br><a href="https://x.com/axndy__/status/2131549502469439868">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>make an extremely impressive 3D wingsuit game, flying through a neon city at night. go all out.</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="athensxbt-846475"></a>
+<a href="https://x.com/athensxbt/status/2132106393951846475"><img src="https://pbs.twimg.com/amplify_video_thumb/2132106288167333889/img/FE_Q2WSQcCmEIamZ.jpg" width="240" alt="滑雪者逃雪崩：Astra 对比 Opus 5.6"></a><br>
+<b><a href="https://x.com/athensxbt/status/2132106393951846475">滑雪者逃雪崩：Astra 对比 Opus 5.6</a></b><br>
+两个模型拿到同一条 Three.js 提示词：滑雪者跳出直升机，在雪崩前冲进夜晚的村庄，共 16 秒。<br>
+<sub>Both models got the same Three.js prompt, a snowboarder dropping from a helicopter and outrunning an avalanche into a night village, for a 16-second scene.</sub><br>
+<a href="https://x.com/athensxbt">@athensxbt</a>
+<br><a href="https://x.com/athensxbt/status/2132106393951846475">原帖</a> · 2026-12-13
+<details><summary>提示词</summary><p>a snowboarder drops out of a helicopter and outruns an avalanche into a village at night. three.js, 16 seconds</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="dredd0x-997501"></a>
+<a href="https://x.com/Dredd0x/status/2129953873376997501"><img src="https://pbs.twimg.com/amplify_video_thumb/2129953665608007681/img/8KdtJJmPCliZxv05.jpg" width="240" alt="给插画人物添个心上人：对比 Opus 5.6"></a><br>
+<b><a href="https://x.com/Dredd0x/status/2129953873376997501">给插画人物添个心上人：对比 Opus 5.6</a></b><br>
+作者抢先拿到两个模型，给 Opus 5.6 和 GPT-6.3 Astra 同一张书籍插画和一句“现在给他做个心上人”，25 秒视频展示两边结果。<br>
+<sub>Both models got one book illustration and the prompt &quot;Now make him his beloved&quot;; the author had early access to each. A 25-second clip shows both results.</sub><br>
+<a href="https://x.com/Dredd0x">@Dredd0x</a>
+<br><a href="https://x.com/Dredd0x/status/2129953873376997501">原帖</a> · 2026-12-07
+<details><summary>提示词</summary><p>Now make him his beloved.</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="42-gravity-389615"></a>
+<a href="https://x.com/42_gravity/status/2131507813952389615"><img src="https://pbs.twimg.com/amplify_video_thumb/2131507716858540033/img/VxWv3SCz8LzPWd0B.jpg" width="240" alt="Max 档位的恒星坍缩 3 分钟电影"></a><br>
+<b><a href="https://x.com/42_gravity/status/2131507813952389615">Max 档位的恒星坍缩 3 分钟电影</a></b><br>
+一部 3 分钟的电影：恒星坍缩成黑洞，提示词要求极高画质，用 Max 档位运行。<br>
+<sub>A 3-minute movie of a star collapsing into a black hole, from a prompt asking for extremely high quality, run on the Max setting.</sub><br>
+<a href="https://x.com/42_gravity">@42_gravity</a>
+<br><a href="https://x.com/42_gravity/status/2131507813952389615">原帖</a> · 2026-12-11
+<details><summary>提示词</summary><p>Make a 3 mins extremely high quality movie of a star collapsing into a black hole.</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="chankostin-208843"></a>
+<a href="https://x.com/chankostin/status/2131504654685208843"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504609789435904/img/BelYQdUkfS0zrKFy.jpg" width="240" alt="连歌曲也做好的自我介绍视频"></a><br>
+<b><a href="https://x.com/chankostin/status/2131504654685208843">连歌曲也做好的自我介绍视频</a></b><br>
+让模型做一支最能体现自身魅力的 16:9 视频，它做出 18 秒的作品，画面和音乐都由代码写成；作者没给任何图片或音频。<br>
+<sub>Asked for a 16:9 video that best shows its charm, the model made an 18-second piece with the visuals and music written in code; no images or audio were provided.</sub><br>
+<a href="https://x.com/chankostin">@chankostin</a>
+<br><a href="https://x.com/chankostin/status/2131504654685208843">原帖</a> · 2026-12-11
+<details><summary>提示词</summary><p>自分の魅力がいちばん伝わる動画を16:9で作って</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="vivienyxxx-491053"></a>
+<a href="https://x.com/Vivienyxxx/status/2132118500311491053"><img src="https://pbs.twimg.com/amplify_video_thumb/2132118199340785664/img/9gI2thiXl19RWOcP.jpg" width="240" alt="以声音带动画面的纯代码视频"></a><br>
+<b><a href="https://x.com/Vivienyxxx/status/2132118500311491053">以声音带动画面的纯代码视频</a></b><br>
+一段 32 秒的视频，画面和声音都由 Astra 制作；作者说没用网上素材，也没用其他视频工具，但自己不太满意。<br>
+<sub>A 32-second video, picture and sound, which the author says used no online assets and no other video tools; the author is not fully satisfied.</sub><br>
+<a href="https://x.com/Vivienyxxx">@Vivienyxxx</a>
+<br><a href="https://x.com/Vivienyxxx/status/2132118500311491053">原帖</a> · 2026-12-13
+<details><summary>提示词</summary><p>以声音为主线，让声音带动画面。 不允许使用本机其他视频制作工具</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="ethanm876-908079"></a>
+<a href="https://x.com/Ethanm876/status/2130330579807908079"><img src="https://pbs.twimg.com/amplify_video_thumb/2130330447930691584/img/alY0fVEKPQ1mhjDv.jpg" width="240" alt="照着照片建巨石阵：对比 Opus 5.6"></a><br>
+<b><a href="https://x.com/Ethanm876/status/2130330579807908079">照着照片建巨石阵：对比 Opus 5.6</a></b><br>
+两个模型各拿到一张照片和提示，要按 4500 年前的方式建起巨石阵，都不许重试；21 秒视频对比结果。<br>
+<sub>Both models got one photo and a prompt to build Stonehenge the way it was done 4,500 years ago, with no retries; a 21-second clip compares them.</sub><br>
+<a href="https://x.com/Ethanm876">@Ethanm876</a>
+<br><a href="https://x.com/Ethanm876/status/2130330579807908079">原帖</a> · 2026-12-08
+<details><summary>提示词</summary><p>Build Stonehenge from a single photo, the way they did it 4,500 years ago.</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="0xzeiv-074839"></a>
+<a href="https://x.com/0xzeiv/status/2130703459213074839"><img src="https://pbs.twimg.com/amplify_video_thumb/2130703226525663233/img/h8M81w_zioc_2qs5.jpg" width="240" alt="照片转 3D：对比 Opus 5.6（测试 5）"></a><br>
+<b><a href="https://x.com/0xzeiv/status/2130703459213074839">照片转 3D：对比 Opus 5.6（测试 5）</a></b><br>
+抢先体验测试：Opus 5.6 和 GPT-6.3 Astra 各拿到一张照片和“把它们做成 3D”的提示，22 秒视频展示两边结果。<br>
+<sub>In an early-access test, Opus 5.6 and GPT-6.3 Astra each got one photo and the prompt 'make them in 3D'; a 22-second clip shows both results.</sub><br>
+<a href="https://x.com/0xzeiv">@0xzeiv</a>
+<br><a href="https://x.com/0xzeiv/status/2130703459213074839">原帖</a> · 2026-12-09
+<details><summary>提示词</summary><p>make them in 3D</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="jchammond-459288"></a>
+<a href="https://x.com/Jchammond_/status/2131490937201459288"><img src="https://pbs.twimg.com/amplify_video_thumb/2131490742921269248/img/OZ7ckqJ1N-juWPq8.jpg" width="240" alt="购买成功的庆祝动画页"></a><br>
+<b><a href="https://x.com/Jchammond_/status/2131490937201459288">购买成功的庆祝动画页</a></b><br>
+一个简短的“感谢购买”庆祝动画页；作者说除了一句要做个有趣的庆祝动画外，没有其他输入。<br>
+<sub>A short animated thank-you-for-your-purchase screen; the author says the only input was a one-line request for a fun celebration animation.</sub><br>
+<a href="https://x.com/Jchammond_">@Jchammond_</a>
+<br><a href="https://x.com/Jchammond_/status/2131490937201459288">原帖</a> · 2026-12-11
+<details><summary>提示词</summary><p>build a really fun celebration kind of animation screen for the user</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="mika-systems-515655"></a>
+<a href="https://x.com/mika_systems/status/2131505029903515655"><img src="https://pbs.twimg.com/amplify_video_thumb/2131502438431559680/img/15YGhwlZOTIxNfyl.jpg" width="240" alt="四个模型协作做出的 iOS 应用"></a><br>
+<b><a href="https://x.com/mika_systems/status/2131505029903515655">四个模型协作做出的 iOS 应用</a></b><br>
+作者说一个点子用 2 小时 12 分钟走到 App Store 审核：Astra 负责规划和检查，Fable 5.2 写代码，在 Codex 中用 Expo 完成。<br>
+<sub>The author says one idea went to App Store review in 2 h 12 min: Astra planned and checked, Fable 5.2 wrote code, run in Codex with Expo.</sub><br>
+<a href="https://x.com/mika_systems">@mika_systems</a>
+<br><a href="https://x.com/mika_systems/status/2131505029903515655">原帖</a> · 2026-12-11
+<details><summary>提示词</summary><p>you're the boss of a 4-model team. read my one-page idea and build it as an iOS app with Expo.</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="fjshlx56-547988"></a>
+<a href="https://x.com/fjshlx56/status/2131600131728547988"><img src="https://pbs.twimg.com/amplify_video_thumb/2131599603388846080/img/vUuTmxKH-LLJn5v0.jpg" width="240" alt="42 秒短片《一眨眼》"></a><br>
+<b><a href="https://x.com/fjshlx56/status/2131600131728547988">42 秒短片《一眨眼》</a></b><br>
+一部 42 秒短片《一眨眼》，提示词很抽象；作者说用 C++ 和 Python 写出 1,260 帧，音乐音效由代码合成，没用视频模型。<br>
+<sub>A 42-second short, In a Blink, from a deliberately vague prompt; the author says 1,260 frames in C++ and Python with code-made music and no video model.</sub><br>
+<a href="https://x.com/fjshlx56">@fjshlx56</a>
+<br><a href="https://x.com/fjshlx56/status/2131600131728547988">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>你现在自由发挥，做一个能让人震惊瘫坐的成果给我。</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="foxnet2000-880858"></a>
+<a href="https://x.com/foxnet2000/status/2131613138105880858"><img src="https://pbs.twimg.com/amplify_video_thumb/2131613118514257920/img/bB8Iz4jkVEySxW6t.jpg" width="240" alt="手绘过程的延时摄影"></a><br>
+<b><a href="https://x.com/foxnet2000/status/2131613138105880858">手绘过程的延时摄影</a></b><br>
+一段 46 秒的延时，按顺序展示一幅图被手绘的完整过程，来自一句要求完整展示手绘过程的提示词。<br>
+<sub>A 46-second timelapse showing a picture being hand-drawn step by step, from a prompt asking for the whole process in order.</sub><br>
+<a href="https://x.com/foxnet2000">@foxnet2000</a>
+<br><a href="https://x.com/foxnet2000/status/2131613138105880858">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>请制作一段视频，完整、正确地按顺序展示手绘这张图片的过程，做成延时摄影视频。</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="yanhua1010-957899"></a>
+<a href="https://x.com/yanhua1010/status/2131563531543957899"><img src="https://pbs.twimg.com/media/HZTUEf3acAAeQn4.jpg" width="240" alt="只凭产品链接做的发布视频"></a><br>
+<b><a href="https://x.com/yanhua1010/status/2131563531543957899">只凭产品链接做的发布视频</a></b><br>
+只给了产品链接和做发布视频的要求，ChatGPT 先调研竞品再生成 30 秒视频；作者说没打开任何剪辑软件。<br>
+<sub>Given only the product URL and a request for a launch video, ChatGPT researched competitors and made a 30-second video; the author opened no editing software.</sub><br>
+<a href="https://x.com/yanhua1010">@yanhua1010</a>
+<br><a href="https://x.com/yanhua1010/status/2131563531543957899">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>给我的产品做一个 Launch Video</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="decoded08-289091"></a>
+<a href="https://x.com/Decoded08/status/2132076811538289091"><img src="https://pbs.twimg.com/amplify_video_thumb/2132076787983081472/img/E9jTpyymMdldFe3N.jpg" width="240" alt="带故障按钮的重试风暴模拟器"></a><br>
+<b><a href="https://x.com/Decoded08/status/2132076811538289091">带故障按钮的重试风暴模拟器</a></b><br>
+1,000 个客户端围着一个中心 API、带故障按钮的重试模拟器；作者说用 Codex 和两个子智能体 14 分钟跑通，共 41k token。<br>
+<sub>A simulator of 1,000 clients around a central API with an Outage button; the author says it ran in 14 minutes using Codex and two subagents, 41k tokens.</sub><br>
+<a href="https://x.com/Decoded08">@Decoded08</a>
+<br><a href="https://x.com/Decoded08/status/2132076811538289091">原帖</a> · 2026-12-13
+<details><summary>提示词</summary><p>Draw 1,000 clients around a central API. Give me an Outage button.</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="lomdaso-367326"></a>
+<a href="https://x.com/lomdaso/status/2129597557265367326"><img src="https://pbs.twimg.com/amplify_video_thumb/2129581091505807360/img/fg-__1rpWnvp4nJV.jpg" width="240" alt="照片建埃菲尔铁塔：对比 Opus 5.6"></a><br>
+<b><a href="https://x.com/lomdaso/status/2129597557265367326">照片建埃菲尔铁塔：对比 Opus 5.6</a></b><br>
+两个模型拿到同一句提示，照一张照片建出埃菲尔铁塔，21 秒视频对比两边结果。<br>
+<sub>Both models got the same prompt to build the Eiffel Tower from one photo; a 21-second clip shows the two results.</sub><br>
+<a href="https://x.com/lomdaso">@lomdaso</a>
+<br><a href="https://x.com/lomdaso/status/2129597557265367326">原帖</a> · 2026-12-06
+<details><summary>提示词</summary><p>build the Eiffel Tower from one photo</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="guntherwrite-096632"></a>
+<a href="https://x.com/GuntherWrite/status/2131526622432096632"><img src="https://pbs.twimg.com/amplify_video_thumb/2131525417194397696/img/Qa4MU5kXD5ver-EJ.jpg" width="240" alt="镜头环绕的高速公路汽车"></a><br>
+<b><a href="https://x.com/GuntherWrite/status/2131526622432096632">镜头环绕的高速公路汽车</a></b><br>
+一段 10 秒的 Blender 渲染：汽车行驶在高速上，镜头绕车旋转，来自一句提示词；作者说 V8 引擎声也是合成的。<br>
+<sub>A 10-second Blender render of a car on a highway with the camera circling it, from a one-line prompt; the author says it also synthesized the V8 engine sound.</sub><br>
+<a href="https://x.com/GuntherWrite">@GuntherWrite</a>
+<br><a href="https://x.com/GuntherWrite/status/2131526622432096632">原帖</a> · 2026-12-11
+<details><summary>提示词</summary><p>Create a video of a modern car driving down a highway with the camera orbiting around it. Make it as realistic as possible</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="kureakurea01-000928"></a>
+<a href="https://x.com/kureakurea01/status/2131538314843000928"><img src="https://pbs.twimg.com/amplify_video_thumb/2131538286971895808/img/T3x6FLPWZVcLZtM-.jpg" width="240" alt="射击游戏 UI 与 HUD 套件"></a><br>
+<b><a href="https://x.com/kureakurea01/status/2131538314843000928">射击游戏 UI 与 HUD 套件</a></b><br>
+一段 20 秒的演示：射击关卡的整套界面，含血量和魔力条、技能栏、小地图框、对话框和暂停菜单，做成带 CSS 动画的单个 HTML 文件。<br>
+<sub>A 20-second demo of a full shooter-stage UI set, with health and mana bars, skill slots, minimap frame, dialogs and pause menu, as one HTML file with CSS animation.</sub><br>
+<a href="https://x.com/kureakurea01">@kureakurea01</a>
+<br><a href="https://x.com/kureakurea01/status/2131538314843000928">原帖</a> · 2026-12-11
+<details><summary>提示词</summary><p>シューティングゲームのステージ用のゲームUI一式</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="paps1299315-271809"></a>
+<a href="https://x.com/PAPS1299315/status/2131511342746271809"><img src="https://pbs.twimg.com/amplify_video_thumb/2131488231812415489/img/LQ-fdt7OGRlayMK5.jpg" width="240" alt="展示全部能力的两支视频"></a><br>
+<b><a href="https://x.com/PAPS1299315/status/2131511342746271809">展示全部能力的两支视频</a></b><br>
+一段 12 秒的视频，来自要求模型充分发挥能力做两支视频的请求，其中一支是 3D。<br>
+<sub>A 12-second clip from a request to make two videos using its full ability, one of them 3D.</sub><br>
+<a href="https://x.com/PAPS1299315">@PAPS1299315</a>
+<br><a href="https://x.com/PAPS1299315/status/2131511342746271809">原帖</a> · 2026-12-11
+<details><summary>提示词</summary><p>あなたの力を試したいので、あなたの能力を最大限に活かして、動画を2本作成してください。</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="baxiomai-056883"></a>
+<a href="https://x.com/BaxiomAi/status/2131552678430056883"><img src="https://pbs.twimg.com/amplify_video_thumb/2131552308672778241/img/R9JTX3vNldnvy1yC.jpg" width="240" alt="由一条推文链接做成的 2 分钟视频"></a><br>
+<b><a href="https://x.com/BaxiomAi/status/2131552678430056883">由一条推文链接做成的 2 分钟视频</a></b><br>
+给了一条 Dan Koe 的推文链接和随意的提示词，模型做出 2 分钟的核心观点视频，含配音、字幕和音乐；作者说约 5 分钟。<br>
+<sub>Given a Dan Koe tweet link and a casual prompt, the model made a 2-minute key-ideas video with voiceover, subtitles and music; the author says it took about 5 minutes.</sub><br>
+<a href="https://x.com/BaxiomAi">@BaxiomAi</a>
+<br><a href="https://x.com/BaxiomAi/status/2131552678430056883">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>以 Dan Koe 的视角，做一个 2 分钟的核心观点视频，模拟 Dan Koe 的人物，其他你自己想。</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="gavinpurcell-014765"></a>
+<a href="https://x.com/gavinpurcell/status/2131559222446014765"><img src="https://pbs.twimg.com/amplify_video_thumb/2131558923534757888/img/N74qDAJHDiRax5IO.jpg" width="240" alt="开放式提示词做的竖版视频"></a><br>
+<b><a href="https://x.com/gavinpurcell/status/2131559222446014765">开放式提示词做的竖版视频</a></b><br>
+作者让模型自选题材和风格，做一支最吸引人的 60 秒竖版视频；成片 60 秒，作者对结果开了个玩笑。<br>
+<sub>The author asked for the most compelling 60-second vertical video with topic and style left to the model; the clip runs 60 seconds and he jokes about the result.</sub><br>
+<a href="https://x.com/gavinpurcell">@gavinpurcell</a>
+<br><a href="https://x.com/gavinpurcell/status/2131559222446014765">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>create the most compelling 60 second vertical video you can think of. make it insanely watchable and hook the viewer immediately.</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="lixf888-953614"></a>
+<a href="https://x.com/lixf888/status/2131727568734953614"><img src="https://pbs.twimg.com/amplify_video_thumb/2131727535910346752/img/MYkjYjixle4JPMDS.jpg" width="240" alt="动起来的骑车鹈鹕测试"></a><br>
+<b><a href="https://x.com/lixf888/status/2131727568734953614">动起来的骑车鹈鹕测试</a></b><br>
+骑自行车的鹈鹕；作者说静态 SVG 一次成型，动画完全由代码实现。<br>
+<sub>A pelican riding a bicycle: the author says the static SVG came out in one go and the animation is entirely code.</sub><br>
+<a href="https://x.com/lixf888">@lixf888</a>
+<br><a href="https://x.com/lixf888/status/2131727568734953614">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>Generate an SVG of a pelican riding a bicycle</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="mikumiku-aloha-884518"></a>
+<a href="https://x.com/mikumiku_aloha/status/2131550295645884518"><img src="https://pbs.twimg.com/amplify_video_thumb/2131549418705076224/img/loh89uKtKnnBS99a.jpg" width="240" alt="给作者自制 MV 做点评"></a><br>
+<b><a href="https://x.com/mikumiku_aloha/status/2131550295645884518">给作者自制 MV 做点评</a></b><br>
+作者把自制 MV 交给模型，模型交回一版叠加了说明的视频，分析其中的影像手法并给出改进建议，时长约 2 分钟。<br>
+<sub>Given the author's own music video, the model returned a version with overlaid notes analyzing its visual techniques and suggesting fixes; about 2 minutes long.</sub><br>
+<a href="https://x.com/mikumiku_aloha">@mikumiku_aloha</a>
+<br><a href="https://x.com/mikumiku_aloha/status/2131550295645884518">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>映像表現技法の分析と改善点を記述した説明を分かりやすくオーバーラップさせた動画を生成して</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="dredd0x-212844"></a>
+<a href="https://x.com/Dredd0x/status/2130666342500212844"><img src="https://pbs.twimg.com/amplify_video_thumb/2130666275869495296/img/P2oymNiaNqLBhHwp.jpg" width="240" alt="照着照片从零搭建：对比 Opus 5.6（测试 4）"></a><br>
+<b><a href="https://x.com/Dredd0x/status/2130666342500212844">照着照片从零搭建：对比 Opus 5.6（测试 4）</a></b><br>
+抢先体验测试：两个模型拿到同一张照片和“从零搭出来”的提示，22 秒视频展示各自的结果。<br>
+<sub>In an early-access test, both models got the same photo and the prompt 'build it from scratch'; a 22-second clip shows each result.</sub><br>
+<a href="https://x.com/Dredd0x">@Dredd0x</a>
+<br><a href="https://x.com/Dredd0x/status/2130666342500212844">原帖</a> · 2026-12-09
+<details><summary>提示词</summary><p>build it from scratch</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="themianoo-183012"></a>
+<a href="https://x.com/themianoo/status/2131567462026183012"><img src="https://pbs.twimg.com/amplify_video_thumb/2131552600206266368/img/gfmTzx0dYs7eyAWh.jpg" width="240" alt="《神谕降临》3D 动画"></a><br>
+<b><a href="https://x.com/themianoo/status/2131567462026183012">《神谕降临》3D 动画</a></b><br>
+一段 16 秒的动画，只用 3D 建模和程序化渲染、没用图像生成，起因是一句要求用 3D 和动画给人留下深刻印象。<br>
+<sub>A 16-second animation made with only 3D modeling and procedural rendering, no image generation, from a request to wow with 3D and animation.</sub><br>
+<a href="https://x.com/themianoo">@themianoo</a>
+<br><a href="https://x.com/themianoo/status/2131567462026183012">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>用 3D 和动画震撼我，不用图像生成功能</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="sjparthi93-872391"></a>
+<a href="https://x.com/sjparthi93/status/2130992280911872391"><img src="https://pbs.twimg.com/amplify_video_thumb/2130992004859568128/img/m-m9aD88WlEb1H4a.jpg" width="240" alt="漂浮切面块里的夜间汽车工厂"></a><br>
+<b><a href="https://x.com/sjparthi93/status/2130992280911872391">漂浮切面块里的夜间汽车工厂</a></b><br>
+一段 84 秒的写实 3D 场景：夜间的汽车工厂，做成悬浮在深色背景上的剖面块；作者用 Ultra 档位运行提示词。<br>
+<sub>An 84-second photorealistic 3D scene of a car factory at night, cut away and floating on a dark background; the author ran the prompt on Ultra.</sub><br>
+<a href="https://x.com/sjparthi93">@sjparthi93</a>
+<br><a href="https://x.com/sjparthi93/status/2130992280911872391">原帖</a> · 2026-12-10
+<details><summary>提示词</summary><p>Build a cinematic, photorealistic 3D diorama of an automated car factory at night</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="emptiset-087309"></a>
+<a href="https://x.com/emptiset/status/2131491096069087309"><img src="https://pbs.twimg.com/amplify_video_thumb/2131490232365367296/img/ZIPRROoznpx-VPjW.jpg" width="240" alt="一句话做出的 GameCutPro 宣传片"></a><br>
+<b><a href="https://x.com/emptiset/status/2131491096069087309">一句话做出的 GameCutPro 宣传片</a></b><br>
+作者剪辑工具 GameCutPro 的 30 秒宣传片；演示画面和音乐，包括音轨切换效果，都由模型根据一句随口的话生成。<br>
+<sub>A 30-second promo for the author's editing tool GameCutPro; the model generated the demo clips and music, including the track-switching display, from one casual sentence.</sub><br>
+<a href="https://x.com/emptiset">@emptiset</a>
+<br><a href="https://x.com/emptiset/status/2131491096069087309">原帖</a> · 2026-12-11
+<details><summary>提示词</summary><p>帮我做一个 GameCutPro 宣传视频</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="aifindr-945604"></a>
+<a href="https://x.com/aifindr/status/2131184976833945604"><img src="https://pbs.twimg.com/amplify_video_thumb/2131184909037232128/img/JQAxrj_NzEyCWRNk.jpg" width="240" alt="圣诞集市上空的无人机飞行对比"></a><br>
+<b><a href="https://x.com/aifindr/status/2131184976833945604">圣诞集市上空的无人机飞行对比</a></b><br>
+两个模型用同一个 Three.js 提示词做 20 秒夜间圣诞集市无人机飞行；这段视频做对比。<br>
+<sub>Both models got one Three.js prompt for a 20-second night drone flight over a Christmas market; this clip compares the results.</sub><br>
+<a href="https://x.com/aifindr">@aifindr</a>
+<br><a href="https://x.com/aifindr/status/2131184976833945604">原帖</a> · 2026-12-11
+<details><summary>提示词</summary><p>a drone flight over a christmas market at night. three.js, 20 seconds</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="devafter5-717702"></a>
+<a href="https://x.com/DevAfter5/status/2131503409727717702"><img src="https://pbs.twimg.com/amplify_video_thumb/2131503317138194432/img/ntUHxYl-Peca2ckb.jpg" width="240" alt="Astra light 做的 5 秒短视频"></a><br>
+<b><a href="https://x.com/DevAfter5/status/2131503409727717702">Astra light 做的 5 秒短视频</a></b><br>
+一段 5 秒的 TikTok 风格短视频：女子盯着设备露出惊讶，来自对 light 版本的一句要求。<br>
+<sub>A 5-second TikTok-style reel of a woman looking shocked at a device, from a one-line request to the light version.</sub><br>
+<a href="https://x.com/DevAfter5">@DevAfter5</a>
+<br><a href="https://x.com/DevAfter5/status/2131503409727717702">原帖</a> · 2026-12-11
+<details><summary>提示词</summary><p>Create a 5 second tiktok style reel with a woman looking at a device shocked and saying</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="dzoni-exe-262650"></a>
+<a href="https://x.com/Dzoni_exe/status/2131485252451262650"><img src="https://pbs.twimg.com/amplify_video_thumb/2131485002525282304/img/-dbIvJ_SJRYrFoRg.jpg" width="240" alt="橙子里的水上乐园对比"></a><br>
+<b><a href="https://x.com/Dzoni_exe/status/2131485252451262650">橙子里的水上乐园对比</a></b><br>
+两个模型都要把橙子切开，露出里面有小人玩滑梯的迷你水上乐园；作者说 Astra 用了 21 分钟，Opus 5.6 用了 37 分钟。<br>
+<sub>Both models were asked to slice an orange open and reveal a tiny water park with riders on slides; the author says Astra took 21 minutes and Opus 5.6 took 37.</sub><br>
+<a href="https://x.com/Dzoni_exe">@Dzoni_exe</a>
+<br><a href="https://x.com/Dzoni_exe/status/2131485252451262650">原帖</a> · 2026-12-11
+<details><summary>提示词</summary><p>slice an orange open and reveal a miniature water park inside, with tiny people riding the slides.</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="mattbyrom-983522"></a>
+<a href="https://x.com/mattbyrom/status/2131512700437983522"><img src="https://pbs.twimg.com/amplify_video_thumb/2131512603566338048/img/0iL7XR0B4vx_ZN2y.jpg" width="240" alt="华莱士与格罗米特风格的圣诞短片"></a><br>
+<b><a href="https://x.com/mattbyrom/status/2131512700437983522">华莱士与格罗米特风格的圣诞短片</a></b><br>
+一段 10 秒、华莱士与格罗米特风格的搞笑圣诞短片；作者说用了 10 分 18 秒。<br>
+<sub>A funny 10-second Christmas video in Wallace and Gromit style; the author says it took 10 minutes 18 seconds.</sub><br>
+<a href="https://x.com/mattbyrom">@mattbyrom</a>
+<br><a href="https://x.com/mattbyrom/status/2131512700437983522">原帖</a> · 2026-12-11
+<details><summary>提示词</summary><p>Create me a funny 10 second Wallace and Gromit style video about Christmas</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="leoncha48266927-854382"></a>
+<a href="https://x.com/leoncha48266927/status/2131562878901854382"><img src="https://pbs.twimg.com/amplify_video_thumb/2131562528266432512/img/pYzX7_-8VcguNylU.jpg" width="240" alt="纯代码渲染的飞船遇流星"></a><br>
+<b><a href="https://x.com/leoncha48266927/status/2131562878901854382">纯代码渲染的飞船遇流星</a></b><br>
+一段 30 秒的 3D 视频：飞船在太空遇上流星，全部由代码渲染，提示词要求写实和电影质感；作者觉得只算中规中矩。<br>
+<sub>A 30-second 3D video of a spaceship meeting meteors in space, rendered entirely in code from a realistic cinematic prompt; the author finds it merely decent.</sub><br>
+<a href="https://x.com/leoncha48266927">@leoncha48266927</a>
+<br><a href="https://x.com/leoncha48266927/status/2131562878901854382">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>制作30秒的3D视频,全代码渲染,写实,电影级画质,表现一艘宇宙飞船在太空遭遇流星</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="dzoni-exe-667629"></a>
+<a href="https://x.com/Dzoni_exe/status/2131122161003667629"><img src="https://pbs.twimg.com/amplify_video_thumb/2131122128086810624/img/gHPWiRPYEY6CGM6c.jpg" width="240" alt="画出我最喜欢的狗：三模型对比"></a><br>
+<b><a href="https://x.com/Dzoni_exe/status/2131122161003667629">画出我最喜欢的狗：三模型对比</a></b><br>
+一段 17 秒的对比视频，提示词是“做出我最喜欢的狗”；作者说 Astra 用了 42 分钟、4.10 美元，Opus 5.6 为 73 分钟、12.70 美元。<br>
+<sub>A 17-second comparison on the prompt Make my favorite dog; the author says Astra took 42 minutes and $4.10, versus 73 and $12.70 for Opus 5.6.</sub><br>
+<a href="https://x.com/Dzoni_exe">@Dzoni_exe</a>
+<br><a href="https://x.com/Dzoni_exe/status/2131122161003667629">原帖</a> · 2026-12-10
+<details><summary>提示词</summary><p>Make my favorite dog.</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="mechm4n-154264"></a>
+<a href="https://x.com/MechM4N/status/2131045454083154264"><img src="https://pbs.twimg.com/amplify_video_thumb/2131045410974109697/img/P5HaMf8B22QrS3gd.jpg" width="240" alt="圣诞夜红色跑车对比"></a><br>
+<b><a href="https://x.com/MechM4N/status/2131045454083154264">圣诞夜红色跑车对比</a></b><br>
+两个模型用同一个 Three.js 提示词做 20 秒的圣诞夜红色跑车回家场景；这段 23 秒的视频做对比。<br>
+<sub>Both models got the same Three.js prompt for a 20-second red supercar driving home on Christmas night; this 23-second clip compares them.</sub><br>
+<a href="https://x.com/MechM4N">@MechM4N</a>
+<br><a href="https://x.com/MechM4N/status/2131045454083154264">原帖</a> · 2026-12-10
+<details><summary>提示词</summary><p>a red supercar driving home on christmas night. three.js, 20 seconds</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="noirconseil-401346"></a>
+<a href="https://x.com/NoirConseil/status/2131143969828401346"><img src="https://pbs.twimg.com/amplify_video_thumb/2131143198143545344/img/9Wfhq4RVrL4AAVaP.jpg" width="240" alt="画出我最喜欢的鸟：三模型对比"></a><br>
+<b><a href="https://x.com/NoirConseil/status/2131143969828401346">画出我最喜欢的鸟：三模型对比</a></b><br>
+一段 27 秒的对比视频，Opus 5.6、Astra 与 Gemini 4 Neon 做“画出我最喜欢的鸟”；作者说 Neon 在用时和价格上胜出，Astra 用了 57 分钟。<br>
+<sub>A 27-second comparison of Opus 5.6, Astra and Gemini 4 Neon on the prompt make my favorite bird; the author says Neon won on time and price and Astra took 57 minutes.</sub><br>
+<a href="https://x.com/NoirConseil">@NoirConseil</a>
+<br><a href="https://x.com/NoirConseil/status/2131143969828401346">原帖</a> · 2026-12-10
+<details><summary>提示词</summary><p>make my favorite bird</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="master-prompt-cut-complexity"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/owengretzinger/status/2131496499033022704">「主提示词」：把项目砍回你真正想要的样子</a></b><br>
+Owen Gretzinger 推荐的一段 gabriel1 写的提示词：让 Agent 重读之前所有提示，找出真正的意图，再把项目砍到该有的样子。<br>
+<sub>Owen Gretzinger’s pick: a prompt by gabriel1 that has the agent reread every earlier prompt, find the real intent and cut the project down.</sub><br>
+@Owen Gretzinger
+<br><a href="https://x.com/owengretzinger/status/2131496499033022704">原帖</a>
+</td>
+</tr>
+</table>
+
+[上一页](prompts.zh-CN.md) · 2 / 2 · [English](prompts-2.md)
