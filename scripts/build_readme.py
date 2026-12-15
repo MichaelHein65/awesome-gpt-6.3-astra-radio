@@ -8,16 +8,14 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+from urllib.parse import urlsplit
+
 from catalog import (  # noqa: E402
     CATEGORIES,
     DATA_PATH,
-    EMBEDDED_PREVIEWS,
-    FEATURED_COUNT,
     ROOT,
-    VISUAL_CATEGORIES,
     WORKS_DIR,
     entries_for_category,
-    link_text,
     load_entries,
 )
 
@@ -51,73 +49,69 @@ def title_for(entry: dict, lang: str) -> str:
     return entry["title"]
 
 
-def page_name(category_id: str, lang: str) -> str:
-    if lang == "zh":
-        return f"works/{category_id}.zh-CN.md"
-    return f"works/{category_id}.md"
+COLUMNS = 3
+FEATURED_CARDS = 9
+PAGE_SIZE = 120
+IMAGE_SUFFIXES = (".jpg", ".jpeg", ".png", ".gif", ".webp")
+MAX_DESC = 180
 
 
-def render_entry(entry: dict, lang: str, *, embed_preview: bool, prompt_target: str) -> str:
-    title = link_text(title_for(entry, lang))
-    description = link_text(description_for(entry, lang))
-    handle = (entry.get("author_handle") or "unknown").lstrip("@")
-    author_url = entry.get("author_url") or ""
-    author = f"[@{handle}]({author_url})" if author_url else f"@{handle}"
-    url = entry["url_zh"] if lang == "zh" and entry.get("url_zh") else entry["url"]
-    line = f"- [{title}]({url}) by {author} — {description}"
-    if entry.get("date"):
-        line += f" ({entry['date']})"
-    extras: list[str] = []
-    if entry.get("prompt") and prompt_target:
-        label = "提示词" if lang == "zh" else "Prompt"
-        extras.append(f"[{label}]({prompt_target})")
-    if entry.get("demo_url"):
-        label = "演示" if lang == "zh" else "Demo"
-        extras.append(f"[{label}]({entry['demo_url']})")
-    if entry.get("preview") and not embed_preview:
-        label = "预览" if lang == "zh" else "Preview"
-        extras.append(f"[{label}]({entry['preview']})")
-    if extras:
-        line += " " + " ".join(extras)
-    blocks = [line]
-    if embed_preview and entry.get("preview"):
-        blocks.append("")
-        blocks.append(f"  ![{title}]({entry['preview']})")
-    return "\n".join(blocks)
-
-
-def render_full_entry(entry: dict, lang: str) -> str:
-    body = render_entry(entry, lang, embed_preview=False, prompt_target=f"#{entry['id']}" if entry.get("prompt") else "")
-    if not entry.get("prompt"):
-        return body
-    label = "提示词" if lang == "zh" else "Prompt"
-    prompt = entry["prompt"].replace("</details>", "")
-    prompt_lines = "\n".join(f"  {line}" if line else "" for line in prompt.splitlines())
-    return "\n".join(
-        [
-            f"<a id=\"{entry['id']}\"></a>",
-            "",
-            body,
-            "",
-            "  <details>",
-            f"  <summary>{label}</summary>",
-            "",
-            prompt_lines,
-            "",
-            "  </details>",
-        ]
+def html_text(value: str) -> str:
+    return (
+        (value or "")
+        .replace("&", "&amp;")
+        .replace("<", "&lt;")
+        .replace(">", "&gt;")
+        .replace('"', "&quot;")
     )
 
 
-RESOURCE_FIRST = {"official", "tutorials", "tools", "benchmarks", "community"}
+def html_url(value: str) -> str:
+    return html_text((value or "").strip())
 
 
-def featured_slice(chosen: list[dict], category_id: str) -> list[dict]:
-    if category_id in RESOURCE_FIRST:
-        resources = [entry for entry in chosen if entry.get("kind") == "resource"]
-        works = [entry for entry in chosen if entry.get("kind") != "resource"]
-        return resources[:20] + works[:3]
-    return chosen[:FEATURED_COUNT]
+def is_image_preview(url: str) -> bool:
+    if not url or not url.startswith("https://"):
+        return False
+    path = urlsplit(url).path.lower()
+    if path.endswith(IMAGE_SUFFIXES):
+        return True
+    host = urlsplit(url).netloc.lower()
+    return host == "pbs.twimg.com" and not path.endswith(".mp4")
+
+
+def work_url(entry: dict, lang: str) -> str:
+    if lang == "zh" and entry.get("url_zh"):
+        return entry["url_zh"]
+    return entry.get("url") or ""
+
+
+def clip(text: str, limit: int = MAX_DESC) -> str:
+    cleaned = " ".join((text or "").split())
+    if len(cleaned) <= limit:
+        return cleaned
+    return cleaned[: limit - 1].rstrip() + "…"
+
+
+def page_filename(category_id: str, lang: str, page_index: int) -> str:
+    suffix = "" if page_index <= 1 else f"-{page_index}"
+    if lang == "zh":
+        return f"{category_id}{suffix}.zh-CN.md"
+    return f"{category_id}{suffix}.md"
+
+
+def chunks(items: list[dict], size: int) -> list[list[dict]]:
+    if not items:
+        return [[]]
+    return [items[index : index + size] for index in range(0, len(items), size)]
+
+
+def featured_cards(chosen: list[dict]) -> list[dict]:
+    with_image = [entry for entry in chosen if is_image_preview(entry.get("preview") or "")]
+    if len(with_image) >= 6:
+        return with_image[:FEATURED_CARDS]
+    rest = [entry for entry in chosen if entry not in with_image]
+    return (with_image + rest)[:FEATURED_CARDS]
 
 
 def section_blurb(category_id: str, lang: str, total: int, shown: int | None = None) -> str:
@@ -169,36 +163,96 @@ def section_blurb(category_id: str, lang: str, total: int, shown: int | None = N
     return f"{text} {featured}".strip()
 
 
+def render_card(entry: dict, lang: str) -> str:
+    title = clip(title_for(entry, lang) or entry.get("title") or "Untitled", 120)
+    primary = clip(description_for(entry, lang))
+    other_raw = entry.get("description_en") if lang == "zh" else entry.get("description_zh")
+    other = clip(other_raw or "")
+    if other == primary:
+        other = ""
+    url = work_url(entry, lang)
+    handle = (entry.get("author_handle") or "unknown").lstrip("@")
+    author_url = entry.get("author_url") or ""
+    preview = entry.get("preview") or ""
+    parts = [f'<a id="{html_text(entry["id"])}"></a>']
+    if is_image_preview(preview):
+        parts.append(
+            f'<a href="{html_url(url)}"><img src="{html_url(preview)}" width="240" alt="{html_text(title)}"></a><br>'
+        )
+    else:
+        missing = "无静帧预览" if lang == "zh" else "No still preview"
+        parts.append(f"<p><em>{missing}</em></p>")
+    parts.append(f'<b><a href="{html_url(url)}">{html_text(title)}</a></b><br>')
+    if primary:
+        parts.append(f"{html_text(primary)}<br>")
+    if other:
+        parts.append(f"<sub>{html_text(other)}</sub><br>")
+    if author_url:
+        parts.append(f'<a href="{html_url(author_url)}">@{html_text(handle)}</a>')
+    else:
+        parts.append(f"@{html_text(handle)}")
+    links: list[str] = []
+    post = "原帖" if lang == "zh" else "Post"
+    links.append(f'<a href="{html_url(url)}">{post}</a>')
+    if entry.get("demo_url"):
+        demo = "演示" if lang == "zh" else "Demo"
+        links.append(f'<a href="{html_url(entry["demo_url"])}">{demo}</a>')
+    if preview.startswith("https://") and not is_image_preview(preview):
+        video = "视频" if lang == "zh" else "Video"
+        links.append(f'<a href="{html_url(preview)}">{video}</a>')
+    if entry.get("date"):
+        links.append(html_text(entry["date"]))
+    parts.append("<br>" + " · ".join(links))
+    prompt = (entry.get("prompt") or "").strip().replace("</details>", "")
+    if prompt:
+        label = "提示词" if lang == "zh" else "Prompt"
+        parts.append(
+            f"<details><summary>{label}</summary><p>{html_text(prompt)}</p></details>"
+        )
+    return "\n".join(parts)
+
+
+def render_table(entries: list[dict], lang: str) -> str:
+    if not entries:
+        return "_Add yours._" if lang == "en" else "_等你来加。_"
+    rows: list[str] = ["<table>"]
+    for start in range(0, len(entries), COLUMNS):
+        rows.append("<tr>")
+        group = entries[start : start + COLUMNS]
+        for entry in group:
+            rows.append(f'<td width="33%" valign="top">\n{render_card(entry, lang)}\n</td>')
+        for _empty in range(COLUMNS - len(group)):
+            rows.append('<td width="33%" valign="top"></td>')
+        rows.append("</tr>")
+    rows.append("</table>")
+    return "\n".join(rows)
+
+
 def render_category_block(entries: list[dict], category_id: str, lang: str) -> str:
     chosen = entries_for_category(entries, category_id)
-    featured = featured_slice(chosen, category_id)
+    featured = featured_cards(chosen)
     title = heading(category_id, lang)
+    topic = category_id in {
+        "use-cases",
+        "prompts",
+        "tutorials",
+        "benchmarks",
+        "comparisons",
+        "tools",
+        "official",
+        "community",
+    }
     lines = [
-        f"<a id=\"{category_id}\"></a>",
+        f'<a id="{category_id}"></a>',
         "",
-        f"### {title}" if category_id not in {"use-cases", "prompts", "tutorials", "benchmarks", "comparisons", "tools", "official", "community"} else f"## {title}",
+        f"## {title}" if topic else f"### {title}",
         "",
         section_blurb(category_id, lang, len(chosen), shown=len(featured)),
         "",
+        render_table(featured, lang),
+        "",
     ]
-    if not chosen:
-        more = "见 [CONTRIBUTING.zh-CN.md](CONTRIBUTING.zh-CN.md)。" if lang == "zh" else "See [CONTRIBUTING.md](CONTRIBUTING.md)."
-        empty = "_等你来加。_" if lang == "zh" else "_Add yours._"
-        lines.append(f"- {empty} {more}")
-        return "\n".join(lines)
-    visual = category_id in VISUAL_CATEGORIES
-    for index, entry in enumerate(featured):
-        target = page_name(category_id, lang) + f"#{entry['id']}"
-        lines.append(
-            render_entry(
-                entry,
-                lang,
-                embed_preview=visual and index < EMBEDDED_PREVIEWS and bool(entry.get("preview")),
-                prompt_target=target if entry.get("prompt") else "",
-            )
-        )
-        lines.append("")
-    full = page_name(category_id, lang)
+    full = f"works/{page_filename(category_id, lang, 1)}"
     if lang == "zh":
         lines.append(f"[全部 {len(chosen)} 条]({full})")
     else:
@@ -315,27 +369,55 @@ def render_readme(entries: list[dict], lang: str) -> str:
     return "\n".join(parts)
 
 
-def render_category_page(entries: list[dict], category_id: str, lang: str) -> str:
+def pager(category_id: str, lang: str, page_index: int, page_count: int) -> str:
+    if page_count <= 1:
+        return ""
+    other = "en" if lang == "zh" else "zh"
+    bits: list[str] = []
+    if page_index > 1:
+        label = "上一页" if lang == "zh" else "Previous"
+        bits.append(f"[{label}]({page_filename(category_id, lang, page_index - 1)})")
+    page_label = f"{page_index} / {page_count}"
+    bits.append(page_label)
+    if page_index < page_count:
+        label = "下一页" if lang == "zh" else "Next"
+        bits.append(f"[{label}]({page_filename(category_id, lang, page_index + 1)})")
+    switch = "English" if lang == "zh" else "简体中文"
+    bits.append(f"[{switch}]({page_filename(category_id, other, page_index)})")
+    return " · ".join(bits)
+
+
+def render_category_pages(entries: list[dict], category_id: str, lang: str) -> dict[Path, str]:
     chosen = entries_for_category(entries, category_id)
+    pages = chunks(chosen, PAGE_SIZE)
     title = heading(category_id, lang)
-    other = page_name(category_id, "en" if lang == "zh" else "zh")
-    other_label = "English" if lang == "zh" else "简体中文"
     home = "../README.zh-CN.md" if lang == "zh" else "../README.md"
     home_label = "返回清单" if lang == "zh" else "Back to the list"
-    lines = [
-        f"# {title}",
-        "",
-        f"[{other_label}]({Path(other).name}) · [{home_label}]({home})",
-        "",
-        section_blurb(category_id, lang, len(chosen)),
-        "",
-    ]
-    if not chosen:
-        lines.append("_Add yours._" if lang == "en" else "_等你来加。_")
-    for entry in chosen:
-        lines.append(render_full_entry(entry, lang))
+    files: dict[Path, str] = {}
+    for page_index, page_entries in enumerate(pages, start=1):
+        nav = pager(category_id, lang, page_index, len(pages))
+        count_line = (
+            f"共 {len(chosen)} 条。本页 {len(page_entries)} 条。"
+            if lang == "zh"
+            else f"{len(chosen)} works. This page shows {len(page_entries)}."
+        )
+        lines = [
+            f"# {title}",
+            "",
+            f"[{home_label}]({home})",
+            "",
+            section_blurb(category_id, lang, len(chosen)),
+            "",
+            count_line,
+        ]
+        if nav:
+            lines.extend(["", nav])
+        lines.extend(["", render_table(page_entries, lang)])
+        if nav:
+            lines.extend(["", nav])
         lines.append("")
-    return "\n".join(lines).rstrip() + "\n"
+        files[WORKS_DIR / page_filename(category_id, lang, page_index)] = "\n".join(lines)
+    return files
 
 
 def render_index(entries: list[dict], lang: str) -> str:
@@ -344,8 +426,14 @@ def render_index(entries: list[dict], lang: str) -> str:
     lines = [f"# {title}", "", f"[README]({home})", ""]
     for category_id, english, chinese, _group in CATEGORIES:
         label = chinese if lang == "zh" else english
-        count = len(entries_for_category(entries, category_id))
-        lines.append(f"- [{label}]({Path(page_name(category_id, lang)).name}) ({count})")
+        chosen = entries_for_category(entries, category_id)
+        page_count = max(1, (len(chosen) + PAGE_SIZE - 1) // PAGE_SIZE) if chosen else 1
+        name = page_filename(category_id, lang, 1)
+        if page_count > 1:
+            note = f"{len(chosen)}，{page_count} 页" if lang == "zh" else f"{len(chosen)}, {page_count} pages"
+        else:
+            note = str(len(chosen))
+        lines.append(f"- [{label}]({name}) ({note})")
     lines.append("")
     return "\n".join(lines)
 
@@ -358,8 +446,8 @@ def generated_files(entries: list[dict]) -> dict[Path, str]:
         WORKS_DIR / "README.zh-CN.md": render_index(entries, "zh"),
     }
     for category_id, _english, _chinese, _group in CATEGORIES:
-        files[ROOT / page_name(category_id, "en")] = render_category_page(entries, category_id, "en")
-        files[ROOT / page_name(category_id, "zh")] = render_category_page(entries, category_id, "zh")
+        files.update(render_category_pages(entries, category_id, "en"))
+        files.update(render_category_pages(entries, category_id, "zh"))
     return files
 
 
@@ -371,10 +459,25 @@ def forbid(text: str, path: Path) -> list[str]:
     return problems
 
 
+def stale_work_pages(files: dict[Path, str]) -> list[Path]:
+    if not WORKS_DIR.exists():
+        return []
+    keep = {path.resolve() for path in files if path.parent == WORKS_DIR}
+    return [path for path in WORKS_DIR.glob("*.md") if path.resolve() not in keep]
+
+
 def write_or_check(files: dict[Path, str], check: bool) -> int:
     problems: list[str] = []
+    largest = 0
+    largest_path = ""
     for path, text in files.items():
         problems.extend(forbid(text, path))
+        size = len(text.encode("utf-8"))
+        if size > largest:
+            largest = size
+            largest_path = str(path.relative_to(ROOT))
+        if size > 450_000:
+            problems.append(f"{path.relative_to(ROOT)} is {size} bytes, over the 450 KB page budget")
         if check:
             try:
                 current = path.read_text(encoding="utf-8")
@@ -382,14 +485,26 @@ def write_or_check(files: dict[Path, str], check: bool) -> int:
                 current = None
             if current != text:
                 problems.append(f"out of date: {path.relative_to(ROOT)}")
-            continue
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(text, encoding="utf-8")
-    if problems:
+    for path in stale_work_pages(files):
+        problems.append(f"stale generated file: {path.relative_to(ROOT)}")
+    if problems and check:
         print("\n".join(problems), file=sys.stderr)
         return 1
+    if problems and not check:
+        # Size and content problems are about the new text. Stale files are removed
+        # only when the new pages themselves are within budget.
+        real = [item for item in problems if not item.startswith("stale generated file:")]
+        if real:
+            print("\n".join(real), file=sys.stderr)
+            return 1
+    if not check:
+        for path in stale_work_pages(files):
+            path.unlink()
+        for path, text in files.items():
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(text, encoding="utf-8")
     action = "OK" if check else "Wrote"
-    print(f"{action} {len(files)} files from {DATA_PATH.relative_to(ROOT)}")
+    print(f"{action} {len(files)} files from {DATA_PATH.relative_to(ROOT)}; largest {largest_path} {largest} bytes")
     return 0
 
 

@@ -1,25 +1,110 @@
 # Tools & Integrations
 
-[简体中文](tools.zh-CN.md) · [Back to the list](../README.md)
+[Back to the list](../README.md)
 
 Clients, SDKs, and integrations.
 
-- [A Fable of Codexes: Claude runs a team of 6.3 workers](https://github.com/jvogan/a-fable-of-codexes) by @jvogan — Claude Code skills in which Claude Fable 5.2 plans the work and hands it to parallel Codex workers running GPT‑6.3 Astra, with a review before each merge.
+10 works. This page shows 10.
 
-- [antigravity-codex-worker](https://github.com/lbc9168/antigravity-codex-worker) by @lbc9168 — An Antigravity skill that runs the local Codex CLI as a sandboxed worker, using GPT‑6.3 Astra at medium effort by default.
-
-- [ChatGPT](https://chatgpt.com/) by [@OpenAI](https://openai.com) — The launch post says GPT-6.3 Astra is rolling out here for Plus, Pro, Business, Edu, and Enterprise.
-
-- [Codex in ChatGPT](https://chatgpt.com/codex) by [@OpenAI](https://openai.com) — Codex product page in ChatGPT.
-
-- [Math-To-Manim: math animations, with a 6.3 package](https://github.com/HarleyCoops/Math-To-Manim) by @HarleyCoops — A text-to-Manim pipeline for math and physics animations; its GPT‑6.3 Astra package plans the concepts, storyboards them and checks the renders.
-
-- [Codex CLI](https://github.com/openai/codex) by [@OpenAI](https://openai.com) — OpenAI’s open-source coding agent; from release 0.177.3 its default model is GPT‑6.3 Astra.
-
-- [openai-node](https://github.com/openai/openai-node) by [@openai](https://github.com/openai) — Official Node.js SDK used in the API examples.
-
-- [openai-python](https://github.com/openai/openai-python) by [@openai](https://github.com/openai) — Official Python SDK used in the API examples.
-
-- [agent-demos: prompts and full outputs of 6.3 builds](https://github.com/RezAIT00/agent-demos) by @RezAIT00 — Fixed prompts for coding agents and each model’s full output (HTML, video, notes), including GPT‑6.3 Astra’s Rose Window and Lanternfall builds.
-
-- [Codex CLI 0.177.3](https://github.com/openai/codex/releases/tag/rust-v0.177.3) by [@openai](https://github.com/openai) — Release notes: GPT-6.3 Astra becomes the default model in the bundled catalog, and is listed for Amazon Bedrock and Google Vertex AI. (2026-12-11)
+<table>
+<tr>
+<td width="33%" valign="top">
+<a id="a-fable-of-codexes"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://github.com/jvogan/a-fable-of-codexes">A Fable of Codexes: Claude runs a team of 6.3 workers</a></b><br>
+Claude Code skills in which Claude Fable 5.2 plans the work and hands it to parallel Codex workers running GPT‑6.3 Astra, with a review before each merge.<br>
+<sub>一组 Claude Code skill：让 Claude Fable 5.2 拆分任务，派给并行跑 GPT‑6.3 Astra 的 Codex 工人，每次合并前都有审查。</sub><br>
+@jvogan
+<br><a href="https://github.com/jvogan/a-fable-of-codexes">Post</a>
+</td>
+<td width="33%" valign="top">
+<a id="antigravity-codex-worker"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://github.com/lbc9168/antigravity-codex-worker">antigravity-codex-worker</a></b><br>
+An Antigravity skill that runs the local Codex CLI as a sandboxed worker, using GPT‑6.3 Astra at medium effort by default.<br>
+<sub>一个 Antigravity skill：把本地 Codex CLI 当作沙箱里的工人来调用，默认用 GPT‑6.3 Astra、medium 推理强度。</sub><br>
+@lbc9168
+<br><a href="https://github.com/lbc9168/antigravity-codex-worker">Post</a>
+</td>
+<td width="33%" valign="top">
+<a id="chatgpt"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://chatgpt.com/">ChatGPT</a></b><br>
+The launch post says GPT-6.3 Astra is rolling out here for Plus, Pro, Business, Edu, and Enterprise.<br>
+<sub>发布说明写明，Plus、Pro、Business、Edu、Enterprise 会在这里用上 GPT-6.3 Astra。</sub><br>
+<a href="https://openai.com">@OpenAI</a>
+<br><a href="https://chatgpt.com/">Post</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="chatgpt-codex"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://chatgpt.com/codex">Codex in ChatGPT</a></b><br>
+Codex product page in ChatGPT.<br>
+<sub>ChatGPT 中的 Codex 产品页。</sub><br>
+<a href="https://openai.com">@OpenAI</a>
+<br><a href="https://chatgpt.com/codex">Post</a>
+</td>
+<td width="33%" valign="top">
+<a id="math-to-manim"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://github.com/HarleyCoops/Math-To-Manim">Math-To-Manim: math animations, with a 6.3 package</a></b><br>
+A text-to-Manim pipeline for math and physics animations; its GPT‑6.3 Astra package plans the concepts, storyboards them and checks the renders.<br>
+<sub>从文字生成 Manim 数学和物理动画的流水线；GPT‑6.3 Astra 版负责梳理概念、画分镜、检查渲染结果。</sub><br>
+@HarleyCoops
+<br><a href="https://github.com/HarleyCoops/Math-To-Manim">Post</a>
+</td>
+<td width="33%" valign="top">
+<a id="openai-codex-cli"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://github.com/openai/codex">Codex CLI</a></b><br>
+OpenAI’s open-source coding agent; from release 0.177.3 its default model is GPT‑6.3 Astra.<br>
+<sub>OpenAI 开源的编程 Agent；0.177.3 版起默认模型就是 GPT‑6.3 Astra。</sub><br>
+<a href="https://openai.com">@OpenAI</a>
+<br><a href="https://github.com/openai/codex">Post</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="openai-node"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://github.com/openai/openai-node">openai-node</a></b><br>
+Official Node.js SDK used in the API examples.<br>
+<sub>API 示例使用的官方 Node.js SDK。</sub><br>
+<a href="https://github.com/openai">@openai</a>
+<br><a href="https://github.com/openai/openai-node">Post</a>
+</td>
+<td width="33%" valign="top">
+<a id="openai-python"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://github.com/openai/openai-python">openai-python</a></b><br>
+Official Python SDK used in the API examples.<br>
+<sub>API 示例使用的官方 Python SDK。</sub><br>
+<a href="https://github.com/openai">@openai</a>
+<br><a href="https://github.com/openai/openai-python">Post</a>
+</td>
+<td width="33%" valign="top">
+<a id="rezait00-agent-demos"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://github.com/RezAIT00/agent-demos">agent-demos: prompts and full outputs of 6.3 builds</a></b><br>
+Fixed prompts for coding agents and each model’s full output (HTML, video, notes), including GPT‑6.3 Astra’s Rose Window and Lanternfall builds.<br>
+<sub>给编程 Agent 的固定提示词，以及各模型的完整产出（HTML、视频、笔记），包括 GPT‑6.3 Astra 做的 Rose Window 和 Lanternfall。</sub><br>
+@RezAIT00
+<br><a href="https://github.com/RezAIT00/agent-demos">Post</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="codex-cli-0-177-3"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://github.com/openai/codex/releases/tag/rust-v0.177.3">Codex CLI 0.177.3</a></b><br>
+Release notes: GPT-6.3 Astra becomes the default model in the bundled catalog, and is listed for Amazon Bedrock and Google Vertex AI.<br>
+<sub>发布说明：GPT-6.3 Astra 成为内置模型目录的默认模型，并列入 Amazon Bedrock 和 Google Vertex AI。</sub><br>
+<a href="https://github.com/openai">@openai</a>
+<br><a href="https://github.com/openai/codex/releases/tag/rust-v0.177.3">Post</a> · 2026-12-11
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
