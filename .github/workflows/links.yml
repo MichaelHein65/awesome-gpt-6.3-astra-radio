@@ -35,5 +35,5 @@ jobs:
             works
           fail: true
           failIfEmpty: true
-          # v2 defaults to an older pin. 0.24 matches .lychee.toml used here.
+          # v2 defaults to an older pin. 0.24 reads lychee.toml by default.
           lycheeVersion: v0.24.2
