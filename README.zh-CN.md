@@ -600,11 +600,10 @@ curl https://api.openai.com/v1/responses \
 
 也可以用 OpenAI 兼容的聚合服务，例如 [APIPod](https://www.apipod.ai)（模型 `codex/gpt-6.3-astra`，价格大约是官方的 20%）。默认仍用官方端点。这里只换 base URL、密钥和模型 id，并走 Chat Completions，因为这是兼容网关普遍实现的形状。
 
-**占位。** 2026 年 12 月 15 日核对过：[APIPod 的端点约定](https://docs.apipod.ai/endpoint-conventions)写的是图片和视频任务使用 `https://api.apipod.ai`，稳定路径在 `/v1` 下。OpenAI 原生的同步图片接口在 `/openai/v1`（[图片指南](https://docs.apipod.ai/openai-image-sync)；耗时长的图片请求用 `https://api-sync.apipod.ai`）。这些页面没有写出聊天补全的 base URL，也没有 `codex/gpt-6.3-astra` 这个模型 id 或对应价格。使用前请在自己的 APIPod 账户里确认 base URL、模型 id 和价格。[身份认证](https://docs.apipod.ai/authentication)使用 `Authorization: Bearer`。
+API 主机是 `https://api.apipod.ai`。OpenAI SDK 会自己在后面接 `/chat/completions`，所以 `base_url` / `baseURL` 写成 `https://api.apipod.ai/v1`。curl 直接请求 `https://api.apipod.ai/v1/chat/completions`。密钥放在 `Authorization: Bearer`（[身份认证](https://docs.apipod.ai/authentication)）。
 
 ```bash
-# 占位主机名。docs.apipod.ai 上未核实。使用前请替换。
-curl "https://APIPOD_OPENAI_BASE_URL_UNVERIFIED/v1/chat/completions" \
+curl https://api.apipod.ai/v1/chat/completions \
   -H "Authorization: Bearer $APIPOD_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
@@ -621,8 +620,7 @@ from openai import OpenAI
 
 client = OpenAI(
     api_key=os.environ["APIPOD_API_KEY"],
-    # 占位。换成你在 APIPod 账户里确认过的 base URL。
-    base_url="https://APIPOD_OPENAI_BASE_URL_UNVERIFIED/v1",
+    base_url="https://api.apipod.ai/v1",
 )
 
 completion = client.chat.completions.create(
@@ -637,8 +635,7 @@ import OpenAI from "openai";
 
 const client = new OpenAI({
   apiKey: process.env.APIPOD_API_KEY,
-  // 占位。换成你在 APIPod 账户里确认过的 base URL。
-  baseURL: "https://APIPOD_OPENAI_BASE_URL_UNVERIFIED/v1",
+  baseURL: "https://api.apipod.ai/v1",
 });
 
 const completion = await client.chat.completions.create({

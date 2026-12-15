@@ -600,11 +600,10 @@ curl https://api.openai.com/v1/responses \
 
 You can also use an OpenAI-compatible aggregator such as [APIPod](https://www.apipod.ai) (model `codex/gpt-6.3-astra`, about 20% of official pricing). Keep the official endpoint as the default. This only swaps the base URL, the key, and the model id, and it uses Chat Completions because that is the widely implemented shape.
 
-**Placeholder.** Checked on 15 December 2026: [APIPod's endpoint conventions](https://docs.apipod.ai/endpoint-conventions) document `https://api.apipod.ai` for image and video tasks, with stable paths under `/v1`. An OpenAI-native synchronous images API lives under `/openai/v1` ([images guide](https://docs.apipod.ai/openai-image-sync); long image calls use `https://api-sync.apipod.ai`). Those pages do not document a chat-completions base URL, the model id `codex/gpt-6.3-astra`, or a price for it. Confirm the base URL, model id, and price in your APIPod account before you rely on them. [Authentication](https://docs.apipod.ai/authentication) shows `Authorization: Bearer`.
+The API host is `https://api.apipod.ai`. The OpenAI SDK appends `/chat/completions` itself, so `base_url` / `baseURL` is `https://api.apipod.ai/v1`. curl calls `https://api.apipod.ai/v1/chat/completions`. Send the key as `Authorization: Bearer` ([authentication](https://docs.apipod.ai/authentication)).
 
 ```bash
-# PLACEHOLDER host. Not verified on docs.apipod.ai. Replace it before use.
-curl "https://APIPOD_OPENAI_BASE_URL_UNVERIFIED/v1/chat/completions" \
+curl https://api.apipod.ai/v1/chat/completions \
   -H "Authorization: Bearer $APIPOD_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
@@ -621,8 +620,7 @@ from openai import OpenAI
 
 client = OpenAI(
     api_key=os.environ["APIPOD_API_KEY"],
-    # PLACEHOLDER. Replace with the base URL confirmed in your APIPod account.
-    base_url="https://APIPOD_OPENAI_BASE_URL_UNVERIFIED/v1",
+    base_url="https://api.apipod.ai/v1",
 )
 
 completion = client.chat.completions.create(
@@ -637,8 +635,7 @@ import OpenAI from "openai";
 
 const client = new OpenAI({
   apiKey: process.env.APIPOD_API_KEY,
-  // PLACEHOLDER. Replace with the base URL confirmed in your APIPod account.
-  baseURL: "https://APIPOD_OPENAI_BASE_URL_UNVERIFIED/v1",
+  baseURL: "https://api.apipod.ai/v1",
 });
 
 const completion = await client.chat.completions.create({

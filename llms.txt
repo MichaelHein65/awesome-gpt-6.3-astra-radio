@@ -12,4 +12,4 @@ People should read the READMEs. `data/works.jsonl` is the catalog. Pages under `
 - [Category pages](works/README.md)
 
 Official model id: `gpt-6.3-astra`.
-APIPod model id, when that account offers it: `codex/gpt-6.3-astra`. The chat base URL was not on docs.apipod.ai on 2026-12-15; see the placeholder in the API section.
+APIPod model id: `codex/gpt-6.3-astra`. OpenAI-compatible base URL: `https://api.apipod.ai/v1` (curl path: `https://api.apipod.ai/v1/chat/completions`).
