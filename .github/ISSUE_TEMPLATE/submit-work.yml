@@ -1,0 +1,88 @@
+name: Submit a work / 提交作品
+description: Suggest a public GPT-6.3 Astra work or resource. 推荐一个公开的 GPT-6.3 Astra 作品或资料。
+title: "[Work] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for adding to the list. Works must be made with GPT-6.3 Astra. Resources must be specifically about it. Read CONTRIBUTING.md before you submit.
+
+        感谢补充。作品必须是用 GPT-6.3 Astra 做的。资料必须是专门讲它的。提交前请读 CONTRIBUTING.md。
+  - type: input
+    id: title
+    attributes:
+      label: Title / 标题
+      description: Short name of the work or resource. 作品或资料的短标题。
+      placeholder: A small WebGL scene
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL / 网址
+      description: Public page for the work. It must load without asking the reader to log in. 公开页面，读者不用登录就能打开。
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Author / 作者
+      description: Name and profile URL. Example @name (https://github.com/name). 名字和主页。
+      placeholder: "@name (https://github.com/name)"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category / 分类
+      description: Where it should sit in the README. 它应该出现在 README 的哪一节。
+      options:
+        - Websites & UI / 网站与界面
+        - Games / 游戏
+        - 3D & WebGL / 3D 与 WebGL
+        - Animation & Video / 动画与视频
+        - Data viz / 数据可视化
+        - Agents & Automation / 智能体与自动化
+        - Creative coding / 创意编程
+        - Use Cases / 使用场景
+        - Prompts / 提示词
+        - Tutorials & Guides / 教程与指南
+        - Benchmarks & Evaluations / 基准与评测
+        - Comparisons / 对比
+        - Tools & Integrations / 工具与集成
+        - Official Resources / 官方资料
+        - Community & News / 社区与动态
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: One-line description / 一句话说明
+      description: What a reader learns by opening it. Write this yourself. 打开之后能看到什么。请自己写。
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt / 提示词
+      description: Optional. Paste the prompt or a public link to it. No secrets. 可选。贴提示词或公开链接。不要贴密钥。
+    validations:
+      required: false
+  - type: input
+    id: preview
+    attributes:
+      label: Preview / 预览
+      description: Optional. Direct image or GIF URL on the author's host. Do not upload their media here. 可选。作者自己托管的图片或 GIF 直链。不要把别人的文件传上来。
+      placeholder: https://
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Inclusion checks / 收录确认
+      options:
+        - label: This was made with GPT-6.3 Astra, or it is a public resource specifically about that model. 这是用 GPT-6.3 Astra 做的，或是专门讲这个模型的公开资料。
+          required: true
+        - label: The URL is public, the author is credited, and it is not NSFW, illegal, or already listed. 网址公开、作者已署名，不是 NSFW 或违法内容，也没有重复。
+          required: true
