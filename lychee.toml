@@ -15,8 +15,13 @@ accept_timeouts = true
 user_agent = "Mozilla/5.0 (compatible; awesome-gpt-6.3-astra-linkcheck/1.0; +https://github.com/cnych/awesome-gpt-6.3-astra)"
 
 # X blocks bulk checks. Status posts and their media are sampled out of band.
+# GET /v1 and GET /v1/chat/completions are 404; the chat route is POST-only
+# (an invalid key returns 401). Skip those two paths so a GET checker does not
+# mark a real endpoint as broken.
 exclude = [
   '^https?://(www\.)?(x|twitter)\.com',
   '^https?://([^/]+\.)?twimg\.com',
   '^https?://t\.co',
+  '^https://api\.apipod\.ai/v1$',
+  '^https://api\.apipod\.ai/v1/chat/completions$',
 ]
