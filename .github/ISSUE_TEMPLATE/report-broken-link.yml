@@ -1,0 +1,33 @@
+name: Report a broken link / 报告失效链接
+description: Tell us about a link that no longer loads. 告诉我哪个链接打不开了。
+title: "[Broken link] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A transient timeout can wait. Use this form when a link stays broken, points at the wrong page, or should be removed.
+
+        偶尔超时可以再等等。链接一直打不开、打开的不是原来的页面，或应该删掉时，用这个表单。
+  - type: input
+    id: url
+    attributes:
+      label: Broken URL / 失效网址
+      description: The link as it appears in the README. README 里的那个网址。
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Where / 位置
+      description: File and section. Example README.md, Tutorials. 文件和分类。例如 README.md 的教程一节。
+      placeholder: README.md #tutorials
+    validations:
+      required: true
+  - type: textarea
+    id: what-happens
+    attributes:
+      label: What happens / 现在怎样
+      description: 404, redirect to somewhere else, login wall, or a note from the author asking to take it down. 404、跳到别的地方、要登录，或作者要求下架。
+    validations:
+      required: true

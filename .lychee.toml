@@ -1,0 +1,22 @@
+# Retries and accepted timeouts cover transient failures.
+# A lasting 404 still fails the job.
+verbose = "info"
+no_progress = true
+max_retries = 3
+retry_wait_time = 5
+timeout = 20
+max_concurrency = 8
+accept = ["200..=299", "429"]
+exclude_all_private = true
+include_mail = false
+# Code samples contain a deliberately fake APIPod host. Do not check them.
+include_verbatim = false
+accept_timeouts = true
+user_agent = "Mozilla/5.0 (compatible; awesome-gpt-6.3-astra-linkcheck/1.0; +https://github.com/cnych/awesome-gpt-6.3-astra)"
+
+# X blocks bulk checks. Status posts and their media are sampled out of band.
+exclude = [
+  '^https?://(www\.)?(x|twitter)\.com',
+  '^https?://([^/]+\.)?twimg\.com',
+  '^https?://t\.co',
+]

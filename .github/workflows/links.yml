@@ -1,0 +1,39 @@
+name: Link check
+
+on:
+  pull_request:
+  schedule:
+    # Every Monday. Retries and accept_timeouts are for transient errors.
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    name: Lychee
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Generated pages match the catalog
+        run: python3 scripts/build_readme.py --check
+
+      - name: Check links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            README.md
+            README.zh-CN.md
+            CONTRIBUTING.md
+            CONTRIBUTING.zh-CN.md
+            llms.txt
+            .github/pull_request_template.md
+            .github/ISSUE_TEMPLATE/config.yml
+            works
+          fail: true
+          failIfEmpty: true
+          # v2 defaults to an older pin. 0.24 matches .lychee.toml used here.
+          lycheeVersion: v0.24.2

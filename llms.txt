@@ -1,0 +1,15 @@
+# Awesome GPT-6.3 Astra
+
+> Curated bilingual list of works, prompts, tutorials, and API examples for OpenAI's GPT-6.3 Astra (`gpt-6.3-astra`).
+
+People should read the READMEs. `data/works.jsonl` is the catalog. Pages under `works/` are generated from it.
+
+- [English](README.md)
+- [简体中文](README.zh-CN.md)
+- [Contributing](CONTRIBUTING.md)
+- [贡献指南](CONTRIBUTING.zh-CN.md)
+- [Catalog](data/works.jsonl)
+- [Category pages](works/README.md)
+
+Official model id: `gpt-6.3-astra`.
+APIPod model id, when that account offers it: `codex/gpt-6.3-astra`. The chat base URL was not on docs.apipod.ai on 2026-12-15; see the placeholder in the API section.
