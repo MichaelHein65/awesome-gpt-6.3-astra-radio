@@ -11,12 +11,15 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import build_readme  # noqa: E402
 from catalog import (  # noqa: E402
+    ROOT,
     canonical_key,
     canonical_url,
     category_ids,
+    is_direct_video_url,
     is_nsfw,
     load_entries,
     one_line,
+    preview_gif_relative,
     write_entries,
 )
 
@@ -32,7 +35,17 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--description-en", required=True)
     parser.add_argument("--description-zh", default="")
     parser.add_argument("--prompt", default="")
-    parser.add_argument("--preview", default="", help="Original image or video URL. Do not pass a file from this repo.")
+    parser.add_argument("--preview", default="", help="Original still URL. Do not pass a file from this repo.")
+    parser.add_argument(
+        "--video-url",
+        default="",
+        help="Original mp4/webm/mov/m4v URL. The ▶ control opens it. Omit to link the post.",
+    )
+    parser.add_argument(
+        "--preview-gif",
+        default="",
+        help="Optional README GIF at assets/previews/<id>.gif. Omit on a new entry; the still still renders.",
+    )
     parser.add_argument("--demo-url", default="")
     parser.add_argument("--date", default="", help="YYYY-MM-DD if you know it.")
     parser.add_argument("--id", default="")
@@ -54,6 +67,11 @@ def main() -> int:
         reject("URL and author URL must start with https://")
     if args.preview and (not args.preview.startswith("https://") or args.preview.startswith("assets/")):
         reject("Preview must be an https URL on the author's host, not a file in this repo.")
+    video_url = args.video_url.strip()
+    if not video_url and is_direct_video_url(args.preview):
+        video_url = args.preview.strip()
+    if video_url and not is_direct_video_url(video_url):
+        reject("Video URL must be an https link ending in .mp4, .webm, .mov, or .m4v.")
     url = canonical_url(args.url)
     entries = load_entries()
     key = canonical_key(url)
@@ -62,6 +80,13 @@ def main() -> int:
     entry_id = args.id.strip() or key.replace(":", "-")
     if any(entry["id"] == entry_id for entry in entries):
         reject(f"Duplicate id: {entry_id}")
+    preview_gif = args.preview_gif.strip()
+    expected_gif = preview_gif_relative(entry_id)
+    if preview_gif:
+        if not expected_gif or preview_gif != expected_gif:
+            reject(f"Preview GIF must be {expected_gif or 'assets/previews/<id>.gif'}")
+        if not (ROOT / preview_gif).is_file():
+            reject(f"Preview GIF is missing: {preview_gif}")
     entries.append(
         {
             "id": entry_id,
@@ -76,6 +101,8 @@ def main() -> int:
             "description_zh": one_line(args.description_zh),
             "prompt": prompt,
             "preview": args.preview,
+            "video_url": video_url,
+            "preview_gif": preview_gif,
             "demo_url": canonical_url(args.demo_url) if args.demo_url else "",
             "date": args.date[:10],
             "kind": "work",

@@ -16,12 +16,14 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from catalog import (  # noqa: E402
+    DATA_PATH,
     canonical_key,
     canonical_url,
     dump_line,
     is_nsfw,
     is_twimg,
     is_x_url,
+    load_entries,
     one_line,
     write_entries,
 )
@@ -274,6 +276,8 @@ def merge_records(left: dict, right: dict) -> dict:
         "description_zh",
         "prompt",
         "preview",
+        "video_url",
+        "preview_gif",
         "demo_url",
         "title_zh",
         "author_url",
@@ -311,6 +315,8 @@ def empty_record() -> dict:
         "description_zh": "",
         "prompt": "",
         "preview": "",
+        "video_url": "",
+        "preview_gif": "",
         "demo_url": "",
         "date": "",
         "kind": "work",
@@ -429,6 +435,24 @@ def from_seed(seed: dict) -> dict:
     return record
 
 
+def carry_local_media(entries: list[dict]) -> None:
+    """Keep GIF paths and mp4 URLs when a rebuild matches an id already on disk."""
+    if not DATA_PATH.exists():
+        return
+    try:
+        previous = {item["id"]: item for item in load_entries()}
+    except SystemExit:
+        return
+    for entry in entries:
+        old = previous.get(entry.get("id") or "")
+        if not old:
+            continue
+        if not entry.get("video_url") and old.get("video_url"):
+            entry["video_url"] = old["video_url"]
+        if not entry.get("preview_gif") and old.get("preview_gif"):
+            entry["preview_gif"] = old["preview_gif"]
+
+
 def reject_nsfw(record: dict) -> bool:
     return is_nsfw(
         record.get("title", ""),
@@ -486,6 +510,7 @@ def main() -> int:
         upsert(from_seed(seed))
 
     entries = [merged[key] for key in order]
+    carry_local_media(entries)
     seen_ids: set[str] = set()
     for entry in entries:
         base = entry["id"] or canonical_key(entry["url"]).replace(":", "-")

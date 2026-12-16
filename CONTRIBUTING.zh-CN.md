@@ -23,7 +23,7 @@ python3 scripts/add_entry.py \
 
 `scripts/add-entry` 是同一条命令。分类：`websites-ui`、`games`、`3d-webgl`、`animation-video`、`dataviz`、`agents-automation`、`creative-coding`、`use-cases`、`prompts`、`tutorials`、`benchmarks`、`comparisons`、`tools`、`official`、`community`。
 
-`--preview` 是缩略图地址。必须是 https、放在作者自己的主机上，并且是图片（jpg、png、gif 或 webp）。视频地址只会当成链接，不会当成图片显示。没有图片的条目用文字占位，不会编一张图。不要把别人的文件放进本仓库。这条命令会拒绝 NSFW 文本和重复网址，然后重写 [README.md](README.md)、[README.zh-CN.md](README.zh-CN.md) 和 `works/`。
+`--preview` 是静帧地址。必须是 https、放在作者自己的主机上，并且是图片（jpg、png、gif 或 webp）。直接视频文件放在 `--video-url`：https，以 `.mp4`、`.webm`、`.mov` 或 `.m4v` 结尾。如果把这个文件填进 `--preview`，命令会抄到 `video_url`。没有图片的条目用文字占位，不会编一张图。`--preview-gif` 可选。新条目不要填。要填的话，值必须是 `assets/previews/<id>.gif`，而且文件已经在仓库里。没有 GIF 的新条目照常显示。这条命令会拒绝 NSFW 文本和重复网址，然后重写 [README.md](README.md)、[README.zh-CN.md](README.zh-CN.md) 和 `works/`。
 
 ## 收什么
 
@@ -40,7 +40,7 @@ python3 scripts/add_entry.py \
 - 不重复。添加命令会拒绝 `data/works.jsonl` 里已经有的网址。
 - 不收 NSFW、违法内容，或以骚扰某人为目的的内容。这类会直接删。
 
-我们不转存图片、GIF 或视频。预览必须是作者原来的地址。作者要求下架，我们就下架。
+静帧留在作者自己的主机上，完整视频也留在那里。视频卡片有一个 ▶。`video_url` 是直接视频文件时，点它打开原视频，否则打开原帖。README 每个分类的精选最多 9 条，两种语言一样；`preview_gif` 有值而且 `assets/previews/<id>.gif` 存在时，精选卡用这段短 GIF 代替静帧。分类页仍是静帧加 ▶。GIF 大约 3 到 4 秒、宽约 320 像素，从作者自己的视频截出来，截的那条 mp4 记在 `video_url`。维护者用 `python3 scripts/make_featured_gifs.py` 更新这些 GIF。视频下不下来就保持静帧，不会编一段画面。不要把别人的整段视频传进仓库。作者要求下架，条目和 GIF 一起撤。
 
 ## 条目格式
 
