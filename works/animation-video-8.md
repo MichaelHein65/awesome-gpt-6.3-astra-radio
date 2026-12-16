@@ -4,11 +4,127 @@
 
 Animation, video, and pieces with sound.
 
-908 works. This page shows 68.
+920 works. This page shows 80.
 
 [Previous](animation-video-7.md) · 8 / 8 · [简体中文](animation-video-8.zh-CN.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="tmnk09-881017"></a>
+<a href="https://x.com/tmnk09/status/2131710528099881017"><img src="https://pbs.twimg.com/amplify_video_thumb/2131710445665050624/img/F968AAKjQ84wLaXV.jpg" width="240" alt="The Little Match Girl, from a Sora clip"></a><br>
+<b><a href="https://x.com/tmnk09/status/2131710528099881017">The Little Match Girl, from a Sora clip</a></b><br>
+A nearly three-minute short film made from a clip the author created with Sora two years ago.<br>
+<sub>一部近三分钟的短片，由作者两年前用 Sora 做的片段扩展而成。</sub><br>
+<a href="https://x.com/tmnk09">@tmnk09</a>
+<br><a href="https://x.com/tmnk09/status/2131710528099881017">Post</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="tqmiracle18260-947956"></a>
+<a href="https://x.com/TqMiracle18260/status/2131623642173947956"><img src="https://pbs.twimg.com/amplify_video_thumb/2131623517053710337/img/aehxR1moRyUewMbD.jpg" width="240" alt="An 18-second concept film in pure code"></a><br>
+<b><a href="https://x.com/TqMiracle18260/status/2131623642173947956">An 18-second concept film in pure code</a></b><br>
+An 18-second concept film with music, which the author says was made purely with code and no video model.<br>
+<sub>一支带音乐的 18 秒概念短片，作者说纯代码制作，没用视频模型。</sub><br>
+<a href="https://x.com/TqMiracle18260">@TqMiracle18260</a>
+<br><a href="https://x.com/TqMiracle18260/status/2131623642173947956">Post</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="zhang-baoqing-240219"></a>
+<a href="https://x.com/zhang_baoqing/status/2131938505681240219"><img src="https://pbs.twimg.com/amplify_video_thumb/2131938475444436992/img/rD6cP1y1ZMOXuH2B.jpg" width="240" alt="A Year of the Sheep promo film"></a><br>
+<b><a href="https://x.com/zhang_baoqing/status/2131938505681240219">A Year of the Sheep promo film</a></b><br>
+A 12-second Year of the Sheep promo; the author says there was little prompting, just a simple idea, and the model did the rest.<br>
+<sub>一支 12 秒的羊年宣传片；作者说几乎没写提示词，只给了个简单想法，其余由模型发挥。</sub><br>
+<a href="https://x.com/zhang_baoqing">@zhang_baoqing</a>
+<br><a href="https://x.com/zhang_baoqing/status/2131938505681240219">Post</a> · 2026-12-13
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="catchvartan-310261"></a>
+<a href="https://x.com/catchvartan/status/2131531284233310261"><img src="https://pbs.twimg.com/amplify_video_thumb/2131531210648350720/img/PtnCX_kDtbfRCZe1.jpg" width="240" alt="A piano transcription video"></a><br>
+<b><a href="https://x.com/catchvartan/status/2131531284233310261">A piano transcription video</a></b><br>
+A 164-second video of the model doing a piano transcription; the post doesn't give more detail.<br>
+<sub>一段 164 秒的视频，展示模型做钢琴转谱；帖子没有更多说明。</sub><br>
+<a href="https://x.com/catchvartan">@catchvartan</a>
+<br><a href="https://x.com/catchvartan/status/2131531284233310261">Post</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="imikerussell-310261"></a>
+<a href="https://x.com/imikerussell/status/2131539204383310261"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131538774840483840/pu/img/qrvcRPzzYqR5gF0O.jpg" width="240" alt="A 20-second video with music written as code"></a><br>
+<b><a href="https://x.com/imikerussell/status/2131539204383310261">A 20-second video with music written as code</a></b><br>
+A 20-second video with music; the author says it came from one prompt in Codex and the music was written as code.<br>
+<sub>一段带音乐的 20 秒视频；作者说在 Codex 里一个提示词完成，音乐是用代码写的。</sub><br>
+<a href="https://x.com/imikerussell">@imikerussell</a>
+<br><a href="https://x.com/imikerussell/status/2131539204383310261">Post</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="lucasalpes-947811"></a>
+<a href="https://x.com/lucasalpes/status/2131532365964947811"><img src="https://pbs.twimg.com/amplify_video_thumb/2131532108665430017/img/VNJAJ30fRyXw3e8s.jpg" width="240" alt="A presentation video made with Astra"></a><br>
+<b><a href="https://x.com/lucasalpes/status/2131532365964947811">A presentation video made with Astra</a></b><br>
+A 62-second presentation video from a fairly simple prompt, made on the day of release; the author says Astra made the presentation video too.<br>
+<sub>一段 62 秒的演示视频，提示词相当简单，在发布当天制作；作者说演示视频也是 Astra 做的。</sub><br>
+<a href="https://x.com/lucasalpes">@lucasalpes</a>
+<br><a href="https://x.com/lucasalpes/status/2131532365964947811">Post</a> · 2026-12-11
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="nik7517-434932"></a>
+<a href="https://x.com/Nik7517/status/2131529372188434932"><img src="https://pbs.twimg.com/amplify_video_thumb/2131528181622382592/img/Azz7-qRkmJdzB9tZ.jpg" width="240" alt="A video made in Codex from one prompt"></a><br>
+<b><a href="https://x.com/Nik7517/status/2131529372188434932">A video made in Codex from one prompt</a></b><br>
+A 33-second video made in Codex; the author says it took one prompt and about 10 minutes.<br>
+<sub>一段 33 秒的视频，在 Codex 里制作；作者说用了一个提示词、约 10 分钟。</sub><br>
+<a href="https://x.com/Nik7517">@Nik7517</a>
+<br><a href="https://x.com/Nik7517/status/2131529372188434932">Post</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="notzrout-988429"></a>
+<a href="https://x.com/notzrout/status/2131501522508988429"><img src="https://pbs.twimg.com/amplify_video_thumb/2131500807115972608/img/Bh-SkxuHeXwKL3_6.jpg" width="240" alt="A demo link shared at launch"></a><br>
+<b><a href="https://x.com/notzrout/status/2131501522508988429">A demo link shared at launch</a></b><br>
+A 34-second video with a demo link posted at launch; the post only announces the model and doesn't say what it shows.<br>
+<sub>一段 34 秒的视频，附演示链接，发布当天分享；帖子只是宣布模型上线，没说内容。</sub><br>
+<a href="https://x.com/notzrout">@notzrout</a>
+<br><a href="https://x.com/notzrout/status/2131501522508988429">Post</a> · <a href="https://ihateprinters.lol/">Demo</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="smakosh-378284"></a>
+<a href="https://x.com/smakosh/status/2131487344830378284"><img src="https://pbs.twimg.com/amplify_video_thumb/2131486704695422976/img/Eq0Ucs7GJNoi0gdW.jpg" width="240" alt="A video coded in one API request"></a><br>
+<b><a href="https://x.com/smakosh/status/2131487344830378284">A video coded in one API request</a></b><br>
+A 24-second video the author says was coded in one request through LLM Gateway, with music from Lyria 3.<br>
+<sub>一段 24 秒的视频，作者说通过 LLM Gateway 的一次请求写成，音乐来自 Lyria 3。</sub><br>
+<a href="https://x.com/smakosh">@smakosh</a>
+<br><a href="https://x.com/smakosh/status/2131487344830378284">Post</a> · 2026-12-11
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="uniun-10-294540"></a>
+<a href="https://x.com/uniun_10/status/2131532669448294540"><img src="https://pbs.twimg.com/amplify_video_thumb/2131531361576194048/img/Cg2RmHcg28rWprNN.jpg" width="240" alt="A motion-graphics clip from one image"></a><br>
+<b><a href="https://x.com/uniun_10/status/2131532669448294540">A motion-graphics clip from one image</a></b><br>
+From one image and a short request for a motion-graphics look, the model made a 14-second clip with sound effects and voice; the author says it took about 5 minutes.<br>
+<sub>给一张图和一句做成动态图形风格的要求，模型做出 14 秒片段，含音效和人声；作者说约 5 分钟。</sub><br>
+<a href="https://x.com/uniun_10">@uniun_10</a>
+<br><a href="https://x.com/uniun_10/status/2131532669448294540">Post</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="wavequester-814097"></a>
+<a href="https://x.com/Wavequester/status/2131497477727814097"><img src="https://pbs.twimg.com/amplify_video_thumb/2131497413814951936/img/dvO82cEpm_HKzwU-.jpg" width="240" alt="A self-introduction video that introduces GPT instead"></a><br>
+<b><a href="https://x.com/Wavequester/status/2131497477727814097">A self-introduction video that introduces GPT instead</a></b><br>
+Asked for a creative video introducing itself, the model made a 25-second video about GPT in general; the author finds it funny.<br>
+<sub>作者让模型做条介绍自己的创意视频，结果它做了一支 25 秒、介绍 GPT 整体的视频，作者觉得很好笑。</sub><br>
+<a href="https://x.com/Wavequester">@Wavequester</a>
+<br><a href="https://x.com/Wavequester/status/2131497477727814097">Post</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="aisuperdomain-495696"></a>
+<a href="https://x.com/AISuperDomain/status/2131762858048495696"><img src="https://pbs.twimg.com/amplify_video_thumb/2131762512865763329/img/02xVRtF1hSfXnN7O.jpg" width="240" alt="The sophon unfolding from The Three-Body Problem"></a><br>
+<b><a href="https://x.com/AISuperDomain/status/2131762858048495696">The sophon unfolding from The Three-Body Problem</a></b><br>
+A 42-second video of the sophon project from Liu Cixin's The Three-Body Problem, in which a proton is unfolded into higher dimensions.<br>
+<sub>一段 42 秒视频，再现刘慈欣《三体》原著里智子工程中质子在高维展开的场景。</sub><br>
+<a href="https://x.com/AISuperDomain">@AISuperDomain</a>
+<br><a href="https://x.com/AISuperDomain/status/2131762858048495696">Post</a> · 2026-12-12
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="chenmeng61-002973"></a>

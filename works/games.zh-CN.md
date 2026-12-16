@@ -4,9 +4,9 @@
 
 游戏和可玩的交互。
 
-共 343 条。本页 120 条。
+共 361 条。本页 120 条。
 
-1 / 3 · [下一页](games-2.zh-CN.md) · [English](games.md)
+1 / 4 · [下一页](games-2.zh-CN.md) · [English](games.md)
 
 <table>
 <tr>
@@ -254,6 +254,15 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <br><a href="https://x.com/Emre1130/status/2131816970924507604">原帖</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="gofelixpy-799267"></a>
+<a href="https://x.com/gofelixpy/status/2132500262023799267"><img src="https://pbs.twimg.com/amplify_video_thumb/2132498533521805312/img/RkYBgf2qGuvSCXQm.jpg" width="240" alt="Tailfin：开源浏览器飞行模拟器"></a><br>
+<b><a href="https://x.com/gofelixpy/status/2132500262023799267">Tailfin：开源浏览器飞行模拟器</a></b><br>
+基于 three.js WebGPU、由 GPT-6.3 Astra 构建的开源浏览器飞行模拟器，实时加载真实地球地形和卫星地图，有两款飞机、昼夜光照和暴风雨天气。<br>
+<sub>An open-source flight simulator in the browser, built by GPT-6.3 Astra on three.js WebGPU. It streams real Earth terrain and satellite maps, with two aircraft, day-night lighting…</sub><br>
+<a href="https://x.com/gofelixpy">@gofelixpy</a>
+<br><a href="https://x.com/gofelixpy/status/2132500262023799267">原帖</a> · 2026-12-14
+</td>
+<td width="33%" valign="top">
 <a id="bosunatiklama-879528"></a>
 <a href="https://x.com/bosunatiklama/status/2131707919917879528"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546136460537856/img/5adVTRQ3ozlDhAUa.jpg" width="240" alt="据说 50 分钟做成的游戏"></a><br>
 <b><a href="https://x.com/bosunatiklama/status/2131707919917879528">据说 50 分钟做成的游戏</a></b><br>
@@ -262,6 +271,8 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <a href="https://x.com/bosunatiklama">@bosunatiklama</a>
 <br><a href="https://x.com/bosunatiklama/status/2131707919917879528">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="sugurukun-ai-204072"></a>
 <a href="https://x.com/SuguruKun_ai/status/2131953259095204072"><img src="https://pbs.twimg.com/amplify_video_thumb/2131953215507927041/img/BcopvcAuiC-Wjs-5.jpg" width="240" alt="涩谷版 GTA 风格游戏"></a><br>
@@ -272,8 +283,6 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <br><a href="https://x.com/SuguruKun_ai/status/2131953259095204072">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>6時間かけて、できる限り良い物に</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="daradoescode-962518"></a>
 <a href="https://x.com/daradoescode/status/2131632836381962518"><img src="https://pbs.twimg.com/amplify_video_thumb/2131632034044928000/img/_rzxgLWmjku3NAx7.jpg" width="240" alt="重做画面的 WebGPU 骑行游戏"></a><br>
@@ -292,6 +301,8 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <a href="https://x.com/op7418">@op7418</a>
 <br><a href="https://x.com/op7418/status/2132077646934888751">原帖</a> · <a href="https://changfeng-guizang.op7418.chatgpt.site/">演示</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jaredpalmer-959773"></a>
 <a href="https://x.com/jaredpalmer/status/2131972126441959773"><img src="https://pbs.twimg.com/amplify_video_thumb/2131971816109625344/img/a90ky1zx7DfbmQNR.jpg" width="240" alt="用 Devin 一下午做出的暗黑风游戏"></a><br>
@@ -301,8 +312,6 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <a href="https://x.com/jaredpalmer">@jaredpalmer</a>
 <br><a href="https://x.com/jaredpalmer/status/2131972126441959773">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="blendibyl-402954"></a>
 <a href="https://x.com/BlendiByl/status/2131625330167402954"><img src="https://pbs.twimg.com/amplify_video_thumb/2131623495079792640/img/v01LVeeQWTeRAcKo.jpg" width="240" alt="受《哈尔的移动城堡》启发的游戏"></a><br>
@@ -321,6 +330,8 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <a href="https://x.com/SadAlbert10">@SadAlbert10</a>
 <br><a href="https://x.com/SadAlbert10/status/2131618042371354793">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="krislachance-408709"></a>
 <a href="https://x.com/KrisLachance/status/2131879754135408709"><img src="https://pbs.twimg.com/amplify_video_thumb/2131875415970951168/img/JoqSZzqn47tUgq-O.jpg" width="240" alt="一段未说明内容的游戏视频"></a><br>
@@ -330,8 +341,6 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <a href="https://x.com/KrisLachance">@KrisLachance</a>
 <br><a href="https://x.com/KrisLachance/status/2131879754135408709">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="neoldu-569403"></a>
 <a href="https://x.com/neoldu/status/2131564694372569403"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510232807362560/img/smnmP2uaPb6Fg0aZ.jpg" width="240" alt="用 Astra 做的游戏"></a><br>
@@ -350,6 +359,8 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <a href="https://x.com/looper_in_time">@looper_in_time</a>
 <br><a href="https://x.com/looper_in_time/status/2131687745214914763">原帖</a> · <a href="https://sepehr071.github.io/sunflower-drive">演示</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mattshumer-501333"></a>
 <a href="https://x.com/mattshumer_/status/2131579748094501333"><img src="https://pbs.twimg.com/amplify_video_thumb/2131579664279719936/img/KhTVjSphYZpVAzTL.jpg" width="240" alt="为游戏 Aftershock 做的游轮地图"></a><br>
@@ -359,8 +370,6 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <a href="https://x.com/mattshumer_">@mattshumer_</a>
 <br><a href="https://x.com/mattshumer_/status/2131579748094501333">原帖</a> · <a href="https://www.spawn.co/@mattshumer/aftershock">演示</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jl19831113-674588"></a>
 <a href="https://x.com/jl19831113/status/2131738884547674588"><img src="https://pbs.twimg.com/amplify_video_thumb/2131738854487216128/img/FpZ9W7-zupEN-KVQ.jpg" width="240" alt="第一人称战争游戏概念"></a><br>
@@ -379,6 +388,8 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <a href="https://x.com/alin_zone">@alin_zone</a>
 <br><a href="https://x.com/alin_zone/status/2131613273611247986">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="elsiomx-957134"></a>
 <a href="https://x.com/ElsiomX/status/2131721918780957134"><img src="https://pbs.twimg.com/amplify_video_thumb/2131720364421988352/img/8dH_h2BV27cD5Ofw.jpg" width="240" alt="含 80 个代码模型的 3D 僵尸游戏"></a><br>
@@ -388,8 +399,6 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <a href="https://x.com/ElsiomX">@ElsiomX</a>
 <br><a href="https://x.com/ElsiomX/status/2131721918780957134">原帖</a> · <a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/">演示</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kodavid-653397"></a>
 <a href="https://x.com/kodavid/status/2131500124484653397"><img src="https://pbs.twimg.com/amplify_video_thumb/2131499919391252480/img/AZTbE4vqSKxZL2Nq.jpg" width="240" alt="一次生成的疯狂麦克斯式沙漠车队游戏"></a><br>
@@ -408,6 +417,17 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <a href="https://x.com/maxifirtman">@maxifirtman</a>
 <br><a href="https://x.com/maxifirtman/status/2131550554119655506">原帖</a> · <a href="https://sudestada.firt.chatgpt.site/">演示</a> · 2026-12-12
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="emmma___0-121601"></a>
+<a href="https://x.com/Emmma___0/status/2132737339395121601"><img src="https://pbs.twimg.com/amplify_video_thumb/2132737217105973248/img/4CsVTGdquI6HFRUe.jpg" width="240" alt="风格化 3D 山村冒险游戏"></a><br>
+<b><a href="https://x.com/Emmma___0/status/2132737339395121601">风格化 3D 山村冒险游戏</a></b><br>
+用 GPT-6.3 Astra 做的风格化 3D 冒险游戏，场景是山村，有可互动环境和角色移动，配音、音乐和音效来自 ElevenCreative。<br>
+<sub>A stylized 3D adventure game set in a mountain village, made with GPT-6.3 Astra, with interactive environments and character movement, and voices, music and sound from ElevenCreat…</sub><br>
+<a href="https://x.com/Emmma___0">@Emmma___0</a>
+<br><a href="https://x.com/Emmma___0/status/2132737339395121601">原帖</a> · 2026-12-15
+</td>
 <td width="33%" valign="top">
 <a id="dimillian-297508"></a>
 <a href="https://x.com/Dimillian/status/2131495034520297508"><img src="https://pbs.twimg.com/amplify_video_thumb/2131299618428260352/img/neqAxd6PoPovRNNR.jpg" width="240" alt="2D 像素风动作 RPG"></a><br>
@@ -417,8 +437,6 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <a href="https://x.com/Dimillian">@Dimillian</a>
 <br><a href="https://x.com/Dimillian/status/2131495034520297508">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jl19831113-496239"></a>
 <a href="https://x.com/jl19831113/status/2132051285155496239"><img src="https://pbs.twimg.com/amplify_video_thumb/2132051251106091008/img/UU74NNrXJBb1p5av.jpg" width="240" alt="足球电子游戏概念"></a><br>
@@ -428,6 +446,8 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <a href="https://x.com/jl19831113">@jl19831113</a>
 <br><a href="https://x.com/jl19831113/status/2132051285155496239">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bella-artur-306414"></a>
 <a href="https://x.com/bella_artur/status/2131719671632306414"><img src="https://pbs.twimg.com/amplify_video_thumb/2131719543563137024/img/VitzQOX2C9AradYQ.jpg" width="240" alt="关于 1956 年匈牙利革命的游戏"></a><br>
@@ -446,8 +466,6 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <a href="https://x.com/membergodflip">@membergodflip</a>
 <br><a href="https://x.com/membergodflip/status/2131893401150763393">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hakmgpt-838740"></a>
 <a href="https://x.com/hakmgpt/status/2131517044461838740"><img src="https://pbs.twimg.com/amplify_video_thumb/2131516922114007040/img/V8d-Fy6xDnC-sPjH.jpg" width="240" alt="给 iPad 做的进击的巨人游戏"></a><br>
@@ -457,6 +475,8 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <a href="https://x.com/hakmgpt">@hakmgpt</a>
 <br><a href="https://x.com/hakmgpt/status/2131517044461838740">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kimmonismus-182490"></a>
 <a href="https://x.com/kimmonismus/status/2131531545668182490"><img src="https://pbs.twimg.com/amplify_video_thumb/2131530257274425344/img/BXjIaJUZzkBXY5dC.jpg" width="240" alt="Blender 与 Three.js 做的一次成型游戏"></a><br>
@@ -475,8 +495,6 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <a href="https://x.com/kouroid">@kouroid</a>
 <br><a href="https://x.com/kouroid/status/2132031088507941244">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="playastrocade-717930"></a>
 <a href="https://x.com/PlayAstrocade/status/2131949947163717930"><img src="https://pbs.twimg.com/amplify_video_thumb/2131948668605640704/img/RYjbxrtCR6xn0Q6E.jpg" width="240" alt="一句提示跑七小时做成的游戏"></a><br>
@@ -486,6 +504,8 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <a href="https://x.com/PlayAstrocade">@PlayAstrocade</a>
 <br><a href="https://x.com/PlayAstrocade/status/2131949947163717930">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="alexcooldev-087001"></a>
 <a href="https://x.com/alexcooldev/status/2131840938893087001"><img src="https://pbs.twimg.com/amplify_video_thumb/2131838980983537664/img/zDNhE7AnAV4WMOgH.jpg" width="240" alt="在 Codex 里从零做的游戏"></a><br>
@@ -504,8 +524,6 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <a href="https://x.com/Jakeronthia_">@Jakeronthia_</a>
 <br><a href="https://x.com/Jakeronthia_/status/2131779788180242694">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="bijanbowen-763219"></a>
 <a href="https://x.com/bijanbowen/status/2131933827689763219"><img src="https://pbs.twimg.com/amplify_video_thumb/2131933346804416512/img/VSmi0KjIlErjEGO6.jpg" width="240" alt="26 分钟做成的 3D 第一人称射击游戏"></a><br>
@@ -515,6 +533,8 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <a href="https://x.com/bijanbowen">@bijanbowen</a>
 <br><a href="https://x.com/bijanbowen/status/2131933827689763219">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bijanbowen-152097"></a>
 <a href="https://x.com/bijanbowen/status/2131670723626152097"><img src="https://pbs.twimg.com/amplify_video_thumb/2131670600678596608/img/xLIcOql7yABhd7_j.jpg" width="240" alt="单个 C++ 文件的 GTA 式游戏"></a><br>
@@ -533,8 +553,26 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <a href="https://x.com/TokenGremlin">@TokenGremlin</a>
 <br><a href="https://x.com/TokenGremlin/status/2131561586829476096">原帖</a> · 2026-12-12
 </td>
+<td width="33%" valign="top">
+<a id="takthegreat-525887"></a>
+<a href="https://x.com/TakTheGreat/status/2132891867767525887"><img src="https://pbs.twimg.com/amplify_video_thumb/2132890843878948864/img/_q_9hMjxkWYzi6E0.jpg" width="240" alt="Three.js 版 Daytona USA 致敬游戏"></a><br>
+<b><a href="https://x.com/TakTheGreat/status/2132891867767525887">Three.js 版 Daytona USA 致敬游戏</a></b><br>
+致敬 90 年代街机游戏 Daytona USA 的浏览器赛车游戏，有 40 辆车和漂移，用 GPT-6.3 Astra 和 Three.js 制作。<br>
+<sub>A browser racing game in the style of the 90s arcade game Daytona USA, with 40 cars and drifting, made with GPT-6.3 Astra in Three.js.</sub><br>
+<a href="https://x.com/TakTheGreat">@TakTheGreat</a>
+<br><a href="https://x.com/TakTheGreat/status/2132891867767525887">原帖</a> · 2026-12-16
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a id="elidlicom-000647"></a>
+<a href="https://x.com/elidlicom/status/2132486090645000647"><img src="https://pbs.twimg.com/amplify_video_thumb/2132485976756977664/img/ngqbbdBwLkDeANMl.jpg" width="240" alt="《烟柳》：可召唤神龙的仙侠游戏"></a><br>
+<b><a href="https://x.com/elidlicom/status/2132486090645000647">《烟柳》：可召唤神龙的仙侠游戏</a></b><br>
+用 GPT-6.3 Astra 做的 3D 仙侠浏览器游戏《烟柳》，玩家可以御剑飞行，还能召唤并骑上神龙飞过群山。<br>
+<sub>A 3D xianxia browser game called Yanliu, made with GPT-6.3 Astra, where the player flies on a sword and can summon and ride a Chinese dragon over the mountains.</sub><br>
+<a href="https://x.com/elidlicom">@elidlicom</a>
+<br><a href="https://x.com/elidlicom/status/2132486090645000647">原帖</a> · 2026-12-14
+</td>
 <td width="33%" valign="top">
 <a id="abhagsain-581024"></a>
 <a href="https://x.com/abhagsain/status/2131659049246581024"><img src="https://pbs.twimg.com/amplify_video_thumb/2131656486694834176/img/6VfXkPidS-ppKXOE.jpg" width="240" alt="含真实地图与联机的开放世界赛车"></a><br>
@@ -553,6 +591,8 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <a href="https://x.com/RezAIT00">@RezAIT00</a>
 <br><a href="https://x.com/RezAIT00/status/2132096974149104007">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="deryatr-567002"></a>
 <a href="https://x.com/DeryaTR_/status/2131516075418567002"><img src="https://pbs.twimg.com/amplify_video_thumb/2131515576346349568/img/IAKlEntWjU9iUWNp.jpg" width="240" alt="基于 Ion Strider 的平台游戏"></a><br>
@@ -562,8 +602,6 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <a href="https://x.com/DeryaTR_">@DeryaTR_</a>
 <br><a href="https://x.com/DeryaTR_/status/2131516075418567002">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chrisgpt-109037"></a>
 <a href="https://x.com/ChrisGPT/status/2132012562812109037"><img src="https://pbs.twimg.com/amplify_video_thumb/2132011484037177344/img/gGAOWirhRRn8D5rv.jpg" width="240" alt="THIN ICE：对战 49 个机器人"></a><br>
@@ -582,6 +620,8 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <a href="https://x.com/JamesMalsawm">@JamesMalsawm</a>
 <br><a href="https://x.com/JamesMalsawm/status/2131864167623619006">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jl19831113-631521"></a>
 <a href="https://x.com/jl19831113/status/2131708515974631521"><img src="https://pbs.twimg.com/amplify_video_thumb/2131708474811936769/img/VOtpZA7ag7KC9IdI.jpg" width="240" alt="日式 RPG 游戏概念"></a><br>
@@ -591,8 +631,6 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <a href="https://x.com/jl19831113">@jl19831113</a>
 <br><a href="https://x.com/jl19831113/status/2131708515974631521">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="playastrocade-206491"></a>
 <a href="https://x.com/PlayAstrocade/status/2131795096723206491"><img src="https://pbs.twimg.com/amplify_video_thumb/2131795041383510017/img/w6XaPWl9WGXhEz_M.jpg" width="240" alt="29 分钟做出的赛车游戏"></a><br>
@@ -611,6 +649,8 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <a href="https://x.com/ann_nnng">@ann_nnng</a>
 <br><a href="https://x.com/ann_nnng/status/2131697001763148184">原帖</a> · <a href="https://www.bubbbly.com/games/konbini.html">演示</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jl19831113-016954"></a>
 <a href="https://x.com/jl19831113/status/2131717198570016954"><img src="https://pbs.twimg.com/amplify_video_thumb/2131717158518611969/img/R6YEr5f3TQeJ8dnO.jpg" width="240" alt="未来风第三人称射击游戏概念"></a><br>
@@ -620,8 +660,15 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <a href="https://x.com/jl19831113">@jl19831113</a>
 <br><a href="https://x.com/jl19831113/status/2131717198570016954">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="chillaikalan__-102547"></a>
+<a href="https://x.com/ChillaiKalan__/status/2132736764381102547"><img src="https://pbs.twimg.com/amplify_video_thumb/2132736596596400128/img/Blo5L18Ae2kNxqOY.jpg" width="240" alt="3D 神庙动作冒险游戏"></a><br>
+<b><a href="https://x.com/ChillaiKalan__/status/2132736764381102547">3D 神庙动作冒险游戏</a></b><br>
+用 GPT-6.3 Astra 做的 3D 动作冒险游戏，有神庙守卫、剑斗、闪避和跳跃，音频来自 ElevenCreative。<br>
+<sub>A 3D action-adventure game built with GPT-6.3 Astra, with temple guardians, sword combat, dodging and jumping, and audio from ElevenCreative.</sub><br>
+<a href="https://x.com/ChillaiKalan__">@ChillaiKalan__</a>
+<br><a href="https://x.com/ChillaiKalan__/status/2132736764381102547">原帖</a> · 2026-12-15
+</td>
 <td width="33%" valign="top">
 <a id="intheworldofai-920218"></a>
 <a href="https://x.com/intheworldofai/status/2131610999903920218"><img src="https://pbs.twimg.com/amplify_video_thumb/2131610824636518400/img/NcHEFMnJ-jMysjp2.jpg" width="240" alt="受《艾尔登法环》启发的单文件游戏"></a><br>
@@ -631,6 +678,8 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <a href="https://x.com/intheworldofai">@intheworldofai</a>
 <br><a href="https://x.com/intheworldofai/status/2131610999903920218">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="flavioad-881722"></a>
 <a href="https://x.com/flavioAd/status/2131467180415881722"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131467057061404672/pu/img/2R6HiyF1-ieKISmW.jpg" width="240" alt="抢先体验后的第一印象"></a><br>
@@ -650,8 +699,6 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <br><a href="https://x.com/yorkeccak/status/2131731409853370508">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>make me a browser game i will go viral on X for</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="creative-wotaku-920803"></a>
 <a href="https://x.com/creative_wotaku/status/2131582370704920803"><img src="https://pbs.twimg.com/amplify_video_thumb/2131582132724371456/img/Jyt82qOCT3xlw5R9.jpg" width="240" alt="30 分钟做成的摩托赛车游戏"></a><br>
@@ -661,6 +708,8 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <a href="https://x.com/creative_wotaku">@creative_wotaku</a>
 <br><a href="https://x.com/creative_wotaku/status/2131582370704920803">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lorenics-ceo-205671"></a>
 <a href="https://x.com/lorenics_ceo/status/2131632253126205671"><img src="https://pbs.twimg.com/amplify_video_thumb/2131632099627286528/img/TXFTtnVcLcFjyIu8.jpg" width="240" alt="技能五轮大赛机电项目模拟器"></a><br>
@@ -679,8 +728,6 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <a href="https://x.com/DeryaTR_">@DeryaTR_</a>
 <br><a href="https://x.com/DeryaTR_/status/2131483734633500790">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xtanlang-527332"></a>
 <a href="https://x.com/0xTanlang/status/2131690583085527332"><img src="https://pbs.twimg.com/amplify_video_thumb/2131690210455154688/img/BUflz1gRZR1kYm31.jpg" width="240" alt="18 分钟做成、仅 604 KB 的游戏"></a><br>
@@ -690,6 +737,8 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <a href="https://x.com/0xTanlang">@0xTanlang</a>
 <br><a href="https://x.com/0xTanlang/status/2131690583085527332">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="dynamicwangs-448477"></a>
 <a href="https://x.com/dynamicwangs/status/2131907466749448477"><img src="https://pbs.twimg.com/amplify_video_thumb/2131903261154426880/img/KcnE9K9vBuPpWdJk.jpg" width="240" alt="耗时 6 小时做成的游戏与预告片"></a><br>
@@ -708,8 +757,6 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <a href="https://x.com/DistinctLee">@DistinctLee</a>
 <br><a href="https://x.com/DistinctLee/status/2131724303699730654">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jl19831113-565487"></a>
 <a href="https://x.com/jl19831113/status/2131740194055565487"><img src="https://pbs.twimg.com/amplify_video_thumb/2131740153932836864/img/-AZiNEo1-u8M60vg.jpg" width="240" alt="一款现代战争游戏"></a><br>
@@ -719,6 +766,8 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <a href="https://x.com/jl19831113">@jl19831113</a>
 <br><a href="https://x.com/jl19831113/status/2131740194055565487">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="deryatr-528269"></a>
 <a href="https://x.com/DeryaTR_/status/2131878174145528269"><img src="https://pbs.twimg.com/amplify_video_thumb/2131876882043854848/img/135CU1lMgR_cAT8D.jpg" width="240" alt="车子就是 RPG 角色的可爱赛车游戏"></a><br>
@@ -736,6 +785,15 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <sub>A 25-second clip of an open-world cat simulator game that the author says was made in one shot in about an hour.</sub><br>
 <a href="https://x.com/BLCNYY">@BLCNYY</a>
 <br><a href="https://x.com/BLCNYY/status/2131511491702518091">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="alex_vainshtein-901527"></a>
+<a href="https://x.com/Alex_Vainshtein/status/2132888147079901527"><img src="https://pbs.twimg.com/amplify_video_thumb/2132887994260410368/img/B2bS6tsZ-qCVLlA1.jpg" width="240" alt="极端天气开放世界生存 Demo"></a><br>
+<b><a href="https://x.com/Alex_Vainshtein/status/2132888147079901527">极端天气开放世界生存 Demo</a></b><br>
+由 GPT-6.3 Astra 在 Unreal Engine 5.8 和 Blender 中做的写实开放世界生存 Demo，主题是极端天气。作者说它协调了 30 个工作会话，历时约 9.5 小时。<br>
+<sub>A photorealistic open-world survival demo with extreme weather, built by GPT-6.3 Astra in Unreal Engine 5.8 and Blender. The author says it coordinated 30 worker sessions over abo…</sub><br>
+<a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a>
+<br><a href="https://x.com/Alex_Vainshtein/status/2132888147079901527">原帖</a> · 2026-12-16
 </td>
 </tr>
 <tr>
@@ -903,6 +961,17 @@ Codex 配合 fal MCP 和 Blender 建模、绑定并制作角色动画，用于�
 <br><a href="https://x.com/masahirochaen/status/2132057335657042049">原帖</a> · 2026-12-13
 </td>
 <td width="33%" valign="top">
+<a id="superalesha-372839"></a>
+<a href="https://x.com/superalesha/status/2132651330653372839"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132650624630296576/pu/img/S9TR1mU4ktAusDMK.jpg" width="240" alt="冲上水墙的快艇游戏"></a><br>
+<b><a href="https://x.com/superalesha/status/2132651330653372839">冲上水墙的快艇游戏</a></b><br>
+GPT-6.3 Astra 做的浏览器游戏，整个装在一个 2.83 MB 的 HTML 文件里：驾驶快艇沿着集装箱船旁的垂直水墙往上冲。<br>
+<sub>A browser game in a single 2.83 MB HTML file, built by GPT-6.3 Astra, where you drive a speedboat up a vertical wall of water beside a container ship.</sub><br>
+<a href="https://x.com/superalesha">@superalesha</a>
+<br><a href="https://x.com/superalesha/status/2132651330653372839">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="kairovth-449140"></a>
 <a href="https://x.com/Kairovth/status/2131983737340449140"><img src="https://pbs.twimg.com/amplify_video_thumb/2131869786107748352/img/g8iJ6e3PDicT60cV.jpg" width="240" alt="15 分钟内做成的蜘蛛侠游戏"></a><br>
 <b><a href="https://x.com/Kairovth/status/2131983737340449140">15 分钟内做成的蜘蛛侠游戏</a></b><br>
@@ -911,8 +980,6 @@ Codex 配合 fal MCP 和 Blender 建模、绑定并制作角色动画，用于�
 <a href="https://x.com/Kairovth">@Kairovth</a>
 <br><a href="https://x.com/Kairovth/status/2131983737340449140">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="prtkydv-072141"></a>
 <a href="https://x.com/PrtkYdv/status/2131494080849072141"><img src="https://pbs.twimg.com/amplify_video_thumb/2131491977116176384/img/Ra7UE-oSJNytbBUL.jpg" width="240" alt="真实地形与随乐跳动楼房的游戏"></a><br>
@@ -931,6 +998,8 @@ Codex 配合 fal MCP 和 Blender 建模、绑定并制作角色动画，用于�
 <a href="https://x.com/vib3coded">@vib3coded</a>
 <br><a href="https://x.com/vib3coded/status/2132091411948261602">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="looper-in-time-621077"></a>
 <a href="https://x.com/looper_in_time/status/2132028190524621077"><img src="https://pbs.twimg.com/amplify_video_thumb/2132027709135966208/img/H0be6KqG-btil5pp.jpg" width="240" alt="把《星际穿越》对接场景做成 3D 游戏"></a><br>
@@ -940,8 +1009,6 @@ Codex 配合 fal MCP 和 Blender 建模、绑定并制作角色动画，用于�
 <a href="https://x.com/looper_in_time">@looper_in_time</a>
 <br><a href="https://x.com/looper_in_time/status/2132028190524621077">原帖</a> · <a href="https://github.com/sepehr071/interstellar-tars">演示</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="looper-in-time-750960"></a>
 <a href="https://x.com/looper_in_time/status/2132014225790750960"><img src="https://pbs.twimg.com/amplify_video_thumb/2132013395599638528/img/Sbciscvl_3yY7uTN.jpg" width="240" alt="向日葵农场开车游戏，多轮提示打磨"></a><br>
@@ -961,6 +1028,8 @@ GPT-6.3 Astra 纯代码做的 594 KB 单文件河豚，零外部贴图、60 帧�
 <a href="https://x.com/FiniYang">@FiniYang</a>
 <br><a href="https://x.com/FiniYang/status/2129611977307643910">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129611279174082560/vid/avc1/1440x810/HpFo5DileIVwbGkr.mp4">视频</a> · 2026-12-06
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="yfeng2022-479267"></a>
 <a href="https://x.com/YFeng2022/status/2131673569138479267"><img src="https://pbs.twimg.com/amplify_video_thumb/2131673251663228928/img/A7FS1vA68tyWkdPD.jpg" width="240" alt="不用外部资源做的游戏"></a><br>
@@ -970,8 +1039,6 @@ GPT-6.3 Astra 纯代码做的 594 KB 单文件河豚，零外部贴图、60 帧�
 <a href="https://x.com/YFeng2022">@YFeng2022</a>
 <br><a href="https://x.com/YFeng2022/status/2131673569138479267">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ithielix-032673"></a>
 <a href="https://x.com/Ithielix/status/2131737033643032673"><img src="https://pbs.twimg.com/amplify_video_thumb/2131736947819237376/img/YbMlKaVTOiX_id2t.jpg" width="240" alt="一次做成的日式风格游戏"></a><br>
@@ -990,6 +1057,8 @@ GPT-6.3 Astra 纯代码做的 594 KB 单文件河豚，零外部贴图、60 帧�
 <a href="https://x.com/maymunakli">@maymunakli</a>
 <br><a href="https://x.com/maymunakli/status/2131890146668691853">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ryma-jp-812953"></a>
 <a href="https://x.com/ryma_jp/status/2131788700996812953"><img src="https://pbs.twimg.com/amplify_video_thumb/2131786614091476992/img/svIjv0Rl9vz2naSB.jpg" width="240" alt="接近预期画质的 Three.js 网页游戏"></a><br>
@@ -999,8 +1068,6 @@ GPT-6.3 Astra 纯代码做的 594 KB 单文件河豚，零外部贴图、60 帧�
 <a href="https://x.com/ryma_jp">@ryma_jp</a>
 <br><a href="https://x.com/ryma_jp/status/2131788700996812953">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="oguzsai-477135"></a>
 <a href="https://x.com/oguzsai/status/2131534827887477135"><img src="https://pbs.twimg.com/amplify_video_thumb/2131534279599415296/img/ut3gvv50lVzrXCBn.jpg" width="240" alt="一段模型做的游戏玩法视频"></a><br>
@@ -1020,6 +1087,8 @@ GPT-6.3 Astra 纯代码做的 594 KB 单文件河豚，零外部贴图、60 帧�
 <br><a href="https://x.com/lucian__03/status/2131674140650426604">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Three.js로 네가 가장 자신 있는 게임 하나 제대로 만들어줘. 단일 html으로. 너의 모든 능력을 전부 사용해서.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jl19831113-591658"></a>
 <a href="https://x.com/jl19831113/status/2132043204392591658"><img src="https://pbs.twimg.com/amplify_video_thumb/2132043166119550976/img/kqJASeryiPNPfr3q.jpg" width="240" alt="设想中的法国工作室越战游戏"></a><br>
@@ -1029,8 +1098,6 @@ GPT-6.3 Astra 纯代码做的 594 KB 单文件河豚，零外部贴图、60 帧�
 <a href="https://x.com/jl19831113">@jl19831113</a>
 <br><a href="https://x.com/jl19831113/status/2132043204392591658">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="wilhelmsenchris-590394"></a>
 <a href="https://x.com/wilhelmsenchris/status/2131694005788590394"><img src="https://pbs.twimg.com/amplify_video_thumb/2131693598840356864/img/Pi5pqtzsAOoJuWxZ.jpg" width="240" alt="多人城市拆楼游戏"></a><br>
@@ -1049,6 +1116,8 @@ GPT-6.3 Astra 纯代码做的 594 KB 单文件河豚，零外部贴图、60 帧�
 <a href="https://x.com/_FORAB">@_FORAB</a>
 <br><a href="https://x.com/_FORAB/status/2131572464107106414">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="imjustnewatai-737316"></a>
 <a href="https://x.com/imjustnewatai/status/2131632384143737316"><img src="https://pbs.twimg.com/amplify_video_thumb/2131632230468313088/img/xJxjKI8WK_q7yHjX.jpg" width="240" alt="复刻一小时的 GTA 6 驾驶画面"></a><br>
@@ -1058,8 +1127,6 @@ GPT-6.3 Astra 纯代码做的 594 KB 单文件河豚，零外部贴图、60 帧�
 <a href="https://x.com/imjustnewatai">@imjustnewatai</a>
 <br><a href="https://x.com/imjustnewatai/status/2131632384143737316">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jl19831113-096556"></a>
 <a href="https://x.com/jl19831113/status/2132033559129096556"><img src="https://pbs.twimg.com/amplify_video_thumb/2132033525725683712/img/rfY3Vy8DyPUT2WqD.jpg" width="240" alt="写实风越战第一人称射击片段"></a><br>
@@ -1078,6 +1145,8 @@ GPT-6.3 Astra 纯代码做的 594 KB 单文件河豚，零外部贴图、60 帧�
 <a href="https://x.com/intheworldofai">@intheworldofai</a>
 <br><a href="https://x.com/intheworldofai/status/2131619101118193714">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="zuohai-965632"></a>
 <a href="https://x.com/zuohai/status/2131635661471965632"><img src="https://pbs.twimg.com/amplify_video_thumb/2131561086994497536/img/zKp-h-R_0_nFpOG4.jpg" width="240" alt="20 分钟内用 Three.js 做的游戏"></a><br>
@@ -1087,8 +1156,6 @@ GPT-6.3 Astra 纯代码做的 594 KB 单文件河豚，零外部贴图、60 帧�
 <a href="https://x.com/zuohai">@zuohai</a>
 <br><a href="https://x.com/zuohai/status/2131635661471965632">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mr-salio-814251"></a>
 <a href="https://x.com/Mr_Salio/status/2131666174672814251"><img src="https://pbs.twimg.com/media/HZUzE6vWsAAyDSR.jpg" width="240" alt="一次成型的 Minecraft 复刻"></a><br>
@@ -1107,74 +1174,7 @@ GPT-6.3 Astra 纯代码做的 594 KB 单文件河豚，零外部贴图、60 帧�
 <a href="https://x.com/mylifcc">@mylifcc</a>
 <br><a href="https://x.com/mylifcc/status/2131477237505601930">原帖</a> · 2026-12-11
 </td>
-<td width="33%" valign="top">
-<a id="angaisb-156424"></a>
-<a href="https://x.com/Angaisb_/status/2131833622932156424"><img src="https://pbs.twimg.com/amplify_video_thumb/2131833170471305216/img/KNtwjesyAMWcRVA7.jpg" width="240" alt="自建 CPU 上跑的类 Minecraft 游戏"></a><br>
-<b><a href="https://x.com/Angaisb_/status/2131833622932156424">自建 CPU 上跑的类 Minecraft 游戏</a></b><br>
-在 Turing Complete 里，模型自建 32 位 CPU（726 个元件、1646 根线），再跑一个类 Minecraft 游戏；作者说帧率 18。<br>
-<sub>Inside the game Turing Complete the model built a custom 32-bit CPU with 726 components and 1,646 wires, and a Minecraft-style game that runs at 18 FPS, per the author.</sub><br>
-<a href="https://x.com/Angaisb_">@Angaisb_</a>
-<br><a href="https://x.com/Angaisb_/status/2131833622932156424">原帖</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="heis-jamie-533373"></a>
-<a href="https://x.com/heis_jamie/status/2131681691064533373"><img src="https://pbs.twimg.com/amplify_video_thumb/2131680391484350464/img/OzqseE1p6xz-AoF2.jpg" width="240" alt="单个 HTML 文件里的 3D 网页游戏"></a><br>
-<b><a href="https://x.com/heis_jamie/status/2131681691064533373">单个 HTML 文件里的 3D 网页游戏</a></b><br>
-一款在浏览器里运行的 3D 游戏，单个不到 15MB 的 HTML 文件、没有外部素材；转发者说开发者用了约 1 小时。<br>
-<sub>A browser 3D game packed into one HTML file of under 15 MB, with no outside assets; the sharer says a developer built it in about an hour.</sub><br>
-<a href="https://x.com/heis_jamie">@heis_jamie</a>
-<br><a href="https://x.com/heis_jamie/status/2131681691064533373">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="shub0414-571562"></a>
-<a href="https://x.com/shub0414/status/2131727201284571562"><img src="https://pbs.twimg.com/amplify_video_thumb/2131727068337737728/img/t6JWsNsI7CMWVq-0.jpg" width="240" alt="Three.js 做的 GTA 风格游戏"></a><br>
-<b><a href="https://x.com/shub0414/status/2131727201284571562">Three.js 做的 GTA 风格游戏</a></b><br>
-一款 Three.js 的 GTA 风格游戏，一条提示词加一次追问；作者说 35 个模型通过 Python 在 Blender 里制作。<br>
-<sub>A GTA-style game in Three.js from one prompt and one follow-up; the author says 35 models were made in Blender via Python.</sub><br>
-<a href="https://x.com/shub0414">@shub0414</a>
-<br><a href="https://x.com/shub0414/status/2131727201284571562">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="aiminithoughts-972223"></a>
-<a href="https://x.com/Aiminithoughts/status/2131778489392972223"><img src="https://pbs.twimg.com/amplify_video_thumb/2131777002143125504/img/jYZk0Kd460U923_5.jpg" width="240" alt="GTA 6 风格游戏片段"></a><br>
-<b><a href="https://x.com/Aiminithoughts/status/2131778489392972223">GTA 6 风格游戏片段</a></b><br>
-一段 15 秒的 GTA 6 风格游戏片段，用 GPT-6.3 Astra 制作。<br>
-<sub>A 15-second clip of a game in the style of GTA 6 made with GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/Aiminithoughts">@Aiminithoughts</a>
-<br><a href="https://x.com/Aiminithoughts/status/2131778489392972223">原帖</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="rpnickson-970072"></a>
-<a href="https://x.com/rpnickson/status/2131504090370970072"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504006732328960/img/fujjdc2-jGhZdb86.jpg" width="240" alt="15 分钟做出的游戏"></a><br>
-<b><a href="https://x.com/rpnickson/status/2131504090370970072">15 分钟做出的游戏</a></b><br>
-一段 39 秒的游戏片段，作者说用了 15 分钟，帖子没描述游戏内容。<br>
-<sub>A 39-second clip of a game the author says took 15 minutes; the post does not describe the game.</sub><br>
-<a href="https://x.com/rpnickson">@rpnickson</a>
-<br><a href="https://x.com/rpnickson/status/2131504090370970072">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="clad3815-059308"></a>
-<a href="https://x.com/Clad3815/status/2131467821117059308"><img src="https://pbs.twimg.com/amplify_video_thumb/2131467715873275904/img/TA8qLtMDIfSgaYUi.jpg" width="240" alt="抢先体验期间的 3 分多钟游戏视频"></a><br>
-<b><a href="https://x.com/Clad3815/status/2131467821117059308">抢先体验期间的 3 分多钟游戏视频</a></b><br>
-一段 209 秒的视频，发帖人说拿到了抢先体验；帖子没说是什么游戏。<br>
-<sub>A 209-second clip shared by someone who says they got early access; the post doesn't say what the game is.</sub><br>
-<a href="https://x.com/Clad3815">@Clad3815</a>
-<br><a href="https://x.com/Clad3815/status/2131467821117059308">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="hakmgpt-880637"></a>
-<a href="https://x.com/hakmgpt/status/2131519495709880637"><img src="https://pbs.twimg.com/amplify_video_thumb/2131519199331680256/img/xnn_NGBAUfIEp-2W.jpg" width="240" alt="一款游戏和它的一分钟介绍视频"></a><br>
-<b><a href="https://x.com/hakmgpt/status/2131519495709880637">一款游戏和它的一分钟介绍视频</a></b><br>
-模型做的一款游戏，作者又让它做了一支一分钟的介绍视频，帖子没说是什么游戏。<br>
-<sub>A game the model built, presented in a one-minute video the author also had the model make; the post doesn't describe the game.</sub><br>
-<a href="https://x.com/hakmgpt">@hakmgpt</a>
-<br><a href="https://x.com/hakmgpt/status/2131519495709880637">原帖</a> · 2026-12-11
-</td>
 </tr>
 </table>
 
-1 / 3 · [下一页](games-2.zh-CN.md) · [English](games.md)
+1 / 4 · [下一页](games-2.zh-CN.md) · [English](games.md)

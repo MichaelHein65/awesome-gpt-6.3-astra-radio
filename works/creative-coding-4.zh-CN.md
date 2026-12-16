@@ -4,11 +4,40 @@
 
 创意编程，以及没有更窄分类的代码作品。
 
-共 451 条。本页 91 条。
+共 454 条。本页 94 条。
 
 [上一页](creative-coding-3.zh-CN.md) · 4 / 4 · [English](creative-coding-4.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="ufo2002616-156768"></a>
+<a href="https://x.com/UFO2002616/status/2131531981922156768"><img src="https://pbs.twimg.com/media/HZSfdRHa4AA-2yS.jpg" width="240" alt="一次生成的动画《第二次呼吸》"></a><br>
+<b><a href="https://x.com/UFO2002616/status/2131531981922156768">一次生成的动画《第二次呼吸》</a></b><br>
+宇航员坠落到毒气环绕的星球，在山洞里遇见外星神明；作者说 Astra 在画工、细节和动作上提升明显，且是一次生成。<br>
+<sub>An astronaut falls onto a gas-shrouded planet and meets an alien god in a cave; the author says Astra improved in drawing, detail and motion, all in one shot.</sub><br>
+<a href="https://x.com/UFO2002616">@UFO2002616</a>
+<br><a href="https://x.com/UFO2002616/status/2131531981922156768">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="helei32-518680"></a>
+<a href="https://x.com/helei32/status/2131648443395518680"><img src="https://pbs.twimg.com/amplify_video_thumb/2131647930323079169/img/D1pb1jVxU0qFF9uw.jpg" width="240" alt="一段大片风格视频"></a><br>
+<b><a href="https://x.com/helei32/status/2131648443395518680">一段大片风格视频</a></b><br>
+一段 32 秒的大片风格视频，用 Astra 做成，作者开玩笑问算不算买家秀。<br>
+<sub>A 32-second blockbuster-style clip made with Astra; the author jokingly asks if it counts as a buyer's show.</sub><br>
+<a href="https://x.com/helei32">@helei32</a>
+<br><a href="https://x.com/helei32/status/2131648443395518680">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="jacksaisites-759220"></a>
+<a href="https://x.com/JacksAISites/status/2131717953783759220"><img src="https://pbs.twimg.com/amplify_video_thumb/2131508607036583936/img/P6KkDKbqbYxd6NGa.jpg" width="240" alt="一句话生成的手绘动漫少女延时"></a><br>
+<b><a href="https://x.com/JacksAISites/status/2131717953783759220">一句话生成的手绘动漫少女延时</a></b><br>
+一段手绘动漫少女的延时视频，由别的创作者用一句提示词做成。<br>
+<sub>A timelapse of a hand-drawn anime girl that another creator made from one prompt, shared with the post.</sub><br>
+<a href="https://x.com/JacksAISites">@JacksAISites</a>
+<br><a href="https://x.com/JacksAISites/status/2131717953783759220">原帖</a> · 2026-12-12
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="lufeiadyr-434383"></a>

@@ -4,10 +4,19 @@
 
 客户端、SDK 和集成。
 
-共 10 条。本页 10 条。
+共 11 条。本页 11 条。
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="beyondctx-368430"></a>
+<a href="https://x.com/BeyondCtx/status/2132664442106368430"><img src="https://pbs.twimg.com/amplify_video_thumb/2132578542668136448/img/YO_wQYEudnn1W70d.jpg" width="240" alt="live2D-creator：把插画变成 Live2D 模型的 Skill"></a><br>
+<b><a href="https://x.com/BeyondCtx/status/2132664442106368430">live2D-creator：把插画变成 Live2D 模型的 Skill</a></b><br>
+开源 Agent Skill「live2D-creator」，帮助 GPT-6.3 Astra 从一张插画规划分层、拆分图层并建立初始 Live2D 绑定，示例是一个会眨眼的龙娘模型。<br>
+<sub>An open-source Agent Skill, live2D-creator, that helps GPT-6.3 Astra plan layers, separate them and build an initial Live2D rig from a single illustration, shown with a blinking d…</sub><br>
+<a href="https://x.com/BeyondCtx">@BeyondCtx</a>
+<br><a href="https://x.com/BeyondCtx/status/2132664442106368430">原帖</a> · 2026-12-15
+</td>
 <td width="33%" valign="top">
 <a id="a-fable-of-codexes"></a>
 <p><em>无静帧预览</em></p>
@@ -26,6 +35,8 @@
 @lbc9168
 <br><a href="https://github.com/lbc9168/antigravity-codex-worker">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="chatgpt"></a>
 <p><em>无静帧预览</em></p>
@@ -35,8 +46,6 @@
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chatgpt-codex"></a>
 <p><em>无静帧预览</em></p>
@@ -55,6 +64,8 @@ ChatGPT 中的 Codex 产品页。<br>
 @HarleyCoops
 <br><a href="https://github.com/HarleyCoops/Math-To-Manim">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="openai-codex-cli"></a>
 <p><em>无静帧预览</em></p>
@@ -64,8 +75,6 @@ OpenAI 开源的编程 Agent；0.177.3 版起默认模型就是 GPT‑6.3 Astra�
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://github.com/openai/codex">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="openai-node"></a>
 <p><em>无静帧预览</em></p>
@@ -84,6 +93,8 @@ API 示例使用的官方 Python SDK。<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-python">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rezait00-agent-demos"></a>
 <p><em>无静帧预览</em></p>
@@ -93,8 +104,6 @@ API 示例使用的官方 Python SDK。<br>
 @RezAIT00
 <br><a href="https://github.com/RezAIT00/agent-demos">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="codex-cli-0-177-3"></a>
 <p><em>无静帧预览</em></p>
@@ -104,7 +113,6 @@ API 示例使用的官方 Python SDK。<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/codex/releases/tag/rust-v0.177.3">原帖</a> · 2026-12-11
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

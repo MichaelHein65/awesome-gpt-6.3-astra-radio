@@ -4,12 +4,79 @@
 
 三维场景、WebGL 和空间作品。
 
-共 557 条。本页 77 条。
+共 564 条。本页 84 条。
 
 [上一页](3d-webgl-4.zh-CN.md) · 5 / 5 · [English](3d-webgl-5.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="seti553191-539340"></a>
+<a href="https://x.com/SeTi553191/status/2131609716497539340"><img src="https://pbs.twimg.com/amplify_video_thumb/2131606358567112704/img/JioyvJ9mFASZBge7.jpg" width="240" alt="纯 Three.js 代码搭的场景"></a><br>
+<b><a href="https://x.com/SeTi553191/status/2131609716497539340">纯 Three.js 代码搭的场景</a></b><br>
+一段 24 秒的视频，作者说完全用 Three.js 代码搭成；帖子本身只是催大家赶紧用 Astra 额度。<br>
+<sub>A 24-second clip of something the author says was built only with Three.js code; the post itself just urges people to use up their Astra quota.</sub><br>
+<a href="https://x.com/SeTi553191">@SeTi553191</a>
+<br><a href="https://x.com/SeTi553191/status/2131609716497539340">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="sidodtv-230307"></a>
+<a href="https://x.com/sidodtv/status/2131802046001230307"><img src="https://pbs.twimg.com/amplify_video_thumb/2131801960512950272/img/u-9bVUFE0Rtfjnnw.jpg" width="240" alt="一次生成的 AI 角色交流小镇"></a><br>
+<b><a href="https://x.com/sidodtv/status/2131802046001230307">一次生成的 AI 角色交流小镇</a></b><br>
+作者正在做的“AI 之间互相交流的小镇”，让 GPT-6.3 Astra 一次生成了 3D 版本。<br>
+<sub>A 3D town for the author's project in which AI characters interact; the author says the model produced it in one shot.</sub><br>
+<a href="https://x.com/sidodtv">@sidodtv</a>
+<br><a href="https://x.com/sidodtv/status/2131802046001230307">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="lanzhiai-800188"></a>
+<a href="https://x.com/LanzhiAI/status/2131976705086800188"><img src="https://pbs.twimg.com/amplify_video_thumb/2131973406283255809/img/Q1v1o9rPcpw7Zf2s.jpg" width="240" alt="用 C++、UE5 和 Blender 重做《云海鲸歌》"></a><br>
+<b><a href="https://x.com/LanzhiAI/status/2131976705086800188">用 C++、UE5 和 Blender 重做《云海鲸歌》</a></b><br>
+用 C++、Unreal Engine 5 和 Blender 重做的 42 秒《云海鲸歌》。作者说 Ultra 档跑了 36 分钟，用掉 100 美元 Pro 额度的 4%。<br>
+<sub>A 42-second remake of Whale Song in the Sea of Clouds with C++, Unreal Engine 5 and Blender. The author says it took 36 minutes on Ultra and 4% of the $100 Pro quota.</sub><br>
+<a href="https://x.com/LanzhiAI">@LanzhiAI</a>
+<br><a href="https://x.com/LanzhiAI/status/2131976705086800188">原帖</a> · 2026-12-13
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="bogeforai-251031"></a>
+<a href="https://x.com/bogeForAI/status/2131484340123251031"><img src="https://pbs.twimg.com/amplify_video_thumb/2131483552785338368/img/QZoKnF1sg3GJrVmu.jpg" width="240" alt="Max 档位的 3D 骑车鹈鹕"></a><br>
+<b><a href="https://x.com/bogeForAI/status/2131484340123251031">Max 档位的 3D 骑车鹈鹕</a></b><br>
+一条提示词单文件直出的 3D 骑车鹈鹕测试（Max 档）；作者觉得比 6.2 稳也更快，之后还会做三方对比。<br>
+<sub>A single-file 3D pelican-on-a-bicycle test from one prompt on Max; the author finds it steadier and faster than 6.2 and promises a three-way comparison later.</sub><br>
+<a href="https://x.com/bogeForAI">@bogeForAI</a>
+<br><a href="https://x.com/bogeForAI/status/2131484340123251031">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="lepadphone-067623"></a>
+<a href="https://x.com/lepadphone/status/2131520908150067623"><img src="https://pbs.twimg.com/amplify_video_thumb/2131520802348818432/img/aY25_prZpmwQNimD.jpg" width="240" alt="全程序化、自写着色器的 3D 作品"></a><br>
+<b><a href="https://x.com/lepadphone/status/2131520908150067623">全程序化、自写着色器的 3D 作品</a></b><br>
+一段 75 秒的 Three.js 与 WebGL 作品；作者说完全程序化生成，用自写 GLSL 着色器，没用 Blender、Maya 或外部模型。<br>
+<sub>A 75-second Three.js and WebGL piece; the author says it is procedural, with custom GLSL shaders and no Blender, Maya or imported models.</sub><br>
+<a href="https://x.com/lepadphone">@lepadphone</a>
+<br><a href="https://x.com/lepadphone/status/2131520908150067623">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="hamidoai1-170959"></a>
+<a href="https://x.com/HamidoAI1/status/2131719852717170959"><img src="https://pbs.twimg.com/amplify_video_thumb/2131719480958980096/img/i-0uztLjvhxsxKtk.jpg" width="240" alt="从零渲染的五场景序列"></a><br>
+<b><a href="https://x.com/HamidoAI1/status/2131719852717170959">从零渲染的五场景序列</a></b><br>
+一段 20 秒的序列，作者说由五条场景提示词从零渲染而成。<br>
+<sub>A 20-second sequence the author says was rendered from scratch from five scene prompts.</sub><br>
+<a href="https://x.com/HamidoAI1">@HamidoAI1</a>
+<br><a href="https://x.com/HamidoAI1/status/2131719852717170959">原帖</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="suncoil-842774"></a>
+<a href="https://x.com/SunCoil/status/2131658242157842774"><img src="https://pbs.twimg.com/amplify_video_thumb/2131657928314953728/img/Mfht8N4EYaOXN2-f.jpg" width="240" alt="复原圆明园海晏堂的尝试"></a><br>
+<b><a href="https://x.com/SunCoil/status/2131658242157842774">复原圆明园海晏堂的尝试</a></b><br>
+对圆明园海晏堂的 20 秒复原；作者说花了一个下午，声音只有水声、风声和鸟鸣。<br>
+<sub>A 20-second reconstruction of Haiyan Hall in the Old Summer Palace; the author says it was made over an afternoon, with only water, wind and birds for sound.</sub><br>
+<a href="https://x.com/SunCoil">@SunCoil</a>
+<br><a href="https://x.com/SunCoil/status/2131658242157842774">原帖</a> · 2026-12-12
+</td>
 <td width="33%" valign="top">
 <a id="vincentcqjt-414726"></a>
 <a href="https://x.com/Vincentcqjt/status/2131713318960414726"><img src="https://pbs.twimg.com/amplify_video_thumb/2131710802545827840/img/TlVK27_S-AHbknw9.jpg" width="240" alt="实时渲染的 WebGL 废墟场景"></a><br>
@@ -28,6 +95,8 @@
 <a href="https://x.com/29meat_ai">@29meat_ai</a>
 <br><a href="https://x.com/29meat_ai/status/2132049262049685698">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ai-caixia-020797"></a>
 <a href="https://x.com/ai_caixia/status/2131941936043020797"><img src="https://pbs.twimg.com/amplify_video_thumb/2131624287073411072/img/eBE8sRkMuJjpORux.jpg" width="240" alt="含 9840 个物体的 1.5 平方公里场景"></a><br>
@@ -37,8 +106,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/ai_caixia">@ai_caixia</a>
 <br><a href="https://x.com/ai_caixia/status/2131941936043020797">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="furoku-570876"></a>
 <a href="https://x.com/furoku/status/2131908350170570876"><img src="https://pbs.twimg.com/amplify_video_thumb/2131906484468584449/img/t_gCBrAGg0W7BIAP.jpg" width="240" alt="由 iPhone 视频做出的 3D 换装"></a><br>
@@ -58,6 +125,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/jrpj2010">@jrpj2010</a>
 <br><a href="https://x.com/jrpj2010/status/2131507196366319926">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="chlovelyn-396305"></a>
 <a href="https://x.com/chlovelyn/status/2131669887227396305"><img src="https://pbs.twimg.com/amplify_video_thumb/2131633225617559552/img/TJjgD_qj_VyJ_zII.jpg" width="240" alt="纯代码做的地球推离木星"></a><br>
@@ -67,8 +136,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/chlovelyn">@chlovelyn</a>
 <br><a href="https://x.com/chlovelyn/status/2131669887227396305">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="leo114119-328210"></a>
 <a href="https://x.com/leo114119/status/2131690533240328210"><img src="https://pbs.twimg.com/amplify_video_thumb/2131670975867752448/img/NET11MVG1zInk9MI.jpg" width="240" alt="网页里生成的雪景微缩场景"></a><br>
@@ -87,6 +154,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/Untethered_X">@Untethered_X</a>
 <br><a href="https://x.com/Untethered_X/status/2131659527212966205">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aurora0x3f-259238"></a>
 <a href="https://x.com/Aurora0x3f/status/2131935887458259238"><img src="https://pbs.twimg.com/amplify_video_thumb/2131935404245032960/img/4ZoigEz1adzD_rVq.jpg" width="240" alt="千里阳光号海贼船"></a><br>
@@ -96,8 +165,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/Aurora0x3f">@Aurora0x3f</a>
 <br><a href="https://x.com/Aurora0x3f/status/2131935887458259238">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cellinlab-830686"></a>
 <a href="https://x.com/cellinlab/status/2131922110729830686"><img src="https://pbs.twimg.com/amplify_video_thumb/2131922050428309504/img/4h-kaR5T_9Br8EFn.jpg" width="240" alt="Astra Ultra 的一脚蹬压力测试"></a><br>
@@ -116,6 +183,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/yy7613">@yy7613</a>
 <br><a href="https://x.com/yy7613/status/2132094536889540823">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="moonlitfoxlab-615760"></a>
 <a href="https://x.com/MoonlitFoxLab/status/2129786974697615760"><img src="https://pbs.twimg.com/amplify_video_thumb/2129785846782169088/img/IIVtqDbSSe2KAyS0.jpg" width="240" alt="一次生成的米兰大教堂复刻"></a><br>
@@ -126,8 +195,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <br><a href="https://x.com/MoonlitFoxLab/status/2129786974697615760">原帖</a> · 2026-12-07
 <details><summary>提示词</summary><p>复刻米兰大教堂</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="densitylucky-229932"></a>
 <a href="https://x.com/Densitylucky/status/2131502013624229932"><img src="https://pbs.twimg.com/amplify_video_thumb/2131500386838306816/img/4aF_mZ-nOg8S2yUG.jpg" width="240" alt="WebGPU 实时渲染的戴森球建造"></a><br>
@@ -146,6 +213,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/srikanthvaluri">@srikanthvaluri</a>
 <br><a href="https://x.com/srikanthvaluri/status/2131466803415326831">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="daniel-bernath-341108"></a>
 <a href="https://x.com/Daniel_Bernath_/status/2131544021986341108"><img src="https://pbs.twimg.com/amplify_video_thumb/2131543408229621760/img/Lz3vnXI9XRHX4lam.jpg" width="240" alt="在 E2B MicroVM 里写成的 3D 场景"></a><br>
@@ -155,8 +224,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/Daniel_Bernath_">@Daniel_Bernath_</a>
 <br><a href="https://x.com/Daniel_Bernath_/status/2131544021986341108">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="koko-frontdev-769766"></a>
 <a href="https://x.com/koko_frontDev/status/2131643911055769766"><img src="https://pbs.twimg.com/amplify_video_thumb/2131643873416114176/img/3L89a5n-wi-LYTGv.jpg" width="240" alt="一张红龙参考图做出的 3D 模型"></a><br>
@@ -175,6 +242,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/qingzhoucloud">@qingzhoucloud</a>
 <br><a href="https://x.com/qingzhoucloud/status/2131701848323006749">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="skynet-tiantian-649720"></a>
 <a href="https://x.com/skynet_tiantian/status/2131691026947649720"><img src="https://pbs.twimg.com/amplify_video_thumb/2131685676051750912/img/kUZ-DocqCOE31n0R.jpg" width="240" alt="Blender 无头模式渲染的天门山穿越"></a><br>
@@ -184,8 +253,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/skynet_tiantian">@skynet_tiantian</a>
 <br><a href="https://x.com/skynet_tiantian/status/2131691026947649720">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="happy20250912-260725"></a>
 <a href="https://x.com/happy20250912/status/2132111488387260725"><img src="https://pbs.twimg.com/amplify_video_thumb/2132111455097110528/img/C6gE7jcoz1PViu_T.jpg" width="240" alt="三维动画版《清明上河图》"></a><br>
@@ -204,6 +271,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/SnooptyX">@SnooptyX</a>
 <br><a href="https://x.com/SnooptyX/status/2131504616743522339">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="shanghaidaily-151526"></a>
 <a href="https://x.com/shanghaidaily/status/2131658357455151526"><img src="https://pbs.twimg.com/amplify_video_thumb/2131657569248923648/img/CBooDSDsdgdNCya3.jpg" width="240" alt="3D 版《清明上河图》"></a><br>
@@ -213,8 +282,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/shanghaidaily">@shanghaidaily</a>
 <br><a href="https://x.com/shanghaidaily/status/2131658357455151526">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="srikanthvaluri-128887"></a>
 <a href="https://x.com/srikanthvaluri/status/2131799891169128887"><img src="https://pbs.twimg.com/amplify_video_thumb/2131799270915448832/img/ie6PgQeal_FmM3d3.jpg" width="240" alt="Three.js 山姆·奥特曼肖像习作"></a><br>
@@ -233,6 +300,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/surfmind_">@surfmind_</a>
 <br><a href="https://x.com/surfmind_/status/2131624546310524955">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="densitylucky-816958"></a>
 <a href="https://x.com/Densitylucky/status/2132096342113816958"><img src="https://pbs.twimg.com/amplify_video_thumb/2132096261759352832/img/ZTcoVBnDb60yoDKw.jpg" width="240" alt="一次生成的 105 KB 离线 WebGPU 场景"></a><br>
@@ -242,8 +311,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/Densitylucky">@Densitylucky</a>
 <br><a href="https://x.com/Densitylucky/status/2132096342113816958">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kong-hank-068201"></a>
 <a href="https://x.com/Kong_Hank/status/2131978420255068201"><img src="https://pbs.twimg.com/amplify_video_thumb/2131928565901877248/img/1mrQ6F9ZRvFmvHL9.jpg" width="240" alt="通过 MCP 操控 Blender 做的建模动画"></a><br>
@@ -262,6 +329,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/leaf_sanren">@leaf_sanren</a>
 <br><a href="https://x.com/leaf_sanren/status/2131953880598741321">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aakkshhayy-872485"></a>
 <a href="https://x.com/aakkshhayy/status/2131521678429872485"><img src="https://pbs.twimg.com/amplify_video_thumb/2131521255509811200/img/nkp6g8SR5czQLV0N.jpg" width="240" alt="Three.js 里的喀拉拉邦水乡一日"></a><br>
@@ -271,8 +340,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/aakkshhayy">@aakkshhayy</a>
 <br><a href="https://x.com/aakkshhayy/status/2131521678429872485">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aleiahlock-201632"></a>
 <a href="https://x.com/AleiahLock/status/2131513831046201632"><img src="https://pbs.twimg.com/amplify_video_thumb/2131513697474383872/img/yagVm6vYGuIbTLkv.jpg" width="240" alt="在 Blender 里复原苏特罗浴场"></a><br>
@@ -291,6 +358,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a>
 <br><a href="https://x.com/AYUSHKUMAR82274/status/2131506023580262598">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="baran-robin-902196"></a>
 <a href="https://x.com/baran__robin/status/2131496934342902196"><img src="https://pbs.twimg.com/amplify_video_thumb/2131495781718790144/img/ppKzACE2meFUXcdB.jpg" width="240" alt="5 分钟做成的 3D 模型"></a><br>
@@ -300,8 +369,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/baran__robin">@baran__robin</a>
 <br><a href="https://x.com/baran__robin/status/2131496934342902196">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="densitylucky-825226"></a>
 <a href="https://x.com/Densitylucky/status/2131510609149825226"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510564660895744/img/l_WBaZ97nV4nIA7A.jpg" width="240" alt="WebGPU 第一人称海难场景"></a><br>
@@ -320,6 +387,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/quimedesu">@quimedesu</a>
 <br><a href="https://x.com/quimedesu/status/2131505280319914358">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="densitylucky-190801"></a>
 <a href="https://x.com/Densitylucky/status/2131765101678190801"><img src="https://pbs.twimg.com/amplify_video_thumb/2131763742782492672/img/H-noVzsrZILvi5wq.jpg" width="240" alt="《折叠城市》：单文件 HTML 作品"></a><br>
@@ -329,8 +398,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/Densitylucky">@Densitylucky</a>
 <br><a href="https://x.com/Densitylucky/status/2131765101678190801">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="itsfazley-622473"></a>
 <a href="https://x.com/itsfazley/status/2131763830749622473"><img src="https://pbs.twimg.com/amplify_video_thumb/2131719270107332608/img/18CNg0QchrZHgqd_.jpg" width="240" alt="约 21 分钟做成的 Three.js 程序化场景"></a><br>
@@ -349,6 +416,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/Mulight">@Mulight</a>
 <br><a href="https://x.com/Mulight/status/2131712945604485470">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="realfedeuru-187254"></a>
 <a href="https://x.com/RealFedeURU/status/2131722458491187254"><img src="https://pbs.twimg.com/amplify_video_thumb/2131503012019609600/img/E9TwL8V_hsuLTmtK.jpg" width="240" alt="在 Blender 里搭的地中海岛屿要塞"></a><br>
@@ -358,8 +427,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/RealFedeURU">@RealFedeURU</a>
 <br><a href="https://x.com/RealFedeURU/status/2131722458491187254">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jackson77li-167201"></a>
 <a href="https://x.com/Jackson77li/status/2132044672684167201"><img src="https://pbs.twimg.com/amplify_video_thumb/2132043218518990848/img/TI7EmcUmKN7n7IVV.jpg" width="240" alt="地下火星基地，作者觉得差点意思"></a><br>
@@ -378,6 +445,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/xiaox12xiao">@xiaox12xiao</a>
 <br><a href="https://x.com/xiaox12xiao/status/2132117838609662338">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bei351009016-080442"></a>
 <a href="https://x.com/bei351009016/status/2129237936231080442"><img src="https://pbs.twimg.com/amplify_video_thumb/2129234851870216192/img/7kOkEv1yycimKKPr.jpg" width="240" alt="Astra 灰测阶段的 3D 建模样例"></a><br>
@@ -387,8 +456,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/bei351009016">@bei351009016</a>
 <br><a href="https://x.com/bei351009016/status/2129237936231080442">原帖</a> · 2026-12-05
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lomdaso-049720"></a>
 <a href="https://x.com/lomdaso/status/2129695129393049720"><img src="https://pbs.twimg.com/amplify_video_thumb/2129695110539390976/img/0sjkVAp9RDa4ntiS.jpg" width="240" alt="埃菲尔铁塔的建造过程"></a><br>
@@ -407,6 +474,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/JasonMichalas">@JasonMichalas</a>
 <br><a href="https://x.com/JasonMichalas/status/2130771888766849223">原帖</a> · 2026-12-09
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xkenny1st-197081"></a>
 <a href="https://x.com/0xKenny1st/status/2131506191893197081"><img src="https://pbs.twimg.com/amplify_video_thumb/2131505980084981760/img/kWBteK7mHv2kFAlT.jpg" width="240" alt="借助模型做的 Blender 场景"></a><br>
@@ -416,8 +485,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/0xKenny1st">@0xKenny1st</a>
 <br><a href="https://x.com/0xKenny1st/status/2131506191893197081">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="gus-aragon-567830"></a>
 <a href="https://x.com/gus_aragon/status/2131525768060567830"><img src="https://pbs.twimg.com/amplify_video_thumb/2131525564880093184/img/iIs5SLU9Zb8-_wJr.jpg" width="240" alt="军用无人机追逐 F5 龙卷风"></a><br>
@@ -436,6 +503,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/toyotamasan">@toyotamasan</a>
 <br><a href="https://x.com/toyotamasan/status/2131532044668903516">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="amjustadam-898496"></a>
 <a href="https://x.com/amjustadam/status/2131549758497898496"><img src="https://pbs.twimg.com/amplify_video_thumb/2131549745508139008/img/Weu4zsmEI2gZIz1j.jpg" width="240" alt="Blender 里的 3D 动漫基准测试"></a><br>
@@ -445,8 +514,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/amjustadam">@amjustadam</a>
 <br><a href="https://x.com/amjustadam/status/2131549758497898496">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hamidoai1-916714"></a>
 <a href="https://x.com/HamidoAI1/status/2131738412226916714"><img src="https://pbs.twimg.com/amplify_video_thumb/2131738181347237888/img/3RQEmB2O9V6PpTGb.jpg" width="240" alt="互动式航天与数据中心 3D 可视化"></a><br>
@@ -465,6 +532,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/kuritian24">@kuritian24</a>
 <br><a href="https://x.com/kuritian24/status/2131704741701079364">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="foxnet2000-088569"></a>
 <a href="https://x.com/foxnet2000/status/2132075399136088569"><img src="https://pbs.twimg.com/amplify_video_thumb/2132073579789553665/img/TaVR4zqmbKORANI5.jpg" width="240" alt="Three.js 重建的滨海湾一平方公里"></a><br>
@@ -474,8 +543,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/foxnet2000">@foxnet2000</a>
 <br><a href="https://x.com/foxnet2000/status/2132075399136088569">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chrysanthemumxx-641233"></a>
 <a href="https://x.com/chrysanthemumXX/status/2129503078055641233"><img src="https://pbs.twimg.com/amplify_video_thumb/2129502210186936320/img/gSsC-EX_gjUb_4Zw.jpg" width="240" alt="《量子泡沫中的机械文明跃迁》"></a><br>
@@ -494,6 +561,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/Vaibhav_Gareja">@Vaibhav_Gareja</a>
 <br><a href="https://x.com/Vaibhav_Gareja/status/2131479621480903035">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="madmadhere-344086"></a>
 <a href="https://x.com/madmadhere/status/2131545905195344086"><img src="https://pbs.twimg.com/amplify_video_thumb/2131545589041258496/img/tBAAD513uB43ff7P.jpg" width="240" alt="模型自查并修正的 3D 渲染"></a><br>
@@ -503,8 +572,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/madmadhere">@madmadhere</a>
 <br><a href="https://x.com/madmadhere/status/2131545905195344086">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vc-kxs-128494"></a>
 <a href="https://x.com/VC_kxs/status/2131611522103128494"><img src="https://pbs.twimg.com/amplify_video_thumb/2131611394646949888/img/BPRytDoL1ktRNLa-.jpg" width="240" alt="由 900 多年前画作做成的可漫游城市"></a><br>
@@ -523,6 +590,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/vonzoxo">@vonzoxo</a>
 <br><a href="https://x.com/vonzoxo/status/2131684260641939623">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="dadtheebuilder-433462"></a>
 <a href="https://x.com/dadtheebuilder/status/2129794445755433462"><img src="https://pbs.twimg.com/amplify_video_thumb/2129794025595219968/img/zlX7jL-kMF-EHw77.jpg" width="240" alt="一个 Three.js 与 WebGL 场景"></a><br>
@@ -532,8 +601,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/dadtheebuilder">@dadtheebuilder</a>
 <br><a href="https://x.com/dadtheebuilder/status/2129794445755433462">原帖</a> · 2026-12-07
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="coreh-790278"></a>
 <a href="https://x.com/coreh/status/2131512665075790278"><img src="https://pbs.twimg.com/amplify_video_thumb/2131509311234854912/img/_fnxuOltOyaruBKO.jpg" width="240" alt="在 Blender 里重现 LeCun 的世界模型演讲"></a><br>
@@ -552,6 +619,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/ivan_makarov">@ivan_makarov</a>
 <br><a href="https://x.com/ivan_makarov/status/2131515764901568557">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kisalay-721565"></a>
 <a href="https://x.com/Kisalay_/status/2131506990677721565"><img src="https://pbs.twimg.com/amplify_video_thumb/2131506846821494784/img/3bxG4w_Z-xsiQCS0.jpg" width="240" alt="纯代码做的 65 秒 Three.js 作品"></a><br>
@@ -561,8 +630,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/Kisalay_">@Kisalay_</a>
 <br><a href="https://x.com/Kisalay_/status/2131506990677721565">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="leooneik-100922"></a>
 <a href="https://x.com/LEOONEIK/status/2131486982325100922"><img src="https://pbs.twimg.com/amplify_video_thumb/2131486805157654528/img/ydC45OKjt1TQ5ExE.jpg" width="240" alt="在 Blender 里重建伦敦水晶宫"></a><br>
@@ -581,6 +648,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/blueskylh1">@blueskylh1</a>
 <br><a href="https://x.com/blueskylh1/status/2131648594050765156">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="themianoo-183012"></a>
 <a href="https://x.com/themianoo/status/2131567462026183012"><img src="https://pbs.twimg.com/amplify_video_thumb/2131552600206266368/img/gfmTzx0dYs7eyAWh.jpg" width="240" alt="《神谕降临》3D 动画"></a><br>
@@ -591,8 +660,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <br><a href="https://x.com/themianoo/status/2131567462026183012">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>用 3D 和动画震撼我，不用图像生成功能</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="unclejoe-666-631915"></a>
 <a href="https://x.com/unclejoe_666/status/2131705277879631915"><img src="https://pbs.twimg.com/amplify_video_thumb/2131704547701628928/img/yVI7Demrr1IXm8zW.jpg" width="240" alt="颐和园十二生肖喷泉 3D 复原"></a><br>
@@ -611,6 +678,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/goan999999">@goan999999</a>
 <br><a href="https://x.com/goan999999/status/2129598953750770047">原帖</a> · 2026-12-06
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="sjparthi93-872391"></a>
 <a href="https://x.com/sjparthi93/status/2130992280911872391"><img src="https://pbs.twimg.com/amplify_video_thumb/2130992004859568128/img/m-m9aD88WlEb1H4a.jpg" width="240" alt="漂浮切面块里的夜间汽车工厂"></a><br>
@@ -621,8 +690,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <br><a href="https://x.com/sjparthi93/status/2130992280911872391">原帖</a> · 2026-12-10
 <details><summary>提示词</summary><p>Build a cinematic, photorealistic 3D diorama of an automated car factory at night</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="darthjml-530443"></a>
 <a href="https://x.com/DarthJML/status/2131509774831530443"><img src="https://pbs.twimg.com/amplify_video_thumb/2131509730040279040/img/KMmGT_YV55uQKcgj.jpg" width="240" alt="仅 19.4 KB 的峡湾场景"></a><br>
@@ -641,6 +708,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/lawery_rolin">@lawery_rolin</a>
 <br><a href="https://x.com/lawery_rolin/status/2131482879612080636">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="michaelzsguo-778138"></a>
 <a href="https://x.com/Michaelzsguo/status/2131515256811778138"><img src="https://pbs.twimg.com/amplify_video_thumb/2131514895212351488/img/cJDnG-B_2jgYwL6g.jpg" width="240" alt="3D 斯坦福校园模拟器"></a><br>
@@ -650,8 +719,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/Michaelzsguo">@Michaelzsguo</a>
 <br><a href="https://x.com/Michaelzsguo/status/2131515256811778138">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tim-lb-995225"></a>
 <a href="https://x.com/Tim_LB/status/2131521418646995225"><img src="https://pbs.twimg.com/amplify_video_thumb/2131521159975890944/img/YhsB_x8tL2b-afyQ.jpg" width="240" alt="在 Blender 里做的 3D 作品"></a><br>
@@ -670,6 +737,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/toyotamasan">@toyotamasan</a>
 <br><a href="https://x.com/toyotamasan/status/2131513706995659198">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lencx-383358"></a>
 <a href="https://x.com/lencx_/status/2131550432686383358"><img src="https://pbs.twimg.com/amplify_video_thumb/2131549657587486720/img/ZvoEL8l5K33xDhKT.jpg" width="240" alt="两种方式复现的主题演讲片段"></a><br>
@@ -679,8 +748,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/lencx_">@lencx_</a>
 <br><a href="https://x.com/lencx_/status/2131550432686383358">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vochsel-326555"></a>
 <a href="https://x.com/Vochsel/status/2131549150047326555"><img src="https://pbs.twimg.com/amplify_video_thumb/2131549038952796160/img/cwA2BYoHoRWaBEMq.jpg" width="240" alt="91 秒渲染完的 Blender 动画"></a><br>
@@ -699,6 +766,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/excellent998">@excellent998</a>
 <br><a href="https://x.com/excellent998/status/2130020932521766952">原帖</a> · 2026-12-07
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kohaku-nft-435230"></a>
 <a href="https://x.com/Kohaku_NFT/status/2131539002893435230"><img src="https://pbs.twimg.com/amplify_video_thumb/2131534196397260801/img/bbauDaWGlx7YLEoN.jpg" width="240" alt="由一张 Nano Banana 3 图像展开的世界"></a><br>
@@ -708,8 +777,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/Kohaku_NFT">@Kohaku_NFT</a>
 <br><a href="https://x.com/Kohaku_NFT/status/2131539002893435230">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lhahaw-826647"></a>
 <a href="https://x.com/lhahaw/status/2131517779899826647"><img src="https://pbs.twimg.com/amplify_video_thumb/2131517522881212416/img/cFr4T8QzbxnKOeP6.jpg" width="240" alt="Max 档位 14 分钟的 3D 作品"></a><br>
@@ -728,6 +795,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/Edourdoo">@Edourdoo</a>
 <br><a href="https://x.com/Edourdoo/status/2131802528656539781">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="thinkszyg-662058"></a>
 <a href="https://x.com/thinkszyg/status/2129879919555662058"><img src="https://pbs.twimg.com/amplify_video_thumb/2129879101070794753/img/Tc7F-Mr-XBZXPbvt.jpg" width="240" alt="由 13 张图重建的冰岛最孤独房子"></a><br>
@@ -737,8 +806,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/thinkszyg">@thinkszyg</a>
 <br><a href="https://x.com/thinkszyg/status/2129879919555662058">原帖</a> · 2026-12-07
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="bubblebrain-409370"></a>
 <a href="https://x.com/BubbleBrain/status/2131507757178409370"><img src="https://pbs.twimg.com/amplify_video_thumb/2131507047590154240/img/1F35xELsLnEeKmtm.jpg" width="240" alt="一段 Three.js 作品"></a><br>
@@ -757,7 +824,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/yupengfei990919">@yupengfei990919</a>
 <br><a href="https://x.com/yupengfei990919/status/2131551114403467775">原帖</a> · 2026-12-12
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>
 

@@ -84,7 +84,7 @@ Works you can open or watch. Each shelf below shows a short list and links to th
 
 ### Websites & UI
 
-Sites, interfaces, and front-end work. Showing 9 of 84.
+Sites, interfaces, and front-end work. Showing 9 of 86.
 
 <table>
 <tr>
@@ -136,6 +136,17 @@ A 64-second look at a site about hovercraft and how they work, from a five-line 
 <br><a href="https://x.com/amirhossein693/status/2131840301811548196">Post</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="hamidoai1-383337"></a>
+<a href="https://x.com/HamidoAI1/status/2132739224537383337"><img src="https://pbs.twimg.com/amplify_video_thumb/2132739076021170176/img/skMy259g1pztVmZ3.jpg" width="240" alt="An interactive 3D hotel-suite tour"></a><br>
+<b><a href="https://x.com/HamidoAI1/status/2132739224537383337">An interactive 3D hotel-suite tour</a></b><br>
+An interactive 3D virtual tour interface for a hotel suite, built with GPT 6.3 Astra, with a 3D overview mode instead of static photo galleries.<br>
+<sub>用 GPT 6.3 Astra 做的酒店套房 3D 交互式虚拟导览界面，提供 3D 总览模式，替代静态照片墙。</sub><br>
+<a href="https://x.com/HamidoAI1">@HamidoAI1</a>
+<br><a href="https://x.com/HamidoAI1/status/2132739224537383337">Post</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="hamidoai1-384153"></a>
 <a href="https://x.com/HamidoAI1/status/2132042244148384153"><img src="https://pbs.twimg.com/amplify_video_thumb/2132042091123322880/img/4T4S1FwNkUtdxFpx.jpg" width="240" alt="A luxury real estate hero concept"></a><br>
 <b><a href="https://x.com/HamidoAI1/status/2132042244148384153">A luxury real estate hero concept</a></b><br>
@@ -144,8 +155,6 @@ A 20-second hero concept for luxury real estate that the author says was made wi
 <a href="https://x.com/HamidoAI1">@HamidoAI1</a>
 <br><a href="https://x.com/HamidoAI1/status/2132042244148384153">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="imax-cinema-280497"></a>
 <a href="https://x.com/IMAX_cinema/status/2131909783947280497"><img src="https://pbs.twimg.com/amplify_video_thumb/2131908736780529664/img/9LhmhscGimGpWGgr.jpg" width="240" alt="A site for exploring an IMAX theatre"></a><br>
@@ -164,25 +173,16 @@ A 14-second design from one prompt in the motion_so harness; the author says Ast
 <a href="https://x.com/_adishj">@_adishj</a>
 <br><a href="https://x.com/_adishj/status/2131587424883212452">Post</a> · 2026-12-12
 </td>
-<td width="33%" valign="top">
-<a id="turingou-010583"></a>
-<a href="https://x.com/turingou/status/2131619679534010583"><img src="https://pbs.twimg.com/amplify_video_thumb/2131619615864401920/img/iMRaNsoOdqoL6FuL.jpg" width="240" alt="An app onboarding flow made in one shot"></a><br>
-<b><a href="https://x.com/turingou/status/2131619679534010583">An app onboarding flow made in one shot</a></b><br>
-An 11-second app onboarding flow; the author says it was one shot in ultra mode.<br>
-<sub>一段 11 秒的应用新手引导页面；作者说 ultra 模式一次生成。</sub><br>
-<a href="https://x.com/turingou">@turingou</a>
-<br><a href="https://x.com/turingou/status/2131619679534010583">Post</a> · 2026-12-12
-</td>
 </tr>
 </table>
 
-[All 84](works/websites-ui.md)
+[All 86](works/websites-ui.md)
 
 <a id="games"></a>
 
 ### Games
 
-Games and other playable pieces. Showing 9 of 343.
+Games and other playable pieces. Showing 9 of 361.
 
 <table>
 <tr>
@@ -275,13 +275,13 @@ A Three.js game in which pirate ships trade cannon fire, built from a one-line r
 </tr>
 </table>
 
-[All 343](works/games.md)
+[All 361](works/games.md)
 
 <a id="3d-webgl"></a>
 
 ### 3D & WebGL
 
-3D scenes, WebGL, and spatial work. Showing 9 of 557.
+3D scenes, WebGL, and spatial work. Showing 9 of 564.
 
 <table>
 <tr>
@@ -373,13 +373,13 @@ A 60-second film of 19 cuts and about 32.4M polygons, written in C++ with no liv
 </tr>
 </table>
 
-[All 557](works/3d-webgl.md)
+[All 564](works/3d-webgl.md)
 
 <a id="animation-video"></a>
 
 ### Animation & Video
 
-Animation, video, and pieces with sound. Showing 9 of 908.
+Animation, video, and pieces with sound. Showing 9 of 920.
 
 <table>
 <tr>
@@ -472,13 +472,13 @@ A video of about 2 minutes 16 seconds that breaks down one of the author's favor
 </tr>
 </table>
 
-[All 908](works/animation-video.md)
+[All 920](works/animation-video.md)
 
 <a id="dataviz"></a>
 
 ### Data viz
 
-Data visualization. Showing 9 of 10.
+Data visualization. Showing 9 of 12.
 
 <table>
 <tr>
@@ -501,6 +501,17 @@ A 15-second look at a system being built to track every play: players, a synced 
 <br><a href="https://x.com/danicrack18_/status/2131887221187752228">Post</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="tualatrix-750054"></a>
+<a href="https://x.com/tualatrix/status/2132657241379750054"><img src="https://pbs.twimg.com/amplify_video_thumb/2132657160073228289/img/jSQHaWDPRRsmJbF1.jpg" width="240" alt="An interactive explainer of the PopJSON library"></a><br>
+<b><a href="https://x.com/tualatrix/status/2132657241379750054">An interactive explainer of the PopJSON library</a></b><br>
+An interactive web page made by GPT-6.3 Astra that explains how the Swift JSON library PopJSON differs from swift-yyjson.<br>
+<sub>GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yyjson 的区别。</sub><br>
+<a href="https://x.com/tualatrix">@tualatrix</a>
+<br><a href="https://x.com/tualatrix/status/2132657241379750054">Post</a> · <a href="https://tutu-studio.github.io/PopJSON">Demo</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="antcaveclub-367301"></a>
 <a href="https://x.com/AntCaveClub/status/2131594432877367301"><img src="https://pbs.twimg.com/amplify_video_thumb/2131590459629940736/img/uNXf6DvdNsH2-x2L.jpg" width="240" alt="A three-month BTC outlook from one chart"></a><br>
 <b><a href="https://x.com/AntCaveClub/status/2131594432877367301">A three-month BTC outlook from one chart</a></b><br>
@@ -509,8 +520,15 @@ Given only one BTC chart and no extra data, the model projected the price over t
 <a href="https://x.com/AntCaveClub">@AntCaveClub</a>
 <br><a href="https://x.com/AntCaveClub/status/2131594432877367301">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="cactiium-804518"></a>
+<a href="https://x.com/cactiium/status/2132492145839804518"><img src="https://pbs.twimg.com/amplify_video_thumb/2132484498629505024/img/GiRP0PpOVF3mw-dh.jpg" width="240" alt="An interactive explainer of zkTLS"></a><br>
+<b><a href="https://x.com/cactiium/status/2132492145839804518">An interactive explainer of zkTLS</a></b><br>
+An interactive explainer of how zkTLS works, built with GPT-6.3 Astra, where you can switch between MPC and Proxy modes and run a sample proof of funds.<br>
+<sub>用 GPT-6.3 Astra 做的 zkTLS 原理交互式讲解，可以在 MPC 和 Proxy 模式间切换，并运行示例资金证明。</sub><br>
+<a href="https://x.com/cactiium">@cactiium</a>
+<br><a href="https://x.com/cactiium/status/2132492145839804518">Post</a> · 2026-12-14
+</td>
 <td width="33%" valign="top">
 <a id="sadalbert10-040660"></a>
 <a href="https://x.com/SadAlbert10/status/2131489734124040660"><img src="https://pbs.twimg.com/amplify_video_thumb/2131489572886585345/img/ZADHZpIsX6ibplZM.jpg" width="240" alt="A persistent-mode animation"></a><br>
@@ -520,6 +538,8 @@ A 14-second animation the author calls a persistent-mode animation; the post doe
 <a href="https://x.com/SadAlbert10">@SadAlbert10</a>
 <br><a href="https://x.com/SadAlbert10/status/2131489734124040660">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bil0090-126659"></a>
 <a href="https://x.com/bil0090/status/2131852766486126659"><img src="https://pbs.twimg.com/amplify_video_thumb/2131852475908943872/img/Y27lVl56FUEC_6Kd.jpg" width="240" alt="A timeline of AI progress across labs"></a><br>
@@ -538,8 +558,6 @@ A 59-second visualization of an issue tracker, which the author says was built w
 <a href="https://x.com/_nodelay">@_nodelay</a>
 <br><a href="https://x.com/_nodelay/status/2131758916178743682">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rvm0n-453979"></a>
 <a href="https://x.com/rvm0n_/status/2131885467742453979"><img src="https://pbs.twimg.com/amplify_video_thumb/2131883250029064194/img/Tu639NPt6HRmg_8a.jpg" width="240" alt="A sheet music visualization"></a><br>
@@ -549,34 +567,16 @@ A 65-second sheet music visualization made with GPT-6.3 Astra; the post gives no
 <a href="https://x.com/rvm0n_">@rvm0n_</a>
 <br><a href="https://x.com/rvm0n_/status/2131885467742453979">Post</a> · 2026-12-12
 </td>
-<td width="33%" valign="top">
-<a id="zswang24-480616"></a>
-<a href="https://x.com/zswang24/status/2131504274060480616"><img src="https://pbs.twimg.com/amplify_video_thumb/2131502862706581504/img/zDCuZsA6sUzkNEoz.jpg" width="240" alt="A more interesting scatterplot"></a><br>
-<b><a href="https://x.com/zswang24/status/2131504274060480616">A more interesting scatterplot</a></b><br>
-A 22-second clip in which the author asks Astra to make their scatterplot a little more interesting.<br>
-<sub>一段 22 秒片段，作者让 Astra 把自己的散点图做得更有趣一点。</sub><br>
-<a href="https://x.com/zswang24">@zswang24</a>
-<br><a href="https://x.com/zswang24/status/2131504274060480616">Post</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="us-stock-invest-698395"></a>
-<a href="https://x.com/us_stock_invest/status/2131662299190698395"><img src="https://pbs.twimg.com/amplify_video_thumb/2131660474790133760/img/q20w7Wk-1Jbka575.jpg" width="240" alt="US stock charts played as piano music"></a><br>
-<b><a href="https://x.com/us_stock_invest/status/2131662299190698395">US stock charts played as piano music</a></b><br>
-Stock price lines scroll in from the right and sound a note when they hit the piano keys on the left: AAPL melody, MSFT chords, IBM bass. The author says the model added music-the…<br>
-<sub>股价曲线从右侧流来，碰到左端钢琴键就发声：AAPL 是旋律，MSFT 是和弦，IBM 是低音。作者说模型加了乐理修正。</sub><br>
-<a href="https://x.com/us_stock_invest">@us_stock_invest</a>
-<br><a href="https://x.com/us_stock_invest/status/2131662299190698395">Post</a> · 2026-12-12
-</td>
 </tr>
 </table>
 
-[All 10](works/dataviz.md)
+[All 12](works/dataviz.md)
 
 <a id="agents-automation"></a>
 
 ### Agents & Automation
 
-Agents and automation. Showing 9 of 98.
+Agents and automation. Showing 9 of 99.
 
 <table>
 <tr>
@@ -668,13 +668,13 @@ A 34-second result from Persistent mode; the author says it ran about 3 hours fr
 </tr>
 </table>
 
-[All 98](works/agents-automation.md)
+[All 99](works/agents-automation.md)
 
 <a id="creative-coding"></a>
 
 ### Creative coding
 
-Creative coding, plus code works that did not fit a narrower shelf. Showing 9 of 451.
+Creative coding, plus code works that did not fit a narrower shelf. Showing 9 of 454.
 
 <table>
 <tr>
@@ -766,13 +766,13 @@ A 10-second demo; the author says one prompt, 3 minutes, no outside assets, star
 </tr>
 </table>
 
-[All 451](works/creative-coding.md)
+[All 454](works/creative-coding.md)
 
 <a id="use-cases"></a>
 
 ## Use Cases
 
-A real task explained or simulated with the model. Showing 9 of 44.
+A real task explained or simulated with the model. Showing 9 of 45.
 
 <table>
 <tr>
@@ -866,13 +866,13 @@ A 2-minute video explaining how the first 30 seconds of Everything in Its Right 
 </tr>
 </table>
 
-[All 44](works/use-cases.md)
+[All 45](works/use-cases.md)
 
 <a id="prompts"></a>
 
 ## Prompts
 
-Entries that include a public prompt. They also stay in their topic category. Showing 9 of 225.
+Entries that include a public prompt. They also stay in their topic category. Showing 9 of 226.
 
 <table>
 <tr>
@@ -973,7 +973,7 @@ A 26-second video of a first-person shooter plus a trailer, from a prompt asking
 </tr>
 </table>
 
-[All 225](works/prompts.md)
+[All 226](works/prompts.md)
 
 <a id="tutorials"></a>
 
@@ -1159,7 +1159,7 @@ A gallery of three.js “pelican riding a bicycle” scenes from many models, wi
 
 ## Comparisons
 
-The same task across more than one model. Showing 9 of 394.
+The same task across more than one model. Showing 9 of 395.
 
 <table>
 <tr>
@@ -1232,6 +1232,15 @@ A 21-second side-by-side; the author says the gap favoured GPT-6.3 Astra, though
 <br><a href="https://x.com/HHAJIMINB/status/2129348166936039480">Post</a> · 2026-12-05
 </td>
 <td width="33%" valign="top">
+<a id="remake___-282207"></a>
+<a href="https://x.com/Remake___/status/2132737027045282207"><img src="https://pbs.twimg.com/media/HZkAUMmbwAEnMc0.jpg" width="240" alt="A one-shot Blender modeling test: Astra vs DeepSeek"></a><br>
+<b><a href="https://x.com/Remake___/status/2132737027045282207">A one-shot Blender modeling test: Astra vs DeepSeek</a></b><br>
+A one-shot Blender modeling comparison in which each model renders, reviews and revises on its own, comparing GPT-6.3 Astra (Extra) with DeepSeek-V4.1-Flash.<br>
+<sub>一次 Blender 建模对比测试，每个模型只收到一次提示词，自己渲染、检查和修改，比较 GPT-6.3 Astra（Extra）和 DeepSeek-V4.1-Flash。</sub><br>
+<a href="https://x.com/Remake___">@Remake___</a>
+<br><a href="https://x.com/Remake___/status/2132737027045282207">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
 <a id="bilalgreyrat-711576"></a>
 <a href="https://x.com/BilalGreyrat/status/2131612662324711576"><img src="https://pbs.twimg.com/amplify_video_thumb/2131492966506074112/img/vbt237K2BZvfIsL9.jpg" width="240" alt="Fable 5.2 vs GPT-6.3 Astra on one prompt"></a><br>
 <b><a href="https://x.com/BilalGreyrat/status/2131612662324711576">Fable 5.2 vs GPT-6.3 Astra on one prompt</a></b><br>
@@ -1240,29 +1249,28 @@ A 65-second side-by-side of both models on the same prompt, which the post doesn
 <a href="https://x.com/BilalGreyrat">@BilalGreyrat</a>
 <br><a href="https://x.com/BilalGreyrat/status/2131612662324711576">Post</a> · 2026-12-12
 </td>
-<td width="33%" valign="top">
-<a id="0chob-889653"></a>
-<a href="https://x.com/0chob/status/2131729096291889653"><img src="https://pbs.twimg.com/amplify_video_thumb/2131724018566799360/img/L9aT4SE2jEhTbGV2.jpg" width="240" alt="Night rally on a frozen lake: Astra vs Fable 5.2"></a><br>
-<b><a href="https://x.com/0chob/status/2131729096291889653">Night rally on a frozen lake: Astra vs Fable 5.2</a></b><br>
-Both models got one Three.js prompt: a 16-second night rally down a frozen mountain road onto a frozen lake; the author says Astra clearly wins.<br>
-<sub>两个模型用同一个 Three.js 提示词：16 秒夜间拉力赛，从结冰山路开上冰湖；作者认为 Astra 明显更好。</sub><br>
-<a href="https://x.com/0chob">@0chob</a>
-<br><a href="https://x.com/0chob/status/2131729096291889653">Post</a> · 2026-12-12
-<details><summary>Prompt</summary><p>night rally on a frozen mountain road, roof lights on, then out onto a frozen lake. three.js. 16 seconds</p></details>
-</td>
 </tr>
 </table>
 
-[All 394](works/comparisons.md)
+[All 395](works/comparisons.md)
 
 <a id="tools"></a>
 
 ## Tools & Integrations
 
-Clients, SDKs, and integrations. Showing 9 of 10.
+Clients, SDKs, and integrations. Showing 9 of 11.
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="beyondctx-368430"></a>
+<a href="https://x.com/BeyondCtx/status/2132664442106368430"><img src="https://pbs.twimg.com/amplify_video_thumb/2132578542668136448/img/YO_wQYEudnn1W70d.jpg" width="240" alt="live2D-creator, a skill that turns an illustration into a Live2D model"></a><br>
+<b><a href="https://x.com/BeyondCtx/status/2132664442106368430">live2D-creator, a skill that turns an illustration into a Live2D model</a></b><br>
+An open-source Agent Skill, live2D-creator, that helps GPT-6.3 Astra plan layers, separate them and build an initial Live2D rig from a single illustration, shown with a blinking d…<br>
+<sub>开源 Agent Skill「live2D-creator」，帮助 GPT-6.3 Astra 从一张插画规划分层、拆分图层并建立初始 Live2D 绑定，示例是一个会眨眼的龙娘模型。</sub><br>
+<a href="https://x.com/BeyondCtx">@BeyondCtx</a>
+<br><a href="https://x.com/BeyondCtx/status/2132664442106368430">Post</a> · 2026-12-15
+</td>
 <td width="33%" valign="top">
 <a id="a-fable-of-codexes"></a>
 <p><em>No still preview</em></p>
@@ -1281,6 +1289,8 @@ An Antigravity skill that runs the local Codex CLI as a sandboxed worker, using 
 @lbc9168
 <br><a href="https://github.com/lbc9168/antigravity-codex-worker">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="chatgpt"></a>
 <p><em>No still preview</em></p>
@@ -1290,8 +1300,6 @@ The launch post says GPT-6.3 Astra is rolling out here for Plus, Pro, Business, 
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chatgpt-codex"></a>
 <p><em>No still preview</em></p>
@@ -1310,6 +1318,8 @@ A text-to-Manim pipeline for math and physics animations; its GPT‑6.3 Astra pa
 @HarleyCoops
 <br><a href="https://github.com/HarleyCoops/Math-To-Manim">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="openai-codex-cli"></a>
 <p><em>No still preview</em></p>
@@ -1319,8 +1329,6 @@ OpenAI’s open-source coding agent; from release 0.177.3 its default model is G
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://github.com/openai/codex">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="openai-node"></a>
 <p><em>No still preview</em></p>
@@ -1339,19 +1347,10 @@ Official Python SDK used in the API examples.<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-python">Post</a>
 </td>
-<td width="33%" valign="top">
-<a id="rezait00-agent-demos"></a>
-<p><em>No still preview</em></p>
-<b><a href="https://github.com/RezAIT00/agent-demos">agent-demos: prompts and full outputs of 6.3 builds</a></b><br>
-Fixed prompts for coding agents and each model’s full output (HTML, video, notes), including GPT‑6.3 Astra’s Rose Window and Lanternfall builds.<br>
-<sub>给编程 Agent 的固定提示词，以及各模型的完整产出（HTML、视频、笔记），包括 GPT‑6.3 Astra 做的 Rose Window 和 Lanternfall。</sub><br>
-@RezAIT00
-<br><a href="https://github.com/RezAIT00/agent-demos">Post</a>
-</td>
 </tr>
 </table>
 
-[All 10](works/tools.md)
+[All 11](works/tools.md)
 
 <a id="official"></a>
 

@@ -4,11 +4,70 @@
 
 三维场景、WebGL 和空间作品。
 
-共 557 条。本页 120 条。
+共 564 条。本页 120 条。
 
 [上一页](3d-webgl.zh-CN.md) · 2 / 5 · [下一页](3d-webgl-3.zh-CN.md) · [English](3d-webgl-2.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="xueqiaoxu-629352"></a>
+<a href="https://x.com/xueqiaoxu/status/2132955113333629352"><img src="https://pbs.twimg.com/amplify_video_thumb/2132954476856360960/img/D-C_O6jSnz49eI_L.jpg" width="240" alt="OpenPiano：WebGL MIDI 钢琴播放器"></a><br>
+<b><a href="https://x.com/xueqiaoxu/status/2132955113333629352">OpenPiano：WebGL MIDI 钢琴播放器</a></b><br>
+开源的写实 three.js WebGL MIDI 钢琴播放器，Agent 可以通过 MCP 连接并弹奏。作者说 Blender 部分得益于 GPT 6.3 Astra。<br>
+<sub>An open-source, photorealistic MIDI piano player in three.js WebGL, which an agent can connect to over MCP and play. The author credits GPT 6.3 Astra for the Blender work.</sub><br>
+<a href="https://x.com/xueqiaoxu">@xueqiaoxu</a>
+<br><a href="https://x.com/xueqiaoxu/status/2132955113333629352">原帖</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
+<a id="stargridcompass-403707"></a>
+<a href="https://x.com/Stargridcompass/status/2131371871954403707"><img src="https://pbs.twimg.com/amplify_video_thumb/2131371272093433856/img/dEYoYu6s-06spblg.jpg" width="240" alt="Persistent 档拉满出来的星空"></a><br>
+<b><a href="https://x.com/Stargridcompass/status/2131371871954403707">Persistent 档拉满出来的星空</a></b><br>
+一段 9 秒的星空场景，用新增的 Persistent 档位并把滑块拉到最大。<br>
+<sub>A 9-second starry-sky scene made with the new Persistent level and its slider at maximum.</sub><br>
+<a href="https://x.com/Stargridcompass">@Stargridcompass</a>
+<br><a href="https://x.com/Stargridcompass/status/2131371871954403707">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="gould0100-875682"></a>
+<a href="https://x.com/Gould0100/status/2131972214295875682"><img src="https://pbs.twimg.com/amplify_video_thumb/2131972039171059712/img/wRKuSSArcfEaMr2T.jpg" width="240" alt="在 Blender 里建模的飞行模拟场景"></a><br>
+<b><a href="https://x.com/Gould0100/status/2131972214295875682">在 Blender 里建模的飞行模拟场景</a></b><br>
+一段 2 分钟的场景作品；作者说一条指令、约 2 小时，AI 自己收集资料在 Blender 里建模，没有用现成模型。<br>
+<sub>A 2-minute scenery piece; the author says one instruction and about 2 hours, with the AI gathering references and modelling without ready-made 3D models.</sub><br>
+<a href="https://x.com/Gould0100">@Gould0100</a>
+<br><a href="https://x.com/Gould0100/status/2131972214295875682">原帖</a> · 2026-12-13
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="higgsfield-ai-700403"></a>
+<a href="https://x.com/higgsfield_ai/status/2131675348559700403"><img src="https://pbs.twimg.com/amplify_video_thumb/2131675293027020800/img/pazakY47NBERJwLq.jpg" width="240" alt="Blender 加 Higgsfield 场景"></a><br>
+<b><a href="https://x.com/higgsfield_ai/status/2131675348559700403">Blender 加 Higgsfield 场景</a></b><br>
+一段用 GPT-6.3 Astra、Blender 和 Higgsfield 做的 21 秒视频，帖子没说内容。<br>
+<sub>A 21-second video made with GPT-6.3 Astra, Blender and Higgsfield; the post doesn't say what it shows.</sub><br>
+<a href="https://x.com/higgsfield_ai">@higgsfield_ai</a>
+<br><a href="https://x.com/higgsfield_ai/status/2131675348559700403">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="zhusenze-xyz-858802"></a>
+<a href="https://x.com/zhusenze_xyz/status/2131994825532858802"><img src="https://pbs.twimg.com/amplify_video_thumb/2131992367888773120/img/8VQwtqg3AV_WgQKT.jpg" width="240" alt="在 Metal 上复现的路径追踪器"></a><br>
+<b><a href="https://x.com/zhusenze_xyz/status/2131994825532858802">在 Metal 上复现的路径追踪器</a></b><br>
+持久模式下，模型用自己的路径追踪器在 Metal 硬件光追上复现了一个场景，没用游戏引擎；作者说花了 2.5 小时。<br>
+<sub>In Persistent mode the model reproduced a scene with its own path tracer on Metal hardware ray tracing, with no game engine; the author says 2.5 hours.</sub><br>
+<a href="https://x.com/zhusenze_xyz">@zhusenze_xyz</a>
+<br><a href="https://x.com/zhusenze_xyz/status/2131994825532858802">原帖</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="minoaimino-544374"></a>
+<a href="https://x.com/minoaimino/status/2131955172922544374"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131955002675769344/pu/img/3aPNorhsv2JBLXTf.jpg" width="240" alt="可以漫步的日本街区"></a><br>
+<b><a href="https://x.com/minoaimino/status/2131955172922544374">可以漫步的日本街区</a></b><br>
+作者只要求做一个可漫步的日本街区，30 分钟后得到这段 19 秒的成果。<br>
+<sub>The author asked only for a walkable Japanese town and got this 19-second result 30 minutes later.</sub><br>
+<a href="https://x.com/minoaimino">@minoaimino</a>
+<br><a href="https://x.com/minoaimino/status/2131955172922544374">原帖</a> · 2026-12-13
+<details><summary>提示词</summary><p>ウォークスルーできる日本の街を作って</p></details>
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="higgsfield-ai-076718"></a>
@@ -668,6 +727,17 @@
 <br><a href="https://x.com/fabriciocarraro/status/2131807724883054874">原帖</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="krea_ai-271044"></a>
+<a href="https://x.com/krea_ai/status/2132596725823271044"><img src="https://pbs.twimg.com/amplify_video_thumb/2132583664890396672/img/ywO11-OcuL4z9Gn8.jpg" width="240" alt="Krea Agent 做的可交互 3D 手部渲染"></a><br>
+<b><a href="https://x.com/krea_ai/status/2132596725823271044">Krea Agent 做的可交互 3D 手部渲染</a></b><br>
+通过 Krea Agent 用 GPT-6.3 Astra 做的可交互 3D 手部渲染，附带 3D 手模、代码和可玩版本。<br>
+<sub>An interactive 3D render of a hand made with GPT-6.3 Astra through Krea Agent, shared with the 3D hand, the code and a playable version.</sub><br>
+<a href="https://x.com/krea_ai">@krea_ai</a>
+<br><a href="https://x.com/krea_ai/status/2132596725823271044">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="oiioii-ai-053253"></a>
 <a href="https://x.com/OiiOii_AI/status/2131710497494053253"><img src="https://pbs.twimg.com/amplify_video_thumb/2131710384608579584/img/JVrPFCi0RN-uI3nK.jpg" width="240" alt="纯代码构建的 3D 场景"></a><br>
 <b><a href="https://x.com/OiiOii_AI/status/2131710497494053253">纯代码构建的 3D 场景</a></b><br>
@@ -676,8 +746,6 @@
 <a href="https://x.com/OiiOii_AI">@OiiOii_AI</a>
 <br><a href="https://x.com/OiiOii_AI/status/2131710497494053253">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="densitylucky-818924"></a>
 <p><em>无静帧预览</em></p>
@@ -696,6 +764,8 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/neetman3">@neetman3</a>
 <br><a href="https://x.com/neetman3/status/2131690568376045983">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ohmahahm-597351"></a>
 <a href="https://x.com/ohmahahm/status/2131714287475597351"><img src="https://pbs.twimg.com/amplify_video_thumb/2131714091400278016/img/1b6OIn8g9V8Q5Tru.jpg" width="240" alt="Three.js 版庆州世界 Draken 过山车"></a><br>
@@ -705,8 +775,6 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/ohmahahm">@ohmahahm</a>
 <br><a href="https://x.com/ohmahahm/status/2131714287475597351">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="papertoplay-598800"></a>
 <a href="https://x.com/papertoplay/status/2131886823366598800"><img src="https://pbs.twimg.com/amplify_video_thumb/2131880320609947648/img/_oA3ugKC8zY6H_6C.jpg" width="240" alt="短跑单个步态周期的 3D 模型"></a><br>
@@ -725,6 +793,8 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/theozguratillay">@theozguratillay</a>
 <br><a href="https://x.com/theozguratillay/status/2131676933444288838">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="wanxubo-786894"></a>
 <a href="https://x.com/wanxubo/status/2131665505706786894"><img src="https://pbs.twimg.com/amplify_video_thumb/2131664227161243648/img/9UrB2sEM3QrN7USX.jpg" width="240" alt="3D 兵马俑军阵"></a><br>
@@ -734,8 +804,6 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/wanxubo">@wanxubo</a>
 <br><a href="https://x.com/wanxubo/status/2131665505706786894">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="alfincodes-102496"></a>
 <a href="https://x.com/AlfinCodes/status/2132090900004102496"><img src="https://pbs.twimg.com/amplify_video_thumb/2132090073067982848/img/O3Oh4GiWEVxf0N9W.jpg" width="240" alt="用 Python 和数学渲染的吉萨金字塔"></a><br>
@@ -754,6 +822,8 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/fangfu0830">@fangfu0830</a>
 <br><a href="https://x.com/fangfu0830/status/2131564409671819320">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nayuengin-100494"></a>
 <a href="https://x.com/nayuengin/status/2131547081362100494"><img src="https://pbs.twimg.com/amplify_video_thumb/2131539554138312704/img/H47YCzxp7rPPSGJv.jpg" width="240" alt="Blender 里的 3D 建模延时"></a><br>
@@ -763,8 +833,6 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/nayuengin">@nayuengin</a>
 <br><a href="https://x.com/nayuengin/status/2131547081362100494">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mentor-239493"></a>
 <a href="https://x.com/Mentor/status/2131868180264239493"><img src="https://pbs.twimg.com/amplify_video_thumb/2131868078405570561/img/IHAAwroQ5Fw31jzf.jpg" width="240" alt="第一次让模型做 Blender 作品"></a><br>
@@ -783,6 +851,8 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/umorakk">@umorakk</a>
 <br><a href="https://x.com/umorakk/status/2132132536373424454">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="dorianxxbt-524170"></a>
 <a href="https://x.com/Dorianxxbt/status/2131732938689524170"><img src="https://pbs.twimg.com/amplify_video_thumb/2131732781625466880/img/NgD9x9-EQPRfvD5a.jpg" width="240" alt="一条提示加两次修改的 Three.js 作品"></a><br>
@@ -792,8 +862,6 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/Dorianxxbt">@Dorianxxbt</a>
 <br><a href="https://x.com/Dorianxxbt/status/2131732938689524170">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lucian-03-494890"></a>
 <a href="https://x.com/lucian__03/status/2132041703020494890"><img src="https://pbs.twimg.com/amplify_video_thumb/2132041545981521920/img/Mys9j3ty64ma-Een.jpg" width="240" alt="Three.js 做的新款 MacBook Pro 广告"></a><br>
@@ -815,6 +883,8 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/CreatedByJannn">@CreatedByJannn</a>
 <br><a href="https://x.com/CreatedByJannn/status/2131536828914352253">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="norio-520539"></a>
 <a href="https://x.com/norio/status/2131716625984520539"><img src="https://pbs.twimg.com/amplify_video_thumb/2131715470726451200/img/9FNZIn-x8D1lYxBF.jpg" width="240" alt="给 Three.js 场景加的特效"></a><br>
@@ -824,8 +894,6 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/norio">@norio</a>
 <br><a href="https://x.com/norio/status/2131716625984520539">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mdm420xx-024116"></a>
 <a href="https://x.com/mdm420xx/status/2131582541669024116"><img src="https://pbs.twimg.com/amplify_video_thumb/2131581924485517312/img/uY_9fWDc7i2zlZtR.jpg" width="240" alt="整段生成的水面反射场景"></a><br>
@@ -844,6 +912,8 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/thtbee_">@thtbee_</a>
 <br><a href="https://x.com/thtbee_/status/2131785765676016084">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jomolos-514346"></a>
 <a href="https://x.com/Jomolos/status/2132000064843514346"><img src="https://pbs.twimg.com/amplify_video_thumb/2131895492313300992/img/EuX2No7oBbJ_SJmk.jpg" width="240" alt="按他人构想实现的房屋演示"></a><br>
@@ -853,8 +923,6 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/Jomolos">@Jomolos</a>
 <br><a href="https://x.com/Jomolos/status/2132000064843514346">原帖</a> · <a href="https://developers.openai.com/blog/architectural-visualization-with-astra">演示</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vib3coded-072526"></a>
 <a href="https://x.com/vib3coded/status/2131563068262072526"><img src="https://pbs.twimg.com/amplify_video_thumb/2131562867207905280/img/szh3aE4dTJAAPJf2.jpg" width="240" alt="一艘日本船的场景"></a><br>
@@ -873,6 +941,8 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/Zyphorrl">@Zyphorrl</a>
 <br><a href="https://x.com/Zyphorrl/status/2132134089163460834">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mvkaran-312826"></a>
 <a href="https://x.com/mvkaran/status/2131589156279312826"><img src="https://pbs.twimg.com/amplify_video_thumb/2131588719673241600/img/eoNYHq_um3Dxjy3S.jpg" width="240" alt="班加罗尔四座肯佩戈达塔的 3D 重建"></a><br>
@@ -882,8 +952,6 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/mvkaran">@mvkaran</a>
 <br><a href="https://x.com/mvkaran/status/2131589156279312826">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="piano-lullaby-278398"></a>
 <a href="https://x.com/piano_lullaby/status/2132061893867278398"><img src="https://pbs.twimg.com/amplify_video_thumb/2132061698932756480/img/Tiz9AE4NWaNB63zk.jpg" width="240" alt="用 C++ 和 Metal 重做的校园场景"></a><br>
@@ -902,6 +970,8 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/pr0mptcat">@pr0mptcat</a>
 <br><a href="https://x.com/pr0mptcat/status/2131467865983431079">原帖</a> · <a href="https://studio.tripo3d.ai/?invite_code=3UPJM4&amp;irpid=8389352&amp;im_ref=&amp;sharedid=&amp;irgwc=1&amp;afsrc=1">演示</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ctgptlb-117844"></a>
 <a href="https://x.com/ctgptlb/status/2131551499302117844"><img src="https://pbs.twimg.com/amplify_video_thumb/2131550038551912448/img/s7d5ovPlMtH2jqpD.jpg" width="240" alt="一次生成的快速 3D 作品"></a><br>
@@ -911,8 +981,6 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/ctgptlb">@ctgptlb</a>
 <br><a href="https://x.com/ctgptlb/status/2131551499302117844">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="masahirochaen-025589"></a>
 <a href="https://x.com/masahirochaen/status/2131649283263025589"><img src="https://pbs.twimg.com/amplify_video_thumb/2131649252904624128/img/Mx_H4suDU9HiJr20.jpg" width="240" alt="在 Blender 里复原旧金山苏特罗浴场"></a><br>
@@ -932,6 +1000,8 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/vib3coded">@vib3coded</a>
 <br><a href="https://x.com/vib3coded/status/2130988305311514657">原帖</a> · 2026-12-10
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rezait00-700094"></a>
 <a href="https://x.com/RezAIT00/status/2131486393125700094"><img src="https://pbs.twimg.com/amplify_video_thumb/2131485264962879488/img/EBm-5tiVb6MM9GgF.jpg" width="240" alt="40 分钟做出的弹珠台城市"></a><br>
@@ -941,8 +1011,6 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/RezAIT00">@RezAIT00</a>
 <br><a href="https://x.com/RezAIT00/status/2131486393125700094">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="abyzonn-536831"></a>
 <a href="https://x.com/Abyzonn/status/2131749351701536831"><img src="https://pbs.twimg.com/amplify_video_thumb/2131747363647549440/img/lDuo7dOlmpdxWPdI.jpg" width="240" alt="会实时换季的活 3D 岛屿"></a><br>
@@ -961,6 +1029,8 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/adilinthewild">@adilinthewild</a>
 <br><a href="https://x.com/adilinthewild/status/2131668873032401053">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hajimetwi3-964619"></a>
 <a href="https://x.com/hajimetwi3/status/2131486529419964619"><img src="https://pbs.twimg.com/amplify_video_thumb/2131485659596759041/img/AhvN6dqdrJi3FZje.jpg" width="240" alt="把海当乐器来演奏的 3D 作品"></a><br>
@@ -971,8 +1041,6 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <br><a href="https://x.com/hajimetwi3/status/2131486529419964619">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>凄さを最大限伝えるための何かを作って！！</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="doomdave-424718"></a>
 <a href="https://x.com/doomdave/status/2131814818164424718"><img src="https://pbs.twimg.com/amplify_video_thumb/2131809880172642304/img/GcVbawLELBlcbd3n.jpg" width="240" alt="在 Apple Vision Pro 上实时运行的场景"></a><br>
@@ -991,6 +1059,8 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/HarshithLucky3">@HarshithLucky3</a>
 <br><a href="https://x.com/HarshithLucky3/status/2131504703234338879">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="akshikaw-886272"></a>
 <a href="https://x.com/AkshikaW/status/2131841432574886272"><img src="https://pbs.twimg.com/amplify_video_thumb/2131841246351998977/img/fUJBhu0jgUNP3XcK.jpg" width="240" alt="复原的狮子岩"></a><br>
@@ -1000,8 +1070,6 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/AkshikaW">@AkshikaW</a>
 <br><a href="https://x.com/AkshikaW/status/2131841432574886272">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ufo2002616-261344"></a>
 <a href="https://x.com/UFO2002616/status/2131621542480261344"><img src="https://pbs.twimg.com/amplify_video_thumb/2131597527770451968/img/8ElL8I7S_SXqOKc1.jpg" width="240" alt="17 分钟复刻的《寻梦环游记》名场面"></a><br>
@@ -1020,6 +1088,8 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/hm0429">@hm0429</a>
 <br><a href="https://x.com/hm0429/status/2131973866037842362">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="keviduk-215265"></a>
 <a href="https://x.com/keviduk/status/2132112061614215265"><img src="https://pbs.twimg.com/amplify_video_thumb/2132110151997882368/img/k80cjPIbakImTble.jpg" width="240" alt="受 Astra 画面启发的 WebGL 作品"></a><br>
@@ -1029,8 +1099,6 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/keviduk">@keviduk</a>
 <br><a href="https://x.com/keviduk/status/2132112061614215265">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="artisan-honest-070787"></a>
 <a href="https://x.com/Artisan_Honest/status/2131644073044070787"><img src="https://pbs.twimg.com/amplify_video_thumb/2131643949324619776/img/pTk3SbRQFbhMhoQF.jpg" width="240" alt="玩 3D 时意外做出的作品"></a><br>
@@ -1049,6 +1117,8 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/superalesha">@superalesha</a>
 <br><a href="https://x.com/superalesha/status/2131936067129573447">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="julianwhatif-751784"></a>
 <a href="https://x.com/julianwhatif/status/2131514770813751784"><img src="https://pbs.twimg.com/amplify_video_thumb/2131514495939870720/img/2EmDiIX8yVJ1A5y9.jpg" width="240" alt="完全自由发挥的 Blender 3D 世界"></a><br>
@@ -1058,8 +1128,6 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/julianwhatif">@julianwhatif</a>
 <br><a href="https://x.com/julianwhatif/status/2131514770813751784">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="j4kcdq-026558"></a>
 <a href="https://x.com/j4kcdq/status/2131649968801026558"><img src="https://pbs.twimg.com/amplify_video_thumb/2131649867542052864/img/2vgEfEj3UkcTJ8PA.jpg" width="240" alt="写实风格的 3D 人物"></a><br>
@@ -1078,6 +1146,8 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/KrishnaBuildsAI">@KrishnaBuildsAI</a>
 <br><a href="https://x.com/KrishnaBuildsAI/status/2131698233122636147">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lucian-03-730286"></a>
 <a href="https://x.com/lucian__03/status/2131599875028730286"><img src="https://pbs.twimg.com/amplify_video_thumb/2131599579934228480/img/QzRn7qBnL6tpAgrD.jpg" width="240" alt="按「做你最拿手的」生成的 Three.js 作品"></a><br>
@@ -1088,8 +1158,6 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <br><a href="https://x.com/lucian__03/status/2131599875028730286">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Three.js로 네가 가장 자신 있는 걸 만들어봐.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="zyphorrl-921551"></a>
 <a href="https://x.com/Zyphorrl/status/2131781987471921551"><img src="https://pbs.twimg.com/amplify_video_thumb/2131781900184305664/img/fhTp0CBxqdXax_gE.jpg" width="240" alt="山坡上木椅的四季"></a><br>
@@ -1107,73 +1175,6 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <sub>A 15-second mech cinematic described as made from 3 sentences in one evening, with 412,000 polygons, 96 bones and 14 materials. Shared by someone else.</sub><br>
 <a href="https://x.com/0xCortexl">@0xCortexl</a>
 <br><a href="https://x.com/0xCortexl/status/2131745735674655173">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="nicekate8888-793036"></a>
-<a href="https://x.com/nicekate8888/status/2131605609774793036"><img src="https://pbs.twimg.com/amplify_video_thumb/2131605160279646208/img/3Tv5bNFm6xmR4Wty.jpg" width="240" alt="在 Blender 里复原海晏堂水法十二时"></a><br>
-<b><a href="https://x.com/nicekate8888/status/2131605609774793036">在 Blender 里复原海晏堂水法十二时</a></b><br>
-在 Blender 里复原圆明园海晏堂十二生肖水法；作者说用 xhigh 花 43 分钟，布局参考考古简报，纯代码，成片 75 秒。<br>
-<sub>The Yuanmingyuan Haiyantang zodiac fountain clock rebuilt in Blender; the author says 43 minutes at xhigh, layout from archaeology reports, pure code, 75 seconds.</sub><br>
-<a href="https://x.com/nicekate8888">@nicekate8888</a>
-<br><a href="https://x.com/nicekate8888/status/2131605609774793036">原帖</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="safinazelhadry-638582"></a>
-<a href="https://x.com/Safinazelhadry/status/2131540408186638582"><img src="https://pbs.twimg.com/amplify_video_thumb/2131540154192125952/img/Tc5eNykVf_8TMk53.jpg" width="240" alt="由模型操作 Blender 做成的场景"></a><br>
-<b><a href="https://x.com/Safinazelhadry/status/2131540408186638582">由模型操作 Blender 做成的场景</a></b><br>
-一段 80 秒的 Blender 作品；作者很意外模型会用 Blender，帖子没说场景内容。<br>
-<sub>An 80-second Blender piece; the author was surprised the model could use Blender, and the post doesn't say what the scene shows.</sub><br>
-<a href="https://x.com/Safinazelhadry">@Safinazelhadry</a>
-<br><a href="https://x.com/Safinazelhadry/status/2131540408186638582">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="hajimetwi3-308997"></a>
-<a href="https://x.com/hajimetwi3/status/2131995460676308997"><img src="https://pbs.twimg.com/amplify_video_thumb/2131993027854106624/img/mB-MTBxc9e2IFgyL.jpg" width="240" alt="用 SVG 插件和 Blender 生成的 3D 头像"></a><br>
-<b><a href="https://x.com/hajimetwi3/status/2131995460676308997">用 SVG 插件和 Blender 生成的 3D 头像</a></b><br>
-一段 23 秒的 3D 头像，第二次尝试，在 Codex 的 Max 档下用 OpenAI 免费插件和 Blender 生成；作者说脸部靠追加指令修正。<br>
-<sub>A 23-second 3D avatar, second attempt, made in Codex on Max with OpenAI's free SVG and 3D plugin and Blender; the author says the face needed follow-up fixes.</sub><br>
-<a href="https://x.com/hajimetwi3">@hajimetwi3</a>
-<br><a href="https://x.com/hajimetwi3/status/2131995460676308997">原帖</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="leviwoyun-994372"></a>
-<a href="https://x.com/Leviwoyun/status/2131620077044994372"><img src="https://pbs.twimg.com/amplify_video_thumb/2131619987563659264/img/kthDKgM2cqQ9Kx4u.jpg" width="240" alt="998 行 Python 建出雨夜苏州湖心亭"></a><br>
-<b><a href="https://x.com/Leviwoyun/status/2131620077044994372">998 行 Python 建出雨夜苏州湖心亭</a></b><br>
-用 998 行纯 Python、不用贴图建出的雨夜苏州湖心亭；作者说用时不到十分钟。<br>
-<sub>A rainy-night lake pavilion in Suzhou modeled with 998 lines of pure Python and no textures; the author says it took under ten minutes.</sub><br>
-<a href="https://x.com/Leviwoyun">@Leviwoyun</a>
-<br><a href="https://x.com/Leviwoyun/status/2131620077044994372">原帖</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="npceo-225234"></a>
-<a href="https://x.com/npceo_/status/2131960215453225234"><img src="https://pbs.twimg.com/amplify_video_thumb/2131959727563460609/img/L3SQR0LGwqYdpcsr.jpg" width="240" alt="把作者本人重建成 3D 的失败尝试"></a><br>
-<b><a href="https://x.com/npceo_/status/2131960215453225234">把作者本人重建成 3D 的失败尝试</a></b><br>
-作者让模型把自己做成 3D 模型，自嘲效果最好的一版也面目全非，还顶着一头卷发。<br>
-<sub>The author asked the model to rebuild him as a 3D model and jokes that the closest result looks badly burned and wearing a perm.</sub><br>
-<a href="https://x.com/npceo_">@npceo_</a>
-<br><a href="https://x.com/npceo_/status/2131960215453225234">原帖</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="hajimetwi3-981154"></a>
-<a href="https://x.com/hajimetwi3/status/2131760961291981154"><img src="https://pbs.twimg.com/amplify_video_thumb/2131759330764726273/img/Ju7b1Z1n00nD8cvP.jpg" width="240" alt="给 VRM 做的可爱舞蹈动画"></a><br>
-<b><a href="https://x.com/hajimetwi3/status/2131760961291981154">给 VRM 做的可爱舞蹈动画</a></b><br>
-一段 37 秒的舞蹈动画文件，VRMA 格式，用于之前 Codex 做的 VRM，使用 Max 档的 Astra 和 Blender。<br>
-<sub>A 37-second dance animation file in VRMA format for a VRM made earlier with Codex, using Astra on Max and Blender.</sub><br>
-<a href="https://x.com/hajimetwi3">@hajimetwi3</a>
-<br><a href="https://x.com/hajimetwi3/status/2131760961291981154">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="0x-vetra-995250"></a>
-<a href="https://x.com/0X_Vetra/status/2132130748630995250"><img src="https://pbs.twimg.com/amplify_video_thumb/2132130596721664000/img/5X0STKFZMcnCx7LK.jpg" width="240" alt="Blender 里日出时分的第一人称绳秋千"></a><br>
-<b><a href="https://x.com/0X_Vetra/status/2132130748630995250">Blender 里日出时分的第一人称绳秋千</a></b><br>
-一段 38 秒 4K 的 Blender 场景：第一人称视角，日出时分坐在山顶绳秋千上，凉鞋在画面里晃动。<br>
-<sub>A 38-second 4K Blender scene seen from a rope swing atop a hill at sunrise, hands on the ropes and sandals dangling in frame.</sub><br>
-<a href="https://x.com/0X_Vetra">@0X_Vetra</a>
-<br><a href="https://x.com/0X_Vetra/status/2132130748630995250">原帖</a> · 2026-12-13
 </td>
 </tr>
 </table>

@@ -4,7 +4,7 @@
 
 智能体和自动化流程。
 
-共 98 条。本页 98 条。
+共 99 条。本页 99 条。
 
 <table>
 <tr>
@@ -288,6 +288,17 @@ GPT-6.3 Astra 在持续模式下从头到尾重建了 Yuhe-chan 的 Live2D 头�
 <br><a href="https://x.com/clairevo/status/2131469198539059576">原帖</a> · <a href="https://youtu.be/L5Hz5RimWWY">演示</a> · 2026-12-11
 </td>
 <td width="33%" valign="top">
+<a id="turingou-778137"></a>
+<a href="https://x.com/turingou/status/2132795021128778137"><img src="https://pbs.twimg.com/media/HZk1w5oaMAEDTWT.jpg" width="240" alt="U 盘启动、不依赖系统内核的 AI 图形界面"></a><br>
+<b><a href="https://x.com/turingou/status/2132795021128778137">U 盘启动、不依赖系统内核的 AI 图形界面</a></b><br>
+一个从 U 盘启动、不依赖操作系统内核的图形界面，通过和 GPT 等模型聊天实时修改字节码来改变界面。作者说是用手机指挥云端 GPT 6.3 Astra、不到一天做出来的。<br>
+<sub>A graphical interface that boots from a USB stick without an OS kernel, where chatting with GPT or other models rewrites bytecode to change the interface live. The author says it…</sub><br>
+<a href="https://x.com/turingou">@turingou</a>
+<br><a href="https://x.com/turingou/status/2132795021128778137">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="agentmsgr-314048"></a>
 <a href="https://x.com/AgentMsgr/status/2131949496934314048"><img src="https://pbs.twimg.com/amplify_video_thumb/2131945622454308864/img/YjPRNE-Iyu8FrM8q.jpg" width="240" alt="四个智能体读用户对新模型的评价"></a><br>
 <b><a href="https://x.com/AgentMsgr/status/2131949496934314048">四个智能体读用户对新模型的评价</a></b><br>
@@ -296,8 +307,6 @@ GPT-6.3 Astra 在持续模式下从头到尾重建了 Yuhe-chan 的 Live2D 头�
 <a href="https://x.com/AgentMsgr">@AgentMsgr</a>
 <br><a href="https://x.com/AgentMsgr/status/2131949496934314048">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="studio-yebisu-182393"></a>
 <a href="https://x.com/studio_yebisu/status/2131501783684182393"><img src="https://pbs.twimg.com/amplify_video_thumb/2131499947669573632/img/biT5FLj4Dw4QUF-m.jpg" width="240" alt="只给 NereoMCP 就全权交出的 MV"></a><br>
@@ -316,6 +325,8 @@ GPT-6.3 Astra 在持续模式下从头到尾重建了 Yuhe-chan 的 Live2D 头�
 <a href="https://x.com/cat2045535">@cat2045535</a>
 <br><a href="https://x.com/cat2045535/status/2131772838302671159">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="reach-vb-471546"></a>
 <a href="https://x.com/reach_vb/status/2131819093120471546"><img src="https://pbs.twimg.com/amplify_video_thumb/2131813106032521216/img/TkWVDlImxw1zDZ00.jpg" width="240" alt="用 Codex 和 OpenCV 剪出的发布视频"></a><br>
@@ -325,8 +336,6 @@ GPT-6.3 Astra 在持续模式下从头到尾重建了 Yuhe-chan 的 Live2D 头�
 <a href="https://x.com/reach_vb">@reach_vb</a>
 <br><a href="https://x.com/reach_vb/status/2131819093120471546">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rezait00-576291"></a>
 <a href="https://x.com/RezAIT00/status/2131765093293576291"><img src="https://pbs.twimg.com/amplify_video_thumb/2131764370459738112/img/RxGW7PM5A2FKkVWk.jpg" width="240" alt="31 个子智能体运行两小时"></a><br>
@@ -345,6 +354,8 @@ GPT-6.3 Astra 在持续模式下从头到尾重建了 Yuhe-chan 的 Live2D 头�
 <a href="https://x.com/ravikiran_dev7">@ravikiran_dev7</a>
 <br><a href="https://x.com/ravikiran_dev7/status/2131985467083985248">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ai-300-232885"></a>
 <a href="https://x.com/ai_300/status/2132007619443232885"><img src="https://pbs.twimg.com/amplify_video_thumb/2131901370836090880/img/eQHlIT4CACNG2-pQ.jpg" width="240" alt="接入 AI 销售智能体打电话的 Astra"></a><br>
@@ -354,8 +365,6 @@ GPT-6.3 Astra 在持续模式下从头到尾重建了 Yuhe-chan 的 Live2D 头�
 <a href="https://x.com/ai_300">@ai_300</a>
 <br><a href="https://x.com/ai_300/status/2132007619443232885">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="irinatoxi-093882"></a>
 <a href="https://x.com/irinatoxi/status/2131814592435093882"><img src="https://pbs.twimg.com/amplify_video_thumb/2131811346706550784/img/00lkz48SCnI0AJp2.jpg" width="240" alt="把纸折叠超过七次"></a><br>
@@ -374,6 +383,8 @@ GPT-6.3 Astra 在持续模式下从头到尾重建了 Yuhe-chan 的 Live2D 头�
 <a href="https://x.com/leodev">@leodev</a>
 <br><a href="https://x.com/leodev/status/2131493545710162018">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="imjustnewatai-493842"></a>
 <a href="https://x.com/imjustnewatai/status/2131729804185493842"><img src="https://pbs.twimg.com/amplify_video_thumb/2131729733851234304/img/xMtsa1mvAjjAmc6T.jpg" width="240" alt="由第二个智能体评分的亚历山大剪辑"></a><br>
@@ -383,8 +394,6 @@ GPT-6.3 Astra 在持续模式下从头到尾重建了 Yuhe-chan 的 Live2D 头�
 <a href="https://x.com/imjustnewatai">@imjustnewatai</a>
 <br><a href="https://x.com/imjustnewatai/status/2131729804185493842">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="superalesha-616211"></a>
 <a href="https://x.com/superalesha/status/2131893782291616211"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131893613315657728/pu/img/9Q7SpKygz8-Kuz-p.jpg" width="240" alt="从超级计算机一路放大到量子世界"></a><br>
@@ -403,6 +412,8 @@ GPT-6.3 Astra 在持续模式下从头到尾重建了 Yuhe-chan 的 Live2D 头�
 <a href="https://x.com/startvoyager">@startvoyager</a>
 <br><a href="https://x.com/startvoyager/status/2131502380827164701">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="laith-ziod-097856"></a>
 <a href="https://x.com/Laith_ziod/status/2131503012225097856"><img src="https://pbs.twimg.com/amplify_video_thumb/2131502926006996992/img/U4oTjmUDK9V0Z5f-.jpg" width="240" alt="15 秒完成的视频分析演示"></a><br>
@@ -412,8 +423,6 @@ GPT-6.3 Astra 在持续模式下从头到尾重建了 Yuhe-chan 的 Live2D 头�
 <a href="https://x.com/Laith_ziod">@Laith_ziod</a>
 <br><a href="https://x.com/Laith_ziod/status/2131503012225097856">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="noahsolomon-114172"></a>
 <a href="https://x.com/noahsolomon/status/2131629550757114172"><img src="https://pbs.twimg.com/amplify_video_thumb/2131628993510293504/img/oJFJ2K_5YPaxI0R5.jpg" width="240" alt="通过 fal MCP 做的刻意粗糙视频"></a><br>
@@ -433,6 +442,8 @@ GPT-6.3 Astra 在持续模式下从头到尾重建了 Yuhe-chan 的 Live2D 头�
 <a href="https://x.com/0xDeliriumm">@0xDeliriumm</a>
 <br><a href="https://x.com/0xDeliriumm/status/2131901826706424164">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ashizawakamome-585101"></a>
 <a href="https://x.com/AshizawaKamome/status/2131739432101585101"><img src="https://pbs.twimg.com/amplify_video_thumb/2131738962716921857/img/Xon2pq7DnIBRLrhD.jpg" width="240" alt="可以边聊边冒险的同伴 AI"></a><br>
@@ -442,8 +453,6 @@ GPT-6.3 Astra 在持续模式下从头到尾重建了 Yuhe-chan 的 Live2D 头�
 <a href="https://x.com/AshizawaKamome">@AshizawaKamome</a>
 <br><a href="https://x.com/AshizawaKamome/status/2131739432101585101">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="imjustnewatai-694610"></a>
 <a href="https://x.com/imjustnewatai/status/2132007616188694610"><img src="https://pbs.twimg.com/amplify_video_thumb/2132001142418587648/img/013voIqzblxg6wWf.jpg" width="240" alt="从一个 MP3 里分离人声"></a><br>
@@ -462,6 +471,8 @@ GPT-6.3 Astra 在持续模式下从头到尾重建了 Yuhe-chan 的 Live2D 头�
 <a href="https://x.com/VaibhavSisinty">@VaibhavSisinty</a>
 <br><a href="https://x.com/VaibhavSisinty/status/2132102000385122701">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="banteg-853061"></a>
 <a href="https://x.com/banteg/status/2131525062448853061"><img src="https://pbs.twimg.com/amplify_video_thumb/2131525020782383104/img/49AoCiwzfHLonWMw.jpg" width="240" alt="智能体通关 66 个推箱子房间"></a><br>
@@ -471,8 +482,6 @@ GPT-6.3 Astra 在持续模式下从头到尾重建了 Yuhe-chan 的 Live2D 头�
 <a href="https://x.com/banteg">@banteg</a>
 <br><a href="https://x.com/banteg/status/2131525062448853061">原帖</a> · <a href="https://soko.banteg.xyz/">演示</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="arcane-aii-082599"></a>
 <a href="https://x.com/Arcane_Aii/status/2131723856390082599"><img src="https://pbs.twimg.com/amplify_video_thumb/2131723797292326913/img/h9gDPU5SiYkIuyVj.jpg" width="240" alt="并行智能体处理游戏开发任务队列"></a><br>
@@ -491,6 +500,8 @@ GPT-6.3 Astra 在持续模式下从头到尾重建了 Yuhe-chan 的 Live2D 头�
 <a href="https://x.com/CryY666666">@CryY666666</a>
 <br><a href="https://x.com/CryY666666/status/2131646207751848260">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="xmyttle-731912"></a>
 <a href="https://x.com/xmyttle/status/2131754019743731912"><img src="https://pbs.twimg.com/amplify_video_thumb/2131753462274646016/img/Q2CyI4zpmFmQSYko.jpg" width="240" alt="拆成四个代理通宵开发"></a><br>
@@ -500,8 +511,6 @@ GPT-6.3 Astra 在持续模式下从头到尾重建了 Yuhe-chan 的 Live2D 头�
 <a href="https://x.com/xmyttle">@xmyttle</a>
 <br><a href="https://x.com/xmyttle/status/2131754019743731912">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="shotaasanosnow1-202301"></a>
 <a href="https://x.com/ShotaAsanoSnow1/status/2131512322309202301"><img src="https://pbs.twimg.com/amplify_video_thumb/2131511941449592832/img/0_4UoNPuMnSKRDwa.jpg" width="240" alt="用视频当输入来编程的演示"></a><br>
@@ -520,6 +529,8 @@ GPT-6.3 Astra 在持续模式下从头到尾重建了 Yuhe-chan 的 Live2D 头�
 <a href="https://x.com/yatorodogg">@yatorodogg</a>
 <br><a href="https://x.com/yatorodogg/status/2131494003598405796">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="taziku-co-009733"></a>
 <a href="https://x.com/taziku_co/status/2131965170302009733"><img src="https://pbs.twimg.com/amplify_video_thumb/2131559266180005888/img/2Z26U2ds589dJLyb.jpg" width="240" alt="Droneforge 的单摄像头 FPV 无人机演示"></a><br>
@@ -529,8 +540,6 @@ Droneforge 发布的一段 13 秒演示，使用 GPT-6.3 Astra 和单摄像头 F
 <a href="https://x.com/taziku_co">@taziku_co</a>
 <br><a href="https://x.com/taziku_co/status/2131965170302009733">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hexbloomx-711991"></a>
 <a href="https://x.com/hexbloomx/status/2131772210796711991"><img src="https://pbs.twimg.com/amplify_video_thumb/2131771554417541121/img/Mj_GJ5bzniER-lC8.jpg" width="240" alt="审查 Matthew Berman 应用里的全部提示词"></a><br>
@@ -549,6 +558,8 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/pigeon__s">@pigeon__s</a>
 <br><a href="https://x.com/pigeon__s/status/2131685988170907822">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lucian-03-050627"></a>
 <a href="https://x.com/lucian__03/status/2132117497143050627"><img src="https://pbs.twimg.com/amplify_video_thumb/2132116764473573376/img/d6sWxc7IyzFjuEk_.jpg" width="240" alt="世上最复杂机器的内部"></a><br>
@@ -558,8 +569,6 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/lucian__03">@lucian__03</a>
 <br><a href="https://x.com/lucian__03/status/2132117497143050627">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="bei351009016-090632"></a>
 <a href="https://x.com/bei351009016/status/2132117645290090632"><img src="https://pbs.twimg.com/amplify_video_thumb/2132096143483891713/img/VqVfysCmYlUuWLyH.jpg" width="240" alt="用 Tripo 与 Blender MCP 做的数字人"></a><br>
@@ -578,6 +587,8 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/jaymehoffman">@jaymehoffman</a>
 <br><a href="https://x.com/jaymehoffman/status/2131948690302517498">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="farhadnoorzay-467054"></a>
 <a href="https://x.com/farhadnoorzay/status/2131609007517467054"><img src="https://pbs.twimg.com/amplify_video_thumb/2131608986713788416/img/TcwBCqNMcNgKhCSn.jpg" width="240" alt="从几乎看不清的片段里读懂战术"></a><br>
@@ -587,8 +598,6 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/farhadnoorzay">@farhadnoorzay</a>
 <br><a href="https://x.com/farhadnoorzay/status/2131609007517467054">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jerrod-lew-517287"></a>
 <a href="https://x.com/jerrod_lew/status/2131558758761517287"><img src="https://pbs.twimg.com/amplify_video_thumb/2131558649650974720/img/uQZ2fWnVgQypqDaL.jpg" width="240" alt="通过 Magnific MCP 搭的 3D 场景"></a><br>
@@ -607,6 +616,8 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/Tao100086">@Tao100086</a>
 <br><a href="https://x.com/Tao100086/status/2131507973969289453">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="glasshourxbt-358830"></a>
 <a href="https://x.com/glasshourxbt/status/2131785185255358830"><img src="https://pbs.twimg.com/amplify_video_thumb/2131784303625326592/img/GSVfzxaaNFs8D3gC.jpg" width="240" alt="持续模式下打磨出来的乘法练习页"></a><br>
@@ -616,8 +627,6 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/glasshourxbt">@glasshourxbt</a>
 <br><a href="https://x.com/glasshourxbt/status/2131785185255358830">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kawaiisamizu-648825"></a>
 <a href="https://x.com/KawaiiSamizu/status/2131710962956648825"><img src="https://pbs.twimg.com/amplify_video_thumb/2131700975698100224/img/88Z2larwxVBFxx0T.jpg" width="240" alt="持续模式下六小时自迭代的成果"></a><br>
@@ -636,6 +645,8 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/atomicagent_io">@atomicagent_io</a>
 <br><a href="https://x.com/atomicagent_io/status/2131471866619441641">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="renoiseai-005388"></a>
 <a href="https://x.com/renoiseai/status/2131701748222005388"><img src="https://pbs.twimg.com/amplify_video_thumb/2131699451001720832/img/mUppTxnzyNPcHPRk.jpg" width="240" alt="六个智能体在 Renoise 同一时间线上剪辑"></a><br>
@@ -645,8 +656,6 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/renoiseai">@renoiseai</a>
 <br><a href="https://x.com/renoiseai/status/2131701748222005388">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="akira-papa-it-482343"></a>
 <a href="https://x.com/akira_papa_IT/status/2131564640400482343"><img src="https://pbs.twimg.com/amplify_video_thumb/2131563970326843392/img/FDhGE-wGPprb23Bg.jpg" width="240" alt="模型用电脑操控自己跑测试"></a><br>
@@ -665,6 +674,8 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/pridgenmd">@pridgenmd</a>
 <br><a href="https://x.com/pridgenmd/status/2131540283368341835">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hylarucoder-675205"></a>
 <a href="https://x.com/hylarucoder/status/2131766497068675205"><img src="https://pbs.twimg.com/amplify_video_thumb/2131764505676025856/img/ccIetrmhw1UfrILl.jpg" width="240" alt="三轮短提示词写出的 Go 视频编辑器"></a><br>
@@ -674,8 +685,6 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/hylarucoder">@hylarucoder</a>
 <br><a href="https://x.com/hylarucoder/status/2131766497068675205">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="majin-appsheet-584247"></a>
 <a href="https://x.com/Majin_AppSheet/status/2131646494197584247"><img src="https://pbs.twimg.com/amplify_video_thumb/2131645427934244864/img/ccX_kbnoZDlUrvkR.jpg" width="240" alt="一轮就打磨顺滑的角色动作"></a><br>
@@ -695,6 +704,8 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/BuildYusuf">@BuildYusuf</a>
 <br><a href="https://x.com/BuildYusuf/status/2131819428572778530">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="majidmanzarpour-452278"></a>
 <a href="https://x.com/majidmanzarpour/status/2131928116293452278"><img src="https://pbs.twimg.com/amplify_video_thumb/2131927861602697217/img/-BopZrXCTfNkGo0z.jpg" width="240" alt="太阳朋克世界里的蒸汽朋克养蜂人"></a><br>
@@ -704,8 +715,6 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/majidmanzarpour">@majidmanzarpour</a>
 <br><a href="https://x.com/majidmanzarpour/status/2131928116293452278">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="abdullah-ops1-171149"></a>
 <a href="https://x.com/Abdullah_Ops1/status/2131684276404171149"><img src="https://pbs.twimg.com/amplify_video_thumb/2131684021914451968/img/bI8eQrDGkI_WX0XB.jpg" width="240" alt="沙特方言语音销售助手"></a><br>
@@ -724,6 +733,8 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/egebese">@egebese</a>
 <br><a href="https://x.com/egebese/status/2131807874665877734">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hypergdkf-827453"></a>
 <a href="https://x.com/hypergdkf/status/2131716081970827453"><img src="https://pbs.twimg.com/amplify_video_thumb/2131715888743407616/img/j6aZiaIGyuqyPS9X.jpg" width="240" alt="自主编码并渲染的 42 秒 3D 动态短片"></a><br>
@@ -733,8 +744,6 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/hypergdkf">@hypergdkf</a>
 <br><a href="https://x.com/hypergdkf/status/2131716081970827453">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="old-pgmrs-will-069262"></a>
 <a href="https://x.com/old_pgmrs_will/status/2131764580431069262"><img src="https://pbs.twimg.com/amplify_video_thumb/2131761007051894784/img/w0jAVszGLLmmhJYg.jpg" width="240" alt="企划完全交给 Astra 的视频作品"></a><br>
@@ -753,6 +762,8 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/Arm4x">@Arm4x</a>
 <br><a href="https://x.com/Arm4x/status/2131532273795408077">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mirochill-804229"></a>
 <a href="https://x.com/mirochill/status/2132087433797804229"><img src="https://pbs.twimg.com/amplify_video_thumb/2132087317590351872/img/IBsxxKc8dbM7kI0u.jpg" width="240" alt="Persistent 模式下一次做成的 Blender 动物"></a><br>
@@ -762,8 +773,6 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/mirochill">@mirochill</a>
 <br><a href="https://x.com/mirochill/status/2132087433797804229">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nima2qisi2-874695"></a>
 <a href="https://x.com/nima2qisi2/status/2131922048452874695"><img src="https://pbs.twimg.com/amplify_video_thumb/2131716126954651648/img/TkB8sBQkiJgY5ONq.jpg" width="240" alt="15 分钟做完的全流程短片"></a><br>
@@ -782,6 +791,8 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/RJasonHA">@RJasonHA</a>
 <br><a href="https://x.com/RJasonHA/status/2132020202032521404">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="teddyaisi-759940"></a>
 <a href="https://x.com/teddyaisi/status/2131965753234759940"><img src="https://pbs.twimg.com/amplify_video_thumb/2131955292867072000/img/8IYfkwTVu1SLEtdn.jpg" width="240" alt="跑了七小时的 Three.js 与 Blender 项目"></a><br>
@@ -791,8 +802,6 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/teddyaisi">@teddyaisi</a>
 <br><a href="https://x.com/teddyaisi/status/2131965753234759940">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tlakomy-208489"></a>
 <a href="https://x.com/tlakomy/status/2131551614444208489"><img src="https://pbs.twimg.com/amplify_video_thumb/2131551532378103808/img/9XvR9EZIVaKy4sYm.jpg" width="240" alt="通过 Runway MCP 做的 2 分钟视频"></a><br>
@@ -811,6 +820,8 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/fiyalkin">@fiyalkin</a>
 <br><a href="https://x.com/fiyalkin/status/2131739649181663569">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="recastaixyz-038409"></a>
 <a href="https://x.com/recastaixyz/status/2131734387226038409"><img src="https://pbs.twimg.com/amplify_video_thumb/2131733954940067840/img/QeCODdHYIp8pjMBu.jpg" width="240" alt="接入 Recast AI MCP 的 Astra 自己做片"></a><br>
@@ -820,8 +831,6 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/recastaixyz">@recastaixyz</a>
 <br><a href="https://x.com/recastaixyz/status/2131734387226038409">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="p-rabtsevich-305092"></a>
 <a href="https://x.com/p_rabtsevich/status/2131502822831305092"><img src="https://pbs.twimg.com/amplify_video_thumb/2131488666606268416/img/p9lXHAZnXyvmvyZF.jpg" width="240" alt="在 Codex 里对比两段游戏录像"></a><br>
@@ -840,6 +849,8 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/shuut_ai">@shuut_ai</a>
 <br><a href="https://x.com/shuut_ai/status/2131652356962197785">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kmushegi-784422"></a>
 <a href="https://x.com/kmushegi/status/2131472645778784422"><img src="https://pbs.twimg.com/amplify_video_thumb/2131472109763485696/img/W_l7xsWnKM-sgo2z.jpg" width="240" alt="给家用机器人准备的公寓 MuJoCo 仿真"></a><br>
@@ -849,8 +860,6 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/kmushegi">@kmushegi</a>
 <br><a href="https://x.com/kmushegi/status/2131472645778784422">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="irinatoxi-060301"></a>
 <a href="https://x.com/irinatoxi/status/2132050622929060301"><img src="https://pbs.twimg.com/amplify_video_thumb/2132048315906756609/img/d9hbKvtmWzYoGNZ1.jpg" width="240" alt="三个 Astra 智能体推演事件发生前的经过"></a><br>
@@ -869,6 +878,8 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/Madhav_goyal_">@Madhav_goyal_</a>
 <br><a href="https://x.com/Madhav_goyal_/status/2131958446065098783">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="infernoxbt-933203"></a>
 <a href="https://x.com/infernoxbt/status/2132019686409933203"><img src="https://pbs.twimg.com/amplify_video_thumb/2131846017381191680/img/Zh-Vw0H9aK7Eh8Nz.jpg" width="240" alt="在 ChatGPT 里做的动态设计作品"></a><br>
@@ -878,8 +889,6 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/infernoxbt">@infernoxbt</a>
 <br><a href="https://x.com/infernoxbt/status/2132019686409933203">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="intimacylabx-812371"></a>
 <a href="https://x.com/IntimacyLabX/status/2131766119123812371"><img src="https://pbs.twimg.com/amplify_video_thumb/2131765881214803970/img/EOAy59Y1cgTZsXBh.jpg" width="240" alt="六个 Astra 并行做出 27 秒动画"></a><br>
@@ -898,6 +907,8 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/mikefutia">@mikefutia</a>
 <br><a href="https://x.com/mikefutia/status/2131548458892812633">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bamitav-624741"></a>
 <a href="https://x.com/bamitav/status/2131914076498624741"><img src="https://pbs.twimg.com/amplify_video_thumb/2131914051634728960/img/f2AygDDJEZEmDUvl.jpg" width="240" alt="Astra 结合视频、音频与物理仿真"></a><br>
@@ -907,8 +918,6 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/bamitav">@bamitav</a>
 <br><a href="https://x.com/bamitav/status/2131914076498624741">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="huagechen-198805"></a>
 <a href="https://x.com/huagechen/status/2132055910596198805"><img src="https://pbs.twimg.com/amplify_video_thumb/2131607858836021248/img/SAOxLp-jksItvUsZ.jpg" width="240" alt="可运行 13 条线路的东京地铁模拟器"></a><br>
@@ -928,6 +937,8 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <br><a href="https://x.com/mika_systems/status/2131505029903515655">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>you're the boss of a 4-model team. read my one-page idea and build it as an iOS app with Expo.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tlakomy-925922"></a>
 <a href="https://x.com/tlakomy/status/2131544982393925922"><img src="https://pbs.twimg.com/amplify_video_thumb/2131544923526586368/img/z0zZR5x3bONNMhYo.jpg" width="240" alt="Runway MCP 实验"></a><br>
@@ -937,8 +948,6 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/tlakomy">@tlakomy</a>
 <br><a href="https://x.com/tlakomy/status/2131544982393925922">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="box-133772"></a>
 <a href="https://x.com/Box/status/2131518144586133772"><img src="https://pbs.twimg.com/amplify_video_thumb/2131506079104385024/img/A2P1w0X9mKSCVgAj.jpg" width="240" alt="从 Box 交易资料室给企业估值"></a><br>
@@ -957,6 +966,5 @@ Box 让模型读取存放在 Box 里的交易资料室，以账簿和发票为�
 <a href="https://x.com/imikerussell">@imikerussell</a>
 <br><a href="https://x.com/imikerussell/status/2131510278424551483">原帖</a> · 2026-12-11
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>
