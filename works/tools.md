@@ -10,13 +10,12 @@ Clients, SDKs, and integrations.
 <tr>
 <td width="33%" valign="top">
 <a id="beyondctx-368430"></a>
-<a href="https://x.com/BeyondCtx/status/2132664442106368430"><img src="https://pbs.twimg.com/amplify_video_thumb/2132578542668136448/img/YO_wQYEudnn1W70d.jpg" width="240" alt="live2D-creator, a skill that turns an illustration into a Live2D model"></a>
-<br><a href="https://video.twimg.com/amplify_video/2132578542668136448/vid/avc1/640x360/bxh4wbL1pFyxGGkA.mp4" title="Play the original video"><kbd>▶</kbd></a><br>
+<a href="https://x.com/BeyondCtx/status/2132664442106368430"><img src="https://pbs.twimg.com/amplify_video_thumb/2132578542668136448/img/YO_wQYEudnn1W70d.jpg" width="240" alt="live2D-creator, a skill that turns an illustration into a Live2D model"></a><br>
 <b><a href="https://x.com/BeyondCtx/status/2132664442106368430">live2D-creator, a skill that turns an illustration into a Live2D model</a></b><br>
 An open-source Agent Skill, live2D-creator, that helps GPT-6.3 Astra plan layers, separate them and build an initial Live2D rig from a single illustration, shown with a blinking d…<br>
 <sub>开源 Agent Skill「live2D-creator」，帮助 GPT-6.3 Astra 从一张插画规划分层、拆分图层并建立初始 Live2D 绑定，示例是一个会眨眼的龙娘模型。</sub><br>
 <a href="https://x.com/BeyondCtx">@BeyondCtx</a>
-<br><a href="https://x.com/BeyondCtx/status/2132664442106368430">Post</a> · <a href="https://video.twimg.com/amplify_video/2132578542668136448/vid/avc1/640x360/bxh4wbL1pFyxGGkA.mp4">Video</a> · 2026-12-15
+<br><a href="https://x.com/BeyondCtx/status/2132664442106368430">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
 <a id="a-fable-of-codexes"></a>

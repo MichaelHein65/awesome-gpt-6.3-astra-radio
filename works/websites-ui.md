@@ -10,104 +10,94 @@ Sites, interfaces, and front-end work.
 <tr>
 <td width="33%" valign="top">
 <a id="matteodotsui-561556"></a>
-<a href="https://x.com/matteodotsui/status/2131776178218561556"><img src="https://pbs.twimg.com/amplify_video_thumb/2131776092750913537/img/KqrX59CMlfsy_rso.jpg" width="240" alt="A glass dark mode toggle"></a>
-<br><a href="https://video.twimg.com/amplify_video/2131776092750913537/vid/avc1/640x360/NDgYpk_lS3agIJi_.mp4" title="Play the original video"><kbd>▶</kbd></a><br>
+<a href="https://x.com/matteodotsui/status/2131776178218561556"><img src="https://pbs.twimg.com/amplify_video_thumb/2131776092750913537/img/KqrX59CMlfsy_rso.jpg" width="240" alt="A glass dark mode toggle"></a><br>
 <b><a href="https://x.com/matteodotsui/status/2131776178218561556">A glass dark mode toggle</a></b><br>
 A dark mode switch with a glassy look and animated transition, shown in a 10-second clip; the author made it with GPT-6.3 Astra.<br>
 <sub>一个玻璃质感的深色模式切换开关，配有过渡动效，10 秒演示视频，作者用 GPT-6.3 Astra 做成。</sub><br>
 <a href="https://x.com/matteodotsui">@matteodotsui</a>
-<br><a href="https://x.com/matteodotsui/status/2131776178218561556">Post</a> · <a href="https://video.twimg.com/amplify_video/2131776092750913537/vid/avc1/640x360/NDgYpk_lS3agIJi_.mp4">Video</a> · 2026-12-12
+<br><a href="https://x.com/matteodotsui/status/2131776178218561556">Post</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
 <a id="jaytel-738907"></a>
-<a href="https://x.com/Jaytel/status/2131793906920738907"><img src="https://pbs.twimg.com/amplify_video_thumb/2131793141233487873/img/ZpT9Y-3KlpbMRQWT.jpg" width="240" alt="The Airbnb iOS app rebuilt in one shot"></a>
-<br><a href="https://video.twimg.com/amplify_video/2131793141233487873/vid/avc1/720x1280/6cXwKo3--2x938tW.mp4" title="Play the original video"><kbd>▶</kbd></a><br>
+<a href="https://x.com/Jaytel/status/2131793906920738907"><img src="https://pbs.twimg.com/amplify_video_thumb/2131793141233487873/img/ZpT9Y-3KlpbMRQWT.jpg" width="240" alt="The Airbnb iOS app rebuilt in one shot"></a><br>
 <b><a href="https://x.com/Jaytel/status/2131793906920738907">The Airbnb iOS app rebuilt in one shot</a></b><br>
 A 39-second look at the Airbnb iOS app rebuilt; the author says it was one shot in Persistent mode, 46 minutes, no fast mode.<br>
 <sub>一段 39 秒的演示，Airbnb iOS 应用被重建；作者说是 Persistent 模式一次生成、46 分钟、没开快速模式。</sub><br>
 <a href="https://x.com/Jaytel">@Jaytel</a>
-<br><a href="https://x.com/Jaytel/status/2131793906920738907">Post</a> · <a href="https://video.twimg.com/amplify_video/2131793141233487873/vid/avc1/720x1280/6cXwKo3--2x938tW.mp4">Video</a> · 2026-12-12
+<br><a href="https://x.com/Jaytel/status/2131793906920738907">Post</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
 <a id="petergostev-349679"></a>
-<a href="https://x.com/petergostev/status/2131482853779349679"><img src="https://pbs.twimg.com/amplify_video_thumb/2131482538837188608/img/2H28R9URomBsgi-8.jpg" width="240" alt="630 reusable styles for C++ videos"></a>
-<br><a href="https://video.twimg.com/amplify_video/2131482538837188608/vid/avc1/632x360/6ZwWqwDkSabw7dK5.mp4" title="Play the original video"><kbd>▶</kbd></a><br>
+<a href="https://x.com/petergostev/status/2131482853779349679"><img src="https://pbs.twimg.com/amplify_video_thumb/2131482538837188608/img/2H28R9URomBsgi-8.jpg" width="240" alt="630 reusable styles for C++ videos"></a><br>
 <b><a href="https://x.com/petergostev/status/2131482853779349679">630 reusable styles for C++ videos</a></b><br>
 A 43-second tour of a site and repository with 630 reusable styles for making C++ videos with the model; you can point an agent at the repo.<br>
 <sub>一段 43 秒的介绍，网站和代码仓库里有 630 种可复用的风格，用来用 C++ 做视频，可让代理直接读取仓库。</sub><br>
 <a href="https://x.com/petergostev">@petergostev</a>
-<br><a href="https://x.com/petergostev/status/2131482853779349679">Post</a> · <a href="https://github.com/petergpt/cpp-3d-styles">Demo</a> · <a href="https://video.twimg.com/amplify_video/2131482538837188608/vid/avc1/632x360/6ZwWqwDkSabw7dK5.mp4">Video</a> · 2026-12-11
+<br><a href="https://x.com/petergostev/status/2131482853779349679">Post</a> · <a href="https://github.com/petergpt/cpp-3d-styles">Demo</a> · 2026-12-11
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a id="notjazii-515461"></a>
-<a href="https://x.com/notjazii/status/2131490904997515461"><img src="https://pbs.twimg.com/amplify_video_thumb/2131489280434585601/img/-drQeAE_QWcFWnqt.jpg" width="240" alt="A 15-second motion design video with no outside assets"></a>
-<br><a href="https://video.twimg.com/amplify_video/2131489280434585601/vid/avc1/640x360/6fr7ztFq0iQYQ5Xg.mp4" title="Play the original video"><kbd>▶</kbd></a><br>
+<a href="https://x.com/notjazii/status/2131490904997515461"><img src="https://pbs.twimg.com/amplify_video_thumb/2131489280434585601/img/-drQeAE_QWcFWnqt.jpg" width="240" alt="A 15-second motion design video with no outside assets"></a><br>
 <b><a href="https://x.com/notjazii/status/2131490904997515461">A 15-second motion design video with no outside assets</a></b><br>
 A motion design video the author says took about 15 minutes on xhigh, cost $4.36 in API and used no external assets or image generation.<br>
 <sub>一段动效设计视频；作者说 xhigh 档约 15 分钟、API 花费 4.36 美元，没用外部素材或图像生成。</sub><br>
 <a href="https://x.com/notjazii">@notjazii</a>
-<br><a href="https://x.com/notjazii/status/2131490904997515461">Post</a> · <a href="https://video.twimg.com/amplify_video/2131489280434585601/vid/avc1/640x360/6fr7ztFq0iQYQ5Xg.mp4">Video</a> · 2026-12-11
+<br><a href="https://x.com/notjazii/status/2131490904997515461">Post</a> · 2026-12-11
 </td>
 <td width="33%" valign="top">
 <a id="amirhossein693-548196"></a>
-<a href="https://x.com/amirhossein693/status/2131840301811548196"><img src="https://pbs.twimg.com/amplify_video_thumb/2131839753582518273/img/MIcCTcTfpVdqLVsU.jpg" width="240" alt="A hovercraft explainer site with demo videos"></a>
-<br><a href="https://video.twimg.com/amplify_video/2131839753582518273/vid/avc1/640x360/UbDlL4Ikh4MGfYaL.mp4" title="Play the original video"><kbd>▶</kbd></a><br>
+<a href="https://x.com/amirhossein693/status/2131840301811548196"><img src="https://pbs.twimg.com/amplify_video_thumb/2131839753582518273/img/MIcCTcTfpVdqLVsU.jpg" width="240" alt="A hovercraft explainer site with demo videos"></a><br>
 <b><a href="https://x.com/amirhossein693/status/2131840301811548196">A hovercraft explainer site with demo videos</a></b><br>
 A 64-second look at a site about hovercraft and how they work, from a five-line prompt, plus vertical and horizontal demo videos.<br>
 <sub>一段 64 秒的演示，讲气垫船及其原理的网站，由五行提示做成，并生成竖版和横版演示视频。</sub><br>
 <a href="https://x.com/amirhossein693">@amirhossein693</a>
-<br><a href="https://x.com/amirhossein693/status/2131840301811548196">Post</a> · <a href="https://video.twimg.com/amplify_video/2131839753582518273/vid/avc1/640x360/UbDlL4Ikh4MGfYaL.mp4">Video</a> · 2026-12-12
+<br><a href="https://x.com/amirhossein693/status/2131840301811548196">Post</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
 <a id="hamidoai1-383337"></a>
-<a href="https://x.com/HamidoAI1/status/2132739224537383337"><img src="https://pbs.twimg.com/amplify_video_thumb/2132739076021170176/img/skMy259g1pztVmZ3.jpg" width="240" alt="An interactive 3D hotel-suite tour"></a>
-<br><a href="https://video.twimg.com/amplify_video/2132739076021170176/vid/avc1/640x360/U5SuzXfOtsgIhBeX.mp4" title="Play the original video"><kbd>▶</kbd></a><br>
+<a href="https://x.com/HamidoAI1/status/2132739224537383337"><img src="https://pbs.twimg.com/amplify_video_thumb/2132739076021170176/img/skMy259g1pztVmZ3.jpg" width="240" alt="An interactive 3D hotel-suite tour"></a><br>
 <b><a href="https://x.com/HamidoAI1/status/2132739224537383337">An interactive 3D hotel-suite tour</a></b><br>
 An interactive 3D virtual tour interface for a hotel suite, built with GPT 6.3 Astra, with a 3D overview mode instead of static photo galleries.<br>
 <sub>用 GPT 6.3 Astra 做的酒店套房 3D 交互式虚拟导览界面，提供 3D 总览模式，替代静态照片墙。</sub><br>
 <a href="https://x.com/HamidoAI1">@HamidoAI1</a>
-<br><a href="https://x.com/HamidoAI1/status/2132739224537383337">Post</a> · <a href="https://video.twimg.com/amplify_video/2132739076021170176/vid/avc1/640x360/U5SuzXfOtsgIhBeX.mp4">Video</a> · 2026-12-15
+<br><a href="https://x.com/HamidoAI1/status/2132739224537383337">Post</a> · 2026-12-15
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a id="hamidoai1-384153"></a>
-<a href="https://x.com/HamidoAI1/status/2132042244148384153"><img src="https://pbs.twimg.com/amplify_video_thumb/2132042091123322880/img/4T4S1FwNkUtdxFpx.jpg" width="240" alt="A luxury real estate hero concept"></a>
-<br><a href="https://video.twimg.com/amplify_video/2132042091123322880/vid/avc1/640x360/SQmei--6RJpxLShX.mp4" title="Play the original video"><kbd>▶</kbd></a><br>
+<a href="https://x.com/HamidoAI1/status/2132042244148384153"><img src="https://pbs.twimg.com/amplify_video_thumb/2132042091123322880/img/4T4S1FwNkUtdxFpx.jpg" width="240" alt="A luxury real estate hero concept"></a><br>
 <b><a href="https://x.com/HamidoAI1/status/2132042244148384153">A luxury real estate hero concept</a></b><br>
 A 20-second hero concept for luxury real estate that the author says was made without a film crew, render farm or front-end sprint.<br>
 <sub>一段 20 秒的豪华地产主视觉概念，作者说不需要摄制组、渲染农场或前端开发周期。</sub><br>
 <a href="https://x.com/HamidoAI1">@HamidoAI1</a>
-<br><a href="https://x.com/HamidoAI1/status/2132042244148384153">Post</a> · <a href="https://video.twimg.com/amplify_video/2132042091123322880/vid/avc1/640x360/SQmei--6RJpxLShX.mp4">Video</a> · 2026-12-13
+<br><a href="https://x.com/HamidoAI1/status/2132042244148384153">Post</a> · 2026-12-13
 </td>
 <td width="33%" valign="top">
 <a id="imax-cinema-280497"></a>
-<a href="https://x.com/IMAX_cinema/status/2131909783947280497"><img src="https://pbs.twimg.com/amplify_video_thumb/2131908736780529664/img/9LhmhscGimGpWGgr.jpg" width="240" alt="A site for exploring an IMAX theatre"></a>
-<br><a href="https://video.twimg.com/amplify_video/2131908736780529664/vid/avc1/720x1278/-lxQgJyF9bU-smyF.mp4" title="Play the original video"><kbd>▶</kbd></a><br>
+<a href="https://x.com/IMAX_cinema/status/2131909783947280497"><img src="https://pbs.twimg.com/amplify_video_thumb/2131908736780529664/img/9LhmhscGimGpWGgr.jpg" width="240" alt="A site for exploring an IMAX theatre"></a><br>
 <b><a href="https://x.com/IMAX_cinema/status/2131909783947280497">A site for exploring an IMAX theatre</a></b><br>
 A 17-second look at a site for exploring the inside of an IMAX theatre. Demo linked.<br>
 <sub>一段 17 秒演示，一个可探索 IMAX 影厅内部的网站，附演示链接。</sub><br>
 <a href="https://x.com/IMAX_cinema">@IMAX_cinema</a>
-<br><a href="https://x.com/IMAX_cinema/status/2131909783947280497">Post</a> · <a href="https://imax-seat-view-jp.spicyadage9.chatgpt.site/">Demo</a> · <a href="https://video.twimg.com/amplify_video/2131908736780529664/vid/avc1/720x1278/-lxQgJyF9bU-smyF.mp4">Video</a> · 2026-12-13
+<br><a href="https://x.com/IMAX_cinema/status/2131909783947280497">Post</a> · <a href="https://imax-seat-view-jp.spicyadage9.chatgpt.site/">Demo</a> · 2026-12-13
 </td>
 <td width="33%" valign="top">
 <a id="adishj-212452"></a>
-<a href="https://x.com/_adishj/status/2131587424883212452"><img src="https://pbs.twimg.com/amplify_video_thumb/2131587368947982336/img/FYV77pHFLVJJGJK-.jpg" width="240" alt="A visual design test with the Motion harness"></a>
-<br><a href="https://video.twimg.com/amplify_video/2131587368947982336/vid/avc1/640x360/nH9n4UQuTDjbeJXP.mp4" title="Play the original video"><kbd>▶</kbd></a><br>
+<a href="https://x.com/_adishj/status/2131587424883212452"><img src="https://pbs.twimg.com/amplify_video_thumb/2131587368947982336/img/FYV77pHFLVJJGJK-.jpg" width="240" alt="A visual design test with the Motion harness"></a><br>
 <b><a href="https://x.com/_adishj/status/2131587424883212452">A visual design test with the Motion harness</a></b><br>
 A 14-second design from one prompt in the motion_so harness; the author says Astra beat Opus 5.5 on visual design.<br>
 <sub>一段 14 秒设计作品，在 motion_so 环境里一句提示生成；作者说 Astra 在视觉设计上超过 Opus 5.5。</sub><br>
 <a href="https://x.com/_adishj">@_adishj</a>
-<br><a href="https://x.com/_adishj/status/2131587424883212452">Post</a> · <a href="https://video.twimg.com/amplify_video/2131587368947982336/vid/avc1/640x360/nH9n4UQuTDjbeJXP.mp4">Video</a> · 2026-12-12
+<br><a href="https://x.com/_adishj/status/2131587424883212452">Post</a> · 2026-12-12
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a id="turingou-010583"></a>
-<a href="https://x.com/turingou/status/2131619679534010583"><img src="https://pbs.twimg.com/amplify_video_thumb/2131619615864401920/img/iMRaNsoOdqoL6FuL.jpg" width="240" alt="An app onboarding flow made in one shot"></a>
-<br><a href="https://x.com/turingou/status/2131619679534010583" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/turingou/status/2131619679534010583"><img src="https://pbs.twimg.com/amplify_video_thumb/2131619615864401920/img/iMRaNsoOdqoL6FuL.jpg" width="240" alt="An app onboarding flow made in one shot"></a><br>
 <b><a href="https://x.com/turingou/status/2131619679534010583">An app onboarding flow made in one shot</a></b><br>
 An 11-second app onboarding flow; the author says it was one shot in ultra mode.<br>
 <sub>一段 11 秒的应用新手引导页面；作者说 ultra 模式一次生成。</sub><br>
@@ -116,8 +106,7 @@ An 11-second app onboarding flow; the author says it was one shot in ultra mode.
 </td>
 <td width="33%" valign="top">
 <a id="saram54956-820316"></a>
-<a href="https://x.com/SaraM54956/status/2132074168845820316"><img src="https://pbs.twimg.com/amplify_video_thumb/2132074142111350784/img/uYrUF_hSXhVfpufG.jpg" width="240" alt="A light-to-dark mode switch animation"></a>
-<br><a href="https://x.com/SaraM54956/status/2132074168845820316" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/SaraM54956/status/2132074168845820316"><img src="https://pbs.twimg.com/amplify_video_thumb/2132074142111350784/img/uYrUF_hSXhVfpufG.jpg" width="240" alt="A light-to-dark mode switch animation"></a><br>
 <b><a href="https://x.com/SaraM54956/status/2132074168845820316">A light-to-dark mode switch animation</a></b><br>
 A 10-second clip of an animated transition that flips an interface from light mode to dark mode and back.<br>
 <sub>一段 10 秒的视频，展示界面在浅色和深色模式之间来回切换的过渡动画。</sub><br>
@@ -126,8 +115,7 @@ A 10-second clip of an animated transition that flips an interface from light mo
 </td>
 <td width="33%" valign="top">
 <a id="adamholtererer-036636"></a>
-<a href="https://x.com/AdamHoltererer/status/2131473049174036636"><img src="https://pbs.twimg.com/amplify_video_thumb/2131472615503958017/img/u_LM0fV7pqCOzvpb.jpg" width="240" alt="Interfaces in Astra's default UI style"></a>
-<br><a href="https://x.com/AdamHoltererer/status/2131473049174036636" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/AdamHoltererer/status/2131473049174036636"><img src="https://pbs.twimg.com/amplify_video_thumb/2131472615503958017/img/u_LM0fV7pqCOzvpb.jpg" width="240" alt="Interfaces in Astra's default UI style"></a><br>
 <b><a href="https://x.com/AdamHoltererer/status/2131473049174036636">Interfaces in Astra's default UI style</a></b><br>
 A two-minute look at interfaces made with GPT-6.3 Astra; the author says the model has a recognizable UI look that works fine as a default.<br>
 <sub>约 2 分钟的界面展示，作者说 GPT-6.3 Astra 有一种辨识度很高的 UI 风格，但作为默认风格不算差。</sub><br>
@@ -138,8 +126,7 @@ A two-minute look at interfaces made with GPT-6.3 Astra; the author says the mod
 <tr>
 <td width="33%" valign="top">
 <a id="turingou-213970"></a>
-<a href="https://x.com/turingou/status/2131603921563213970"><img src="https://pbs.twimg.com/amplify_video_thumb/2131603865284055040/img/IY-qEcnExQsRpOqE.jpg" width="240" alt="A shipped product's onboarding redone from one sentence"></a>
-<br><a href="https://x.com/turingou/status/2131603921563213970" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/turingou/status/2131603921563213970"><img src="https://pbs.twimg.com/amplify_video_thumb/2131603865284055040/img/IY-qEcnExQsRpOqE.jpg" width="240" alt="A shipped product's onboarding redone from one sentence"></a><br>
 <b><a href="https://x.com/turingou/status/2131603921563213970">A shipped product's onboarding redone from one sentence</a></b><br>
 A 14-second redesign of a released product's onboarding from one sentence; the author says it wasn't even made in ultra mode.<br>
 <sub>一段 14 秒视频，用一句话重做了已发布产品的新手引导；作者说这甚至不是 ultra 模式做的。</sub><br>
@@ -148,8 +135,7 @@ A 14-second redesign of a released product's onboarding from one sentence; the a
 </td>
 <td width="33%" valign="top">
 <a id="uncle-render-658774"></a>
-<a href="https://x.com/uncle_render/status/2131707659145658774"><img src="https://pbs.twimg.com/amplify_video_thumb/2131707580053696513/img/Ramlfjhs6_ed3NMh.jpg" width="240" alt="An architectural render turned into a homepage"></a>
-<br><a href="https://x.com/uncle_render/status/2131707659145658774" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/uncle_render/status/2131707659145658774"><img src="https://pbs.twimg.com/amplify_video_thumb/2131707580053696513/img/Ramlfjhs6_ed3NMh.jpg" width="240" alt="An architectural render turned into a homepage"></a><br>
 <b><a href="https://x.com/uncle_render/status/2131707659145658774">An architectural render turned into a homepage</a></b><br>
 A 30-second demo where the model made an architectural render and then built a homepage from it; the author says no video generation service was used.<br>
 <sub>一段 30 秒演示，模型先做出建筑效果图，再直接做成主页；作者说没用视频生成服务。</sub><br>
@@ -158,8 +144,7 @@ A 30-second demo where the model made an architectural render and then built a h
 </td>
 <td width="33%" valign="top">
 <a id="thorstenball-613281"></a>
-<a href="https://x.com/thorstenball/status/2131654491942613281"><img src="https://pbs.twimg.com/amplify_video_thumb/2131654398933889024/img/5nu6sGmjCl3d72Qm.jpg" width="240" alt="The Jurassic Park file navigator for the Amp codebase"></a>
-<br><a href="https://x.com/thorstenball/status/2131654491942613281" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/thorstenball/status/2131654491942613281"><img src="https://pbs.twimg.com/amplify_video_thumb/2131654398933889024/img/5nu6sGmjCl3d72Qm.jpg" width="240" alt="The Jurassic Park file navigator for the Amp codebase"></a><br>
 <b><a href="https://x.com/thorstenball/status/2131654491942613281">The Jurassic Park file navigator for the Amp codebase</a></b><br>
 A 15-second demo of browsing the Amp codebase with a file navigator in the style of the one from Jurassic Park, made by the model on request.<br>
 <sub>一段 15 秒演示，用《侏罗纪公园》风格的文件导航器浏览 Amp 代码库，由模型应要求制作。</sub><br>
@@ -171,8 +156,7 @@ A 15-second demo of browsing the Amp codebase with a file navigator in the style
 <tr>
 <td width="33%" valign="top">
 <a id="op7418-573441"></a>
-<a href="https://x.com/op7418/status/2131739152882573441"><img src="https://pbs.twimg.com/amplify_video_thumb/2131739038185132032/img/AQ0ugbE55KuAMORB.jpg" width="240" alt="A new Codepilot website built from the codebase"></a>
-<br><a href="https://x.com/op7418/status/2131739152882573441" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/op7418/status/2131739152882573441"><img src="https://pbs.twimg.com/amplify_video_thumb/2131739038185132032/img/AQ0ugbE55KuAMORB.jpg" width="240" alt="A new Codepilot website built from the codebase"></a><br>
 <b><a href="https://x.com/op7418/status/2131739152882573441">A new Codepilot website built from the codebase</a></b><br>
 A 40-second tour of a new Codepilot site; the author says the model read the codebase for content and could call Tripo CLI and Jimeng CLI.<br>
 <sub>一段 40 秒的 Codepilot 新官网演示；作者说模型读了代码库获取内容，并可随意调用 Tripo CLI 和即梦 CLI。</sub><br>
@@ -181,8 +165,7 @@ A 40-second tour of a new Codepilot site; the author says the model read the cod
 </td>
 <td width="33%" valign="top">
 <a id="jaydendavisnc-959653"></a>
-<a href="https://x.com/JaydenDavisNC/status/2129442062491959653"><img src="https://pbs.twimg.com/amplify_video_thumb/2129441985085775873/img/cqADaqFY_Jp0dewl.jpg" width="240" alt="A showcase website aiming for award-level polish"></a>
-<br><a href="https://x.com/JaydenDavisNC/status/2129442062491959653" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/JaydenDavisNC/status/2129442062491959653"><img src="https://pbs.twimg.com/amplify_video_thumb/2129441985085775873/img/cqADaqFY_Jp0dewl.jpg" width="240" alt="A showcase website aiming for award-level polish"></a><br>
 <b><a href="https://x.com/JaydenDavisNC/status/2129442062491959653">A showcase website aiming for award-level polish</a></b><br>
 A website the author pitches as award-winning, shown in a 46-second video; the author calls it a big step up and roughly on par with Opus 5.5.<br>
 <sub>作者称为“获奖级”的网站，配一段 46 秒视频；作者认为进步很大，水平大约与 Opus 5.5 相当。</sub><br>
@@ -191,8 +174,7 @@ A website the author pitches as award-winning, shown in a 46-second video; the a
 </td>
 <td width="33%" valign="top">
 <a id="tobiadonadon-577831"></a>
-<a href="https://x.com/tobiadonadon_/status/2131781121486577831"><img src="https://pbs.twimg.com/amplify_video_thumb/2131745475732668416/img/oxhFEHnWxuvBX_JU.jpg" width="240" alt="A polished design made in 8 minutes"></a>
-<br><a href="https://x.com/tobiadonadon_/status/2131781121486577831" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/tobiadonadon_/status/2131781121486577831"><img src="https://pbs.twimg.com/amplify_video_thumb/2131745475732668416/img/oxhFEHnWxuvBX_JU.jpg" width="240" alt="A polished design made in 8 minutes"></a><br>
 <b><a href="https://x.com/tobiadonadon_/status/2131781121486577831">A polished design made in 8 minutes</a></b><br>
 A design shown in a 7-second clip; the author says it took 8 minutes with no iterations and asks whether non-designers can now get close to professional work.<br>
 <sub>一份设计作品的 7 秒展示，作者说只用 8 分钟、没有反复修改，并问非设计师是否也能接近专业水准。</sub><br>
@@ -203,8 +185,7 @@ A design shown in a 7-second clip; the author says it took 8 minutes with no ite
 <tr>
 <td width="33%" valign="top">
 <a id="nayuengin-210187"></a>
-<a href="https://x.com/nayuengin/status/2131488846974210187"><img src="https://pbs.twimg.com/amplify_video_thumb/2131488740619276288/img/w9GWVy3hT5FGOLYW.jpg" width="240" alt="A web demo combined with Nano Banana 3"></a>
-<br><a href="https://x.com/nayuengin/status/2131488846974210187" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/nayuengin/status/2131488846974210187"><img src="https://pbs.twimg.com/amplify_video_thumb/2131488740619276288/img/w9GWVy3hT5FGOLYW.jpg" width="240" alt="A web demo combined with Nano Banana 3"></a><br>
 <b><a href="https://x.com/nayuengin/status/2131488846974210187">A web demo combined with Nano Banana 3</a></b><br>
 A 35-second demo that combines Astra with Nano Banana 3, with a demo link; the post doesn't say much else about what it is.<br>
 <sub>一段 35 秒的演示，把 Astra 和 Nano Banana 3 结合使用，附演示链接；帖子没有更多说明。</sub><br>
@@ -213,8 +194,7 @@ A 35-second demo that combines Astra with Nano Banana 3, with a demo link; the p
 </td>
 <td width="33%" valign="top">
 <a id="haru-yanagi-171098"></a>
-<a href="https://x.com/haru_yanagi/status/2131695771280171098"><img src="https://pbs.twimg.com/amplify_video_thumb/2131695640673660928/img/fyPXyCYLzFfftYqK.jpg" width="240" alt="A social-game style gacha animation"></a>
-<br><a href="https://x.com/haru_yanagi/status/2131695771280171098" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/haru_yanagi/status/2131695771280171098"><img src="https://pbs.twimg.com/amplify_video_thumb/2131695640673660928/img/fyPXyCYLzFfftYqK.jpg" width="240" alt="A social-game style gacha animation"></a><br>
 <b><a href="https://x.com/haru_yanagi/status/2131695771280171098">A social-game style gacha animation</a></b><br>
 A gacha pull animation like those in mobile games; the author says one line asking for it produced this in a little over 20 minutes.<br>
 <sub>一段类似手游的抽卡演出；作者说只用一句话提要求，二十多分钟就出了这个结果。</sub><br>
@@ -225,19 +205,17 @@ A gacha pull animation like those in mobile games; the author says one line aski
 <td width="33%" valign="top">
 <a id="vib3coded-910463"></a>
 <p><em>No still preview</em></p>
-<a href="https://video.twimg.com/amplify_video/2129358793242787840/vid/avc1/1920x1080/qErKIOfHHCMFdXEo.mp4" title="Play the original video"><kbd>▶</kbd></a><br>
 <b><a href="https://x.com/vib3coded/status/2129359644329910463">Jelly squid by GPT-6.3 Astra</a></b><br>
 A wobbly jelly squid built by GPT-6.3 Astra (routed) in 13 minutes for $5.57.<br>
 <sub>GPT-6.3 Astra（路由）做的一只果冻质感鱿鱼，用时 13 分钟、花费 5.57 美元</sub><br>
 <a href="https://x.com/vib3coded">@vib3coded</a>
-<br><a href="https://x.com/vib3coded/status/2129359644329910463">Post</a> · <a href="https://video.twimg.com/amplify_video/2129358793242787840/vid/avc1/1920x1080/qErKIOfHHCMFdXEo.mp4">Video</a> · 2026-12-05
+<br><a href="https://x.com/vib3coded/status/2129359644329910463">Post</a> · 2026-12-05
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a id="notjazii-466360"></a>
-<a href="https://x.com/notjazii/status/2131472022949466360"><img src="https://pbs.twimg.com/amplify_video_thumb/2131470715316469760/img/-SYCbzsdq8Yd7puy.jpg" width="240" alt="A design showcase with no external assets"></a>
-<br><a href="https://x.com/notjazii/status/2131472022949466360" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/notjazii/status/2131472022949466360"><img src="https://pbs.twimg.com/amplify_video_thumb/2131470715316469760/img/-SYCbzsdq8Yd7puy.jpg" width="240" alt="A design showcase with no external assets"></a><br>
 <b><a href="https://x.com/notjazii/status/2131472022949466360">A design showcase with no external assets</a></b><br>
 A 28-second showcase the author says was made with zero external assets during stealth testing; the post mostly reacts to the launch.<br>
 <sub>一段 28 秒的展示，作者说在灰度测试期间完成，没有任何外部素材；帖子主要是对发布的感想。</sub><br>
@@ -246,8 +224,7 @@ A 28-second showcase the author says was made with zero external assets during s
 </td>
 <td width="33%" valign="top">
 <a id="gigabit-million-486331"></a>
-<a href="https://x.com/gigabit_million/status/2131601732006486331"><img src="https://pbs.twimg.com/amplify_video_thumb/2131600421928210432/img/WPJ5qoOWF6AetvEu.jpg" width="240" alt="A gacha animation from a casual request"></a>
-<br><a href="https://x.com/gigabit_million/status/2131601732006486331" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/gigabit_million/status/2131601732006486331"><img src="https://pbs.twimg.com/amplify_video_thumb/2131600421928210432/img/WPJ5qoOWF6AetvEu.jpg" width="240" alt="A gacha animation from a casual request"></a><br>
 <b><a href="https://x.com/gigabit_million/status/2131601732006486331">A gacha animation from a casual request</a></b><br>
 A 27-second gacha pull animation made from a short request to make one; the author reacts with mild surprise.<br>
 <sub>一段 27 秒的抽卡演出，只用一句要求生成，作者的反应是有些意外。</sub><br>
@@ -257,8 +234,7 @@ A 27-second gacha pull animation made from a short request to make one; the auth
 </td>
 <td width="33%" valign="top">
 <a id="fkadev-377485"></a>
-<a href="https://x.com/fkadev/status/2131529917980377485"><img src="https://pbs.twimg.com/amplify_video_thumb/2131529461313028096/img/pTDiYq-Sz1X5Eyxg.jpg" width="240" alt="A personal website rebuilt"></a>
-<br><a href="https://x.com/fkadev/status/2131529917980377485" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/fkadev/status/2131529917980377485"><img src="https://pbs.twimg.com/amplify_video_thumb/2131529461313028096/img/pTDiYq-Sz1X5Eyxg.jpg" width="240" alt="A personal website rebuilt"></a><br>
 <b><a href="https://x.com/fkadev/status/2131529917980377485">A personal website rebuilt</a></b><br>
 A 139-second walkthrough of the author's website after the model rebuilt it; the post says little more.<br>
 <sub>一段 139 秒的网站演示，是模型重做后的作者网站；帖子没有更多说明。</sub><br>
@@ -269,8 +245,7 @@ A 139-second walkthrough of the author's website after the model rebuilt it; the
 <tr>
 <td width="33%" valign="top">
 <a id="daradoescode-062957"></a>
-<a href="https://x.com/daradoescode/status/2131564283511062957"><img src="https://pbs.twimg.com/amplify_video_thumb/2131563960868515840/img/4PJxAalhpWdUk7l1.jpg" width="240" alt="A design test of Astra against its predecessor"></a>
-<br><a href="https://x.com/daradoescode/status/2131564283511062957" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/daradoescode/status/2131564283511062957"><img src="https://pbs.twimg.com/amplify_video_thumb/2131563960868515840/img/4PJxAalhpWdUk7l1.jpg" width="240" alt="A design test of Astra against its predecessor"></a><br>
 <b><a href="https://x.com/daradoescode/status/2131564283511062957">A design test of Astra against its predecessor</a></b><br>
 A 35-second design demo; the author says Astra is much better at design than its predecessor but still leans on defaults they don't like.<br>
 <sub>一段 35 秒设计演示；作者说 Astra 设计能力比前代强很多，但仍偏向一些他不喜欢的默认风格。</sub><br>
@@ -279,8 +254,7 @@ A 35-second design demo; the author says Astra is much better at design than its
 </td>
 <td width="33%" valign="top">
 <a id="jshguo-559923"></a>
-<a href="https://x.com/jshguo/status/2131664817752559923"><img src="https://pbs.twimg.com/amplify_video_thumb/2131664189840347136/img/8FFoAhHE83fsfvDH.jpg" width="240" alt="An app that makes endless micrographics"></a>
-<br><a href="https://x.com/jshguo/status/2131664817752559923" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/jshguo/status/2131664817752559923"><img src="https://pbs.twimg.com/amplify_video_thumb/2131664189840347136/img/8FFoAhHE83fsfvDH.jpg" width="240" alt="An app that makes endless micrographics"></a><br>
 <b><a href="https://x.com/jshguo/status/2131664817752559923">An app that makes endless micrographics</a></b><br>
 A small app that generates micrographics without end, which the author built because the style is having a moment.<br>
 <sub>作者趁微型图形正流行，用模型做了个能无限生成这类图形的小应用。</sub><br>
@@ -289,8 +263,7 @@ A small app that generates micrographics without end, which the author built bec
 </td>
 <td width="33%" valign="top">
 <a id="nezumi-uranai-309844"></a>
-<a href="https://x.com/nezumi_uranai/status/2131749275210309844"><img src="https://pbs.twimg.com/amplify_video_thumb/2131749224014565376/img/a4TWKOmUcwGo48Vu.jpg" width="240" alt="A fortune-telling app from one short request"></a>
-<br><a href="https://x.com/nezumi_uranai/status/2131749275210309844" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/nezumi_uranai/status/2131749275210309844"><img src="https://pbs.twimg.com/amplify_video_thumb/2131749224014565376/img/a4TWKOmUcwGo48Vu.jpg" width="240" alt="A fortune-telling app from one short request"></a><br>
 <b><a href="https://x.com/nezumi_uranai/status/2131749275210309844">A fortune-telling app from one short request</a></b><br>
 A fortune-telling app that the author says appeared within seconds from the prompt to make one; the video is 12 seconds.<br>
 <sub>一个占卜应用，作者说只下了一句做占卜应用的指令，几秒就出来了；视频 12 秒。</sub><br>
@@ -302,8 +275,7 @@ A fortune-telling app that the author says appeared within seconds from the prom
 <tr>
 <td width="33%" valign="top">
 <a id="web3niels-133711"></a>
-<a href="https://x.com/Web3Niels/status/2131924022531133711"><img src="https://pbs.twimg.com/amplify_video_thumb/2131916140704047105/img/1mUsrtlk1nLDUOqI.jpg" width="240" alt="An interactive lo-fi website"></a>
-<br><a href="https://x.com/Web3Niels/status/2131924022531133711" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/Web3Niels/status/2131924022531133711"><img src="https://pbs.twimg.com/amplify_video_thumb/2131916140704047105/img/1mUsrtlk1nLDUOqI.jpg" width="240" alt="An interactive lo-fi website"></a><br>
 <b><a href="https://x.com/Web3Niels/status/2131924022531133711">An interactive lo-fi website</a></b><br>
 An interactive lo-fi website the author built for fun, shown in an 18-second clip.<br>
 <sub>作者闲来无事做的可互动 lo-fi 网站，视频 18 秒。</sub><br>
@@ -312,8 +284,7 @@ An interactive lo-fi website the author built for fun, shown in an 18-second cli
 </td>
 <td width="33%" valign="top">
 <a id="nayuengin-068393"></a>
-<a href="https://x.com/nayuengin/status/2131523629599068393"><img src="https://pbs.twimg.com/amplify_video_thumb/2131523162789806080/img/ObDseBuHtdUXarFm.jpg" width="240" alt="Eight different websites generated on the spot"></a>
-<br><a href="https://x.com/nayuengin/status/2131523629599068393" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/nayuengin/status/2131523629599068393"><img src="https://pbs.twimg.com/amplify_video_thumb/2131523162789806080/img/ObDseBuHtdUXarFm.jpg" width="240" alt="Eight different websites generated on the spot"></a><br>
 <b><a href="https://x.com/nayuengin/status/2131523629599068393">Eight different websites generated on the spot</a></b><br>
 The author asked the model for 8 different websites straight out, without references, to test its web design; a demo is linked.<br>
 <sub>作者想看模型的网页设计能力，让它不参考任何东西当场做了 8 种不同的网站；附演示链接。</sub><br>
@@ -322,8 +293,7 @@ The author asked the model for 8 different websites straight out, without refere
 </td>
 <td width="33%" valign="top">
 <a id="koppkev-387987"></a>
-<a href="https://x.com/koppkev/status/2131738767455387987"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131738546948149248/pu/img/YlPEzvu9rFOjLHj4.jpg" width="240" alt="Three versions of one website, with and without design skills"></a>
-<br><a href="https://x.com/koppkev/status/2131738767455387987" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/koppkev/status/2131738767455387987"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131738546948149248/pu/img/YlPEzvu9rFOjLHj4.jpg" width="240" alt="Three versions of one website, with and without design skills"></a><br>
 <b><a href="https://x.com/koppkev/status/2131738767455387987">Three versions of one website, with and without design skills</a></b><br>
 A 14-second test of three versions of the same website, one with no design skill and two with design skills; the author is not impressed.<br>
 <sub>一段 14 秒的测试：同一网站的三个版本，一个没用设计技能，两个用了；作者并不满意。</sub><br>
@@ -334,8 +304,7 @@ A 14-second test of three versions of the same website, one with no design skill
 <tr>
 <td width="33%" valign="top">
 <a id="korodesign-154175"></a>
-<a href="https://x.com/korodesign/status/2131712937610154175"><img src="https://pbs.twimg.com/amplify_video_thumb/2131712649859846144/img/cXDl_vb5lATxfZ9M.jpg" width="240" alt="A site to prove the 3D is modeled in code"></a>
-<br><a href="https://x.com/korodesign/status/2131712937610154175" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/korodesign/status/2131712937610154175"><img src="https://pbs.twimg.com/amplify_video_thumb/2131712649859846144/img/cXDl_vb5lATxfZ9M.jpg" width="240" alt="A site to prove the 3D is modeled in code"></a><br>
 <b><a href="https://x.com/korodesign/status/2131712937610154175">A site to prove the 3D is modeled in code</a></b><br>
 The author modeled a 3D scene only in code, drew it with Three.js, then made an interactive website so doubters can try it; a demo is linked.<br>
 <sub>作者只用代码建模并用 Three.js 渲染 3D 画面，因为有人不信，又做了个可操作的网站，附有演示链接。</sub><br>
@@ -344,8 +313,7 @@ The author modeled a 3D scene only in code, drew it with Three.js, then made an 
 </td>
 <td width="33%" valign="top">
 <a id="yamachan-ai-log-783556"></a>
-<a href="https://x.com/yamachan_ai_log/status/2131730963973783556"><img src="https://pbs.twimg.com/amplify_video_thumb/2131730627049435136/img/9gHqThLEZh6p0KZf.jpg" width="240" alt="A business model turned into HTML slides"></a>
-<br><a href="https://x.com/yamachan_ai_log/status/2131730963973783556" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/yamachan_ai_log/status/2131730963973783556"><img src="https://pbs.twimg.com/amplify_video_thumb/2131730627049435136/img/9gHqThLEZh6p0KZf.jpg" width="240" alt="A business model turned into HTML slides"></a><br>
 <b><a href="https://x.com/yamachan_ai_log/status/2131730963973783556">A business model turned into HTML slides</a></b><br>
 From pasted text the model produced HTML slides explaining a business model, drawing UI icons and illustrations in detail with few mistakes, per the author.<br>
 <sub>模型根据贴入的文字做出讲解商业模式的 HTML 幻灯片，图标和插图画得细，作者说几乎没有偏差。</sub><br>
@@ -354,8 +322,7 @@ From pasted text the model produced HTML slides explaining a business model, dra
 </td>
 <td width="33%" valign="top">
 <a id="titepommee-126519"></a>
-<a href="https://x.com/titepommee/status/2132871345281126519"><img src="https://pbs.twimg.com/amplify_video_thumb/2132871268902776832/img/PLXmHb6GwkMjn2CI.jpg" width="240" alt="An interactive 3D soda-can landing page"></a>
-<br><a href="https://x.com/titepommee/status/2132871345281126519" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/titepommee/status/2132871345281126519"><img src="https://pbs.twimg.com/amplify_video_thumb/2132871268902776832/img/PLXmHb6GwkMjn2CI.jpg" width="240" alt="An interactive 3D soda-can landing page"></a><br>
 <b><a href="https://x.com/titepommee/status/2132871345281126519">An interactive 3D soda-can landing page</a></b><br>
 An interactive 3D landing page built with GPT-6.3 Astra and Three.js, where you can tilt the can, play with droplets and shake the browser until the can bursts.<br>
 <sub>用 GPT-6.3 Astra 和 Three.js 做的可交互 3D 落地页，可以倾斜汽水罐、拨弄水珠，还能摇晃浏览器直到罐子爆开。</sub><br>
@@ -366,8 +333,7 @@ An interactive 3D landing page built with GPT-6.3 Astra and Three.js, where you 
 <tr>
 <td width="33%" valign="top">
 <a id="kplikethebird-842345"></a>
-<a href="https://x.com/kplikethebird/status/2131467795992842345"><img src="https://pbs.twimg.com/amplify_video_thumb/2131465825940869120/img/hwyeFQ-1tEWM7llQ.jpg" width="240" alt="An interactive tour refined over several feedback rounds"></a>
-<br><a href="https://x.com/kplikethebird/status/2131467795992842345" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/kplikethebird/status/2131467795992842345"><img src="https://pbs.twimg.com/amplify_video_thumb/2131465825940869120/img/hwyeFQ-1tEWM7llQ.jpg" width="240" alt="An interactive tour refined over several feedback rounds"></a><br>
 <b><a href="https://x.com/kplikethebird/status/2131467795992842345">An interactive tour refined over several feedback rounds</a></b><br>
 A guided tour that took several rounds of feedback and some time in persistent mode; the author compares it with Opus 5.5 and Claude Fable, and a demo is linked.<br>
 <sub>一个交互式导览，经过多轮反馈并用了一段持久模式；作者与 Opus 5.5 和 Claude Fable 做了对比，附演示链接。</sub><br>
@@ -376,8 +342,7 @@ A guided tour that took several rounds of feedback and some time in persistent m
 </td>
 <td width="33%" valign="top">
 <a id="iamtanzil-944398"></a>
-<a href="https://x.com/iamtanzil_/status/2131976786556944398"><img src="https://pbs.twimg.com/amplify_video_thumb/2131976420545138688/img/hXwMn6ZtMF5JphO1.jpg" width="240" alt="Web design from Astra plus GPT Image 2.6"></a>
-<br><a href="https://x.com/iamtanzil_/status/2131976786556944398" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/iamtanzil_/status/2131976786556944398"><img src="https://pbs.twimg.com/amplify_video_thumb/2131976420545138688/img/hXwMn6ZtMF5JphO1.jpg" width="240" alt="Web design from Astra plus GPT Image 2.6"></a><br>
 <b><a href="https://x.com/iamtanzil_/status/2131976786556944398">Web design from Astra plus GPT Image 2.6</a></b><br>
 A 27-second web design demo made by pairing the model with GPT Image 2.6.<br>
 <sub>一段 27 秒的网页设计演示，模型与 GPT Image 2.6 搭配完成。</sub><br>
@@ -386,8 +351,7 @@ A 27-second web design demo made by pairing the model with GPT Image 2.6.<br>
 </td>
 <td width="33%" valign="top">
 <a id="heyyashd-298762"></a>
-<a href="https://x.com/heyyashd/status/2131550243976298762"><img src="https://pbs.twimg.com/media/HZK860VbAAAFcNt.jpg" width="240" alt="A website hero section from one prompt"></a>
-<br>
+<a href="https://x.com/heyyashd/status/2131550243976298762"><img src="https://pbs.twimg.com/media/HZK860VbAAAFcNt.jpg" width="240" alt="A website hero section from one prompt"></a><br>
 <b><a href="https://x.com/heyyashd/status/2131550243976298762">A website hero section from one prompt</a></b><br>
 A website hero section that the author says came from one prompt, shown in a 30-second clip.<br>
 <sub>一个网站首屏，作者说一条提示词做成，附 30 秒演示。</sub><br>
@@ -399,17 +363,15 @@ A website hero section that the author says came from one prompt, shown in a 30-
 <td width="33%" valign="top">
 <a id="finiyang-685831"></a>
 <p><em>No still preview</em></p>
-<a href="https://video.twimg.com/amplify_video/2130656173070368768/vid/avc1/1920x1080/7p_DcYn1AcKeonX8.mp4" title="Play the original video"><kbd>▶</kbd></a><br>
 <b><a href="https://x.com/FiniYang/status/2130657478895685831">Jelly pufferfish four ways — GPT-6.3 Astra vs Opus 5.5, MiniMax M4 and Neon</a></b><br>
 The same jelly pufferfish prompt run on GPT-6.3 Astra (max), Claude Opus 5.5 (high), MiniMax M4 (max) and Neon, shown in four panels.<br>
 <sub>同一段果冻河豚提示词，分别用 GPT-6.3 Astra（max）、Claude Opus 5.5（high）、MiniMax M4（max）和 Neon 跑，四宫格并排对比</sub><br>
 <a href="https://x.com/FiniYang">@FiniYang</a>
-<br><a href="https://x.com/FiniYang/status/2130657478895685831">Post</a> · <a href="https://video.twimg.com/amplify_video/2130656173070368768/vid/avc1/1920x1080/7p_DcYn1AcKeonX8.mp4">Video</a> · 2026-12-09
+<br><a href="https://x.com/FiniYang/status/2130657478895685831">Post</a> · 2026-12-09
 </td>
 <td width="33%" valign="top">
 <a id="korodesign-515530"></a>
-<a href="https://x.com/korodesign/status/2131700335127515530"><img src="https://pbs.twimg.com/amplify_video_thumb/2131699615020023808/img/1xaqW_X7rKkLJgdb.jpg" width="240" alt="Image parts split, filled and turned 2.5D in Three.js"></a>
-<br><a href="https://x.com/korodesign/status/2131700335127515530" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/korodesign/status/2131700335127515530"><img src="https://pbs.twimg.com/amplify_video_thumb/2131699615020023808/img/1xaqW_X7rKkLJgdb.jpg" width="240" alt="Image parts split, filled and turned 2.5D in Three.js"></a><br>
 <b><a href="https://x.com/korodesign/status/2131700335127515530">Image parts split, filled and turned 2.5D in Three.js</a></b><br>
 The model split an image into parts, generated the missing areas, did simple 3D modeling and made it 2.5D in Three.js; the clip is about 68 seconds.<br>
 <sub>模型把图片拆成零件、补全缺失部分、做简易 3D 建模，再用 Three.js 做成 2.5D；视频约 68 秒。</sub><br>
@@ -418,8 +380,7 @@ The model split an image into parts, generated the missing areas, did simple 3D 
 </td>
 <td width="33%" valign="top">
 <a id="0xgoldtooth-257495"></a>
-<a href="https://x.com/0xGoldTooth/status/2131722422487257495"><img src="https://pbs.twimg.com/amplify_video_thumb/2131717781095612416/img/mUbfoj0me50Mt1ag.jpg" width="240" alt="A website built from Astra and Nano Banana 3"></a>
-<br><a href="https://x.com/0xGoldTooth/status/2131722422487257495" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/0xGoldTooth/status/2131722422487257495"><img src="https://pbs.twimg.com/amplify_video_thumb/2131717781095612416/img/mUbfoj0me50Mt1ag.jpg" width="240" alt="A website built from Astra and Nano Banana 3"></a><br>
 <b><a href="https://x.com/0xGoldTooth/status/2131722422487257495">A website built from Astra and Nano Banana 3</a></b><br>
 A website where Nano Banana 3 made the visuals and Astra did design and code; the author wrote no code and says the site cost $7.77.<br>
 <sub>一个网站：视觉由 Nano Banana 3 完成，设计和代码由 Astra 完成；作者没写代码，说花费 7.77 美元。</sub><br>
@@ -430,8 +391,7 @@ A website where Nano Banana 3 made the visuals and Astra did design and code; th
 <tr>
 <td width="33%" valign="top">
 <a id="mirochill-256878"></a>
-<a href="https://x.com/mirochill/status/2129626507878256878"><img src="https://pbs.twimg.com/amplify_video_thumb/2129626442589761536/img/VmIgY5c3z7Bw4x9H.jpg" width="240" alt="A design shown as fixing design slop"></a>
-<br><a href="https://x.com/mirochill/status/2129626507878256878" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/mirochill/status/2129626507878256878"><img src="https://pbs.twimg.com/amplify_video_thumb/2129626442589761536/img/VmIgY5c3z7Bw4x9H.jpg" width="240" alt="A design shown as fixing design slop"></a><br>
 <b><a href="https://x.com/mirochill/status/2129626507878256878">A design shown as fixing design slop</a></b><br>
 A nearly 2-minute video of interface designs; the author says the model will finally fix the generic design look of OpenAI's models.<br>
 <sub>一段近 2 分钟的界面设计视频；作者说该模型终于会改掉 OpenAI 模型千篇一律的设计感。</sub><br>
@@ -440,8 +400,7 @@ A nearly 2-minute video of interface designs; the author says the model will fin
 </td>
 <td width="33%" valign="top">
 <a id="korodesign-563099"></a>
-<a href="https://x.com/korodesign/status/2132026382838563099"><img src="https://pbs.twimg.com/amplify_video_thumb/2132016624140255232/img/hoSCc0ZetA25Dr8N.jpg" width="240" alt="A printable PNG and 3D HTML you can download"></a>
-<br><a href="https://x.com/korodesign/status/2132026382838563099" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/korodesign/status/2132026382838563099"><img src="https://pbs.twimg.com/amplify_video_thumb/2132016624140255232/img/hoSCc0ZetA25Dr8N.jpg" width="240" alt="A printable PNG and 3D HTML you can download"></a><br>
 <b><a href="https://x.com/korodesign/status/2132026382838563099">A printable PNG and 3D HTML you can download</a></b><br>
 A 24-second demo of a design offered as a print-ready PNG and a 3D HTML for the web, built with Three.js; the author asks people to test that it scans.<br>
 <sub>一段 24 秒的演示，设计可下载为印刷用 PNG 和网页用 3D HTML，用 Three.js 做成；作者请大家试试能否被识别。</sub><br>
@@ -450,8 +409,7 @@ A 24-second demo of a design offered as a print-ready PNG and a 3D HTML for the 
 </td>
 <td width="33%" valign="top">
 <a id="argofowl-195549"></a>
-<a href="https://x.com/argofowl/status/2131763221208195549"><img src="https://pbs.twimg.com/amplify_video_thumb/2131762731506335744/img/yuLtmOtlZQ1VHPIS.jpg" width="240" alt="A macOS app that slices a window into live pieces"></a>
-<br><a href="https://x.com/argofowl/status/2131763221208195549" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/argofowl/status/2131763221208195549"><img src="https://pbs.twimg.com/amplify_video_thumb/2131762731506335744/img/yuLtmOtlZQ1VHPIS.jpg" width="240" alt="A macOS app that slices a window into live pieces"></a><br>
 <b><a href="https://x.com/argofowl/status/2131763221208195549">A macOS app that slices a window into live pieces</a></b><br>
 A native macOS app where you slice a window into pieces, each a real macOS window with its own physics, with a playing video staying in sync across all.<br>
 <sub>一个原生 macOS 应用：可以把窗口切成碎片，每片都是真实的 macOS 窗口，有各自的物理效果，播放中的视频在所有碎片间保持同步。</sub><br>
@@ -462,8 +420,7 @@ A native macOS app where you slice a window into pieces, each a real macOS windo
 <tr>
 <td width="33%" valign="top">
 <a id="animatesyukifan-124825"></a>
-<a href="https://x.com/AnimatesYukiFan/status/2132052630994124825"><img src="https://pbs.twimg.com/amplify_video_thumb/2132052590515081217/img/oslF98QWK1QXdHiD.jpg" width="240" alt="A piece built from one character sheet"></a>
-<br><a href="https://x.com/AnimatesYukiFan/status/2132052630994124825" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/AnimatesYukiFan/status/2132052630994124825"><img src="https://pbs.twimg.com/amplify_video_thumb/2132052590515081217/img/oslF98QWK1QXdHiD.jpg" width="240" alt="A piece built from one character sheet"></a><br>
 <b><a href="https://x.com/AnimatesYukiFan/status/2132052630994124825">A piece built from one character sheet</a></b><br>
 A 15-second clip of something built from a single character sheet, with the author giving only plain-language instructions from a phone.<br>
 <sub>一段 15 秒的视频，作品依据一张角色设定图做成，作者只在手机上用自然语言下指令，帖子没说更多。</sub><br>
@@ -472,8 +429,7 @@ A 15-second clip of something built from a single character sheet, with the auth
 </td>
 <td width="33%" valign="top">
 <a id="798145343h-185993"></a>
-<a href="https://x.com/798145343h/status/2131646396684185993"><img src="https://pbs.twimg.com/amplify_video_thumb/2131646071264976896/img/Uou-9y7-waqpCAIx.jpg" width="240" alt="A 3D web page finished in ten minutes"></a>
-<br><a href="https://x.com/798145343h/status/2131646396684185993" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/798145343h/status/2131646396684185993"><img src="https://pbs.twimg.com/amplify_video_thumb/2131646071264976896/img/Uou-9y7-waqpCAIx.jpg" width="240" alt="A 3D web page finished in ten minutes"></a><br>
 <b><a href="https://x.com/798145343h/status/2131646396684185993">A 3D web page finished in ten minutes</a></b><br>
 A web page with 3D effects that the author says took about ten minutes, using prompts another model wrote for it; the clip is 28 seconds.<br>
 <sub>一个带 3D 效果的网页，作者说用另一个模型写的提示词，约十分钟完成；视频 28 秒。</sub><br>
@@ -482,8 +438,7 @@ A web page with 3D effects that the author says took about ten minutes, using pr
 </td>
 <td width="33%" valign="top">
 <a id="efferdco-350586"></a>
-<a href="https://x.com/efferdco/status/2131660952089350586"><img src="https://pbs.twimg.com/amplify_video_thumb/2131660912235053056/img/0Y9YSk0WUDtg2iOd.jpg" width="240" alt="A full dashboard from one prompt"></a>
-<br><a href="https://x.com/efferdco/status/2131660952089350586" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/efferdco/status/2131660952089350586"><img src="https://pbs.twimg.com/amplify_video_thumb/2131660912235053056/img/0Y9YSk0WUDtg2iOd.jpg" width="240" alt="A full dashboard from one prompt"></a><br>
 <b><a href="https://x.com/efferdco/status/2131660952089350586">A full dashboard from one prompt</a></b><br>
 A dashboard built on shadcn/ui with efferd blocks, shown in a 7-second clip; the author says it took one prompt.<br>
 <sub>一个基于 shadcn/ui 和 efferd 组件块搭起来的仪表盘，视频 7 秒；作者说只用了一个提示词。</sub><br>
@@ -494,8 +449,7 @@ A dashboard built on shadcn/ui with efferd blocks, shown in a 7-second clip; the
 <tr>
 <td width="33%" valign="top">
 <a id="wjayesh-624943"></a>
-<a href="https://x.com/wjayesh/status/2131717450521624943"><img src="https://pbs.twimg.com/amplify_video_thumb/2131647284911988736/img/m_tFDZ2f12KA-xEx.jpg" width="240" alt="A voice-tone visualizer inside the Codex Mac app"></a>
-<br><a href="https://x.com/wjayesh/status/2131717450521624943" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/wjayesh/status/2131717450521624943"><img src="https://pbs.twimg.com/amplify_video_thumb/2131647284911988736/img/m_tFDZ2f12KA-xEx.jpg" width="240" alt="A voice-tone visualizer inside the Codex Mac app"></a><br>
 <b><a href="https://x.com/wjayesh/status/2131717450521624943">A voice-tone visualizer inside the Codex Mac app</a></b><br>
 A 60-second demo of a tool showing how the model interprets the tone of your voice; the author says it is built into the Codex Mac app in one persistent-mode run.<br>
 <sub>一段 60 秒的演示，展示模型如何理解说话语气；作者说它直接做在 Codex Mac 应用里，用了一次 persistent 模式。</sub><br>
@@ -504,8 +458,7 @@ A 60-second demo of a tool showing how the model interprets the tone of your voi
 </td>
 <td width="33%" valign="top">
 <a id="aziz4ai-790589"></a>
-<a href="https://x.com/aziz4ai/status/2131865731641790589"><img src="https://pbs.twimg.com/amplify_video_thumb/2131865557129416704/img/7XM3cxgxW0_IRRzz.jpg" width="240" alt="UI motion made through Halaiapp's MCP"></a>
-<br><a href="https://x.com/aziz4ai/status/2131865731641790589" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/aziz4ai/status/2131865731641790589"><img src="https://pbs.twimg.com/amplify_video_thumb/2131865557129416704/img/7XM3cxgxW0_IRRzz.jpg" width="240" alt="UI motion made through Halaiapp's MCP"></a><br>
 <b><a href="https://x.com/aziz4ai/status/2131865731641790589">UI motion made through Halaiapp's MCP</a></b><br>
 A 45-second piece of motion design made with the model through the MCP of the Halaiapp platform.<br>
 <sub>一段 45 秒的动效设计，通过 Halaiapp 平台的 MCP 由模型制作。</sub><br>
@@ -514,8 +467,7 @@ A 45-second piece of motion design made with the model through the MCP of the Ha
 </td>
 <td width="33%" valign="top">
 <a id="uncle-render-034550"></a>
-<a href="https://x.com/uncle_render/status/2131906169057034550"><img src="https://pbs.twimg.com/amplify_video_thumb/2131906045224325121/img/LV0aWZLAbF2MHF0E.jpg" width="240" alt="An AI architectural render turned into a homepage"></a>
-<br><a href="https://x.com/uncle_render/status/2131906169057034550" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/uncle_render/status/2131906169057034550"><img src="https://pbs.twimg.com/amplify_video_thumb/2131906045224325121/img/LV0aWZLAbF2MHF0E.jpg" width="240" alt="An AI architectural render turned into a homepage"></a><br>
 <b><a href="https://x.com/uncle_render/status/2131906169057034550">An AI architectural render turned into a homepage</a></b><br>
 A 15-second look at an AI architectural visual that Astra also turned into a homepage; the author says no video-generation AI was used.<br>
 <sub>Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作者说没用视频生成 AI。</sub><br>
@@ -526,8 +478,7 @@ A 15-second look at an AI architectural visual that Astra also turned into a hom
 <tr>
 <td width="33%" valign="top">
 <a id="dex-ion10-212155"></a>
-<a href="https://x.com/DEX_ion10/status/2131776447220212155"><img src="https://pbs.twimg.com/amplify_video_thumb/2131775956939591680/img/Hhy8B8YcEcl-uyrG.jpg" width="240" alt="A job portfolio presentation video"></a>
-<br><a href="https://x.com/DEX_ion10/status/2131776447220212155" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/DEX_ion10/status/2131776447220212155"><img src="https://pbs.twimg.com/amplify_video_thumb/2131775956939591680/img/Hhy8B8YcEcl-uyrG.jpg" width="240" alt="A job portfolio presentation video"></a><br>
 <b><a href="https://x.com/DEX_ion10/status/2131776447220212155">A job portfolio presentation video</a></b><br>
 The author had the model make a proof presentation of their job portfolio and says it looked better than what the 6.2 model produced; the clip is 30 seconds.<br>
 <sub>作者让模型为自己的求职作品集做一个证明材料演示，说比 6.2 做得好；视频 30 秒。</sub><br>
@@ -536,8 +487,7 @@ The author had the model make a proof presentation of their job portfolio and sa
 </td>
 <td width="33%" valign="top">
 <a id="clairevo-083497"></a>
-<a href="https://x.com/clairevo/status/2131523754757083497"><img src="https://pbs.twimg.com/amplify_video_thumb/2131523161292480512/img/3iBy5b2-IouHffCA.jpg" width="240" alt="Holiday upgrades to a typewriter writing app"></a>
-<br><a href="https://x.com/clairevo/status/2131523754757083497" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/clairevo/status/2131523754757083497"><img src="https://pbs.twimg.com/amplify_video_thumb/2131523161292480512/img/3iBy5b2-IouHffCA.jpg" width="240" alt="Holiday upgrades to a typewriter writing app"></a><br>
 <b><a href="https://x.com/clairevo/status/2131523754757083497">Holiday upgrades to a typewriter writing app</a></b><br>
 A typewriter-style writing app gets a holiday setting, two new typewriters, cloud saves, Google Docs sync, journal prompts with AI feedback and faster typing.<br>
 <sub>一款打字机风格的写作应用加入节日场景、两台新打字机、登录与云端保存、Google Docs 同步、日记提示与 AI 反馈，打字响应快了 3.6 倍。</sub><br>
@@ -546,8 +496,7 @@ A typewriter-style writing app gets a holiday setting, two new typewriters, clou
 </td>
 <td width="33%" valign="top">
 <a id="mylifcc-010801"></a>
-<a href="https://x.com/mylifcc/status/2131484160024010801"><img src="https://pbs.twimg.com/amplify_video_thumb/2131483874966601728/img/Wa79-aA6G8wbDHyW.jpg" width="240" alt="A front-end demo and a take on Opus 5.5"></a>
-<br><a href="https://x.com/mylifcc/status/2131484160024010801" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/mylifcc/status/2131484160024010801"><img src="https://pbs.twimg.com/amplify_video_thumb/2131483874966601728/img/Wa79-aA6G8wbDHyW.jpg" width="240" alt="A front-end demo and a take on Opus 5.5"></a><br>
 <b><a href="https://x.com/mylifcc/status/2131484160024010801">A front-end demo and a take on Opus 5.5</a></b><br>
 A 42-second clip with the author's opinion that the model fixes OpenAI's weakness at front-end work; the post doesn't describe the clip itself.<br>
 <sub>一段 42 秒的视频，作者认为这个模型补上了 OpenAI 前端的短板；帖子没描述视频本身。</sub><br>
@@ -558,8 +507,7 @@ A 42-second clip with the author's opinion that the model fixes OpenAI's weaknes
 <tr>
 <td width="33%" valign="top">
 <a id="hamerti015-352275"></a>
-<a href="https://x.com/Hamerti015/status/2131943395677352275"><img src="https://pbs.twimg.com/amplify_video_thumb/2131941867470131200/img/hHvIK6PVL_HRPaYC.jpg" width="240" alt="A motion mixing 3D elements and UI animation"></a>
-<br><a href="https://x.com/Hamerti015/status/2131943395677352275" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/Hamerti015/status/2131943395677352275"><img src="https://pbs.twimg.com/amplify_video_thumb/2131941867470131200/img/hHvIK6PVL_HRPaYC.jpg" width="240" alt="A motion mixing 3D elements and UI animation"></a><br>
 <b><a href="https://x.com/Hamerti015/status/2131943395677352275">A motion mixing 3D elements and UI animation</a></b><br>
 A 20-second motion piece mixing 3D elements with UI animation, made by asking Astra for exactly that.<br>
 <sub>一段 20 秒动效，把 3D 元素和 UI 动画混在一起，作者向 Astra 提的就是这个要求。</sub><br>
@@ -568,8 +516,7 @@ A 20-second motion piece mixing 3D elements with UI animation, made by asking As
 </td>
 <td width="33%" valign="top">
 <a id="uru9un-828793"></a>
-<a href="https://x.com/uru9un/status/2131928179283828793"><img src="https://pbs.twimg.com/amplify_video_thumb/2131928139895054336/img/Q-5RFSDBZ2bcVmE9.jpg" width="240" alt="A web page built almost instantly"></a>
-<br><a href="https://x.com/uru9un/status/2131928179283828793" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/uru9un/status/2131928179283828793"><img src="https://pbs.twimg.com/amplify_video_thumb/2131928139895054336/img/Q-5RFSDBZ2bcVmE9.jpg" width="240" alt="A web page built almost instantly"></a><br>
 <b><a href="https://x.com/uru9un/status/2131928179283828793">A web page built almost instantly</a></b><br>
 A 25-second web page that the author says was built almost instantly on request; the post doesn't say what it is.<br>
 <sub>一段 25 秒的网页演示，作者说一提要求几乎立刻就做好；帖子没说是什么网页。</sub><br>
@@ -578,8 +525,7 @@ A 25-second web page that the author says was built almost instantly on request;
 </td>
 <td width="33%" valign="top">
 <a id="gabrielchua-829262"></a>
-<a href="https://x.com/gabrielchua/status/2131484369860829262"><img src="https://pbs.twimg.com/amplify_video_thumb/2131484028125736960/img/cVGYphIPyQfUrjtZ.jpg" width="240" alt="Slides with images rendered entirely in code"></a>
-<br><a href="https://x.com/gabrielchua/status/2131484369860829262" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/gabrielchua/status/2131484369860829262"><img src="https://pbs.twimg.com/amplify_video_thumb/2131484028125736960/img/cVGYphIPyQfUrjtZ.jpg" width="240" alt="Slides with images rendered entirely in code"></a><br>
 <b><a href="https://x.com/gabrielchua/status/2131484369860829262">Slides with images rendered entirely in code</a></b><br>
 A 42-second look at slides made with Astra; the author says no image generation was used and all images were rendered with code.<br>
 <sub>用 Astra 做的幻灯片，演示 42 秒；作者说没用图像生成，所有图像都由代码渲染。</sub><br>
@@ -590,8 +536,7 @@ A 42-second look at slides made with Astra; the author says no image generation 
 <tr>
 <td width="33%" valign="top">
 <a id="halukik-0520-266859"></a>
-<a href="https://x.com/halukik_0520/status/2131645414378266859"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131645177072955392/pu/img/wHCuueFZOKZ3ugeQ.jpg" width="240" alt="A fictional record player site with no images"></a>
-<br><a href="https://x.com/halukik_0520/status/2131645414378266859" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/halukik_0520/status/2131645414378266859"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131645177072955392/pu/img/wHCuueFZOKZ3ugeQ.jpg" width="240" alt="A fictional record player site with no images"></a><br>
 <b><a href="https://x.com/halukik_0520/status/2131645414378266859">A fictional record player site with no images</a></b><br>
 A 29-second product site for a fictional record player; the author says it uses no images or videos and the song is also made in code.<br>
 <sub>一段 29 秒的虚构唱片机产品网站演示；作者说没用图片和视频，歌曲也是用代码做的。</sub><br>
@@ -600,8 +545,7 @@ A 29-second product site for a fictional record player; the author says it uses 
 </td>
 <td width="33%" valign="top">
 <a id="hamidoai1-030426"></a>
-<a href="https://x.com/HamidoAI1/status/2132023585313030426"><img src="https://pbs.twimg.com/amplify_video_thumb/2132023520951427072/img/tAEwEO67jQk2IwEl.jpg" width="240" alt="A clean interactive storefront for Hamido"></a>
-<br><a href="https://x.com/HamidoAI1/status/2132023585313030426" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/HamidoAI1/status/2132023585313030426"><img src="https://pbs.twimg.com/amplify_video_thumb/2132023520951427072/img/tAEwEO67jQk2IwEl.jpg" width="240" alt="A clean interactive storefront for Hamido"></a><br>
 <b><a href="https://x.com/HamidoAI1/status/2132023585313030426">A clean interactive storefront for Hamido</a></b><br>
 An interactive storefront for a brand called Hamido that the author says Astra built in one shot; the clip is 11 seconds.<br>
 <sub>为 Hamido 做的互动店面，作者说 Astra 一次生成；演示 11 秒。</sub><br>
@@ -610,8 +554,7 @@ An interactive storefront for a brand called Hamido that the author says Astra b
 </td>
 <td width="33%" valign="top">
 <a id="maybeflorent-687374"></a>
-<a href="https://x.com/MaybeFlorent/status/2131864746462687374"><img src="https://pbs.twimg.com/amplify_video_thumb/2131863898521268224/img/Dli-nGoX8C7uJ81A.jpg" width="240" alt="Interactive website ideas turned into a demo"></a>
-<br><a href="https://x.com/MaybeFlorent/status/2131864746462687374" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/MaybeFlorent/status/2131864746462687374"><img src="https://pbs.twimg.com/amplify_video_thumb/2131863898521268224/img/Dli-nGoX8C7uJ81A.jpg" width="240" alt="Interactive website ideas turned into a demo"></a><br>
 <b><a href="https://x.com/MaybeFlorent/status/2131864746462687374">Interactive website ideas turned into a demo</a></b><br>
 A 26-second demo of an interactive website; the author gave Astra a few ideas for interactive sites and links the result.<br>
 <sub>一段 26 秒的互动网站演示；作者给了 Astra 几个互动网站的想法，并附上成品链接。</sub><br>
@@ -622,8 +565,7 @@ A 26-second demo of an interactive website; the author gave Astra a few ideas fo
 <tr>
 <td width="33%" valign="top">
 <a id="beingsalluu-821162"></a>
-<a href="https://x.com/beingsalluu/status/2132126915951821162"><img src="https://pbs.twimg.com/amplify_video_thumb/2132126172779880448/img/DHAXHeUZwWbCy_6u.jpg" width="240" alt="A 3D sneaker brand website with a working cart"></a>
-<br><a href="https://x.com/beingsalluu/status/2132126915951821162" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/beingsalluu/status/2132126915951821162"><img src="https://pbs.twimg.com/amplify_video_thumb/2132126172779880448/img/DHAXHeUZwWbCy_6u.jpg" width="240" alt="A 3D sneaker brand website with a working cart"></a><br>
 <b><a href="https://x.com/beingsalluu/status/2132126915951821162">A 3D sneaker brand website with a working cart</a></b><br>
 A sneaker brand site with a 3D shoe hero, scroll animations and a working cart; the author says Astra Max took 1h 14m and about 6.27M Factory credits.<br>
 <sub>球鞋品牌网站，含 3D 鞋子首屏、滚动动画和可用购物车；作者说 Astra Max 跑了 1 小时 14 分、约 627 万 Factory 积分。</sub><br>
@@ -632,8 +574,7 @@ A sneaker brand site with a 3D shoe hero, scroll animations and a working cart; 
 </td>
 <td width="33%" valign="top">
 <a id="melvynx-258518"></a>
-<a href="https://x.com/melvynx/status/2131641998499258518"><img src="https://pbs.twimg.com/amplify_video_thumb/2131641954693980160/img/RQGd1m7aCnl6ZW0v.jpg" width="240" alt="A landing page attempt that fell short"></a>
-<br><a href="https://x.com/melvynx/status/2131641998499258518" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/melvynx/status/2131641998499258518"><img src="https://pbs.twimg.com/amplify_video_thumb/2131641954693980160/img/RQGd1m7aCnl6ZW0v.jpg" width="240" alt="A landing page attempt that fell short"></a><br>
 <b><a href="https://x.com/melvynx/status/2131641998499258518">A landing page attempt that fell short</a></b><br>
 A 32-second clip of a landing page; the author says the model is not good at making landing pages.<br>
 <sub>一段 32 秒的落地页视频；作者说模型不擅长做落地页。</sub><br>
@@ -642,8 +583,7 @@ A 32-second clip of a landing page; the author says the model is not good at mak
 </td>
 <td width="33%" valign="top">
 <a id="motionsitesai-935849"></a>
-<a href="https://x.com/motionsitesai/status/2131961075012935849"><img src="https://pbs.twimg.com/amplify_video_thumb/2131961028099678208/img/c0k0Bzto4m9BNXoh.jpg" width="240" alt="A website motion made from one prompt"></a>
-<br><a href="https://x.com/motionsitesai/status/2131961075012935849" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/motionsitesai/status/2131961075012935849"><img src="https://pbs.twimg.com/amplify_video_thumb/2131961028099678208/img/c0k0Bzto4m9BNXoh.jpg" width="240" alt="A website motion made from one prompt"></a><br>
 <b><a href="https://x.com/motionsitesai/status/2131961075012935849">A website motion made from one prompt</a></b><br>
 A 7-second website motion that the author says was built from one prompt.<br>
 <sub>一段 7 秒网站动效，作者说由一条提示词做成。</sub><br>
@@ -654,8 +594,7 @@ A 7-second website motion that the author says was built from one prompt.<br>
 <tr>
 <td width="33%" valign="top">
 <a id="yasirahmadnoori-291813"></a>
-<a href="https://x.com/yasirahmadnoori/status/2131976038150291813"><img src="https://pbs.twimg.com/amplify_video_thumb/2131975919657013248/img/ki1JUyy0VTQchTwH.jpg" width="240" alt="A Figma design animated by Astra"></a>
-<br><a href="https://x.com/yasirahmadnoori/status/2131976038150291813" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/yasirahmadnoori/status/2131976038150291813"><img src="https://pbs.twimg.com/amplify_video_thumb/2131975919657013248/img/ki1JUyy0VTQchTwH.jpg" width="240" alt="A Figma design animated by Astra"></a><br>
 <b><a href="https://x.com/yasirahmadnoori/status/2131976038150291813">A Figma design animated by Astra</a></b><br>
 A 3-second clip; the author says the design was made in Figma and then animated by Astra.<br>
 <sub>一段 3 秒片段；作者说设计在 Figma 完成，再由 Astra 做成动画。</sub><br>
@@ -664,8 +603,7 @@ A 3-second clip; the author says the design was made in Figma and then animated 
 </td>
 <td width="33%" valign="top">
 <a id="akshitvrma-043626"></a>
-<a href="https://x.com/AkshitVrma/status/2132106679903043626"><img src="https://pbs.twimg.com/amplify_video_thumb/2132106628875145216/img/6qmDl3NOBI2jJ81Q.jpg" width="240" alt="A landing page for an app made in 30 minutes"></a>
-<br><a href="https://x.com/AkshitVrma/status/2132106679903043626" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/AkshitVrma/status/2132106679903043626"><img src="https://pbs.twimg.com/amplify_video_thumb/2132106628875145216/img/6qmDl3NOBI2jJ81Q.jpg" width="240" alt="A landing page for an app made in 30 minutes"></a><br>
 <b><a href="https://x.com/AkshitVrma/status/2132106679903043626">A landing page for an app made in 30 minutes</a></b><br>
 A 22-second look at a landing page for the author's app, given to Astra with a 30-minute time limit.<br>
 <sub>作者把应用交给 Astra，限时 30 分钟做的落地页，演示 22 秒。</sub><br>
@@ -674,8 +612,7 @@ A 22-second look at a landing page for the author's app, given to Astra with a 3
 </td>
 <td width="33%" valign="top">
 <a id="uniuni2923-775721"></a>
-<a href="https://x.com/UniUni2923/status/2131939057093775721"><img src="https://pbs.twimg.com/amplify_video_thumb/2131938118932779008/img/gUVTckShs4sFQ7mV.jpg" width="240" alt="An app for AI image generation and posting to X"></a>
-<br><a href="https://x.com/UniUni2923/status/2131939057093775721" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/UniUni2923/status/2131939057093775721"><img src="https://pbs.twimg.com/amplify_video_thumb/2131938118932779008/img/gUVTckShs4sFQ7mV.jpg" width="240" alt="An app for AI image generation and posting to X"></a><br>
 <b><a href="https://x.com/UniUni2923/status/2131939057093775721">An app for AI image generation and posting to X</a></b><br>
 A 65-second demo of an app for AI image generation and posting to X, made for the author's own use. The author says Astra polished the details of an earlier prototype.<br>
 <sub>一段 65 秒的应用演示，辅助 AI 绘图和发布到 X，作者自用。作者说 Astra 打磨了早先原型的细节。</sub><br>
@@ -686,8 +623,7 @@ A 65-second demo of an app for AI image generation and posting to X, made for th
 <tr>
 <td width="33%" valign="top">
 <a id="nestymee-911276"></a>
-<a href="https://x.com/nestymee/status/2131709138287911276"><img src="https://pbs.twimg.com/amplify_video_thumb/2131707511006994432/img/A4tGoIEcrLDwo3de.jpg" width="240" alt="A 30-year time jump in Cher's closet"></a>
-<br><a href="https://x.com/nestymee/status/2131709138287911276" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/nestymee/status/2131709138287911276"><img src="https://pbs.twimg.com/amplify_video_thumb/2131707511006994432/img/A4tGoIEcrLDwo3de.jpg" width="240" alt="A 30-year time jump in Cher's closet"></a><br>
 <b><a href="https://x.com/nestymee/status/2131709138287911276">A 30-year time jump in Cher's closet</a></b><br>
 A 28-second interactive take on Cher's closet from Clueless jumping 30 years to 2026; the author says it was one shot, with a demo link.<br>
 <sub>一段 28 秒演示，把《独领风骚》里 Cher 的衣柜跳到 30 年后的 2026 年；作者说一次完成，附有演示链接。</sub><br>
@@ -696,8 +632,7 @@ A 28-second interactive take on Cher's closet from Clueless jumping 30 years to 
 </td>
 <td width="33%" valign="top">
 <a id="iamtanzil-719742"></a>
-<a href="https://x.com/iamtanzil_/status/2131790682897719742"><img src="https://pbs.twimg.com/amplify_video_thumb/2131754084520894464/img/Df1ZPow0qFp7T98-.jpg" width="240" alt="A Bruno Simon-style interactive 3D portfolio"></a>
-<br><a href="https://x.com/iamtanzil_/status/2131790682897719742" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/iamtanzil_/status/2131790682897719742"><img src="https://pbs.twimg.com/amplify_video_thumb/2131754084520894464/img/Df1ZPow0qFp7T98-.jpg" width="240" alt="A Bruno Simon-style interactive 3D portfolio"></a><br>
 <b><a href="https://x.com/iamtanzil_/status/2131790682897719742">A Bruno Simon-style interactive 3D portfolio</a></b><br>
 An interactive 3D portfolio site in the style of Bruno Simon's, which the author says came from one prompt.<br>
 <sub>一个 Bruno Simon 风格的互动 3D 作品集网站，作者说一条提示词做成。</sub><br>
@@ -706,8 +641,7 @@ An interactive 3D portfolio site in the style of Bruno Simon's, which the author
 </td>
 <td width="33%" valign="top">
 <a id="imagineart-x-491402"></a>
-<a href="https://x.com/ImagineArt_X/status/2131854470166491402"><img src="https://pbs.twimg.com/amplify_video_thumb/2131853624858828800/img/Aj0YnPPB34QvfWOL.jpg" width="240" alt="Parallax, a browser 3D blocking studio"></a>
-<br><a href="https://x.com/ImagineArt_X/status/2131854470166491402" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/ImagineArt_X/status/2131854470166491402"><img src="https://pbs.twimg.com/amplify_video_thumb/2131853624858828800/img/Aj0YnPPB34QvfWOL.jpg" width="240" alt="Parallax, a browser 3D blocking studio"></a><br>
 <b><a href="https://x.com/ImagineArt_X/status/2131854470166491402">Parallax, a browser 3D blocking studio</a></b><br>
 A 46-second demo of Parallax, a browser 3D blocking studio Astra built; the author says 20 cameras surround one scene, with stills rendered by Nano Banana models.<br>
 <sub>一段 46 秒演示，展示 Astra 做的浏览器 3D 分镜工具 Parallax；作者说一个场景周围放了 20 台相机，静帧由 Nano Banana 系列模型渲染。</sub><br>
@@ -718,8 +652,7 @@ A 46-second demo of Parallax, a browser 3D blocking studio Astra built; the auth
 <tr>
 <td width="33%" valign="top">
 <a id="ldt0545-981345"></a>
-<a href="https://x.com/LDT0545/status/2131484394556981345"><img src="https://pbs.twimg.com/amplify_video_thumb/2131483668686241792/img/_atmYeq5fuodIFMU.jpg" width="240" alt="A web design demo clip"></a>
-<br><a href="https://x.com/LDT0545/status/2131484394556981345" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/LDT0545/status/2131484394556981345"><img src="https://pbs.twimg.com/amplify_video_thumb/2131483668686241792/img/_atmYeq5fuodIFMU.jpg" width="240" alt="A web design demo clip"></a><br>
 <b><a href="https://x.com/LDT0545/status/2131484394556981345">A web design demo clip</a></b><br>
 A 28-second web design demo, posted with a claim that Astra has put web designers out of work; the post doesn't describe the clip.<br>
 <sub>一段 28 秒的网页设计演示，配文称 Astra 抢了网页设计师的饭碗；帖子没描述内容。</sub><br>
@@ -728,8 +661,7 @@ A 28-second web design demo, posted with a claim that Astra has put web designer
 </td>
 <td width="33%" valign="top">
 <a id="densitylucky-292058"></a>
-<a href="https://x.com/Densitylucky/status/2131483116158292058"><img src="https://pbs.twimg.com/amplify_video_thumb/2131482770094563328/img/HWgDtoREvtXZ-ayq.jpg" width="240" alt="Starfield Studio, a painting app that redraws a nebula"></a>
-<br><a href="https://x.com/Densitylucky/status/2131483116158292058" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/Densitylucky/status/2131483116158292058"><img src="https://pbs.twimg.com/amplify_video_thumb/2131482770094563328/img/HWgDtoREvtXZ-ayq.jpg" width="240" alt="Starfield Studio, a painting app that redraws a nebula"></a><br>
 <b><a href="https://x.com/Densitylucky/status/2131483116158292058">Starfield Studio, a painting app that redraws a nebula</a></b><br>
 A Chinese painting app with 6 custom brushes, live color picking and screen recording that repaints a 1080x1350 nebula in 218 strokes; the author says one shot.<br>
 <sub>一个中文绘画应用，有 6 种笔刷、实时取色和录屏，用 218 笔从黑画布重画 1080×1350 的星云；作者说一次生成。</sub><br>
@@ -738,8 +670,7 @@ A Chinese painting app with 6 custom brushes, live color picking and screen reco
 </td>
 <td width="33%" valign="top">
 <a id="jamesperkins-391104"></a>
-<a href="https://x.com/jamesperkins/status/2131577434386391104"><img src="https://pbs.twimg.com/amplify_video_thumb/2131576986057224192/img/2IyDy-Yyaot3DQSl.jpg" width="240" alt="A launch video in the style of Unkey"></a>
-<br><a href="https://x.com/jamesperkins/status/2131577434386391104" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/jamesperkins/status/2131577434386391104"><img src="https://pbs.twimg.com/amplify_video_thumb/2131576986057224192/img/2IyDy-Yyaot3DQSl.jpg" width="240" alt="A launch video in the style of Unkey"></a><br>
 <b><a href="https://x.com/jamesperkins/status/2131577434386391104">A launch video in the style of Unkey</a></b><br>
 A 30-second launch video for private app-to-app connections, in the same style and design as Unkey, made from one prompt.<br>
 <sub>一段 30 秒发布视频，介绍应用间私有连接，风格和设计仿照 Unkey，由一条提示词做成。</sub><br>
@@ -751,8 +682,7 @@ A 30-second launch video for private app-to-app connections, in the same style a
 <tr>
 <td width="33%" valign="top">
 <a id="veleria-ai-012450"></a>
-<a href="https://x.com/veleria_ai/status/2131737627712012450"><img src="https://pbs.twimg.com/amplify_video_thumb/2131737575702536192/img/5K8zKcfEXs8r0Hk8.jpg" width="240" alt="A site redesign from just the URL"></a>
-<br><a href="https://x.com/veleria_ai/status/2131737627712012450" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/veleria_ai/status/2131737627712012450"><img src="https://pbs.twimg.com/amplify_video_thumb/2131737575702536192/img/5K8zKcfEXs8r0Hk8.jpg" width="240" alt="A site redesign from just the URL"></a><br>
 <b><a href="https://x.com/veleria_ai/status/2131737627712012450">A site redesign from just the URL</a></b><br>
 A 20-second website demo. The author says the model was given only the website and no other instructions.<br>
 <sub>一段 20 秒的网站演示。作者说只给了模型网站本身，没有其他指示。</sub><br>
@@ -761,8 +691,7 @@ A 20-second website demo. The author says the model was given only the website a
 </td>
 <td width="33%" valign="top">
 <a id="duange6099-695421"></a>
-<a href="https://x.com/duange6099/status/2131934507024695421"><img src="https://pbs.twimg.com/amplify_video_thumb/2131934047987535872/img/vmIsP_jyI6fc5GHg.jpg" width="240" alt="A product landing page redesign for sales"></a>
-<br><a href="https://x.com/duange6099/status/2131934507024695421" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/duange6099/status/2131934507024695421"><img src="https://pbs.twimg.com/amplify_video_thumb/2131934047987535872/img/vmIsP_jyI6fc5GHg.jpg" width="240" alt="A product landing page redesign for sales"></a><br>
 <b><a href="https://x.com/duange6099/status/2131934507024695421">A product landing page redesign for sales</a></b><br>
 A 76-second look at a sales landing page the author redid with GPT-6.3; the author says clients praised the improved look.<br>
 <sub>一段 76 秒的带货页面展示，作者用 GPT-6.3 改版，说客户都夸审美提高了。</sub><br>
@@ -771,8 +700,7 @@ A 76-second look at a sales landing page the author redid with GPT-6.3; the auth
 </td>
 <td width="33%" valign="top">
 <a id="nana-ai-diary-307123"></a>
-<a href="https://x.com/nana_ai_diary/status/2131954765697307123"><img src="https://pbs.twimg.com/amplify_video_thumb/2131683179631427584/img/Q-EgyiohbJaNkIjA.jpg" width="240" alt="An interactive 3D page recreated from a hand video"></a>
-<br><a href="https://x.com/nana_ai_diary/status/2131954765697307123" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/nana_ai_diary/status/2131954765697307123"><img src="https://pbs.twimg.com/amplify_video_thumb/2131683179631427584/img/Q-EgyiohbJaNkIjA.jpg" width="240" alt="An interactive 3D page recreated from a hand video"></a><br>
 <b><a href="https://x.com/nana_ai_diary/status/2131954765697307123">An interactive 3D page recreated from a hand video</a></b><br>
 An interactive 3D web page recreated 1:1 in pure Three.js code from a video of a creator's hand; the post says the model now understands video.<br>
 <sub>用纯 Three.js 代码，根据一段创作者的手部视频 1:1 复刻的可交互 3D 网页；帖子说模型真的能理解视频了。</sub><br>
@@ -783,8 +711,7 @@ An interactive 3D web page recreated 1:1 in pure Three.js code from a video of a
 <tr>
 <td width="33%" valign="top">
 <a id="az1992albert-424331"></a>
-<a href="https://x.com/Az1992Albert/status/2131669387132424331"><img src="https://pbs.twimg.com/amplify_video_thumb/2131666539720089600/img/TjrvKOMK6oNIRaZY.jpg" width="240" alt="A video made from three screen recordings"></a>
-<br><a href="https://x.com/Az1992Albert/status/2131669387132424331" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/Az1992Albert/status/2131669387132424331"><img src="https://pbs.twimg.com/amplify_video_thumb/2131666539720089600/img/TjrvKOMK6oNIRaZY.jpg" width="240" alt="A video made from three screen recordings"></a><br>
 <b><a href="https://x.com/Az1992Albert/status/2131669387132424331">A video made from three screen recordings</a></b><br>
 A 19-second video that the author says Astra made in minutes from just three screen recordings.<br>
 <sub>一段 19 秒视频，作者说 Astra 只用三段屏幕录制几分钟就做成。</sub><br>
@@ -793,8 +720,7 @@ A 19-second video that the author says Astra made in minutes from just three scr
 </td>
 <td width="33%" valign="top">
 <a id="phatlines-340582"></a>
-<a href="https://x.com/Phatlines_/status/2131725497407340582"><img src="https://pbs.twimg.com/amplify_video_thumb/2131692005411430400/img/_UOC_OQlxHDSk3vB.jpg" width="240" alt="An app built with Astra and Nano Banana 3"></a>
-<br><a href="https://x.com/Phatlines_/status/2131725497407340582" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/Phatlines_/status/2131725497407340582"><img src="https://pbs.twimg.com/amplify_video_thumb/2131692005411430400/img/_UOC_OQlxHDSk3vB.jpg" width="240" alt="An app built with Astra and Nano Banana 3"></a><br>
 <b><a href="https://x.com/Phatlines_/status/2131725497407340582">An app built with Astra and Nano Banana 3</a></b><br>
 A short 4-second clip of something the author built with just two tools, Astra and Nano Banana 3; the post doesn't say what it is.<br>
 <sub>作者只用 Astra 和 Nano Banana 3 两个工具做出的东西，4 秒短片，帖子没说具体是什么。</sub><br>
@@ -803,8 +729,7 @@ A short 4-second clip of something the author built with just two tools, Astra a
 </td>
 <td width="33%" valign="top">
 <a id="2201660-arora-587560"></a>
-<a href="https://x.com/2201660_arora/status/2131644974995587560"><img src="https://pbs.twimg.com/amplify_video_thumb/2131644630337036288/img/EG1jcJ8ZfK3e7w6y.jpg" width="240" alt="A website cloned from one URL"></a>
-<br><a href="https://x.com/2201660_arora/status/2131644974995587560" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/2201660_arora/status/2131644974995587560"><img src="https://pbs.twimg.com/amplify_video_thumb/2131644630337036288/img/EG1jcJ8ZfK3e7w6y.jpg" width="240" alt="A website cloned from one URL"></a><br>
 <b><a href="https://x.com/2201660_arora/status/2131644974995587560">A website cloned from one URL</a></b><br>
 The author gave Astra one URL and it cloned the site; the video has 780 rendered frames and original music.<br>
 <sub>作者只给了 Astra 一个网址，它就克隆了这个网站；视频有 780 个渲染帧和原创音乐。</sub><br>
@@ -815,8 +740,7 @@ The author gave Astra one URL and it cloned the site; the video has 780 rendered
 <tr>
 <td width="33%" valign="top">
 <a id="xiaox12xiao-970924"></a>
-<a href="https://x.com/xiaox12xiao/status/2132100646962970924"><img src="https://pbs.twimg.com/amplify_video_thumb/2132099920786329600/img/B26xVkCAlklqBuN0.jpg" width="240" alt="A motion effect from one sentence with the pixelcore skill"></a>
-<br><a href="https://x.com/xiaox12xiao/status/2132100646962970924" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/xiaox12xiao/status/2132100646962970924"><img src="https://pbs.twimg.com/amplify_video_thumb/2132099920786329600/img/B26xVkCAlklqBuN0.jpg" width="240" alt="A motion effect from one sentence with the pixelcore skill"></a><br>
 <b><a href="https://x.com/xiaox12xiao/status/2132100646962970924">A motion effect from one sentence with the pixelcore skill</a></b><br>
 A 10-second motion effect that the author says came from one sentence with the piexlcore skill, and which they find stronger than Neon's.<br>
 <sub>一段 10 秒动效，作者说用 piexlcore 技能一句话生成，觉得比 Neon 强很多。</sub><br>
@@ -825,8 +749,7 @@ A 10-second motion effect that the author says came from one sentence with the p
 </td>
 <td width="33%" valign="top">
 <a id="chddaniel-315179"></a>
-<a href="https://x.com/chddaniel/status/2131518232662315179"><img src="https://pbs.twimg.com/amplify_video_thumb/2131518214689718272/img/tSDhO6uxR8wt-hT4.jpg" width="240" alt="Web to App: websites into native mobile apps"></a>
-<br><a href="https://x.com/chddaniel/status/2131518232662315179" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/chddaniel/status/2131518232662315179"><img src="https://pbs.twimg.com/amplify_video_thumb/2131518214689718272/img/tSDhO6uxR8wt-hT4.jpg" width="240" alt="Web to App: websites into native mobile apps"></a><br>
 <b><a href="https://x.com/chddaniel/status/2131518232662315179">Web to App: websites into native mobile apps</a></b><br>
 A product announcement pairing Astra 6.3 with a Web to App feature that turns any website into a native mobile app, with a 24-second demo.<br>
 <sub>一则产品公告：把 Astra 6.3 用在 Web to App 功能上，可把任意网站变成原生手机应用，附 24 秒演示。</sub><br>
@@ -835,8 +758,7 @@ A product announcement pairing Astra 6.3 with a Web to App feature that turns an
 </td>
 <td width="33%" valign="top">
 <a id="pinsky-867969"></a>
-<a href="https://x.com/Pinsky/status/2131491261932867969"><img src="https://pbs.twimg.com/amplify_video_thumb/2131491177853796352/img/Yj77JDS92fP_4hAr.jpg" width="240" alt="A revamped 404 page"></a>
-<br><a href="https://x.com/Pinsky/status/2131491261932867969" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/Pinsky/status/2131491261932867969"><img src="https://pbs.twimg.com/amplify_video_thumb/2131491177853796352/img/Yj77JDS92fP_4hAr.jpg" width="240" alt="A revamped 404 page"></a><br>
 <b><a href="https://x.com/Pinsky/status/2131491261932867969">A revamped 404 page</a></b><br>
 An 18-second look at a 404 page the author redid with the model, which they call completely unnecessary.<br>
 <sub>一段 18 秒的视频，展示作者用模型重做的 404 页面，作者称这页其实完全没必要。</sub><br>
@@ -847,8 +769,7 @@ An 18-second look at a 404 page the author redid with the model, which they call
 <tr>
 <td width="33%" valign="top">
 <a id="ceddc-707348"></a>
-<a href="https://x.com/ceddc/status/2131723434392707348"><img src="https://pbs.twimg.com/amplify_video_thumb/2131723090543431680/img/8X4V7shwqa6WGk2Z.jpg" width="240" alt="A portfolio website updated with WebGL"></a>
-<br><a href="https://x.com/ceddc/status/2131723434392707348" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/ceddc/status/2131723434392707348"><img src="https://pbs.twimg.com/amplify_video_thumb/2131723090543431680/img/8X4V7shwqa6WGk2Z.jpg" width="240" alt="A portfolio website updated with WebGL"></a><br>
 <b><a href="https://x.com/ceddc/status/2131723434392707348">A portfolio website updated with WebGL</a></b><br>
 The author's updated portfolio website, built with WebGL, in a 15-second clip with a demo link.<br>
 <sub>作者更新后的个人作品集网站，用 WebGL 制作，附 15 秒演示和演示链接。</sub><br>
@@ -857,8 +778,7 @@ The author's updated portfolio website, built with WebGL, in a 15-second clip wi
 </td>
 <td width="33%" valign="top">
 <a id="argofowl-451709"></a>
-<a href="https://x.com/argofowl/status/2131509313357451709"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504068271210496/img/VTqqxaQOFxoQHQep.jpg" width="240" alt="A website that no longer looks GPT-made"></a>
-<br><a href="https://x.com/argofowl/status/2131509313357451709" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/argofowl/status/2131509313357451709"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504068271210496/img/VTqqxaQOFxoQHQep.jpg" width="240" alt="A website that no longer looks GPT-made"></a><br>
 <b><a href="https://x.com/argofowl/status/2131509313357451709">A website that no longer looks GPT-made</a></b><br>
 A 7-second look at a website made with the model; the author says GPT-built sites used to look poor and this one doesn't.<br>
 <sub>7 秒展示一个用这个模型做的网站；作者说以前 GPT 做的网站很难看，这次不一样了。</sub><br>
@@ -867,8 +787,7 @@ A 7-second look at a website made with the model; the author says GPT-built site
 </td>
 <td width="33%" valign="top">
 <a id="jchammond-459288"></a>
-<a href="https://x.com/Jchammond_/status/2131490937201459288"><img src="https://pbs.twimg.com/amplify_video_thumb/2131490742921269248/img/OZ7ckqJ1N-juWPq8.jpg" width="240" alt="A purchase celebration animation screen"></a>
-<br><a href="https://x.com/Jchammond_/status/2131490937201459288" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/Jchammond_/status/2131490937201459288"><img src="https://pbs.twimg.com/amplify_video_thumb/2131490742921269248/img/OZ7ckqJ1N-juWPq8.jpg" width="240" alt="A purchase celebration animation screen"></a><br>
 <b><a href="https://x.com/Jchammond_/status/2131490937201459288">A purchase celebration animation screen</a></b><br>
 A short animated thank-you-for-your-purchase screen; the author says the only input was a one-line request for a fun celebration animation.<br>
 <sub>一个简短的“感谢购买”庆祝动画页；作者说除了一句要做个有趣的庆祝动画外，没有其他输入。</sub><br>
@@ -880,8 +799,7 @@ A short animated thank-you-for-your-purchase screen; the author says the only in
 <tr>
 <td width="33%" valign="top">
 <a id="kureakurea01-000928"></a>
-<a href="https://x.com/kureakurea01/status/2131538314843000928"><img src="https://pbs.twimg.com/amplify_video_thumb/2131538286971895808/img/T3x6FLPWZVcLZtM-.jpg" width="240" alt="A shooter game UI and HUD set"></a>
-<br><a href="https://x.com/kureakurea01/status/2131538314843000928" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/kureakurea01/status/2131538314843000928"><img src="https://pbs.twimg.com/amplify_video_thumb/2131538286971895808/img/T3x6FLPWZVcLZtM-.jpg" width="240" alt="A shooter game UI and HUD set"></a><br>
 <b><a href="https://x.com/kureakurea01/status/2131538314843000928">A shooter game UI and HUD set</a></b><br>
 A 20-second demo of a full shooter-stage UI set, with health and mana bars, skill slots, minimap frame, dialogs and pause menu, as one HTML file with CSS animation.<br>
 <sub>一段 20 秒的演示：射击关卡的整套界面，含血量和魔力条、技能栏、小地图框、对话框和暂停菜单，做成带 CSS 动画的单个 HTML 文件。</sub><br>
@@ -891,8 +809,7 @@ A 20-second demo of a full shooter-stage UI set, with health and mana bars, skil
 </td>
 <td width="33%" valign="top">
 <a id="michal-gren-166906"></a>
-<a href="https://x.com/michal_gren/status/2131531894374166906"><img src="https://pbs.twimg.com/amplify_video_thumb/2131531595211292672/img/csK90bUSgI5Xn-SZ.jpg" width="240" alt="A website concept built in 10 minutes"></a>
-<br><a href="https://x.com/michal_gren/status/2131531894374166906" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/michal_gren/status/2131531894374166906"><img src="https://pbs.twimg.com/amplify_video_thumb/2131531595211292672/img/csK90bUSgI5Xn-SZ.jpg" width="240" alt="A website concept built in 10 minutes"></a><br>
 <b><a href="https://x.com/michal_gren/status/2131531894374166906">A website concept built in 10 minutes</a></b><br>
 An 11-second look at a website concept the author tested on the model; they say it took 10 minutes to build but the idea took ten years.<br>
 <sub>一段 11 秒的网站概念演示；作者说搭建用了 10 分钟，但想法花了十年。</sub><br>
@@ -901,8 +818,7 @@ An 11-second look at a website concept the author tested on the model; they say 
 </td>
 <td width="33%" valign="top">
 <a id="theadnaankhan-056318"></a>
-<a href="https://x.com/theadnaankhan/status/2131524364034056318"><img src="https://pbs.twimg.com/amplify_video_thumb/2131518199103451136/img/KhHOlQ2kkEcanWNc.jpg" width="240" alt="An interactive wallpaper app"></a>
-<br><a href="https://x.com/theadnaankhan/status/2131524364034056318" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/theadnaankhan/status/2131524364034056318"><img src="https://pbs.twimg.com/amplify_video_thumb/2131518199103451136/img/KhHOlQ2kkEcanWNc.jpg" width="240" alt="An interactive wallpaper app"></a><br>
 <b><a href="https://x.com/theadnaankhan/status/2131524364034056318">An interactive wallpaper app</a></b><br>
 A 26-second demo of an interactive wallpaper app that the author says came out in one shot, with the video also made by Astra; the code is linked.<br>
 <sub>一段 26 秒的交互壁纸应用演示；作者说一次生成，视频也由 Astra 制作，附有代码链接。</sub><br>
@@ -913,8 +829,7 @@ A 26-second demo of an interactive wallpaper app that the author says came out i
 <tr>
 <td width="33%" valign="top">
 <a id="ayushkumar82274-570631"></a>
-<a href="https://x.com/AYUSHKUMAR82274/status/2131510756663570631"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510446377295872/img/cCDQRDEQvo4UM9Do.jpg" width="240" alt="An interactive furniture store"></a>
-<br><a href="https://x.com/AYUSHKUMAR82274/status/2131510756663570631" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/AYUSHKUMAR82274/status/2131510756663570631"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510446377295872/img/cCDQRDEQvo4UM9Do.jpg" width="240" alt="An interactive furniture store"></a><br>
 <b><a href="https://x.com/AYUSHKUMAR82274/status/2131510756663570631">An interactive furniture store</a></b><br>
 An 87-second clip of a furniture store that the author says is fully interactive; the post gives no more detail.<br>
 <sub>一段 87 秒的视频，展示一家作者称完全可交互的家具店；帖子没有更多说明。</sub><br>
@@ -923,8 +838,7 @@ An 87-second clip of a furniture store that the author says is fully interactive
 </td>
 <td width="33%" valign="top">
 <a id="juanjosc-676667"></a>
-<a href="https://x.com/JuanjoSC/status/2131496757951676667"><img src="https://pbs.twimg.com/amplify_video_thumb/2131496068030308352/img/dpCWmMZH_VPOKfC8.jpg" width="240" alt="A padel-themed demo"></a>
-<br><a href="https://x.com/JuanjoSC/status/2131496757951676667" title="Open the original post"><kbd>▶</kbd></a><br>
+<a href="https://x.com/JuanjoSC/status/2131496757951676667"><img src="https://pbs.twimg.com/amplify_video_thumb/2131496068030308352/img/dpCWmMZH_VPOKfC8.jpg" width="240" alt="A padel-themed demo"></a><br>
 <b><a href="https://x.com/JuanjoSC/status/2131496757951676667">A padel-themed demo</a></b><br>
 A 15-second demo with a link, the author's first test of Astra, aimed at settling a well-known amateur padel argument.<br>
 <sub>一段 15 秒的演示，附链接，是作者对 Astra 的第一次测试，想解决业余帕德尔球里一个常见争议。</sub><br>

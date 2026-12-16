@@ -15,9 +15,7 @@ from catalog import (  # noqa: E402
     DATA_PATH,
     ROOT,
     WORKS_DIR,
-    direct_video_url,
     entries_for_category,
-    is_video_entry,
     load_entries,
     readable_preview_gif,
 )
@@ -166,21 +164,6 @@ def section_blurb(category_id: str, lang: str, total: int, shown: int | None = N
     return f"{text} {featured}".strip()
 
 
-def render_play_badge(entry: dict, lang: str, post_url: str) -> str:
-    """GitHub drops overlay CSS, so the control is a real link with a ▶ keycap."""
-    if not is_video_entry(entry):
-        return ""
-    video = direct_video_url(entry)
-    target = video or post_url
-    if not target.startswith("https://"):
-        return ""
-    if video:
-        label = "播放原视频" if lang == "zh" else "Play the original video"
-    else:
-        label = "打开原帖" if lang == "zh" else "Open the original post"
-    return f'<a href="{html_url(target)}" title="{html_text(label)}"><kbd>▶</kbd></a>'
-
-
 def card_image(entry: dict, preview: str, show_gif: bool) -> str:
     if show_gif:
         gif = readable_preview_gif(entry)
@@ -203,18 +186,14 @@ def render_card(entry: dict, lang: str, *, show_gif: bool = False) -> str:
     author_url = entry.get("author_url") or ""
     preview = entry.get("preview") or ""
     image = card_image(entry, preview, show_gif)
-    badge = render_play_badge(entry, lang, url)
     parts = [f'<a id="{html_text(entry["id"])}"></a>']
     if image:
         parts.append(
-            f'<a href="{html_url(url)}"><img src="{html_url(image)}" width="240" alt="{html_text(title)}"></a>'
+            f'<a href="{html_url(url)}"><img src="{html_url(image)}" width="240" alt="{html_text(title)}"></a><br>'
         )
-        parts.append(f"<br>{badge}<br>" if badge else "<br>")
     else:
         missing = "无静帧预览" if lang == "zh" else "No still preview"
         parts.append(f"<p><em>{missing}</em></p>")
-        if badge:
-            parts.append(f"{badge}<br>")
     parts.append(f'<b><a href="{html_url(url)}">{html_text(title)}</a></b><br>')
     if primary:
         parts.append(f"{html_text(primary)}<br>")
@@ -230,13 +209,6 @@ def render_card(entry: dict, lang: str, *, show_gif: bool = False) -> str:
     if entry.get("demo_url"):
         demo = "演示" if lang == "zh" else "Demo"
         links.append(f'<a href="{html_url(entry["demo_url"])}">{demo}</a>')
-    video = direct_video_url(entry)
-    if video and video != url:
-        label = "视频" if lang == "zh" else "Video"
-        links.append(f'<a href="{html_url(video)}">{label}</a>')
-    elif preview.startswith("https://") and not is_image_preview(preview):
-        label = "视频" if lang == "zh" else "Video"
-        links.append(f'<a href="{html_url(preview)}">{label}</a>')
     if entry.get("date"):
         links.append(html_text(entry["date"]))
     parts.append("<br>" + " · ".join(links))

@@ -10,33 +10,30 @@ Notes and reporting from other people.
 <tr>
 <td width="33%" valign="top">
 <a id="topgamerely-090747"></a>
-<a href="https://x.com/topgamerely/status/2131538301098090747"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131538274065809408/pu/img/UAMv1BpdayyMdx6C.jpg" width="240" alt="A clip of xQc reacting to GPT-6.3 Astra"></a>
-<br><a href="https://video.twimg.com/ext_tw_video/2131538274065809408/pu/vid/avc1/640x360/sW_wz0Yh0sSrTNUs.mp4" title="Play the original video"><kbd>▶</kbd></a><br>
+<a href="https://x.com/topgamerely/status/2131538301098090747"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131538274065809408/pu/img/UAMv1BpdayyMdx6C.jpg" width="240" alt="A clip of xQc reacting to GPT-6.3 Astra"></a><br>
 <b><a href="https://x.com/topgamerely/status/2131538301098090747">A clip of xQc reacting to GPT-6.3 Astra</a></b><br>
 A 54-second clip of streamer xQc saying he loaded the model and put the company card to work; it is a reaction, not a work.<br>
 <sub>主播 xQc 的 54 秒片段，他说自己已用上这个模型并刷着公司卡；这是反应视频，不是作品。</sub><br>
 <a href="https://x.com/topgamerely">@topgamerely</a>
-<br><a href="https://x.com/topgamerely/status/2131538301098090747">Post</a> · <a href="https://video.twimg.com/ext_tw_video/2131538274065809408/pu/vid/avc1/640x360/sW_wz0Yh0sSrTNUs.mp4">Video</a> · 2026-12-11
+<br><a href="https://x.com/topgamerely/status/2131538301098090747">Post</a> · 2026-12-11
 </td>
 <td width="33%" valign="top">
 <a id="the0129-814148"></a>
-<a href="https://x.com/THE0129/status/2131930575191814148"><img src="https://pbs.twimg.com/amplify_video_thumb/2131929993831952384/img/xk4EtJ8Z6t0ovIBZ.jpg" width="240" alt="A one-day review of 6.3 Astra with a 2-minute video"></a>
-<br><a href="https://video.twimg.com/amplify_video/2131929993831952384/vid/avc1/640x360/DrvEkvWRp1y8Ql6s.mp4" title="Play the original video"><kbd>▶</kbd></a><br>
+<a href="https://x.com/THE0129/status/2131930575191814148"><img src="https://pbs.twimg.com/amplify_video_thumb/2131929993831952384/img/xk4EtJ8Z6t0ovIBZ.jpg" width="240" alt="A one-day review of 6.3 Astra with a 2-minute video"></a><br>
 <b><a href="https://x.com/THE0129/status/2131930575191814148">A one-day review of 6.3 Astra with a 2-minute video</a></b><br>
 The author's day-one impressions compared with other subscriptions, plus a clip they say is a two-minute video made on Ultra with very few tokens.<br>
 <sub>作者用一天后的感受，并与其他订阅比较，附一段视频；作者说是在 Ultra 下做的 2 分钟视频，用的 token 很少。</sub><br>
 <a href="https://x.com/THE0129">@THE0129</a>
-<br><a href="https://x.com/THE0129/status/2131930575191814148">Post</a> · <a href="https://video.twimg.com/amplify_video/2131929993831952384/vid/avc1/640x360/DrvEkvWRp1y8Ql6s.mp4">Video</a> · 2026-12-13
+<br><a href="https://x.com/THE0129/status/2131930575191814148">Post</a> · 2026-12-13
 </td>
 <td width="33%" valign="top">
 <a id="ernest-goe-358915"></a>
-<a href="https://x.com/ernest_goe/status/2131600379217358915"><img src="https://pbs.twimg.com/amplify_video_thumb/2131600325471883264/img/vN6QHi8swaqOyBWQ.jpg" width="240" alt="An Astra review run in Medium mode"></a>
-<br><a href="https://video.twimg.com/amplify_video/2131600325471883264/vid/avc1/540x360/WW6NBtZ5zzuF6Mfq.mp4" title="Play the original video"><kbd>▶</kbd></a><br>
+<a href="https://x.com/ernest_goe/status/2131600379217358915"><img src="https://pbs.twimg.com/amplify_video_thumb/2131600325471883264/img/vN6QHi8swaqOyBWQ.jpg" width="240" alt="An Astra review run in Medium mode"></a><br>
 <b><a href="https://x.com/ernest_goe/status/2131600379217358915">An Astra review run in Medium mode</a></b><br>
 A 16-second test; the author says it took 7 minutes 6 seconds on Medium mode and 7% of the 5-hour quota.<br>
 <sub>一段 16 秒测试；作者说在 Medium 模式下用了 7 分 6 秒，占 5 小时额度的 7%。</sub><br>
 <a href="https://x.com/ernest_goe">@ernest_goe</a>
-<br><a href="https://x.com/ernest_goe/status/2131600379217358915">Post</a> · <a href="https://video.twimg.com/amplify_video/2131600325471883264/vid/avc1/540x360/WW6NBtZ5zzuF6Mfq.mp4">Video</a> · 2026-12-12
+<br><a href="https://x.com/ernest_goe/status/2131600379217358915">Post</a> · 2026-12-12
 </td>
 </tr>
 <tr>

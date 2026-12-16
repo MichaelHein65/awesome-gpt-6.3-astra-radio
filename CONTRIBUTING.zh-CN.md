@@ -40,7 +40,7 @@ python3 scripts/add_entry.py \
 - 不重复。添加命令会拒绝 `data/works.jsonl` 里已经有的网址。
 - 不收 NSFW、违法内容，或以骚扰某人为目的的内容。这类会直接删。
 
-静帧留在作者自己的主机上，完整视频也留在那里。视频卡片有一个 ▶。`video_url` 是直接视频文件时，点它打开原视频，否则打开原帖。README 每个分类的精选最多 9 条，两种语言一样；`preview_gif` 有值而且 `assets/previews/<id>.gif` 存在时，精选卡用这段短 GIF 代替静帧。分类页仍是静帧加 ▶。GIF 大约 3 到 4 秒、宽约 320 像素，从作者自己的视频截出来，截的那条 mp4 记在 `video_url`。维护者用 `python3 scripts/make_featured_gifs.py` 更新这些 GIF。视频下不下来就保持静帧，不会编一段画面。不要把别人的整段视频传进仓库。作者要求下架，条目和 GIF 一起撤。
+静帧留在作者自己的主机上，完整视频也留在那里。缩略图和精选 GIF 都链到原帖。`video_url` 只记下 GIF 截自哪条 mp4，页面不把它画成链接：从 GitHub 点开会被拒绝。README 每个分类的精选最多 9 条，两种语言一样；`preview_gif` 有值而且 `assets/previews/<id>.gif` 存在时，精选卡用这段短 GIF 代替静帧。分类页仍用静帧。GIF 大约 3 到 4 秒、宽约 320 像素，从作者自己的视频截出来。维护者用 `python3 scripts/make_featured_gifs.py` 更新这些 GIF。视频下不下来就保持静帧，不会编一段画面。不要把别人的整段视频传进仓库。作者要求下架，条目和 GIF 一起撤。
 
 ## 条目格式
 
