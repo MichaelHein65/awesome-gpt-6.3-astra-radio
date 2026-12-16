@@ -84,7 +84,7 @@ GPT-6.3 Astra 是 OpenAI 面向硬任务的旗舰模型。[模型页](https://de
 
 ### 网站与界面
 
-网页、界面和前端。 这里先列 9 条，共 84 条。
+网页、界面和前端。 这里先列 9 条，共 86 条。
 
 <table>
 <tr>
@@ -136,6 +136,17 @@ GPT-6.3 Astra 是 OpenAI 面向硬任务的旗舰模型。[模型页](https://de
 <br><a href="https://x.com/amirhossein693/status/2131840301811548196">原帖</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="hamidoai1-383337"></a>
+<a href="https://x.com/HamidoAI1/status/2132739224537383337"><img src="https://pbs.twimg.com/amplify_video_thumb/2132739076021170176/img/skMy259g1pztVmZ3.jpg" width="240" alt="酒店套房 3D 交互导览"></a><br>
+<b><a href="https://x.com/HamidoAI1/status/2132739224537383337">酒店套房 3D 交互导览</a></b><br>
+用 GPT 6.3 Astra 做的酒店套房 3D 交互式虚拟导览界面，提供 3D 总览模式，替代静态照片墙。<br>
+<sub>An interactive 3D virtual tour interface for a hotel suite, built with GPT 6.3 Astra, with a 3D overview mode instead of static photo galleries.</sub><br>
+<a href="https://x.com/HamidoAI1">@HamidoAI1</a>
+<br><a href="https://x.com/HamidoAI1/status/2132739224537383337">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="hamidoai1-384153"></a>
 <a href="https://x.com/HamidoAI1/status/2132042244148384153"><img src="https://pbs.twimg.com/amplify_video_thumb/2132042091123322880/img/4T4S1FwNkUtdxFpx.jpg" width="240" alt="豪华地产主视觉概念"></a><br>
 <b><a href="https://x.com/HamidoAI1/status/2132042244148384153">豪华地产主视觉概念</a></b><br>
@@ -144,8 +155,6 @@ GPT-6.3 Astra 是 OpenAI 面向硬任务的旗舰模型。[模型页](https://de
 <a href="https://x.com/HamidoAI1">@HamidoAI1</a>
 <br><a href="https://x.com/HamidoAI1/status/2132042244148384153">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="imax-cinema-280497"></a>
 <a href="https://x.com/IMAX_cinema/status/2131909783947280497"><img src="https://pbs.twimg.com/amplify_video_thumb/2131908736780529664/img/9LhmhscGimGpWGgr.jpg" width="240" alt="可探索 IMAX 影厅的网站"></a><br>
@@ -164,25 +173,16 @@ GPT-6.3 Astra 是 OpenAI 面向硬任务的旗舰模型。[模型页](https://de
 <a href="https://x.com/_adishj">@_adishj</a>
 <br><a href="https://x.com/_adishj/status/2131587424883212452">原帖</a> · 2026-12-12
 </td>
-<td width="33%" valign="top">
-<a id="turingou-010583"></a>
-<a href="https://x.com/turingou/status/2131619679534010583"><img src="https://pbs.twimg.com/amplify_video_thumb/2131619615864401920/img/iMRaNsoOdqoL6FuL.jpg" width="240" alt="一次生成的应用新手引导"></a><br>
-<b><a href="https://x.com/turingou/status/2131619679534010583">一次生成的应用新手引导</a></b><br>
-一段 11 秒的应用新手引导页面；作者说 ultra 模式一次生成。<br>
-<sub>An 11-second app onboarding flow; the author says it was one shot in ultra mode.</sub><br>
-<a href="https://x.com/turingou">@turingou</a>
-<br><a href="https://x.com/turingou/status/2131619679534010583">原帖</a> · 2026-12-12
-</td>
 </tr>
 </table>
 
-[全部 84 条](works/websites-ui.zh-CN.md)
+[全部 86 条](works/websites-ui.zh-CN.md)
 
 <a id="games"></a>
 
 ### 游戏
 
-游戏和可玩的交互。 这里先列 9 条，共 343 条。
+游戏和可玩的交互。 这里先列 9 条，共 361 条。
 
 <table>
 <tr>
@@ -275,13 +275,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 343 条](works/games.zh-CN.md)
+[全部 361 条](works/games.zh-CN.md)
 
 <a id="3d-webgl"></a>
 
 ### 3D 与 WebGL
 
-三维场景、WebGL 和空间作品。 这里先列 9 条，共 557 条。
+三维场景、WebGL 和空间作品。 这里先列 9 条，共 564 条。
 
 <table>
 <tr>
@@ -373,13 +373,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 557 条](works/3d-webgl.zh-CN.md)
+[全部 564 条](works/3d-webgl.zh-CN.md)
 
 <a id="animation-video"></a>
 
 ### 动画与视频
 
-动画、影像和带声音的作品。 这里先列 9 条，共 908 条。
+动画、影像和带声音的作品。 这里先列 9 条，共 920 条。
 
 <table>
 <tr>
@@ -472,13 +472,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 908 条](works/animation-video.zh-CN.md)
+[全部 920 条](works/animation-video.zh-CN.md)
 
 <a id="dataviz"></a>
 
 ### 数据可视化
 
-数据可视化。 这里先列 9 条，共 10 条。
+数据可视化。 这里先列 9 条，共 12 条。
 
 <table>
 <tr>
@@ -501,6 +501,17 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 <br><a href="https://x.com/danicrack18_/status/2131887221187752228">原帖</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="tualatrix-750054"></a>
+<a href="https://x.com/tualatrix/status/2132657241379750054"><img src="https://pbs.twimg.com/amplify_video_thumb/2132657160073228289/img/jSQHaWDPRRsmJbF1.jpg" width="240" alt="PopJSON 库的交互式讲解页"></a><br>
+<b><a href="https://x.com/tualatrix/status/2132657241379750054">PopJSON 库的交互式讲解页</a></b><br>
+GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yyjson 的区别。<br>
+<sub>An interactive web page made by GPT-6.3 Astra that explains how the Swift JSON library PopJSON differs from swift-yyjson.</sub><br>
+<a href="https://x.com/tualatrix">@tualatrix</a>
+<br><a href="https://x.com/tualatrix/status/2132657241379750054">原帖</a> · <a href="https://tutu-studio.github.io/PopJSON">演示</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="antcaveclub-367301"></a>
 <a href="https://x.com/AntCaveClub/status/2131594432877367301"><img src="https://pbs.twimg.com/amplify_video_thumb/2131590459629940736/img/uNXf6DvdNsH2-x2L.jpg" width="240" alt="仅凭一张图推演的比特币三个月走势"></a><br>
 <b><a href="https://x.com/AntCaveClub/status/2131594432877367301">仅凭一张图推演的比特币三个月走势</a></b><br>
@@ -509,8 +520,15 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 <a href="https://x.com/AntCaveClub">@AntCaveClub</a>
 <br><a href="https://x.com/AntCaveClub/status/2131594432877367301">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="cactiium-804518"></a>
+<a href="https://x.com/cactiium/status/2132492145839804518"><img src="https://pbs.twimg.com/amplify_video_thumb/2132484498629505024/img/GiRP0PpOVF3mw-dh.jpg" width="240" alt="zkTLS 交互式讲解"></a><br>
+<b><a href="https://x.com/cactiium/status/2132492145839804518">zkTLS 交互式讲解</a></b><br>
+用 GPT-6.3 Astra 做的 zkTLS 原理交互式讲解，可以在 MPC 和 Proxy 模式间切换，并运行示例资金证明。<br>
+<sub>An interactive explainer of how zkTLS works, built with GPT-6.3 Astra, where you can switch between MPC and Proxy modes and run a sample proof of funds.</sub><br>
+<a href="https://x.com/cactiium">@cactiium</a>
+<br><a href="https://x.com/cactiium/status/2132492145839804518">原帖</a> · 2026-12-14
+</td>
 <td width="33%" valign="top">
 <a id="sadalbert10-040660"></a>
 <a href="https://x.com/SadAlbert10/status/2131489734124040660"><img src="https://pbs.twimg.com/amplify_video_thumb/2131489572886585345/img/ZADHZpIsX6ibplZM.jpg" width="240" alt="Persistent 模式动画"></a><br>
@@ -520,6 +538,8 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 <a href="https://x.com/SadAlbert10">@SadAlbert10</a>
 <br><a href="https://x.com/SadAlbert10/status/2131489734124040660">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bil0090-126659"></a>
 <a href="https://x.com/bil0090/status/2131852766486126659"><img src="https://pbs.twimg.com/amplify_video_thumb/2131852475908943872/img/Y27lVl56FUEC_6Kd.jpg" width="240" alt="各家实验室的 AI 进展时间线"></a><br>
@@ -538,8 +558,6 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 <a href="https://x.com/_nodelay">@_nodelay</a>
 <br><a href="https://x.com/_nodelay/status/2131758916178743682">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rvm0n-453979"></a>
 <a href="https://x.com/rvm0n_/status/2131885467742453979"><img src="https://pbs.twimg.com/amplify_video_thumb/2131883250029064194/img/Tu639NPt6HRmg_8a.jpg" width="240" alt="乐谱可视化"></a><br>
@@ -549,34 +567,16 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 <a href="https://x.com/rvm0n_">@rvm0n_</a>
 <br><a href="https://x.com/rvm0n_/status/2131885467742453979">原帖</a> · 2026-12-12
 </td>
-<td width="33%" valign="top">
-<a id="zswang24-480616"></a>
-<a href="https://x.com/zswang24/status/2131504274060480616"><img src="https://pbs.twimg.com/amplify_video_thumb/2131502862706581504/img/zDCuZsA6sUzkNEoz.jpg" width="240" alt="更有趣的散点图"></a><br>
-<b><a href="https://x.com/zswang24/status/2131504274060480616">更有趣的散点图</a></b><br>
-一段 22 秒片段，作者让 Astra 把自己的散点图做得更有趣一点。<br>
-<sub>A 22-second clip in which the author asks Astra to make their scatterplot a little more interesting.</sub><br>
-<a href="https://x.com/zswang24">@zswang24</a>
-<br><a href="https://x.com/zswang24/status/2131504274060480616">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="us-stock-invest-698395"></a>
-<a href="https://x.com/us_stock_invest/status/2131662299190698395"><img src="https://pbs.twimg.com/amplify_video_thumb/2131660474790133760/img/q20w7Wk-1Jbka575.jpg" width="240" alt="把美股走势当钢琴演奏"></a><br>
-<b><a href="https://x.com/us_stock_invest/status/2131662299190698395">把美股走势当钢琴演奏</a></b><br>
-股价曲线从右侧流来，碰到左端钢琴键就发声：AAPL 是旋律，MSFT 是和弦，IBM 是低音。作者说模型加了乐理修正。<br>
-<sub>Stock price lines scroll in from the right and sound a note when they hit the piano keys on the left: AAPL melody, MSFT chords, IBM bass. The author says the model added music-the…</sub><br>
-<a href="https://x.com/us_stock_invest">@us_stock_invest</a>
-<br><a href="https://x.com/us_stock_invest/status/2131662299190698395">原帖</a> · 2026-12-12
-</td>
 </tr>
 </table>
 
-[全部 10 条](works/dataviz.zh-CN.md)
+[全部 12 条](works/dataviz.zh-CN.md)
 
 <a id="agents-automation"></a>
 
 ### 智能体与自动化
 
-智能体和自动化流程。 这里先列 9 条，共 98 条。
+智能体和自动化流程。 这里先列 9 条，共 99 条。
 
 <table>
 <tr>
@@ -668,13 +668,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 98 条](works/agents-automation.zh-CN.md)
+[全部 99 条](works/agents-automation.zh-CN.md)
 
 <a id="creative-coding"></a>
 
 ### 创意编程
 
-创意编程，以及没有更窄分类的代码作品。 这里先列 9 条，共 451 条。
+创意编程，以及没有更窄分类的代码作品。 这里先列 9 条，共 454 条。
 
 <table>
 <tr>
@@ -766,13 +766,13 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 451 条](works/creative-coding.zh-CN.md)
+[全部 454 条](works/creative-coding.zh-CN.md)
 
 <a id="use-cases"></a>
 
 ## 使用场景
 
-用这个模型讲清楚一件事：讲解、模拟、课程。 这里先列 9 条，共 44 条。
+用这个模型讲清楚一件事：讲解、模拟、课程。 这里先列 9 条，共 45 条。
 
 <table>
 <tr>
@@ -866,13 +866,13 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 44 条](works/use-cases.zh-CN.md)
+[全部 45 条](works/use-cases.zh-CN.md)
 
 <a id="prompts"></a>
 
 ## 提示词
 
-带有公开提示词的条目。它们同时出现在各自的主题分类里。 这里先列 9 条，共 225 条。
+带有公开提示词的条目。它们同时出现在各自的主题分类里。 这里先列 9 条，共 226 条。
 
 <table>
 <tr>
@@ -973,7 +973,7 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 225 条](works/prompts.zh-CN.md)
+[全部 226 条](works/prompts.zh-CN.md)
 
 <a id="tutorials"></a>
 
@@ -1159,7 +1159,7 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 
 ## 对比
 
-同一任务、多个模型的对照。 这里先列 9 条，共 394 条。
+同一任务、多个模型的对照。 这里先列 9 条，共 395 条。
 
 <table>
 <tr>
@@ -1232,6 +1232,15 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 <br><a href="https://x.com/HHAJIMINB/status/2129348166936039480">原帖</a> · 2026-12-05
 </td>
 <td width="33%" valign="top">
+<a id="remake___-282207"></a>
+<a href="https://x.com/Remake___/status/2132737027045282207"><img src="https://pbs.twimg.com/media/HZkAUMmbwAEnMc0.jpg" width="240" alt="Blender 建模一次成型测试：Astra 对比 DeepSeek"></a><br>
+<b><a href="https://x.com/Remake___/status/2132737027045282207">Blender 建模一次成型测试：Astra 对比 DeepSeek</a></b><br>
+一次 Blender 建模对比测试，每个模型只收到一次提示词，自己渲染、检查和修改，比较 GPT-6.3 Astra（Extra）和 DeepSeek-V4.1-Flash。<br>
+<sub>A one-shot Blender modeling comparison in which each model renders, reviews and revises on its own, comparing GPT-6.3 Astra (Extra) with DeepSeek-V4.1-Flash.</sub><br>
+<a href="https://x.com/Remake___">@Remake___</a>
+<br><a href="https://x.com/Remake___/status/2132737027045282207">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
 <a id="bilalgreyrat-711576"></a>
 <a href="https://x.com/BilalGreyrat/status/2131612662324711576"><img src="https://pbs.twimg.com/amplify_video_thumb/2131492966506074112/img/vbt237K2BZvfIsL9.jpg" width="240" alt="同提示词对比 Fable 5.2 与 Astra"></a><br>
 <b><a href="https://x.com/BilalGreyrat/status/2131612662324711576">同提示词对比 Fable 5.2 与 Astra</a></b><br>
@@ -1240,29 +1249,28 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 <a href="https://x.com/BilalGreyrat">@BilalGreyrat</a>
 <br><a href="https://x.com/BilalGreyrat/status/2131612662324711576">原帖</a> · 2026-12-12
 </td>
-<td width="33%" valign="top">
-<a id="0chob-889653"></a>
-<a href="https://x.com/0chob/status/2131729096291889653"><img src="https://pbs.twimg.com/amplify_video_thumb/2131724018566799360/img/L9aT4SE2jEhTbGV2.jpg" width="240" alt="冰湖夜间拉力赛：Astra 对 Fable 5.2"></a><br>
-<b><a href="https://x.com/0chob/status/2131729096291889653">冰湖夜间拉力赛：Astra 对 Fable 5.2</a></b><br>
-两个模型用同一个 Three.js 提示词：16 秒夜间拉力赛，从结冰山路开上冰湖；作者认为 Astra 明显更好。<br>
-<sub>Both models got one Three.js prompt: a 16-second night rally down a frozen mountain road onto a frozen lake; the author says Astra clearly wins.</sub><br>
-<a href="https://x.com/0chob">@0chob</a>
-<br><a href="https://x.com/0chob/status/2131729096291889653">原帖</a> · 2026-12-12
-<details><summary>提示词</summary><p>night rally on a frozen mountain road, roof lights on, then out onto a frozen lake. three.js. 16 seconds</p></details>
-</td>
 </tr>
 </table>
 
-[全部 394 条](works/comparisons.zh-CN.md)
+[全部 395 条](works/comparisons.zh-CN.md)
 
 <a id="tools"></a>
 
 ## 工具与集成
 
-客户端、SDK 和集成。 这里先列 9 条，共 10 条。
+客户端、SDK 和集成。 这里先列 9 条，共 11 条。
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="beyondctx-368430"></a>
+<a href="https://x.com/BeyondCtx/status/2132664442106368430"><img src="https://pbs.twimg.com/amplify_video_thumb/2132578542668136448/img/YO_wQYEudnn1W70d.jpg" width="240" alt="live2D-creator：把插画变成 Live2D 模型的 Skill"></a><br>
+<b><a href="https://x.com/BeyondCtx/status/2132664442106368430">live2D-creator：把插画变成 Live2D 模型的 Skill</a></b><br>
+开源 Agent Skill「live2D-creator」，帮助 GPT-6.3 Astra 从一张插画规划分层、拆分图层并建立初始 Live2D 绑定，示例是一个会眨眼的龙娘模型。<br>
+<sub>An open-source Agent Skill, live2D-creator, that helps GPT-6.3 Astra plan layers, separate them and build an initial Live2D rig from a single illustration, shown with a blinking d…</sub><br>
+<a href="https://x.com/BeyondCtx">@BeyondCtx</a>
+<br><a href="https://x.com/BeyondCtx/status/2132664442106368430">原帖</a> · 2026-12-15
+</td>
 <td width="33%" valign="top">
 <a id="a-fable-of-codexes"></a>
 <p><em>无静帧预览</em></p>
@@ -1281,6 +1289,8 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 @lbc9168
 <br><a href="https://github.com/lbc9168/antigravity-codex-worker">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="chatgpt"></a>
 <p><em>无静帧预览</em></p>
@@ -1290,8 +1300,6 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chatgpt-codex"></a>
 <p><em>无静帧预览</em></p>
@@ -1310,6 +1318,8 @@ ChatGPT 中的 Codex 产品页。<br>
 @HarleyCoops
 <br><a href="https://github.com/HarleyCoops/Math-To-Manim">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="openai-codex-cli"></a>
 <p><em>无静帧预览</em></p>
@@ -1319,8 +1329,6 @@ OpenAI 开源的编程 Agent；0.177.3 版起默认模型就是 GPT‑6.3 Astra�
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://github.com/openai/codex">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="openai-node"></a>
 <p><em>无静帧预览</em></p>
@@ -1339,19 +1347,10 @@ API 示例使用的官方 Python SDK。<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-python">原帖</a>
 </td>
-<td width="33%" valign="top">
-<a id="rezait00-agent-demos"></a>
-<p><em>无静帧预览</em></p>
-<b><a href="https://github.com/RezAIT00/agent-demos">agent-demos：6.3 作品的提示词和完整产出</a></b><br>
-给编程 Agent 的固定提示词，以及各模型的完整产出（HTML、视频、笔记），包括 GPT‑6.3 Astra 做的 Rose Window 和 Lanternfall。<br>
-<sub>Fixed prompts for coding agents and each model’s full output (HTML, video, notes), including GPT‑6.3 Astra’s Rose Window and Lanternfall builds.</sub><br>
-@RezAIT00
-<br><a href="https://github.com/RezAIT00/agent-demos">原帖</a>
-</td>
 </tr>
 </table>
 
-[全部 10 条](works/tools.zh-CN.md)
+[全部 11 条](works/tools.zh-CN.md)
 
 <a id="official"></a>
 

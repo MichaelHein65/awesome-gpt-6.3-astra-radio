@@ -4,7 +4,7 @@
 
 数据可视化。
 
-共 10 条。本页 10 条。
+共 12 条。本页 12 条。
 
 <table>
 <tr>
@@ -27,6 +27,17 @@
 <br><a href="https://x.com/danicrack18_/status/2131887221187752228">原帖</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="tualatrix-750054"></a>
+<a href="https://x.com/tualatrix/status/2132657241379750054"><img src="https://pbs.twimg.com/amplify_video_thumb/2132657160073228289/img/jSQHaWDPRRsmJbF1.jpg" width="240" alt="PopJSON 库的交互式讲解页"></a><br>
+<b><a href="https://x.com/tualatrix/status/2132657241379750054">PopJSON 库的交互式讲解页</a></b><br>
+GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yyjson 的区别。<br>
+<sub>An interactive web page made by GPT-6.3 Astra that explains how the Swift JSON library PopJSON differs from swift-yyjson.</sub><br>
+<a href="https://x.com/tualatrix">@tualatrix</a>
+<br><a href="https://x.com/tualatrix/status/2132657241379750054">原帖</a> · <a href="https://tutu-studio.github.io/PopJSON">演示</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="antcaveclub-367301"></a>
 <a href="https://x.com/AntCaveClub/status/2131594432877367301"><img src="https://pbs.twimg.com/amplify_video_thumb/2131590459629940736/img/uNXf6DvdNsH2-x2L.jpg" width="240" alt="仅凭一张图推演的比特币三个月走势"></a><br>
 <b><a href="https://x.com/AntCaveClub/status/2131594432877367301">仅凭一张图推演的比特币三个月走势</a></b><br>
@@ -35,8 +46,15 @@
 <a href="https://x.com/AntCaveClub">@AntCaveClub</a>
 <br><a href="https://x.com/AntCaveClub/status/2131594432877367301">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="cactiium-804518"></a>
+<a href="https://x.com/cactiium/status/2132492145839804518"><img src="https://pbs.twimg.com/amplify_video_thumb/2132484498629505024/img/GiRP0PpOVF3mw-dh.jpg" width="240" alt="zkTLS 交互式讲解"></a><br>
+<b><a href="https://x.com/cactiium/status/2132492145839804518">zkTLS 交互式讲解</a></b><br>
+用 GPT-6.3 Astra 做的 zkTLS 原理交互式讲解，可以在 MPC 和 Proxy 模式间切换，并运行示例资金证明。<br>
+<sub>An interactive explainer of how zkTLS works, built with GPT-6.3 Astra, where you can switch between MPC and Proxy modes and run a sample proof of funds.</sub><br>
+<a href="https://x.com/cactiium">@cactiium</a>
+<br><a href="https://x.com/cactiium/status/2132492145839804518">原帖</a> · 2026-12-14
+</td>
 <td width="33%" valign="top">
 <a id="sadalbert10-040660"></a>
 <a href="https://x.com/SadAlbert10/status/2131489734124040660"><img src="https://pbs.twimg.com/amplify_video_thumb/2131489572886585345/img/ZADHZpIsX6ibplZM.jpg" width="240" alt="Persistent 模式动画"></a><br>
@@ -46,6 +64,8 @@
 <a href="https://x.com/SadAlbert10">@SadAlbert10</a>
 <br><a href="https://x.com/SadAlbert10/status/2131489734124040660">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bil0090-126659"></a>
 <a href="https://x.com/bil0090/status/2131852766486126659"><img src="https://pbs.twimg.com/amplify_video_thumb/2131852475908943872/img/Y27lVl56FUEC_6Kd.jpg" width="240" alt="各家实验室的 AI 进展时间线"></a><br>
@@ -64,8 +84,6 @@
 <a href="https://x.com/_nodelay">@_nodelay</a>
 <br><a href="https://x.com/_nodelay/status/2131758916178743682">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rvm0n-453979"></a>
 <a href="https://x.com/rvm0n_/status/2131885467742453979"><img src="https://pbs.twimg.com/amplify_video_thumb/2131883250029064194/img/Tu639NPt6HRmg_8a.jpg" width="240" alt="乐谱可视化"></a><br>
@@ -75,6 +93,8 @@
 <a href="https://x.com/rvm0n_">@rvm0n_</a>
 <br><a href="https://x.com/rvm0n_/status/2131885467742453979">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="zswang24-480616"></a>
 <a href="https://x.com/zswang24/status/2131504274060480616"><img src="https://pbs.twimg.com/amplify_video_thumb/2131502862706581504/img/zDCuZsA6sUzkNEoz.jpg" width="240" alt="更有趣的散点图"></a><br>
@@ -93,8 +113,6 @@
 <a href="https://x.com/us_stock_invest">@us_stock_invest</a>
 <br><a href="https://x.com/us_stock_invest/status/2131662299190698395">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="muratcan-815676"></a>
 <a href="https://x.com/muratcan/status/2131772135160815676"><img src="https://pbs.twimg.com/amplify_video_thumb/2131770229000736768/img/qqvJ_lMsWDDPRTCu.jpg" width="240" alt="做成 3D 信息空间的阿波罗 11 号档案"></a><br>
@@ -104,7 +122,5 @@
 <a href="https://x.com/muratcan">@muratcan</a>
 <br><a href="https://x.com/muratcan/status/2131772135160815676">原帖</a> · 2026-12-12
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -4,10 +4,19 @@
 
 Clients, SDKs, and integrations.
 
-10 works. This page shows 10.
+11 works. This page shows 11.
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="beyondctx-368430"></a>
+<a href="https://x.com/BeyondCtx/status/2132664442106368430"><img src="https://pbs.twimg.com/amplify_video_thumb/2132578542668136448/img/YO_wQYEudnn1W70d.jpg" width="240" alt="live2D-creator, a skill that turns an illustration into a Live2D model"></a><br>
+<b><a href="https://x.com/BeyondCtx/status/2132664442106368430">live2D-creator, a skill that turns an illustration into a Live2D model</a></b><br>
+An open-source Agent Skill, live2D-creator, that helps GPT-6.3 Astra plan layers, separate them and build an initial Live2D rig from a single illustration, shown with a blinking d…<br>
+<sub>开源 Agent Skill「live2D-creator」，帮助 GPT-6.3 Astra 从一张插画规划分层、拆分图层并建立初始 Live2D 绑定，示例是一个会眨眼的龙娘模型。</sub><br>
+<a href="https://x.com/BeyondCtx">@BeyondCtx</a>
+<br><a href="https://x.com/BeyondCtx/status/2132664442106368430">Post</a> · 2026-12-15
+</td>
 <td width="33%" valign="top">
 <a id="a-fable-of-codexes"></a>
 <p><em>No still preview</em></p>
@@ -26,6 +35,8 @@ An Antigravity skill that runs the local Codex CLI as a sandboxed worker, using 
 @lbc9168
 <br><a href="https://github.com/lbc9168/antigravity-codex-worker">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="chatgpt"></a>
 <p><em>No still preview</em></p>
@@ -35,8 +46,6 @@ The launch post says GPT-6.3 Astra is rolling out here for Plus, Pro, Business, 
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chatgpt-codex"></a>
 <p><em>No still preview</em></p>
@@ -55,6 +64,8 @@ A text-to-Manim pipeline for math and physics animations; its GPT‑6.3 Astra pa
 @HarleyCoops
 <br><a href="https://github.com/HarleyCoops/Math-To-Manim">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="openai-codex-cli"></a>
 <p><em>No still preview</em></p>
@@ -64,8 +75,6 @@ OpenAI’s open-source coding agent; from release 0.177.3 its default model is G
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://github.com/openai/codex">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="openai-node"></a>
 <p><em>No still preview</em></p>
@@ -84,6 +93,8 @@ Official Python SDK used in the API examples.<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-python">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rezait00-agent-demos"></a>
 <p><em>No still preview</em></p>
@@ -93,8 +104,6 @@ Fixed prompts for coding agents and each model’s full output (HTML, video, not
 @RezAIT00
 <br><a href="https://github.com/RezAIT00/agent-demos">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="codex-cli-0-177-3"></a>
 <p><em>No still preview</em></p>
@@ -104,7 +113,6 @@ Release notes: GPT-6.3 Astra becomes the default model in the bundled catalog, a
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/codex/releases/tag/rust-v0.177.3">Post</a> · 2026-12-11
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

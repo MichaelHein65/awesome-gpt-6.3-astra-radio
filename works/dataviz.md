@@ -4,7 +4,7 @@
 
 Data visualization.
 
-10 works. This page shows 10.
+12 works. This page shows 12.
 
 <table>
 <tr>
@@ -27,6 +27,17 @@ A 15-second look at a system being built to track every play: players, a synced 
 <br><a href="https://x.com/danicrack18_/status/2131887221187752228">Post</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="tualatrix-750054"></a>
+<a href="https://x.com/tualatrix/status/2132657241379750054"><img src="https://pbs.twimg.com/amplify_video_thumb/2132657160073228289/img/jSQHaWDPRRsmJbF1.jpg" width="240" alt="An interactive explainer of the PopJSON library"></a><br>
+<b><a href="https://x.com/tualatrix/status/2132657241379750054">An interactive explainer of the PopJSON library</a></b><br>
+An interactive web page made by GPT-6.3 Astra that explains how the Swift JSON library PopJSON differs from swift-yyjson.<br>
+<sub>GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yyjson 的区别。</sub><br>
+<a href="https://x.com/tualatrix">@tualatrix</a>
+<br><a href="https://x.com/tualatrix/status/2132657241379750054">Post</a> · <a href="https://tutu-studio.github.io/PopJSON">Demo</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="antcaveclub-367301"></a>
 <a href="https://x.com/AntCaveClub/status/2131594432877367301"><img src="https://pbs.twimg.com/amplify_video_thumb/2131590459629940736/img/uNXf6DvdNsH2-x2L.jpg" width="240" alt="A three-month BTC outlook from one chart"></a><br>
 <b><a href="https://x.com/AntCaveClub/status/2131594432877367301">A three-month BTC outlook from one chart</a></b><br>
@@ -35,8 +46,15 @@ Given only one BTC chart and no extra data, the model projected the price over t
 <a href="https://x.com/AntCaveClub">@AntCaveClub</a>
 <br><a href="https://x.com/AntCaveClub/status/2131594432877367301">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="cactiium-804518"></a>
+<a href="https://x.com/cactiium/status/2132492145839804518"><img src="https://pbs.twimg.com/amplify_video_thumb/2132484498629505024/img/GiRP0PpOVF3mw-dh.jpg" width="240" alt="An interactive explainer of zkTLS"></a><br>
+<b><a href="https://x.com/cactiium/status/2132492145839804518">An interactive explainer of zkTLS</a></b><br>
+An interactive explainer of how zkTLS works, built with GPT-6.3 Astra, where you can switch between MPC and Proxy modes and run a sample proof of funds.<br>
+<sub>用 GPT-6.3 Astra 做的 zkTLS 原理交互式讲解，可以在 MPC 和 Proxy 模式间切换，并运行示例资金证明。</sub><br>
+<a href="https://x.com/cactiium">@cactiium</a>
+<br><a href="https://x.com/cactiium/status/2132492145839804518">Post</a> · 2026-12-14
+</td>
 <td width="33%" valign="top">
 <a id="sadalbert10-040660"></a>
 <a href="https://x.com/SadAlbert10/status/2131489734124040660"><img src="https://pbs.twimg.com/amplify_video_thumb/2131489572886585345/img/ZADHZpIsX6ibplZM.jpg" width="240" alt="A persistent-mode animation"></a><br>
@@ -46,6 +64,8 @@ A 14-second animation the author calls a persistent-mode animation; the post doe
 <a href="https://x.com/SadAlbert10">@SadAlbert10</a>
 <br><a href="https://x.com/SadAlbert10/status/2131489734124040660">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bil0090-126659"></a>
 <a href="https://x.com/bil0090/status/2131852766486126659"><img src="https://pbs.twimg.com/amplify_video_thumb/2131852475908943872/img/Y27lVl56FUEC_6Kd.jpg" width="240" alt="A timeline of AI progress across labs"></a><br>
@@ -64,8 +84,6 @@ A 59-second visualization of an issue tracker, which the author says was built w
 <a href="https://x.com/_nodelay">@_nodelay</a>
 <br><a href="https://x.com/_nodelay/status/2131758916178743682">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rvm0n-453979"></a>
 <a href="https://x.com/rvm0n_/status/2131885467742453979"><img src="https://pbs.twimg.com/amplify_video_thumb/2131883250029064194/img/Tu639NPt6HRmg_8a.jpg" width="240" alt="A sheet music visualization"></a><br>
@@ -75,6 +93,8 @@ A 65-second sheet music visualization made with GPT-6.3 Astra; the post gives no
 <a href="https://x.com/rvm0n_">@rvm0n_</a>
 <br><a href="https://x.com/rvm0n_/status/2131885467742453979">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="zswang24-480616"></a>
 <a href="https://x.com/zswang24/status/2131504274060480616"><img src="https://pbs.twimg.com/amplify_video_thumb/2131502862706581504/img/zDCuZsA6sUzkNEoz.jpg" width="240" alt="A more interesting scatterplot"></a><br>
@@ -93,8 +113,6 @@ Stock price lines scroll in from the right and sound a note when they hit the pi
 <a href="https://x.com/us_stock_invest">@us_stock_invest</a>
 <br><a href="https://x.com/us_stock_invest/status/2131662299190698395">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="muratcan-815676"></a>
 <a href="https://x.com/muratcan/status/2131772135160815676"><img src="https://pbs.twimg.com/amplify_video_thumb/2131770229000736768/img/qqvJ_lMsWDDPRTCu.jpg" width="240" alt="The Apollo 11 archive as a 3D information space"></a><br>
@@ -104,7 +122,5 @@ A browser piece that links 141,972 Apollo 11 archive records through embeddings 
 <a href="https://x.com/muratcan">@muratcan</a>
 <br><a href="https://x.com/muratcan/status/2131772135160815676">Post</a> · 2026-12-12
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

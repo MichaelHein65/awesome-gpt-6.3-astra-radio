@@ -4,11 +4,40 @@
 
 Creative coding, plus code works that did not fit a narrower shelf.
 
-451 works. This page shows 120.
+454 works. This page shows 120.
 
 [Previous](creative-coding-2.md) · 3 / 4 · [Next](creative-coding-4.md) · [简体中文](creative-coding-3.zh-CN.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="morbianai-157429"></a>
+<a href="https://x.com/morbianai/status/2132104118483157429"><img src="https://pbs.twimg.com/amplify_video_thumb/2132103902417895424/img/-ecy8Te7uHbyi3B8.jpg" width="240" alt="A renderer rewritten for DirectX 9.0c"></a><br>
+<b><a href="https://x.com/morbianai/status/2132104118483157429">A renderer rewritten for DirectX 9.0c</a></b><br>
+A 20-second clip of a renderer that GPT-6.3 Astra rewrote for DirectX 9.0c, working from cmd.exe.<br>
+<sub>GPT-6.3 Astra 在 cmd.exe 里把一个渲染器改写到 DirectX 9.0c，20 秒演示。</sub><br>
+<a href="https://x.com/morbianai">@morbianai</a>
+<br><a href="https://x.com/morbianai/status/2132104118483157429">Post</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="neembu-paani31-331163"></a>
+<a href="https://x.com/neembu_paani31/status/2132124333833331163"><img src="https://pbs.twimg.com/amplify_video_thumb/2132124233430126592/img/f7WoJ9B-DS7jvBMR.jpg" width="240" alt="A 58-second clip with no description"></a><br>
+<b><a href="https://x.com/neembu_paani31/status/2132124333833331163">A 58-second clip with no description</a></b><br>
+A 58-second video made with GPT-6.3 Astra; the post doesn't say what it shows.<br>
+<sub>一段用 GPT-6.3 Astra 做的 58 秒视频，帖子没说内容。</sub><br>
+<a href="https://x.com/neembu_paani31">@neembu_paani31</a>
+<br><a href="https://x.com/neembu_paani31/status/2132124333833331163">Post</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="qaheqxyzuf99214-108639"></a>
+<a href="https://x.com/qaHEqxyzUF99214/status/2131933499083108639"><img src="https://pbs.twimg.com/amplify_video_thumb/2131933462882045952/img/FdeJYqws8BZI2bBv.jpg" width="240" alt="A 160 BPM visual made with Blender, C++ and GLSL"></a><br>
+<b><a href="https://x.com/qaHEqxyzUF99214/status/2131933499083108639">A 160 BPM visual made with Blender, C++ and GLSL</a></b><br>
+A 12-second music-driven visual at 160 BPM, made with Blender, C++ and GLSL; the post gives no more detail.<br>
+<sub>一段 12 秒、节奏 160 BPM 的视觉片，用 Blender、C++ 和 GLSL 做成，帖子没有更多说明。</sub><br>
+<a href="https://x.com/qaHEqxyzUF99214">@qaHEqxyzUF99214</a>
+<br><a href="https://x.com/qaHEqxyzUF99214/status/2131933499083108639">Post</a> · 2026-12-13
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="leo114119-939668"></a>
@@ -1141,35 +1170,6 @@ A 15-second clip from the author's first experiment with the model; the post doe
 <sub>作者第一次试用这个模型留下的 15 秒片段，帖子没说内容。</sub><br>
 <a href="https://x.com/TassosMorfis">@TassosMorfis</a>
 <br><a href="https://x.com/TassosMorfis/status/2131498627575206211">Post</a> · 2026-12-11
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="ufo2002616-156768"></a>
-<a href="https://x.com/UFO2002616/status/2131531981922156768"><img src="https://pbs.twimg.com/media/HZSfdRHa4AA-2yS.jpg" width="240" alt="Second Breath, an astronaut animation in one shot"></a><br>
-<b><a href="https://x.com/UFO2002616/status/2131531981922156768">Second Breath, an astronaut animation in one shot</a></b><br>
-An astronaut falls onto a gas-shrouded planet and meets an alien god in a cave; the author says Astra improved in drawing, detail and motion, all in one shot.<br>
-<sub>宇航员坠落到毒气环绕的星球，在山洞里遇见外星神明；作者说 Astra 在画工、细节和动作上提升明显，且是一次生成。</sub><br>
-<a href="https://x.com/UFO2002616">@UFO2002616</a>
-<br><a href="https://x.com/UFO2002616/status/2131531981922156768">Post</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="helei32-518680"></a>
-<a href="https://x.com/helei32/status/2131648443395518680"><img src="https://pbs.twimg.com/amplify_video_thumb/2131647930323079169/img/D1pb1jVxU0qFF9uw.jpg" width="240" alt="A blockbuster-style clip the author asks if counts as a buyer show"></a><br>
-<b><a href="https://x.com/helei32/status/2131648443395518680">A blockbuster-style clip the author asks if counts as a buyer show</a></b><br>
-A 32-second blockbuster-style clip made with Astra; the author jokingly asks if it counts as a buyer's show.<br>
-<sub>一段 32 秒的大片风格视频，用 Astra 做成，作者开玩笑问算不算买家秀。</sub><br>
-<a href="https://x.com/helei32">@helei32</a>
-<br><a href="https://x.com/helei32/status/2131648443395518680">Post</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="jacksaisites-759220"></a>
-<a href="https://x.com/JacksAISites/status/2131717953783759220"><img src="https://pbs.twimg.com/amplify_video_thumb/2131508607036583936/img/P6KkDKbqbYxd6NGa.jpg" width="240" alt="A hand-drawn anime girl timelapse from one prompt"></a><br>
-<b><a href="https://x.com/JacksAISites/status/2131717953783759220">A hand-drawn anime girl timelapse from one prompt</a></b><br>
-A timelapse of a hand-drawn anime girl that another creator made from one prompt, shared with the post.<br>
-<sub>一段手绘动漫少女的延时视频，由别的创作者用一句提示词做成。</sub><br>
-<a href="https://x.com/JacksAISites">@JacksAISites</a>
-<br><a href="https://x.com/JacksAISites/status/2131717953783759220">Post</a> · 2026-12-12
 </td>
 </tr>
 </table>
