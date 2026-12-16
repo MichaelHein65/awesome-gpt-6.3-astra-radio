@@ -70,7 +70,7 @@ def primary_urls(entry: dict) -> list[str]:
 
 
 def optional_urls(entry: dict) -> list[str]:
-    urls = [entry.get("demo_url") or "", entry.get("preview") or ""]
+    urls = [entry.get("demo_url") or "", entry.get("preview") or "", entry.get("video_url") or ""]
     return [url for url in urls if needs_http_check(url)]
 
 
@@ -100,7 +100,7 @@ def main() -> int:
         if bad_primary:
             dropped.append({"id": entry["id"], "urls": bad_primary, "status": {url: status_by_url.get(url) for url in bad_primary}})
             continue
-        for field in ("demo_url", "preview"):
+        for field in ("demo_url", "preview", "video_url"):
             url = entry.get(field) or ""
             if needs_http_check(url) and status_by_url.get(url, 0) // 100 != 2:
                 cleared.append({"id": entry["id"], "field": field, "url": url, "status": status_by_url.get(url)})

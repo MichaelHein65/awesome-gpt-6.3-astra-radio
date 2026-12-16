@@ -15,8 +15,11 @@ from catalog import (  # noqa: E402
     DATA_PATH,
     ROOT,
     WORKS_DIR,
+    direct_video_url,
     entries_for_category,
+    is_video_entry,
     load_entries,
+    readable_preview_gif,
 )
 
 TEMPLATES = ROOT / "templates"
@@ -163,7 +166,32 @@ def section_blurb(category_id: str, lang: str, total: int, shown: int | None = N
     return f"{text} {featured}".strip()
 
 
-def render_card(entry: dict, lang: str) -> str:
+def render_play_badge(entry: dict, lang: str, post_url: str) -> str:
+    """GitHub drops overlay CSS, so the control is a real link with a ▶ keycap."""
+    if not is_video_entry(entry):
+        return ""
+    video = direct_video_url(entry)
+    target = video or post_url
+    if not target.startswith("https://"):
+        return ""
+    if video:
+        label = "播放原视频" if lang == "zh" else "Play the original video"
+    else:
+        label = "打开原帖" if lang == "zh" else "Open the original post"
+    return f'<a href="{html_url(target)}" title="{html_text(label)}"><kbd>▶</kbd></a>'
+
+
+def card_image(entry: dict, preview: str, show_gif: bool) -> str:
+    if show_gif:
+        gif = readable_preview_gif(entry)
+        if gif:
+            return gif
+    if is_image_preview(preview):
+        return preview
+    return ""
+
+
+def render_card(entry: dict, lang: str, *, show_gif: bool = False) -> str:
     title = clip(title_for(entry, lang) or entry.get("title") or "Untitled", 120)
     primary = clip(description_for(entry, lang))
     other_raw = entry.get("description_en") if lang == "zh" else entry.get("description_zh")
@@ -174,14 +202,19 @@ def render_card(entry: dict, lang: str) -> str:
     handle = (entry.get("author_handle") or "unknown").lstrip("@")
     author_url = entry.get("author_url") or ""
     preview = entry.get("preview") or ""
+    image = card_image(entry, preview, show_gif)
+    badge = render_play_badge(entry, lang, url)
     parts = [f'<a id="{html_text(entry["id"])}"></a>']
-    if is_image_preview(preview):
+    if image:
         parts.append(
-            f'<a href="{html_url(url)}"><img src="{html_url(preview)}" width="240" alt="{html_text(title)}"></a><br>'
+            f'<a href="{html_url(url)}"><img src="{html_url(image)}" width="240" alt="{html_text(title)}"></a>'
         )
+        parts.append(f"<br>{badge}<br>" if badge else "<br>")
     else:
         missing = "无静帧预览" if lang == "zh" else "No still preview"
         parts.append(f"<p><em>{missing}</em></p>")
+        if badge:
+            parts.append(f"{badge}<br>")
     parts.append(f'<b><a href="{html_url(url)}">{html_text(title)}</a></b><br>')
     if primary:
         parts.append(f"{html_text(primary)}<br>")
@@ -197,9 +230,13 @@ def render_card(entry: dict, lang: str) -> str:
     if entry.get("demo_url"):
         demo = "演示" if lang == "zh" else "Demo"
         links.append(f'<a href="{html_url(entry["demo_url"])}">{demo}</a>')
-    if preview.startswith("https://") and not is_image_preview(preview):
-        video = "视频" if lang == "zh" else "Video"
-        links.append(f'<a href="{html_url(preview)}">{video}</a>')
+    video = direct_video_url(entry)
+    if video and video != url:
+        label = "视频" if lang == "zh" else "Video"
+        links.append(f'<a href="{html_url(video)}">{label}</a>')
+    elif preview.startswith("https://") and not is_image_preview(preview):
+        label = "视频" if lang == "zh" else "Video"
+        links.append(f'<a href="{html_url(preview)}">{label}</a>')
     if entry.get("date"):
         links.append(html_text(entry["date"]))
     parts.append("<br>" + " · ".join(links))
@@ -212,7 +249,7 @@ def render_card(entry: dict, lang: str) -> str:
     return "\n".join(parts)
 
 
-def render_table(entries: list[dict], lang: str) -> str:
+def render_table(entries: list[dict], lang: str, *, show_gif: bool = False) -> str:
     if not entries:
         return "_Add yours._" if lang == "en" else "_等你来加。_"
     rows: list[str] = ["<table>"]
@@ -220,7 +257,9 @@ def render_table(entries: list[dict], lang: str) -> str:
         rows.append("<tr>")
         group = entries[start : start + COLUMNS]
         for entry in group:
-            rows.append(f'<td width="33%" valign="top">\n{render_card(entry, lang)}\n</td>')
+            rows.append(
+                f'<td width="33%" valign="top">\n{render_card(entry, lang, show_gif=show_gif)}\n</td>'
+            )
         for _empty in range(COLUMNS - len(group)):
             rows.append('<td width="33%" valign="top"></td>')
         rows.append("</tr>")
@@ -249,7 +288,7 @@ def render_category_block(entries: list[dict], category_id: str, lang: str) -> s
         "",
         section_blurb(category_id, lang, len(chosen), shown=len(featured)),
         "",
-        render_table(featured, lang),
+        render_table(featured, lang, show_gif=True),
         "",
     ]
     full = f"works/{page_filename(category_id, lang, 1)}"

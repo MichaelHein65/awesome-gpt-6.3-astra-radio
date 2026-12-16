@@ -23,7 +23,7 @@ python3 scripts/add_entry.py \
 
 `scripts/add-entry` is the same command. Categories: `websites-ui`, `games`, `3d-webgl`, `animation-video`, `dataviz`, `agents-automation`, `creative-coding`, `use-cases`, `prompts`, `tutorials`, `benchmarks`, `comparisons`, `tools`, `official`, `community`.
 
-`--preview` is the thumbnail URL. It must be https, on the author's host, and an image (jpg, png, gif, or webp). A video URL is linked, not shown as the picture. Entries with no image get a text placeholder. Do not upload their media into this repo. The command refuses NSFW text and duplicate URLs, then rewrites [README.md](README.md), [README.zh-CN.md](README.zh-CN.md), and `works/`.
+`--preview` is the still URL. It must be https, on the author's host, and an image (jpg, png, gif, or webp). Put a direct video file in `--video-url` instead: https, ending in `.mp4`, `.webm`, `.mov`, or `.m4v`. If that file is passed as `--preview`, the command copies it into `video_url`. Entries with no image get a text placeholder. `--preview-gif` is optional. Leave it out on a new entry. When you do pass it, the value has to be `assets/previews/<id>.gif` and that file has to already exist. A new entry with no GIF still renders. The command refuses NSFW text and duplicate URLs, then rewrites [README.md](README.md), [README.zh-CN.md](README.zh-CN.md), and `works/`.
 
 ## What we list
 
@@ -40,7 +40,7 @@ Every entry needs all of the following:
 - No duplicate. The add command rejects a URL that is already in `data/works.jsonl`.
 - Nothing NSFW, illegal, or that exists to harass a person. We remove those on sight.
 
-We do not rehost images, GIF, or video. A preview must be the author's original URL. If the author asks us to take an entry down, we take it down.
+Stills stay on the author's host. Full videos stay there too. A video card shows a ▶ control. It opens `video_url` when that field is a direct video file, and the original post otherwise. README featured cards, up to 9 in each category and in both languages, may show a short GIF from `assets/previews/<id>.gif` instead of the still when `preview_gif` is set and the file exists. Category pages keep the still and the ▶ control. The GIF is about 3 to 4 seconds and about 320 pixels wide, cut from the author's own video, and `video_url` records the mp4 that cut came from. Maintainers refresh those GIFs with `python3 scripts/make_featured_gifs.py`. The script leaves the still in place when the video cannot be downloaded, and it does not invent a clip. Do not upload someone else's full video. If the author asks us to take an entry down, we take the entry down, including its GIF.
 
 ## Entry format
 

@@ -35,4 +35,4 @@ The [Using GPT-6.3](https://developers.openai.com/api/docs/guides/latest-model) 
 - [Title](url) by [@author](profile-url) — one-line description. [Prompt](link)
 ```
 
-The prompt is optional. A preview must be the author's own image URL. The pages render these fields as a three-column table with a thumbnail, not as a bullet list. This repository does not rehost artwork or video. Rules: [CONTRIBUTING.md](CONTRIBUTING.md).
+The prompt is optional. A preview still must be the author's own image URL. Video cards include a ▶ control that opens the original video when the catalog has a direct file, and the original post otherwise. Featured cards on this page may show a short GIF instead of the still. Category pages keep the still. The pages render these fields as a three-column table. Rules: [CONTRIBUTING.md](CONTRIBUTING.md).

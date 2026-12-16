@@ -60,12 +60,24 @@ FIELDS = [
     "description_zh",
     "prompt",
     "preview",
+    "video_url",
+    "preview_gif",
     "demo_url",
     "date",
     "kind",
     "likes",
     "source_list",
 ]
+
+# Blank values stay off the line so older entries and new ones share a shape.
+OMIT_WHEN_BLANK = {"video_url", "preview_gif"}
+VIDEO_EXTENSIONS = (".mp4", ".webm", ".mov", ".m4v")
+VIDEO_PREVIEW_MARKERS = (
+    "amplify_video_thumb",
+    "ext_tw_video_thumb",
+    "tweet_video_thumb",
+)
+GIF_ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]{0,80}")
 
 NSFW_PATTERN = re.compile(
     r"\b(nsfw|porn|porno|hentai|nude|nudes|naked|erotic|onlyfans|xxx)\b|色情|裸体|裸照|性爱",
@@ -111,6 +123,52 @@ def is_x_url(url: str) -> bool:
 def is_twimg(url: str) -> bool:
     host = host_of(url)
     return host.endswith("twimg.com")
+
+
+def is_direct_video_url(url: str) -> bool:
+    if not url or not url.startswith("https://"):
+        return False
+    path = urlsplit(url).path.lower()
+    return path.endswith(VIDEO_EXTENSIONS)
+
+
+def is_video_entry(entry: dict) -> bool:
+    """A card is a video when we have a file, or the still is a video thumbnail."""
+    if is_direct_video_url(entry.get("video_url") or ""):
+        return True
+    preview = entry.get("preview") or ""
+    if is_direct_video_url(preview):
+        return True
+    path = urlsplit(preview).path.lower()
+    return any(marker in path for marker in VIDEO_PREVIEW_MARKERS)
+
+
+def direct_video_url(entry: dict) -> str:
+    """Mp4 (or similar) to open, or empty when the card can only link to the post."""
+    video = (entry.get("video_url") or "").strip()
+    if is_direct_video_url(video):
+        return video
+    preview = (entry.get("preview") or "").strip()
+    if is_direct_video_url(preview):
+        return preview
+    return ""
+
+
+def preview_gif_relative(entry_id: str) -> str:
+    if not GIF_ID.fullmatch(entry_id or ""):
+        return ""
+    return f"assets/previews/{entry_id}.gif"
+
+
+def readable_preview_gif(entry: dict, root: Path = ROOT) -> str:
+    """Repo-relative GIF for this entry, or empty when the field or file is unusable."""
+    relative = blank(entry.get("preview_gif"))
+    expected = preview_gif_relative(blank(entry.get("id")))
+    if not expected or relative != expected:
+        return ""
+    if not (root / relative).is_file():
+        return ""
+    return relative
 
 
 def needs_http_check(url: str) -> bool:
@@ -201,6 +259,12 @@ def normalize_record(raw: dict) -> dict:
     record["author_handle"] = blank(record["author_handle"]).lstrip("@")
     record["author_url"] = blank(record["author_url"])
     record["preview"] = blank(record["preview"])
+    record["video_url"] = blank(record["video_url"])
+    if record["video_url"] and not is_direct_video_url(record["video_url"]):
+        record["video_url"] = ""
+    record["preview_gif"] = blank(record["preview_gif"])
+    if record["preview_gif"] != preview_gif_relative(blank(record["id"])):
+        record["preview_gif"] = ""
     record["demo_url"] = blank(record["demo_url"])
     record["date"] = blank(record["date"])[:10]
     record["kind"] = blank(record["kind"]) or "work"
@@ -223,7 +287,12 @@ def raw_likes(value: object) -> int:
 
 
 def dump_line(record: dict) -> str:
-    ordered = {field: record.get(field, "") for field in FIELDS}
+    ordered = {}
+    for field in FIELDS:
+        value = record.get(field, "")
+        if field in OMIT_WHEN_BLANK and not value:
+            continue
+        ordered[field] = value
     return json.dumps(ordered, ensure_ascii=False, separators=(",", ":"))
 
 
