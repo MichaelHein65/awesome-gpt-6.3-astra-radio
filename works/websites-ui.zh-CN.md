@@ -190,7 +190,7 @@
 一段 35 秒的演示，把 Astra 和 Nano Banana 3 结合使用，附演示链接；帖子没有更多说明。<br>
 <sub>A 35-second demo that combines Astra with Nano Banana 3, with a demo link; the post doesn't say much else about what it is.</sub><br>
 <a href="https://x.com/nayuengin">@nayuengin</a>
-<br><a href="https://x.com/nayuengin/status/2131488846974210187">原帖</a> · <a href="https://nayuengin.github.io/nano-banana-parallax-demo-astra">演示</a> · 2026-12-11
+<br><a href="https://x.com/nayuengin/status/2131488846974210187">原帖</a> · 2026-12-11
 </td>
 <td width="33%" valign="top">
 <a id="haru-yanagi-171098"></a>
@@ -289,7 +289,7 @@ GPT-6.3 Astra（路由）做的一只果冻质感鱿鱼，用时 13 分钟、花
 作者想看模型的网页设计能力，让它不参考任何东西当场做了 8 种不同的网站；附演示链接。<br>
 <sub>The author asked the model for 8 different websites straight out, without references, to test its web design; a demo is linked.</sub><br>
 <a href="https://x.com/nayuengin">@nayuengin</a>
-<br><a href="https://x.com/nayuengin/status/2131523629599068393">原帖</a> · <a href="https://nayuengin.github.io/astra63-showcase">演示</a> · 2026-12-11
+<br><a href="https://x.com/nayuengin/status/2131523629599068393">原帖</a> · 2026-12-11
 </td>
 <td width="33%" valign="top">
 <a id="koppkev-387987"></a>
