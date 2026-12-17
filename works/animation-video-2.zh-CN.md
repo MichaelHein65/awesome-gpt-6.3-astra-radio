@@ -4,7 +4,7 @@
 
 动画、影像和带声音的作品。
 
-共 920 条。本页 120 条。
+共 957 条。本页 120 条。
 
 [上一页](animation-video.zh-CN.md) · 2 / 8 · [下一页](animation-video-3.zh-CN.md) · [English](animation-video-2.md)
 
@@ -656,6 +656,15 @@ GPT-6.3 Astra 做的一段短动画，开场是一只发光生物眼睛的细节
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="deryatr_-534141"></a>
+<a href="https://x.com/DeryaTR_/status/2132987690622534141"><img src="https://pbs.twimg.com/amplify_video_thumb/2132986957902831616/img/Mzq6hzBevoIGNEax.jpg" width="240" alt="第一支关于斩鬼者的动画短片"></a><br>
+<b><a href="https://x.com/DeryaTR_/status/2132987690622534141">第一支关于斩鬼者的动画短片</a></b><br>
+作者的第一支动画视频，用 GPT-6.3 Astra 并通过 fal 调用 Seedance 2.5 制作。作者说故事由 GPT-6.3 根据“斩鬼者”这个要求写成。<br>
+<sub>The author's first anime video, made with GPT-6.3 Astra using Seedance 2.5 via fal. The author says GPT-6.3 wrote the story from a request for a demon slayer.</sub><br>
+<a href="https://x.com/DeryaTR_">@DeryaTR_</a>
+<br><a href="https://x.com/DeryaTR_/status/2132987690622534141">原帖</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
 <a id="baran-robin-329112"></a>
 <a href="https://x.com/baran__robin/status/2131832887301329112"><img src="https://pbs.twimg.com/amplify_video_thumb/2131832739468840960/img/R9wm6EQNQRE1HRSz.jpg" width="240" alt="一句话生成的自我介绍动效片"></a><br>
 <b><a href="https://x.com/baran__robin/status/2131832887301329112">一句话生成的自我介绍动效片</a></b><br>
@@ -674,6 +683,8 @@ GPT-6.3 Astra 做的一段短动画，开场是一只发光生物眼睛的细节
 <a href="https://x.com/AKI51503">@AKI51503</a>
 <br><a href="https://x.com/AKI51503/status/2131949799012438395">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="gizakdag-764387"></a>
 <a href="https://x.com/gizakdag/status/2131522144416764387"><img src="https://pbs.twimg.com/amplify_video_thumb/2131521902124343296/img/yUb4G5wDd_m6dRL7.jpg" width="240" alt="把图像变成会动的机械鸟"></a><br>
@@ -684,8 +695,6 @@ GPT-6.3 Astra 做的一段短动画，开场是一只发光生物眼睛的细节
 <br><a href="https://x.com/gizakdag/status/2131522144416764387">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>Turn it into a mechanical bird and animate it.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="flxrnc-228668"></a>
 <a href="https://x.com/flxrnc/status/2131528504613228668"><img src="https://pbs.twimg.com/amplify_video_thumb/2131527472977981440/img/Xxx9k5EVHOQzmF7N.jpg" width="240" alt="12 个 GitHub 仓库的动画盘点"></a><br>
@@ -704,6 +713,8 @@ GPT-6.3 Astra 做的一段短动画，开场是一只发光生物眼睛的细节
 <a href="https://x.com/0xKevin00">@0xKevin00</a>
 <br><a href="https://x.com/0xKevin00/status/2131690028791414870">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aug5thmusic-801084"></a>
 <a href="https://x.com/aug5thmusic/status/2131838663755801084"><img src="https://pbs.twimg.com/amplify_video_thumb/2131835372938375168/img/mjDGtwrp7devVGVw.jpg" width="240" alt="把门德尔松弦乐四重奏乐章转成 LilyPond"></a><br>
@@ -714,8 +725,6 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <br><a href="https://x.com/aug5thmusic/status/2131838663755801084">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Transcribe this MP3 file in LilyPond: D:\01.mp3. Work exclusively from the supplied audio. Do not search for or consult existing scores.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="universeice-653357"></a>
 <a href="https://x.com/UniverseIce/status/2131705231037653357"><img src="https://pbs.twimg.com/media/HZVWmoyaEAA01U8.jpg" width="240" alt="一段 20 秒的视频"></a><br>
@@ -725,6 +734,17 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/UniverseIce">@UniverseIce</a>
 <br><a href="https://x.com/UniverseIce/status/2131705231037653357">原帖</a> · 2026-12-12
 </td>
+<td width="33%" valign="top">
+<a id="martianprompts-408910"></a>
+<a href="https://x.com/martianprompts/status/2133197139870408910"><img src="https://pbs.twimg.com/amplify_video_thumb/2133191996626124800/img/1aTT6Qz8tJydRhKw.jpg" width="240" alt="人类在火星的第一个家：延时影片"></a><br>
+<b><a href="https://x.com/martianprompts/status/2133197139870408910">人类在火星的第一个家：延时影片</a></b><br>
+一段关于火星阿卡迪亚平原首个定居点的延时影片，从第 0 个火星日到第 76 个，用 GPT-6.3 Astra 和 Blender 在 Startvoyager 中制作。<br>
+<sub>A scientifically informed timelapse of a first settlement at Arcadia Planitia on Mars, from SOL 000 to 76, built with GPT-6.3 Astra and Blender in Startvoyager.</sub><br>
+<a href="https://x.com/martianprompts">@martianprompts</a>
+<br><a href="https://x.com/martianprompts/status/2133197139870408910">原帖</a> · 2026-12-16
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="gex-xp-179025"></a>
 <a href="https://x.com/gex_xp/status/2132078979700179025"><img src="https://pbs.twimg.com/amplify_video_thumb/2132078953384865792/img/qRGNzTU8tbsyiiPc.jpg" width="240" alt="凭手部动作和笔声读出所写文字"></a><br>
@@ -743,8 +763,6 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/codestantine">@codestantine</a>
 <br><a href="https://x.com/codestantine/status/2131469197981184356">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="axultan-424520"></a>
 <a href="https://x.com/axultan/status/2131517420846424520"><img src="https://pbs.twimg.com/amplify_video_thumb/2131516807651680256/img/NhMNyj2uRmMMI18X.jpg" width="240" alt="借助 Higgsfield 做的复杂物理场景"></a><br>
@@ -754,6 +772,8 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/axultan">@axultan</a>
 <br><a href="https://x.com/axultan/status/2131517420846424520">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="reach-vb-638648"></a>
 <a href="https://x.com/reach_vb/status/2131476017302638648"><img src="https://pbs.twimg.com/amplify_video_thumb/2131475886033530881/img/cqqdrjnOVrqpB7pa.jpg" width="240" alt="带声音的发布会调侃短片"></a><br>
@@ -772,8 +792,6 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/linyiLYi">@linyiLYi</a>
 <br><a href="https://x.com/linyiLYi/status/2131590540244451527">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="blueemi99-149643"></a>
 <a href="https://x.com/blueemi99/status/2131751164576149643"><img src="https://pbs.twimg.com/amplify_video_thumb/2131751035534254081/img/8ZDV80lQO_y24Jf3.jpg" width="240" alt="完全用代码做的太空画面视频"></a><br>
@@ -783,6 +801,8 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/blueemi99">@blueemi99</a>
 <br><a href="https://x.com/blueemi99/status/2131751164576149643">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="intheworldofai-104021"></a>
 <a href="https://x.com/intheworldofai/status/2131887129647104021"><img src="https://pbs.twimg.com/amplify_video_thumb/2131886657708146688/img/byTBQRfTfV_NwDAt.jpg" width="240" alt="两分钟的切尔诺贝利短片"></a><br>
@@ -801,8 +821,6 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/Talsiach">@Talsiach</a>
 <br><a href="https://x.com/Talsiach/status/2132014938051035313">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="wan82584919-683961"></a>
 <a href="https://x.com/wan82584919/status/2131967176726683961"><img src="https://pbs.twimg.com/amplify_video_thumb/2131967124801568768/img/BqEBYkLKPH1W58RM.jpg" width="240" alt="拆解一段舞蹈教学视频"></a><br>
@@ -812,6 +830,8 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/wan82584919">@wan82584919</a>
 <br><a href="https://x.com/wan82584919/status/2131967176726683961">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aug5thmusic-414974"></a>
 <a href="https://x.com/aug5thmusic/status/2131489733289414974"><img src="https://pbs.twimg.com/amplify_video_thumb/2131486017995870208/img/QjwLH7aNUR4Lr6TT.jpg" width="240" alt="GPT-6.3 Astra 的巴赫基准测试"></a><br>
@@ -831,8 +851,6 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/amirhossein693">@amirhossein693</a>
 <br><a href="https://x.com/amirhossein693/status/2131745367762842043">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tokufxug-632771"></a>
 <a href="https://x.com/tokufxug/status/2131560877480632771"><img src="https://pbs.twimg.com/amplify_video_thumb/2131560855485677568/img/SDot0LL-GPE-Ryh-.jpg" width="240" alt="Astra 对照网球视频的声音与动作"></a><br>
@@ -842,6 +860,8 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/tokufxug">@tokufxug</a>
 <br><a href="https://x.com/tokufxug/status/2131560877480632771">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tirthaexe-526025"></a>
 <a href="https://x.com/tirthaexe/status/2131703883894526025"><img src="https://pbs.twimg.com/amplify_video_thumb/2131696523918618624/img/7X6C5nMDpMGKYHgv.jpg" width="240" alt="Indila《Love Story》钢琴教学"></a><br>
@@ -861,8 +881,6 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <br><a href="https://x.com/Toshi_nyaruo_AI/status/2131588636546322864">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>30秒尺、BGM付き、メディア生成系ツールは使わずにプロシージャルに実装</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="su-nagomi-162256"></a>
 <a href="https://x.com/su_nagomi/status/2131946760885162256"><img src="https://pbs.twimg.com/amplify_video_thumb/2131945479886065664/img/1JFNVAmEd6f2YsVL.jpg" width="240" alt="用代码做的幻想世界"></a><br>
@@ -872,6 +890,8 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/su_nagomi">@su_nagomi</a>
 <br><a href="https://x.com/su_nagomi/status/2131946760885162256">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="quintanilha-293117"></a>
 <a href="https://x.com/quintanilha/status/2131524827253293117"><img src="https://pbs.twimg.com/amplify_video_thumb/2131524561954799616/img/kprbpk3QxcgfDayT.jpg" width="240" alt="由落地页改版生成的预告片"></a><br>
@@ -890,8 +910,6 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/marmaduke091">@marmaduke091</a>
 <br><a href="https://x.com/marmaduke091/status/2131795862346940447">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="turingou-147342"></a>
 <a href="https://x.com/turingou/status/2131500866461147342"><img src="https://pbs.twimg.com/amplify_video_thumb/2131500822760738816/img/CZPFg_E7p4d3iOIU.jpg" width="240" alt="为 Tuwa 做的宣传视频"></a><br>
@@ -901,6 +919,8 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/turingou">@turingou</a>
 <br><a href="https://x.com/turingou/status/2131500866461147342">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="yijiahe1019-004254"></a>
 <a href="https://x.com/YijiaHE1019/status/2131745854919004254"><img src="https://pbs.twimg.com/amplify_video_thumb/2131745009124978689/img/-M8FQbY4fDGvM81Z.jpg" width="240" alt="只凭音频做出的视频"></a><br>
@@ -919,8 +939,6 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/codestantine">@codestantine</a>
 <br><a href="https://x.com/codestantine/status/2131469231460106556">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="leviwoyun-911845"></a>
 <a href="https://x.com/Leviwoyun/status/2131737716085911845"><img src="https://pbs.twimg.com/amplify_video_thumb/2131737129772630016/img/S97NixriyIMmxZwD.jpg" width="240" alt="动漫舞蹈 MV 的大肥鱼版本"></a><br>
@@ -930,6 +948,8 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/Leviwoyun">@Leviwoyun</a>
 <br><a href="https://x.com/Leviwoyun/status/2131737716085911845">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tuyetloanp81840-125440"></a>
 <a href="https://x.com/TuyetloanP81840/status/2131968360615125440"><img src="https://pbs.twimg.com/amplify_video_thumb/2131965636897370112/img/84AfU9vGeeifOlrH.jpg" width="240" alt="《如果鲸鱼会飞》：纯代码一镜到底"></a><br>
@@ -948,8 +968,6 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/lucent0x">@lucent0x</a>
 <br><a href="https://x.com/lucent0x/status/2131865004224000268">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="norbertdragan-436365"></a>
 <a href="https://x.com/NorbertDragan/status/2131762762791436365"><img src="https://pbs.twimg.com/amplify_video_thumb/2131757894357925888/img/Z4Zgd-9gvXdkXNfW.jpg" width="240" alt="在 VCV Rack 里复刻采样包循环"></a><br>
@@ -959,6 +977,8 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/NorbertDragan">@NorbertDragan</a>
 <br><a href="https://x.com/NorbertDragan/status/2131762762791436365">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ramztd-274693"></a>
 <a href="https://x.com/ramztd/status/2131655747285274693"><img src="https://pbs.twimg.com/amplify_video_thumb/2131577026293415936/img/MQXaePC_u3crbFq8.jpg" width="240" alt="参考视频 5 分钟复刻出的新视频"></a><br>
@@ -977,8 +997,6 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/juancopi81">@juancopi81</a>
 <br><a href="https://x.com/juancopi81/status/2131611519880139019">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="khajochi-702494"></a>
 <a href="https://x.com/khajochi/status/2131992222027702494"><img src="https://pbs.twimg.com/amplify_video_thumb/2131992048639365120/img/yKvkCbmsLb8MeLAE.jpg" width="240" alt="从舞蹈视频里读出舞步"></a><br>
@@ -988,6 +1006,8 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/khajochi">@khajochi</a>
 <br><a href="https://x.com/khajochi/status/2131992222027702494">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="clairevo-613952"></a>
 <a href="https://x.com/clairevo/status/2131489546206613952"><img src="https://pbs.twimg.com/amplify_video_thumb/2131483335394537472/img/Df8_NFF4lxVAOOf5.jpg" width="240" alt="Blender 里的 10 分钟节日故事"></a><br>
@@ -1006,8 +1026,6 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/aiusamam">@aiusamam</a>
 <br><a href="https://x.com/aiusamam/status/2131896997028499504">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="leviwoyun-330105"></a>
 <a href="https://x.com/Leviwoyun/status/2131649573152330105"><img src="https://pbs.twimg.com/amplify_video_thumb/2131648299912560640/img/8ZJNU6bCOuV9pwsw.jpg" width="240" alt="不用剪辑软件的舞蹈视频改风格"></a><br>
@@ -1017,6 +1035,8 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/Leviwoyun">@Leviwoyun</a>
 <br><a href="https://x.com/Leviwoyun/status/2131649573152330105">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="iclju7znpj-064065"></a>
 <a href="https://x.com/iCLJU7znpJ/status/2132006240373064065"><img src="https://pbs.twimg.com/amplify_video_thumb/2132006199419965440/img/pI5AKUWUG_Q7Etu6.jpg" width="240" alt="配合视频的数学摇滚鼓点"></a><br>
@@ -1035,8 +1055,6 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/xbquan">@xbquan</a>
 <br><a href="https://x.com/xbquan/status/2131595489288290785">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="midori-tatsuta-795481"></a>
 <a href="https://x.com/midori_tatsuta/status/2131529582683795481"><img src="https://pbs.twimg.com/amplify_video_thumb/2131518730236788736/img/HhlJBRtMJjzDq3qA.jpg" width="240" alt="一次生成的动态图形视频"></a><br>
@@ -1046,6 +1064,8 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/midori_tatsuta">@midori_tatsuta</a>
 <br><a href="https://x.com/midori_tatsuta/status/2131529582683795481">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rosoai-309584"></a>
 <a href="https://x.com/RosoAI/status/2131753839271309584"><img src="https://pbs.twimg.com/amplify_video_thumb/2131753542914396161/img/I00W-iQ_HJnfHQqC.jpg" width="240" alt="作者认为最好的视频及免费教程"></a><br>
@@ -1064,8 +1084,6 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/lepadphone">@lepadphone</a>
 <br><a href="https://x.com/lepadphone/status/2131492057311314319">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="a0muyucgm3jtjp9-996795"></a>
 <a href="https://x.com/a0mUYucgm3JTJp9/status/2131867942249996795"><img src="https://pbs.twimg.com/media/HZWgopWaYAEQWeh.jpg" width="240" alt="用 Suno 做的踩点音乐 MV"></a><br>
@@ -1075,6 +1093,8 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/a0mUYucgm3JTJp9">@a0mUYucgm3JTJp9</a>
 <br><a href="https://x.com/a0mUYucgm3JTJp9/status/2131867942249996795">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lylepratt-538688"></a>
 <a href="https://x.com/lylepratt/status/2131874343705538688"><img src="https://pbs.twimg.com/amplify_video_thumb/2131873992763924480/img/o-aaG--z-HnIsfzt.jpg" width="240" alt="一段 2 分半的 Astra 作品"></a><br>
@@ -1094,8 +1114,6 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <br><a href="https://x.com/justalexoki/status/2131879405341524323">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>make the most ai-slop video you possibly can, make it as cracked out as possible</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="majin-appsheet-609376"></a>
 <a href="https://x.com/Majin_AppSheet/status/2132007418569609376"><img src="https://pbs.twimg.com/amplify_video_thumb/2132006060110307328/img/UATj8GMBimzd4ey3.jpg" width="240" alt="把漫画做成 3D 动画"></a><br>
@@ -1105,6 +1123,8 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/Majin_AppSheet">@Majin_AppSheet</a>
 <br><a href="https://x.com/Majin_AppSheet/status/2132007418569609376">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mulight-630219"></a>
 <a href="https://x.com/Mulight/status/2132084621676630219"><img src="https://pbs.twimg.com/amplify_video_thumb/2132083896292696065/img/1gZteBCXNKwR3Heg.jpg" width="240" alt="在 Blender 里复刻穿越机运镜"></a><br>
@@ -1113,6 +1133,15 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <sub>The author gave Codex a real FPV aerial clip of the Gate of the Orient; it rebuilt the camera move in Blender in about a dozen minutes as an editable 3D project.</sub><br>
 <a href="https://x.com/Mulight">@Mulight</a>
 <br><a href="https://x.com/Mulight/status/2132084621676630219">原帖</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="mrigankbh-701803"></a>
+<a href="https://x.com/mrigankbh/status/2133090171461701803"><img src="https://pbs.twimg.com/amplify_video_thumb/2133080196920311808/img/MkkaZVkdzdGMr62t.jpg" width="240" alt="延误的班加罗尔 T2 航班，换了个方式重现"></a><br>
+<b><a href="https://x.com/mrigankbh/status/2133090171461701803">延误的班加罗尔 T2 航班，换了个方式重现</a></b><br>
+把班加罗尔机场 T2 航站楼的一次航班延误重新做了一遍，用 GPT-6.3 Astra 和 Cardboard 制作。<br>
+<sub>A recreation of a delayed flight at Bengaluru airport terminal 2, made with GPT-6.3 Astra and Cardboard.</sub><br>
+<a href="https://x.com/mrigankbh">@mrigankbh</a>
+<br><a href="https://x.com/mrigankbh/status/2133090171461701803">原帖</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
 <a id="sravaxo-828036"></a>
@@ -1151,35 +1180,6 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <sub>An 83-second bloopers cut; the author recorded a first-impressions video and asked the model to edit it using its audio and video understanding.</sub><br>
 <a href="https://x.com/petergostev">@petergostev</a>
 <br><a href="https://x.com/petergostev/status/2131540796348231787">原帖</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="flowersslop-484806"></a>
-<a href="https://x.com/flowersslop/status/2131860973388484806"><img src="https://pbs.twimg.com/amplify_video_thumb/2131860371833044993/img/CW0JluhiZS3DGNLe.jpg" width="240" alt="慕尼黑玛丽恩广场的电影感视频"></a><br>
-<b><a href="https://x.com/flowersslop/status/2131860973388484806">慕尼黑玛丽恩广场的电影感视频</a></b><br>
-作者让 Astra 做的一段 30 秒的慕尼黑玛丽恩广场电影感视频。<br>
-<sub>A 30-second cinematic film set in Munich's Marienplatz, created by Astra on the author's request.</sub><br>
-<a href="https://x.com/flowersslop">@flowersslop</a>
-<br><a href="https://x.com/flowersslop/status/2131860973388484806">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="angaisb-006656"></a>
-<a href="https://x.com/Angaisb_/status/2131526410712006656"><img src="https://pbs.twimg.com/amplify_video_thumb/2131526305422168064/img/0C5sma6P3H_vH-Nb.jpg" width="240" alt="模型作的一首歌"></a><br>
-<b><a href="https://x.com/Angaisb_/status/2131526410712006656">模型作的一首歌</a></b><br>
-一段 109 秒的音乐，作者让模型创作，帖子没有更多说明。<br>
-<sub>A 109-second piece of music the author asked the model to make; the post gives no further detail.</sub><br>
-<a href="https://x.com/Angaisb_">@Angaisb_</a>
-<br><a href="https://x.com/Angaisb_/status/2131526410712006656">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="aigeboku-129710"></a>
-<a href="https://x.com/aigeboku/status/2131546300198129710"><img src="https://pbs.twimg.com/amplify_video_thumb/2131545811226173440/img/MBL3JVtZ7L8kzfcb.jpg" width="240" alt="改了台词和声音的视频"></a><br>
-<b><a href="https://x.com/aigeboku/status/2131546300198129710">改了台词和声音的视频</a></b><br>
-作者没开口，只让模型把口头禅换成另一句话；作者说约 14 分钟后模型做出了相似的声音。<br>
-<sub>The author asked the model to change their catchphrase to another line without speaking; it produced a similar voice in about 14 minutes, per the author.</sub><br>
-<a href="https://x.com/aigeboku">@aigeboku</a>
-<br><a href="https://x.com/aigeboku/status/2131546300198129710">原帖</a> · 2026-12-12
 </td>
 </tr>
 </table>

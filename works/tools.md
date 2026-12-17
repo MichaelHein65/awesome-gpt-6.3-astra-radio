@@ -4,7 +4,7 @@
 
 Clients, SDKs, and integrations.
 
-11 works. This page shows 11.
+12 works. This page shows 12.
 
 <table>
 <tr>
@@ -18,6 +18,15 @@ An open-source Agent Skill, live2D-creator, that helps GPT-6.3 Astra plan layers
 <br><a href="https://x.com/BeyondCtx/status/2132664442106368430">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="xinyao27-278435"></a>
+<a href="https://x.com/xinyao27/status/2132840601259278435"><img src="https://pbs.twimg.com/amplify_video_thumb/2132777116123152384/img/c2yNEIe7ksxxU-8j.jpg" width="240" alt="AtAt 2.7, a Mac launcher for coding agents"></a><br>
+<b><a href="https://x.com/xinyao27/status/2132840601259278435">AtAt 2.7, a Mac launcher for coding agents</a></b><br>
+AtAt 2.7, built with GPT-6.3 Astra and rebuilt natively on AppKit, brings Claude Code, Codex or Ollama into any Mac app, using @ for people and @@ for AI.<br>
+<sub>用 GPT-6.3 Astra 做的 AtAt 2.7，基于 AppKit 原生重写，可在任意 Mac 应用里调用 Claude Code、Codex 或 Ollama，用 @ 找人、@@ 找 AI。</sub><br>
+<a href="https://x.com/xinyao27">@xinyao27</a>
+<br><a href="https://x.com/xinyao27/status/2132840601259278435">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
 <a id="a-fable-of-codexes"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://github.com/jvogan/a-fable-of-codexes">A Fable of Codexes: Claude runs a team of 6.3 workers</a></b><br>
@@ -26,6 +35,8 @@ Claude Code skills in which Claude Fable 5.2 plans the work and hands it to para
 @jvogan
 <br><a href="https://github.com/jvogan/a-fable-of-codexes">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="antigravity-codex-worker"></a>
 <p><em>No still preview</em></p>
@@ -35,8 +46,6 @@ An Antigravity skill that runs the local Codex CLI as a sandboxed worker, using 
 @lbc9168
 <br><a href="https://github.com/lbc9168/antigravity-codex-worker">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chatgpt"></a>
 <p><em>No still preview</em></p>
@@ -55,6 +64,8 @@ Codex product page in ChatGPT.<br>
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/codex">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="math-to-manim"></a>
 <p><em>No still preview</em></p>
@@ -64,8 +75,6 @@ A text-to-Manim pipeline for math and physics animations; its GPT‑6.3 Astra pa
 @HarleyCoops
 <br><a href="https://github.com/HarleyCoops/Math-To-Manim">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="openai-codex-cli"></a>
 <p><em>No still preview</em></p>
@@ -84,6 +93,8 @@ Official Node.js SDK used in the API examples.<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-node">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="openai-python"></a>
 <p><em>No still preview</em></p>
@@ -93,8 +104,6 @@ Official Python SDK used in the API examples.<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-python">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rezait00-agent-demos"></a>
 <p><em>No still preview</em></p>
@@ -113,6 +122,5 @@ Release notes: GPT-6.3 Astra becomes the default model in the bundled catalog, a
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/codex/releases/tag/rust-v0.177.3">Post</a> · 2026-12-11
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

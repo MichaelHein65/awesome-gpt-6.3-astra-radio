@@ -4,12 +4,21 @@
 
 创意编程，以及没有更窄分类的代码作品。
 
-共 454 条。本页 94 条。
+共 462 条。本页 102 条。
 
 [上一页](creative-coding-3.zh-CN.md) · 4 / 4 · [English](creative-coding-4.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="tassosmorfis-206211"></a>
+<a href="https://x.com/TassosMorfis/status/2131498627575206211"><img src="https://pbs.twimg.com/amplify_video_thumb/2131498569655836672/img/Gg4lYNr23rHnkV7g.jpg" width="240" alt="第一次试验，无说明"></a><br>
+<b><a href="https://x.com/TassosMorfis/status/2131498627575206211">第一次试验，无说明</a></b><br>
+作者第一次试用这个模型留下的 15 秒片段，帖子没说内容。<br>
+<sub>A 15-second clip from the author's first experiment with the model; the post doesn't say what it shows.</sub><br>
+<a href="https://x.com/TassosMorfis">@TassosMorfis</a>
+<br><a href="https://x.com/TassosMorfis/status/2131498627575206211">原帖</a> · 2026-12-11
+</td>
 <td width="33%" valign="top">
 <a id="ufo2002616-156768"></a>
 <a href="https://x.com/UFO2002616/status/2131531981922156768"><img src="https://pbs.twimg.com/media/HZSfdRHa4AA-2yS.jpg" width="240" alt="一次生成的动画《第二次呼吸》"></a><br>
@@ -28,6 +37,8 @@
 <a href="https://x.com/helei32">@helei32</a>
 <br><a href="https://x.com/helei32/status/2131648443395518680">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jacksaisites-759220"></a>
 <a href="https://x.com/JacksAISites/status/2131717953783759220"><img src="https://pbs.twimg.com/amplify_video_thumb/2131508607036583936/img/P6KkDKbqbYxd6NGa.jpg" width="240" alt="一句话生成的手绘动漫少女延时"></a><br>
@@ -37,8 +48,6 @@
 <a href="https://x.com/JacksAISites">@JacksAISites</a>
 <br><a href="https://x.com/JacksAISites/status/2131717953783759220">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lufeiadyr-434383"></a>
 <a href="https://x.com/lufeiadyr/status/2131703048825434383"><img src="https://pbs.twimg.com/amplify_video_thumb/2131702805576757248/img/UoK7BW66pyvwXa28.jpg" width="240" alt="六种美术风格的《西游》短片"></a><br>
@@ -57,6 +66,8 @@
 <a href="https://x.com/PokeBenchTV">@PokeBenchTV</a>
 <br><a href="https://x.com/PokeBenchTV/status/2131664285378269622">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="puritan-okie-914784"></a>
 <a href="https://x.com/puritan_okie/status/2131770458835914784"><img src="https://pbs.twimg.com/amplify_video_thumb/2131769381818449920/img/OVS40DvKRpQ9eGk8.jpg" width="240" alt="在作者原有基础上做的 Last Light"></a><br>
@@ -66,8 +77,6 @@
 <a href="https://x.com/puritan_okie">@puritan_okie</a>
 <br><a href="https://x.com/puritan_okie/status/2131770458835914784">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aizttt-765545"></a>
 <a href="https://x.com/aiZttt__/status/2132046263390765545"><img src="https://pbs.twimg.com/amplify_video_thumb/2132046240976412673/img/JYnwEkFBpnBjRPPO.jpg" width="240" alt="据称 Astra 能看见看不到的东西"></a><br>
@@ -86,6 +95,8 @@
 <a href="https://x.com/gaoyy9">@gaoyy9</a>
 <br><a href="https://x.com/gaoyy9/status/2132064896368205997">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="julienextai-635527"></a>
 <a href="https://x.com/JulieNextAI/status/2131967540771635527"><img src="https://pbs.twimg.com/amplify_video_thumb/2131959019480944640/img/CpRIigIryLO1dZPa.jpg" width="240" alt="一只猫的 11 个连贯镜头"></a><br>
@@ -95,8 +106,6 @@
 <a href="https://x.com/JulieNextAI">@JulieNextAI</a>
 <br><a href="https://x.com/JulieNextAI/status/2131967540771635527">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jurlycat-630605"></a>
 <a href="https://x.com/jurlycat/status/2131985763130630605"><img src="https://pbs.twimg.com/amplify_video_thumb/2131985721263362048/img/odyXM6xV6cPwA_dk.jpg" width="240" alt="一张动漫插画变成实时 VTuber"></a><br>
@@ -115,6 +124,8 @@
 <a href="https://x.com/pipikacyuu">@pipikacyuu</a>
 <br><a href="https://x.com/pipikacyuu/status/2132052926634017205">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tetumemo-560326"></a>
 <a href="https://x.com/tetumemo/status/2131904766565560326"><img src="https://pbs.twimg.com/amplify_video_thumb/2131495174153105409/img/yUT61IjH2J1vkOBe.jpg" width="240" alt="18 分钟做成的可用剪辑软件"></a><br>
@@ -124,8 +135,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/tetumemo">@tetumemo</a>
 <br><a href="https://x.com/tetumemo/status/2131904766565560326">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="densitylucky-798797"></a>
 <a href="https://x.com/Densitylucky/status/2129263208313798797"><img src="https://pbs.twimg.com/amplify_video_thumb/2129262350448640000/img/aY_Q2jDRqi20ZWAQ.jpg" width="240" alt="重测两个月前写的提示词"></a><br>
@@ -144,6 +153,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/AndyL5cc">@AndyL5cc</a>
 <br><a href="https://x.com/AndyL5cc/status/2131663131839791439">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="guillevillarsan-247982"></a>
 <a href="https://x.com/GuilleVillarSan/status/2131759396036247982"><img src="https://pbs.twimg.com/amplify_video_thumb/2131759338985234432/img/65-zm8wrn4QIyOc2.jpg" width="240" alt="作者固定测试提示词的 Astra 版"></a><br>
@@ -153,8 +164,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/GuilleVillarSan">@GuilleVillarSan</a>
 <br><a href="https://x.com/GuilleVillarSan/status/2131759396036247982">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="gxjo-dev-996256"></a>
 <a href="https://x.com/gxjo_dev/status/2131607655814996256"><img src="https://pbs.twimg.com/amplify_video_thumb/2131607619056095232/img/TNtweEhfYIFwhTvA.jpg" width="240" alt="一段没有说明的 57 秒视频"></a><br>
@@ -173,6 +182,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/huagechen">@huagechen</a>
 <br><a href="https://x.com/huagechen/status/2131869848837980250">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jessie19-0509-617564"></a>
 <a href="https://x.com/Jessie19_0509/status/2131753070132617564"><img src="https://pbs.twimg.com/amplify_video_thumb/2131752382686199808/img/wD0S05SG3V2tbwcV.jpg" width="240" alt="单个 HTML 文件里的四维引力空间"></a><br>
@@ -182,8 +193,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/Jessie19_0509">@Jessie19_0509</a>
 <br><a href="https://x.com/Jessie19_0509/status/2131753070132617564">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="no-one010101-210106"></a>
 <a href="https://x.com/no_one010101/status/2131864468393210106"><img src="https://pbs.twimg.com/amplify_video_thumb/2131863664793972736/img/Zf-iaJ61w37KDnJQ.jpg" width="240" alt="用 Ultra 推理从 AI 风景图出发的场景"></a><br>
@@ -202,6 +211,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/TheCoderBtw">@TheCoderBtw</a>
 <br><a href="https://x.com/TheCoderBtw/status/2131552784961151438">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="xiaojia77888-276259"></a>
 <a href="https://x.com/xiaojia77888/status/2131562248829276259"><img src="https://pbs.twimg.com/amplify_video_thumb/2131561142074114049/img/UmW33rRvM5_g448s.jpg" width="240" alt="纯代码的反重力星际穿梭机"></a><br>
@@ -211,8 +222,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/xiaojia77888">@xiaojia77888</a>
 <br><a href="https://x.com/xiaojia77888/status/2131562248829276259">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rjasonha-285446"></a>
 <a href="https://x.com/RJasonHA/status/2132069245123285446"><img src="https://pbs.twimg.com/amplify_video_thumb/2132068030599577600/img/U4z9sE3A5Fdi1bGh.jpg" width="240" alt="对一位 AI 公司 CEO 访谈的心理侧写"></a><br>
@@ -231,6 +240,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a>
 <br><a href="https://x.com/AYUSHKUMAR82274/status/2131505523178791407">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="evan-1002-914179"></a>
 <a href="https://x.com/Evan_1002/status/2131531262321914179"><img src="https://pbs.twimg.com/amplify_video_thumb/2131531097053736960/img/xJ5VLZnVfU41VXQQ.jpg" width="240" alt="一句提示做出的作品，无说明"></a><br>
@@ -240,8 +251,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/Evan_1002">@Evan_1002</a>
 <br><a href="https://x.com/Evan_1002/status/2131531262321914179">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mylifcc-499366"></a>
 <a href="https://x.com/mylifcc/status/2131489542188499366"><img src="https://pbs.twimg.com/amplify_video_thumb/2131488694083485696/img/IwxGbtBxplNGTWm0.jpg" width="240" alt="一个编程题的单 HTML 文件解答"></a><br>
@@ -260,6 +269,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/Aurora0x3f">@Aurora0x3f</a>
 <br><a href="https://x.com/Aurora0x3f/status/2131662351195910272">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="salle7de-364600"></a>
 <a href="https://x.com/Salle7De/status/2131638723129364600"><img src="https://pbs.twimg.com/amplify_video_thumb/2131638672306941952/img/KC9lH3x5GGk5HwJl.jpg" width="240" alt="重现一个可怕的历史时刻"></a><br>
@@ -269,8 +280,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/Salle7De">@Salle7De</a>
 <br><a href="https://x.com/Salle7De/status/2131638723129364600">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="wholeye22302-379529"></a>
 <a href="https://x.com/WholeYe22302/status/2131826264579379529"><img src="https://pbs.twimg.com/amplify_video_thumb/2131825780376391680/img/CrD0iV6vm287INKr.jpg" width="240" alt="一条提示词、纯代码做出的百秒作品"></a><br>
@@ -289,6 +298,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/ShiMengKitchen">@ShiMengKitchen</a>
 <br><a href="https://x.com/ShiMengKitchen/status/2132088482273350097">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="qingzhoucloud-505172"></a>
 <a href="https://x.com/qingzhoucloud/status/2129587852883505172"><img src="https://pbs.twimg.com/amplify_video_thumb/2129587173234204672/img/RdMjjfbl_CHL7Faq.jpg" width="240" alt="雨中送外卖的鹈鹕"></a><br>
@@ -298,8 +309,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/qingzhoucloud">@qingzhoucloud</a>
 <br><a href="https://x.com/qingzhoucloud/status/2129587852883505172">原帖</a> · 2026-12-06
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lawery-rolin-516927"></a>
 <a href="https://x.com/lawery_rolin/status/2131525939498516927"><img src="https://pbs.twimg.com/amplify_video_thumb/2131517445315731456/img/uPEebryJoVsyC8UL.jpg" width="240" alt="《玻璃里的海洋》"></a><br>
@@ -318,6 +327,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/chenmeng61">@chenmeng61</a>
 <br><a href="https://x.com/chenmeng61/status/2131765784791990703">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hizzypm-926093"></a>
 <a href="https://x.com/hizzypm/status/2131699323456926093"><img src="https://pbs.twimg.com/amplify_video_thumb/2131578004677570560/img/3Q5Pbo6d7oD_iS1K.jpg" width="240" alt="作者说耗时约 1.5 小时的作品"></a><br>
@@ -327,8 +338,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/hizzypm">@hizzypm</a>
 <br><a href="https://x.com/hizzypm/status/2131699323456926093">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nanyuan0412-157699"></a>
 <a href="https://x.com/nanyuan0412/status/2131667043695157699"><img src="https://pbs.twimg.com/amplify_video_thumb/2131656234168401920/img/e4R7xMakhOumtwuB.jpg" width="240" alt="换上 Astra 重选配乐的视频"></a><br>
@@ -347,6 +356,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/sao_hui_">@sao_hui_</a>
 <br><a href="https://x.com/sao_hui_/status/2131682089603076184">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="xiaozhang0218-169191"></a>
 <a href="https://x.com/xiaozhang0218/status/2129390559685169191"><img src="https://pbs.twimg.com/amplify_video_thumb/2129384162503335936/img/pqNP2VqY1HkYKkZM.jpg" width="240" alt="灰度测试中的 45 秒短片"></a><br>
@@ -356,8 +367,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/xiaozhang0218">@xiaozhang0218</a>
 <br><a href="https://x.com/xiaozhang0218/status/2129390559685169191">原帖</a> · 2026-12-06
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="densitylucky-079207"></a>
 <a href="https://x.com/Densitylucky/status/2131476112069079207"><img src="https://pbs.twimg.com/amplify_video_thumb/2131475828898971648/img/22ggzBreRn9Wk7c_.jpg" width="240" alt="直接写成 SVG 的骑车鹈鹕"></a><br>
@@ -376,6 +385,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/jithingarapati">@jithingarapati</a>
 <br><a href="https://x.com/jithingarapati/status/2131522117053128817">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="samrithshankar-827651"></a>
 <a href="https://x.com/samrithshankar/status/2131499854400827651"><img src="https://pbs.twimg.com/amplify_video_thumb/2131499386232623105/img/VhvOcTOU05dle3ps.jpg" width="240" alt="Mochi 的产品演示片"></a><br>
@@ -385,8 +396,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/samrithshankar">@samrithshankar</a>
 <br><a href="https://x.com/samrithshankar/status/2131499854400827651">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xjackkk-579637"></a>
 <a href="https://x.com/0xjackkk/status/2131672835659579637"><img src="https://pbs.twimg.com/amplify_video_thumb/2131672653715120128/img/k2CoYlABi_D0ZrXM.jpg" width="240" alt="在 Dot 里不占额度跑出的作品"></a><br>
@@ -405,6 +414,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/JunPan712009">@JunPan712009</a>
 <br><a href="https://x.com/JunPan712009/status/2131758283094692202">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="noah-z-zhang-572307"></a>
 <a href="https://x.com/noah_z_zhang/status/2131869051458572307"><img src="https://pbs.twimg.com/amplify_video_thumb/2131867090155864064/img/8CXTv1sF0UZHf1fm.jpg" width="240" alt="用 Astra 做的复刻"></a><br>
@@ -414,8 +425,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/noah_z_zhang">@noah_z_zhang</a>
 <br><a href="https://x.com/noah_z_zhang/status/2131869051458572307">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="oicai777-415599"></a>
 <a href="https://x.com/Oicai777/status/2131614508762415599"><img src="https://pbs.twimg.com/amplify_video_thumb/2131614115915517952/img/bZZSEmleRwatyDci.jpg" width="240" alt="Three.js 与 GLSL 的黑洞模拟"></a><br>
@@ -434,6 +443,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/zhouluobo">@zhouluobo</a>
 <br><a href="https://x.com/zhouluobo/status/2131550013394153699">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kvaidus-845838"></a>
 <a href="https://x.com/Kvaidus/status/2130626124505845838"><img src="https://pbs.twimg.com/amplify_video_thumb/2130625803117346818/img/Mw0cTBQOiCrN3HEB.jpg" width="240" alt="果冻测试：9 分钟、4.56 美元"></a><br>
@@ -443,8 +454,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/Kvaidus">@Kvaidus</a>
 <br><a href="https://x.com/Kvaidus/status/2130626124505845838">原帖</a> · 2026-12-09
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="danveloper-151880"></a>
 <a href="https://x.com/danveloper/status/2131486812103151880"><img src="https://pbs.twimg.com/amplify_video_thumb/2131486779395993601/img/Bxh-Keldw0X8H4Vz.jpg" width="240" alt="Ultra 档位的 16 秒片段"></a><br>
@@ -463,6 +472,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/henrik_gombos">@henrik_gombos</a>
 <br><a href="https://x.com/henrik_gombos/status/2131496721624490233">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="itssotsot-679437"></a>
 <a href="https://x.com/itssotsot/status/2131522632243679437"><img src="https://pbs.twimg.com/amplify_video_thumb/2131522404182568960/img/eWqBO2vrZ5ojHAXC.jpg" width="240" alt="传送门主题的片段"></a><br>
@@ -472,8 +483,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/itssotsot">@itssotsot</a>
 <br><a href="https://x.com/itssotsot/status/2131522632243679437">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="offxaii-816491"></a>
 <a href="https://x.com/offxaii/status/2131523238924816491"><img src="https://pbs.twimg.com/amplify_video_thumb/2131522465348399105/img/0pAmsOG8FF4ehoQN.jpg" width="240" alt="18 分钟一次生成的作品"></a><br>
@@ -492,6 +501,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/ernest_goe">@ernest_goe</a>
 <br><a href="https://x.com/ernest_goe/status/2131670180069879981">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="johnklerai-221710"></a>
 <a href="https://x.com/JohnKlerAI/status/2131560099370221710"><img src="https://pbs.twimg.com/amplify_video_thumb/2131560058366341120/img/8yi3hfzpJUA1IEDZ.jpg" width="240" alt="15 分钟做成的 Roblox 动画"></a><br>
@@ -501,8 +512,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/JohnKlerAI">@JohnKlerAI</a>
 <br><a href="https://x.com/JohnKlerAI/status/2131560099370221710">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kevskgs-073897"></a>
 <a href="https://x.com/kevskgs/status/2131558512107073897"><img src="https://pbs.twimg.com/amplify_video_thumb/2131558281927852032/img/BVn2OVkgaHBkxoh0.jpg" width="240" alt="重做 Claude of Tanks"></a><br>
@@ -521,6 +530,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/Stargridcompass">@Stargridcompass</a>
 <br><a href="https://x.com/Stargridcompass/status/2131722600971935953">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="touhaowanpi-525245"></a>
 <a href="https://x.com/touhaowanpi/status/2131665908372525245"><img src="https://pbs.twimg.com/amplify_video_thumb/2131657310120648704/img/WXrOG-seRhEdwDLe.jpg" width="240" alt="一次生成的骑车鹈鹕"></a><br>
@@ -530,8 +541,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/touhaowanpi">@touhaowanpi</a>
 <br><a href="https://x.com/touhaowanpi/status/2131665908372525245">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ayushkumar82274-487116"></a>
 <a href="https://x.com/AYUSHKUMAR82274/status/2131506682895487116"><img src="https://pbs.twimg.com/amplify_video_thumb/2131506357757157376/img/fKKRwnhDiyRnW2fr.jpg" width="240" alt="机械到电气的 CAD 交接"></a><br>
@@ -550,6 +559,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/rakshit_yadav19">@rakshit_yadav19</a>
 <br><a href="https://x.com/rakshit_yadav19/status/2131495731857101053">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="wes-walke-151387"></a>
 <a href="https://x.com/wes_walke/status/2131494198415151387"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493547295576064/img/_OIBV0YkqlYZm0B5.jpg" width="240" alt="没有素材做成的 41 秒作品"></a><br>
@@ -559,8 +570,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/wes_walke">@wes_walke</a>
 <br><a href="https://x.com/wes_walke/status/2131494198415151387">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="defimeron-391347"></a>
 <a href="https://x.com/defimeron/status/2131890252306391347"><img src="https://pbs.twimg.com/amplify_video_thumb/2131890146731585536/img/860pQoU4JyQbDI7y.jpg" width="240" alt="用 Seedance 2.5 把灰色地面变成湖"></a><br>
@@ -580,6 +589,17 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <br><a href="https://x.com/foxnet2000/status/2131613138105880858">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>请制作一段视频，完整、正确地按顺序展示手绘这张图片的过程，做成延时摄影视频。</p></details>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="pradeepxkapoor-312165"></a>
+<a href="https://x.com/pradeepXkapoor/status/2132843474068312165"><img src="https://pbs.twimg.com/amplify_video_thumb/2132842325693054977/img/4b2v04wyg6lA_ozA.jpg" width="240" alt="《The Pixel Explosion》：一组像素设计"></a><br>
+<b><a href="https://x.com/pradeepXkapoor/status/2132843474068312165">《The Pixel Explosion》：一组像素设计</a></b><br>
+名为 The Pixel Explosion 的作品，展示多种像素设计，用 GPT 6.3 Astra 制作。作者说帖子里附了提示词。<br>
+<sub>A piece called The Pixel Explosion that covers different pixel designs, made with GPT-6.3 Astra. The author says the prompt was added to the post.</sub><br>
+<a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a>
+<br><a href="https://x.com/pradeepXkapoor/status/2132843474068312165">原帖</a> · 2026-12-15
+</td>
 <td width="33%" valign="top">
 <a id="noda-tech-193760"></a>
 <a href="https://x.com/Noda_Tech/status/2131508799643193760"><img src="https://pbs.twimg.com/amplify_video_thumb/2131508555555745793/img/0HJYIMVkq7wmYIs5.jpg" width="240" alt="一段没有说明的 10 秒测试"></a><br>
@@ -589,8 +609,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/Noda_Tech">@Noda_Tech</a>
 <br><a href="https://x.com/Noda_Tech/status/2131508799643193760">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="orbitcat12-248907"></a>
 <a href="https://x.com/orbitcat12/status/2131473249104248907"><img src="https://pbs.twimg.com/amplify_video_thumb/2131473194599186432/img/vZIaoamK1HAdzdex.jpg" width="240" alt="一段没有说明的 6 秒短片"></a><br>
@@ -600,6 +618,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/orbitcat12">@orbitcat12</a>
 <br><a href="https://x.com/orbitcat12/status/2131473249104248907">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rufuszone-643107"></a>
 <a href="https://x.com/Rufuszone/status/2131537833487643107"><img src="https://pbs.twimg.com/amplify_video_thumb/2131537729569628160/img/cHkpA9aDUEJRrbo1.jpg" width="240" alt="有限元分析测试"></a><br>
@@ -618,8 +638,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/Web3Kyami">@Web3Kyami</a>
 <br><a href="https://x.com/Web3Kyami/status/2131500320014434322">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="dabusst-609338"></a>
 <a href="https://x.com/dabusst/status/2131596475188609338"><img src="https://pbs.twimg.com/amplify_video_thumb/2131596311401041920/img/_ozbq-M1wUpy_AIk.jpg" width="240" alt="一段只有简短称赞的 20 秒短片"></a><br>
@@ -629,6 +647,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/dabusst">@dabusst</a>
 <br><a href="https://x.com/dabusst/status/2131596475188609338">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lixf888-953614"></a>
 <a href="https://x.com/lixf888/status/2131727568734953614"><img src="https://pbs.twimg.com/amplify_video_thumb/2131727535910346752/img/MYkjYjixle4JPMDS.jpg" width="240" alt="动起来的骑车鹈鹕测试"></a><br>
@@ -647,6 +667,15 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <sub>A 48-second video made with GPT-6.3 Astra; the author says it has taste but not what it shows.</sub><br>
 <a href="https://x.com/techikansh">@techikansh</a>
 <br><a href="https://x.com/techikansh/status/2131558259089613284">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="masamunecode-230436"></a>
+<a href="https://x.com/masamunecode/status/2133361277972230436"><img src="https://pbs.twimg.com/amplify_video_thumb/2133361202851872768/img/N1GUCl5pnPeDYMNJ.jpg" width="240" alt="用 Three.js 扭出来的气球蝎子"></a><br>
+<b><a href="https://x.com/masamunecode/status/2133361277972230436">用 Three.js 扭出来的气球蝎子</a></b><br>
+GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个气球是 Three.js 里的一根管子，整个作品是一个 HTML 文件。<br>
+<sub>A balloon scorpion made from code by GPT-6.3 Astra: 4 balloons and 54 twists, each balloon one tube in Three.js, in a single HTML file.</sub><br>
+<a href="https://x.com/masamunecode">@masamunecode</a>
+<br><a href="https://x.com/masamunecode/status/2133361277972230436">原帖</a> · 2026-12-17
 </td>
 </tr>
 <tr>
@@ -680,6 +709,15 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="dilemma017-578880"></a>
+<a href="https://x.com/dilemma017/status/2133239845623578880"><img src="https://pbs.twimg.com/amplify_video_thumb/2132080010051592193/img/L7yInD0ODkgjsuWe.jpg" width="240" alt="会呼吸的圣诞音乐盒，第 4 天"></a><br>
+<b><a href="https://x.com/dilemma017/status/2133239845623578880">会呼吸的圣诞音乐盒，第 4 天</a></b><br>
+圣诞音乐盒系列第 4 天：用 GPT 6.3 Astra 做的小簧管风琴，带风箱，四只鸟轮流鸣叫。<br>
+<sub>Day 4 of a Christmas music box: a tiny pipe organ built with GPT-6.3 Astra, with bellows and four calling birds that take turns.</sub><br>
+<a href="https://x.com/dilemma017">@dilemma017</a>
+<br><a href="https://x.com/dilemma017/status/2133239845623578880">原帖</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
 <a id="xie-dl-860880"></a>
 <a href="https://x.com/xie_Dl/status/2130215202381860880"><img src="https://pbs.twimg.com/amplify_video_thumb/2130196563733663744/img/ZeCTEPfW-2gKOg33.jpg" width="240" alt="一段没有说明的 49 秒视频"></a><br>
 <b><a href="https://x.com/xie_Dl/status/2130215202381860880">一段没有说明的 49 秒视频</a></b><br>
@@ -697,6 +735,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/arianitg99">@arianitg99</a>
 <br><a href="https://x.com/arianitg99/status/2131526702979289298">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ayushkumar82274-879099"></a>
 <a href="https://x.com/AYUSHKUMAR82274/status/2131513207470879099"><img src="https://pbs.twimg.com/amplify_video_thumb/2131512994203066368/img/mfeTImJnI78roH22.jpg" width="240" alt="一段没有说明的 88 秒视频"></a><br>
@@ -706,8 +746,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a>
 <br><a href="https://x.com/AYUSHKUMAR82274/status/2131513207470879099">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chrishardman-901881"></a>
 <a href="https://x.com/chrishardman/status/2131500644678901881"><img src="https://pbs.twimg.com/amplify_video_thumb/2131500584167780352/img/kbHTj_nMQzTRb3uo.jpg" width="240" alt="一段没有说明的 35 秒视频"></a><br>
@@ -726,6 +764,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/emptiset">@emptiset</a>
 <br><a href="https://x.com/emptiset/status/2131478946982297738">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="geongeorgek-252006"></a>
 <a href="https://x.com/geongeorgek/status/2131497029671252006"><img src="https://pbs.twimg.com/amplify_video_thumb/2131496882392506368/img/KKTP3YHBq4a3l6Pe.jpg" width="240" alt="几分钟做成的 20 秒片段"></a><br>
@@ -735,8 +775,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/geongeorgek">@geongeorgek</a>
 <br><a href="https://x.com/geongeorgek/status/2131497029671252006">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ikura-no-oyaji-996038"></a>
 <a href="https://x.com/ikura_no_oyaji/status/2131530014520996038"><img src="https://pbs.twimg.com/amplify_video_thumb/2131529993863958529/img/410D5j81maiOP482.jpg" width="240" alt="皮塔哥拉装置式的连锁机关"></a><br>
@@ -755,6 +793,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/Michaelzsguo">@Michaelzsguo</a>
 <br><a href="https://x.com/Michaelzsguo/status/2131511342242926866">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mottyshanu-331884"></a>
 <a href="https://x.com/MottyShanu/status/2131494697273331884"><img src="https://pbs.twimg.com/amplify_video_thumb/2131494654051049472/img/vsiLixLFPPRht7os.jpg" width="240" alt="发布当天有人做的 60 秒片段"></a><br>
@@ -764,8 +804,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/MottyShanu">@MottyShanu</a>
 <br><a href="https://x.com/MottyShanu/status/2131494697273331884">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kale243222-515770"></a>
 <a href="https://x.com/kale243222/status/2131559546753515770"><img src="https://pbs.twimg.com/amplify_video_thumb/2131559455930396672/img/0RP81IEvhC7cnNEr.jpg" width="240" alt="纯代码的鹈鹕测试"></a><br>
@@ -784,6 +822,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/SSSS_CRYPTOMAN">@SSSS_CRYPTOMAN</a>
 <br><a href="https://x.com/SSSS_CRYPTOMAN/status/2131550151957524721">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="1nhkjltx-679121"></a>
 <a href="https://x.com/1nhkjltx/status/2129545484318679121"><img src="https://pbs.twimg.com/amplify_video_thumb/2129484018211233792/img/ovKkZkqV0xe6Gw-B.jpg" width="240" alt="据称出自 Astra 的测试片段"></a><br>
@@ -793,8 +833,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/1nhkjltx">@1nhkjltx</a>
 <br><a href="https://x.com/1nhkjltx/status/2129545484318679121">原帖</a> · 2026-12-06
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hoshimori-dev-295812"></a>
 <a href="https://x.com/hoshimori_dev/status/2130392685190295812"><img src="https://pbs.twimg.com/amplify_video_thumb/2130391315183800320/img/RCGirPiVmFmNxrsK.jpg" width="240" alt="一次生成的片段和发布预测"></a><br>
@@ -813,6 +851,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/abhay">@abhay</a>
 <br><a href="https://x.com/abhay/status/2131510367121768672">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jpn-eagle-590437"></a>
 <a href="https://x.com/jpn_eagle/status/2131527924138590437"><img src="https://pbs.twimg.com/amplify_video_thumb/2131527856434110464/img/lXenhnEOA3t4GfIk.jpg" width="240" alt="INMU KING 舞蹈解说"></a><br>
@@ -822,8 +862,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/jpn_eagle">@jpn_eagle</a>
 <br><a href="https://x.com/jpn_eagle/status/2131527924138590437">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lhahaw-978163"></a>
 <a href="https://x.com/lhahaw/status/2131504509641978163"><img src="https://pbs.twimg.com/amplify_video_thumb/2131503757364166656/img/3GGLivqGrLjHKeFm.jpg" width="240" alt="Max 档位 10 分钟的 20 秒作品"></a><br>
@@ -842,6 +880,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/OGKAIM">@OGKAIM</a>
 <br><a href="https://x.com/OGKAIM/status/2131492772729511946">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rufuszone-123545"></a>
 <a href="https://x.com/Rufuszone/status/2131527035206123545"><img src="https://pbs.twimg.com/amplify_video_thumb/2131526735145385984/img/V_32WR02YE7nWq4r.jpg" width="240" alt="Medium 档位的纯代码测试"></a><br>
@@ -851,8 +891,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/Rufuszone">@Rufuszone</a>
 <br><a href="https://x.com/Rufuszone/status/2131527035206123545">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="soyukke-game-734874"></a>
 <a href="https://x.com/soyukke_game/status/2131505854419734874"><img src="https://pbs.twimg.com/amplify_video_thumb/2131505725017133056/img/CwpjRjumA-RdIHl4.jpg" width="240" alt="作者觉得被提示词限制的 xhigh 作品"></a><br>
@@ -871,6 +909,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/holytrinity">@holytrinity</a>
 <br><a href="https://x.com/holytrinity/status/2131564161683595354">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="michaelzsguo-906293"></a>
 <a href="https://x.com/Michaelzsguo/status/2131553749780906293"><img src="https://pbs.twimg.com/amplify_video_thumb/2131553657560715264/img/FprStGzwhTG3e0Dt.jpg" width="240" alt="用沙画讲述美国 250 年历史"></a><br>
@@ -880,8 +920,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/Michaelzsguo">@Michaelzsguo</a>
 <br><a href="https://x.com/Michaelzsguo/status/2131553749780906293">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="wzzzynk-203163"></a>
 <a href="https://x.com/wzzzynk/status/2129269136480203163"><img src="https://pbs.twimg.com/amplify_video_thumb/2129268494009237504/img/9K8FRr_3kEs3DLFR.jpg" width="240" alt="灰度测试的 5 秒片段"></a><br>
@@ -900,6 +938,17 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/DDGX28">@DDGX28</a>
 <br><a href="https://x.com/DDGX28/status/2131519452709544121">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="hudashuaige1-610987"></a>
+<a href="https://x.com/hudashuaige1/status/2133348031743610987"><img src="https://pbs.twimg.com/amplify_video_thumb/2133347917390135296/img/hx7GFInruhJ2G1K2.jpg" width="240" alt="在浏览器里实时渲染的直播重构"></a><br>
+<b><a href="https://x.com/hudashuaige1/status/2133348031743610987">在浏览器里实时渲染的直播重构</a></b><br>
+一段用 GPT-6.3 Astra 重构的短片，内容是 poteto 和 trq212 教 xQc 用 AI 做游戏的直播，在浏览器里实时渲染。作者说观看时可以接管摄像机。<br>
+<sub>A short that rebuilds a livestream where poteto and trq212 taught xQc to make a game with AI, rendered in the browser with GPT-6.3 Astra. The author says viewers can take over the…</sub><br>
+<a href="https://x.com/hudashuaige1">@hudashuaige1</a>
+<br><a href="https://x.com/hudashuaige1/status/2133348031743610987">原帖</a> · 2026-12-17
+</td>
 <td width="33%" valign="top">
 <a id="aiislove666-315953"></a>
 <a href="https://x.com/aiislove666/status/2131488610218315953"><img src="https://pbs.twimg.com/amplify_video_thumb/2131488518681866240/img/vCHyPFDnH9iAIytr.jpg" width="240" alt="只用 5% 额度的鹈鹕"></a><br>
@@ -909,8 +958,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/aiislove666">@aiislove666</a>
 <br><a href="https://x.com/aiislove666/status/2131488610218315953">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jasonmichalas-738328"></a>
 <a href="https://x.com/JasonMichalas/status/2131546462626738328"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546395916021760/img/0Eay3D0uG4U5s-a0.jpg" width="240" alt="一段没有说明的 30 秒视频"></a><br>
@@ -920,8 +967,35 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/JasonMichalas">@JasonMichalas</a>
 <br><a href="https://x.com/JasonMichalas/status/2131546462626738328">原帖</a> · 2026-12-12
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="evmlord-159928"></a>
+<a href="https://x.com/EVMlord/status/2133163837696159928"><img src="https://pbs.twimg.com/amplify_video_thumb/2133163700110450689/img/6mb0f65y7jMPfAH-.jpg" width="240" alt="用 Three.js 和 TSL 在 WebGPU 上渲染的浏览器场景"></a><br>
+<b><a href="https://x.com/EVMlord/status/2133163837696159928">用 Three.js 和 TSL 在 WebGPU 上渲染的浏览器场景</a></b><br>
+用 GPT-6.3 Astra 结合 Three.js 和 TSL 做的场景，作者说在浏览器里用 WebGPU 渲染，没有使用 3D 引擎。<br>
+<sub>A scene made with GPT-6.3 Astra using Three.js and TSL, which the author says was rendered in the browser with WebGPU and no 3D engine.</sub><br>
+<a href="https://x.com/EVMlord">@EVMlord</a>
+<br><a href="https://x.com/EVMlord/status/2133163837696159928">原帖</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
+<a id="heynnnancylab-556327"></a>
+<a href="https://x.com/Heynnnancylab/status/2132972218334556327"><img src="https://pbs.twimg.com/amplify_video_thumb/2132715529861529600/img/KoVTivm_IKxRVHWD.jpg" width="240" alt="《牡丹亭》2/3：旋转舞台上的三道门"></a><br>
+<b><a href="https://x.com/Heynnnancylab/status/2132972218334556327">《牡丹亭》2/3：旋转舞台上的三道门</a></b><br>
+《牡丹亭》系列第 2/3 段：一个旋转舞台上的三道门，用 GPT-6.3 Astra 生成。<br>
+<sub>Part 2 of 3 of The Peony Pavilion: three gates on one rotating stage, generated with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/Heynnnancylab">@Heynnnancylab</a>
+<br><a href="https://x.com/Heynnnancylab/status/2132972218334556327">原帖</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
+<a id="xichoyng1-252508"></a>
+<a href="https://x.com/xichoyng1/status/2133348751683252508"><img src="https://pbs.twimg.com/amplify_video_thumb/2133348704698748928/img/0YxRoxJbizd8EDbu.jpg" width="240" alt="On Rotation 001：黑胶可视化"></a><br>
+<b><a href="https://x.com/xichoyng1/status/2133348751683252508">On Rotation 001：黑胶可视化</a></b><br>
+为 Don Toliver 做的实验性黑胶可视化，用 GPT-6.3 Astra 制作。视觉作者署名为 Mournb1ade。<br>
+<sub>An experimental vinyl visualizer for Don Toliver, made with GPT-6.3 Astra. Visuals by Mournb1ade.</sub><br>
+<a href="https://x.com/xichoyng1">@xichoyng1</a>
+<br><a href="https://x.com/xichoyng1/status/2133348751683252508">原帖</a> · 2026-12-17
+</td>
 </tr>
 </table>
 

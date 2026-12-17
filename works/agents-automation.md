@@ -4,7 +4,7 @@
 
 Agents and automation.
 
-99 works. This page shows 99.
+100 works. This page shows 100.
 
 <table>
 <tr>
@@ -966,5 +966,18 @@ From one prompt in persistent mode, the model wrote its own 3D renderer instead 
 <a href="https://x.com/imikerussell">@imikerussell</a>
 <br><a href="https://x.com/imikerussell/status/2131510278424551483">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="diptohq-858493"></a>
+<a href="https://x.com/diptohq/status/2133241571004858493"><img src="https://pbs.twimg.com/amplify_video_thumb/2133241300996493312/img/el7ls3Pz7DMQQgcI.jpg" width="240" alt="Mirage, talking to a Codex thread in a room"></a><br>
+<b><a href="https://x.com/diptohq/status/2133241571004858493">Mirage, talking to a Codex thread in a room</a></b><br>
+A Mirage demo made with GPT-6.3 Astra where the author walks up to a Codex thread and talks to it, asking it to change pillows and a rug. Voiced by Caramel-2.<br>
+<sub>一个用 GPT-6.3 Astra 做的 Mirage 演示，作者走到一个 Codex 对话前用语音让它改抱枕和地毯。配音来自 Caramel-2。</sub><br>
+<a href="https://x.com/diptohq">@diptohq</a>
+<br><a href="https://x.com/diptohq/status/2133241571004858493">Post</a> · 2026-12-17
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
