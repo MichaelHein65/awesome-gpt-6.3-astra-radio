@@ -84,7 +84,7 @@ GPT-6.3 Astra 是 OpenAI 面向硬任务的旗舰模型。[模型页](https://de
 
 ### 网站与界面
 
-网页、界面和前端。 这里先列 9 条，共 86 条。
+网页、界面和前端。 这里先列 9 条，共 91 条。
 
 <table>
 <tr>
@@ -176,13 +176,13 @@ GPT-6.3 Astra 是 OpenAI 面向硬任务的旗舰模型。[模型页](https://de
 </tr>
 </table>
 
-[全部 86 条](works/websites-ui.zh-CN.md)
+[全部 91 条](works/websites-ui.zh-CN.md)
 
 <a id="games"></a>
 
 ### 游戏
 
-游戏和可玩的交互。 这里先列 9 条，共 361 条。
+游戏和可玩的交互。 这里先列 9 条，共 383 条。
 
 <table>
 <tr>
@@ -275,13 +275,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 361 条](works/games.zh-CN.md)
+[全部 383 条](works/games.zh-CN.md)
 
 <a id="3d-webgl"></a>
 
 ### 3D 与 WebGL
 
-三维场景、WebGL 和空间作品。 这里先列 9 条，共 564 条。
+三维场景、WebGL 和空间作品。 这里先列 9 条，共 568 条。
 
 <table>
 <tr>
@@ -373,13 +373,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 564 条](works/3d-webgl.zh-CN.md)
+[全部 568 条](works/3d-webgl.zh-CN.md)
 
 <a id="animation-video"></a>
 
 ### 动画与视频
 
-动画、影像和带声音的作品。 这里先列 9 条，共 920 条。
+动画、影像和带声音的作品。 这里先列 9 条，共 957 条。
 
 <table>
 <tr>
@@ -472,7 +472,7 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 920 条](works/animation-video.zh-CN.md)
+[全部 957 条](works/animation-video.zh-CN.md)
 
 <a id="dataviz"></a>
 
@@ -576,7 +576,7 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 
 ### 智能体与自动化
 
-智能体和自动化流程。 这里先列 9 条，共 99 条。
+智能体和自动化流程。 这里先列 9 条，共 100 条。
 
 <table>
 <tr>
@@ -668,13 +668,13 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 </tr>
 </table>
 
-[全部 99 条](works/agents-automation.zh-CN.md)
+[全部 100 条](works/agents-automation.zh-CN.md)
 
 <a id="creative-coding"></a>
 
 ### 创意编程
 
-创意编程，以及没有更窄分类的代码作品。 这里先列 9 条，共 454 条。
+创意编程，以及没有更窄分类的代码作品。 这里先列 9 条，共 462 条。
 
 <table>
 <tr>
@@ -766,13 +766,13 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 454 条](works/creative-coding.zh-CN.md)
+[全部 462 条](works/creative-coding.zh-CN.md)
 
 <a id="use-cases"></a>
 
 ## 使用场景
 
-用这个模型讲清楚一件事：讲解、模拟、课程。 这里先列 9 条，共 45 条。
+用这个模型讲清楚一件事：讲解、模拟、课程。 这里先列 9 条，共 46 条。
 
 <table>
 <tr>
@@ -866,7 +866,7 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 45 条](works/use-cases.zh-CN.md)
+[全部 46 条](works/use-cases.zh-CN.md)
 
 <a id="prompts"></a>
 
@@ -1159,7 +1159,7 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 
 ## 对比
 
-同一任务、多个模型的对照。 这里先列 9 条，共 395 条。
+同一任务、多个模型的对照。 这里先列 9 条，共 396 条。
 
 <table>
 <tr>
@@ -1252,13 +1252,13 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 </tr>
 </table>
 
-[全部 395 条](works/comparisons.zh-CN.md)
+[全部 396 条](works/comparisons.zh-CN.md)
 
 <a id="tools"></a>
 
 ## 工具与集成
 
-客户端、SDK 和集成。 这里先列 9 条，共 11 条。
+客户端、SDK 和集成。 这里先列 9 条，共 12 条。
 
 <table>
 <tr>
@@ -1272,6 +1272,15 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 <br><a href="https://x.com/BeyondCtx/status/2132664442106368430">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="xinyao27-278435"></a>
+<a href="https://x.com/xinyao27/status/2132840601259278435"><img src="assets/previews/xinyao27-278435.gif" width="240" alt="AtAt 2.7：在 Mac 应用里调用编程助手"></a><br>
+<b><a href="https://x.com/xinyao27/status/2132840601259278435">AtAt 2.7：在 Mac 应用里调用编程助手</a></b><br>
+用 GPT-6.3 Astra 做的 AtAt 2.7，基于 AppKit 原生重写，可在任意 Mac 应用里调用 Claude Code、Codex 或 Ollama，用 @ 找人、@@ 找 AI。<br>
+<sub>AtAt 2.7, built with GPT-6.3 Astra and rebuilt natively on AppKit, brings Claude Code, Codex or Ollama into any Mac app, using @ for people and @@ for AI.</sub><br>
+<a href="https://x.com/xinyao27">@xinyao27</a>
+<br><a href="https://x.com/xinyao27/status/2132840601259278435">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
 <a id="a-fable-of-codexes"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://github.com/jvogan/a-fable-of-codexes">A Fable of Codexes：Claude 指挥一队 6.3 Codex 工人</a></b><br>
@@ -1280,6 +1289,8 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 @jvogan
 <br><a href="https://github.com/jvogan/a-fable-of-codexes">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="antigravity-codex-worker"></a>
 <p><em>无静帧预览</em></p>
@@ -1289,8 +1300,6 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 @lbc9168
 <br><a href="https://github.com/lbc9168/antigravity-codex-worker">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chatgpt"></a>
 <p><em>无静帧预览</em></p>
@@ -1309,6 +1318,8 @@ ChatGPT 中的 Codex 产品页。<br>
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/codex">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="math-to-manim"></a>
 <p><em>无静帧预览</em></p>
@@ -1318,8 +1329,6 @@ ChatGPT 中的 Codex 产品页。<br>
 @HarleyCoops
 <br><a href="https://github.com/HarleyCoops/Math-To-Manim">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="openai-codex-cli"></a>
 <p><em>无静帧预览</em></p>
@@ -1338,19 +1347,10 @@ API 示例使用的官方 Node.js SDK。<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-node">原帖</a>
 </td>
-<td width="33%" valign="top">
-<a id="openai-python"></a>
-<p><em>无静帧预览</em></p>
-<b><a href="https://github.com/openai/openai-python">openai-python</a></b><br>
-API 示例使用的官方 Python SDK。<br>
-<sub>Official Python SDK used in the API examples.</sub><br>
-<a href="https://github.com/openai">@openai</a>
-<br><a href="https://github.com/openai/openai-python">原帖</a>
-</td>
 </tr>
 </table>
 
-[全部 11 条](works/tools.zh-CN.md)
+[全部 12 条](works/tools.zh-CN.md)
 
 <a id="official"></a>
 

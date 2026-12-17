@@ -84,7 +84,7 @@ Works you can open or watch. Each shelf below shows a short list and links to th
 
 ### Websites & UI
 
-Sites, interfaces, and front-end work. Showing 9 of 86.
+Sites, interfaces, and front-end work. Showing 9 of 91.
 
 <table>
 <tr>
@@ -176,13 +176,13 @@ A 14-second design from one prompt in the motion_so harness; the author says Ast
 </tr>
 </table>
 
-[All 86](works/websites-ui.md)
+[All 91](works/websites-ui.md)
 
 <a id="games"></a>
 
 ### Games
 
-Games and other playable pieces. Showing 9 of 361.
+Games and other playable pieces. Showing 9 of 383.
 
 <table>
 <tr>
@@ -275,13 +275,13 @@ A Three.js game in which pirate ships trade cannon fire, built from a one-line r
 </tr>
 </table>
 
-[All 361](works/games.md)
+[All 383](works/games.md)
 
 <a id="3d-webgl"></a>
 
 ### 3D & WebGL
 
-3D scenes, WebGL, and spatial work. Showing 9 of 564.
+3D scenes, WebGL, and spatial work. Showing 9 of 568.
 
 <table>
 <tr>
@@ -373,13 +373,13 @@ A 60-second film of 19 cuts and about 32.4M polygons, written in C++ with no liv
 </tr>
 </table>
 
-[All 564](works/3d-webgl.md)
+[All 568](works/3d-webgl.md)
 
 <a id="animation-video"></a>
 
 ### Animation & Video
 
-Animation, video, and pieces with sound. Showing 9 of 920.
+Animation, video, and pieces with sound. Showing 9 of 957.
 
 <table>
 <tr>
@@ -472,7 +472,7 @@ A video of about 2 minutes 16 seconds that breaks down one of the author's favor
 </tr>
 </table>
 
-[All 920](works/animation-video.md)
+[All 957](works/animation-video.md)
 
 <a id="dataviz"></a>
 
@@ -576,7 +576,7 @@ A 65-second sheet music visualization made with GPT-6.3 Astra; the post gives no
 
 ### Agents & Automation
 
-Agents and automation. Showing 9 of 99.
+Agents and automation. Showing 9 of 100.
 
 <table>
 <tr>
@@ -668,13 +668,13 @@ A 34-second result from Persistent mode; the author says it ran about 3 hours fr
 </tr>
 </table>
 
-[All 99](works/agents-automation.md)
+[All 100](works/agents-automation.md)
 
 <a id="creative-coding"></a>
 
 ### Creative coding
 
-Creative coding, plus code works that did not fit a narrower shelf. Showing 9 of 454.
+Creative coding, plus code works that did not fit a narrower shelf. Showing 9 of 462.
 
 <table>
 <tr>
@@ -766,13 +766,13 @@ A 10-second demo; the author says one prompt, 3 minutes, no outside assets, star
 </tr>
 </table>
 
-[All 454](works/creative-coding.md)
+[All 462](works/creative-coding.md)
 
 <a id="use-cases"></a>
 
 ## Use Cases
 
-A real task explained or simulated with the model. Showing 9 of 45.
+A real task explained or simulated with the model. Showing 9 of 46.
 
 <table>
 <tr>
@@ -866,7 +866,7 @@ A 2-minute video explaining how the first 30 seconds of Everything in Its Right 
 </tr>
 </table>
 
-[All 45](works/use-cases.md)
+[All 46](works/use-cases.md)
 
 <a id="prompts"></a>
 
@@ -1159,7 +1159,7 @@ A gallery of three.js “pelican riding a bicycle” scenes from many models, wi
 
 ## Comparisons
 
-The same task across more than one model. Showing 9 of 395.
+The same task across more than one model. Showing 9 of 396.
 
 <table>
 <tr>
@@ -1252,13 +1252,13 @@ A 65-second side-by-side of both models on the same prompt, which the post doesn
 </tr>
 </table>
 
-[All 395](works/comparisons.md)
+[All 396](works/comparisons.md)
 
 <a id="tools"></a>
 
 ## Tools & Integrations
 
-Clients, SDKs, and integrations. Showing 9 of 11.
+Clients, SDKs, and integrations. Showing 9 of 12.
 
 <table>
 <tr>
@@ -1272,6 +1272,15 @@ An open-source Agent Skill, live2D-creator, that helps GPT-6.3 Astra plan layers
 <br><a href="https://x.com/BeyondCtx/status/2132664442106368430">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="xinyao27-278435"></a>
+<a href="https://x.com/xinyao27/status/2132840601259278435"><img src="assets/previews/xinyao27-278435.gif" width="240" alt="AtAt 2.7, a Mac launcher for coding agents"></a><br>
+<b><a href="https://x.com/xinyao27/status/2132840601259278435">AtAt 2.7, a Mac launcher for coding agents</a></b><br>
+AtAt 2.7, built with GPT-6.3 Astra and rebuilt natively on AppKit, brings Claude Code, Codex or Ollama into any Mac app, using @ for people and @@ for AI.<br>
+<sub>用 GPT-6.3 Astra 做的 AtAt 2.7，基于 AppKit 原生重写，可在任意 Mac 应用里调用 Claude Code、Codex 或 Ollama，用 @ 找人、@@ 找 AI。</sub><br>
+<a href="https://x.com/xinyao27">@xinyao27</a>
+<br><a href="https://x.com/xinyao27/status/2132840601259278435">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
 <a id="a-fable-of-codexes"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://github.com/jvogan/a-fable-of-codexes">A Fable of Codexes: Claude runs a team of 6.3 workers</a></b><br>
@@ -1280,6 +1289,8 @@ Claude Code skills in which Claude Fable 5.2 plans the work and hands it to para
 @jvogan
 <br><a href="https://github.com/jvogan/a-fable-of-codexes">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="antigravity-codex-worker"></a>
 <p><em>No still preview</em></p>
@@ -1289,8 +1300,6 @@ An Antigravity skill that runs the local Codex CLI as a sandboxed worker, using 
 @lbc9168
 <br><a href="https://github.com/lbc9168/antigravity-codex-worker">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chatgpt"></a>
 <p><em>No still preview</em></p>
@@ -1309,6 +1318,8 @@ Codex product page in ChatGPT.<br>
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/codex">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="math-to-manim"></a>
 <p><em>No still preview</em></p>
@@ -1318,8 +1329,6 @@ A text-to-Manim pipeline for math and physics animations; its GPT‑6.3 Astra pa
 @HarleyCoops
 <br><a href="https://github.com/HarleyCoops/Math-To-Manim">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="openai-codex-cli"></a>
 <p><em>No still preview</em></p>
@@ -1338,19 +1347,10 @@ Official Node.js SDK used in the API examples.<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-node">Post</a>
 </td>
-<td width="33%" valign="top">
-<a id="openai-python"></a>
-<p><em>No still preview</em></p>
-<b><a href="https://github.com/openai/openai-python">openai-python</a></b><br>
-Official Python SDK used in the API examples.<br>
-<sub>API 示例使用的官方 Python SDK。</sub><br>
-<a href="https://github.com/openai">@openai</a>
-<br><a href="https://github.com/openai/openai-python">Post</a>
-</td>
 </tr>
 </table>
 
-[All 11](works/tools.md)
+[All 12](works/tools.md)
 
 <a id="official"></a>
 

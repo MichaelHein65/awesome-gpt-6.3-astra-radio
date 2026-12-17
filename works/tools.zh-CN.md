@@ -4,7 +4,7 @@
 
 客户端、SDK 和集成。
 
-共 11 条。本页 11 条。
+共 12 条。本页 12 条。
 
 <table>
 <tr>
@@ -18,6 +18,15 @@
 <br><a href="https://x.com/BeyondCtx/status/2132664442106368430">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="xinyao27-278435"></a>
+<a href="https://x.com/xinyao27/status/2132840601259278435"><img src="https://pbs.twimg.com/amplify_video_thumb/2132777116123152384/img/c2yNEIe7ksxxU-8j.jpg" width="240" alt="AtAt 2.7：在 Mac 应用里调用编程助手"></a><br>
+<b><a href="https://x.com/xinyao27/status/2132840601259278435">AtAt 2.7：在 Mac 应用里调用编程助手</a></b><br>
+用 GPT-6.3 Astra 做的 AtAt 2.7，基于 AppKit 原生重写，可在任意 Mac 应用里调用 Claude Code、Codex 或 Ollama，用 @ 找人、@@ 找 AI。<br>
+<sub>AtAt 2.7, built with GPT-6.3 Astra and rebuilt natively on AppKit, brings Claude Code, Codex or Ollama into any Mac app, using @ for people and @@ for AI.</sub><br>
+<a href="https://x.com/xinyao27">@xinyao27</a>
+<br><a href="https://x.com/xinyao27/status/2132840601259278435">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
 <a id="a-fable-of-codexes"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://github.com/jvogan/a-fable-of-codexes">A Fable of Codexes：Claude 指挥一队 6.3 Codex 工人</a></b><br>
@@ -26,6 +35,8 @@
 @jvogan
 <br><a href="https://github.com/jvogan/a-fable-of-codexes">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="antigravity-codex-worker"></a>
 <p><em>无静帧预览</em></p>
@@ -35,8 +46,6 @@
 @lbc9168
 <br><a href="https://github.com/lbc9168/antigravity-codex-worker">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chatgpt"></a>
 <p><em>无静帧预览</em></p>
@@ -55,6 +64,8 @@ ChatGPT 中的 Codex 产品页。<br>
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/codex">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="math-to-manim"></a>
 <p><em>无静帧预览</em></p>
@@ -64,8 +75,6 @@ ChatGPT 中的 Codex 产品页。<br>
 @HarleyCoops
 <br><a href="https://github.com/HarleyCoops/Math-To-Manim">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="openai-codex-cli"></a>
 <p><em>无静帧预览</em></p>
@@ -84,6 +93,8 @@ API 示例使用的官方 Node.js SDK。<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-node">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="openai-python"></a>
 <p><em>无静帧预览</em></p>
@@ -93,8 +104,6 @@ API 示例使用的官方 Python SDK。<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-python">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rezait00-agent-demos"></a>
 <p><em>无静帧预览</em></p>
@@ -113,6 +122,5 @@ API 示例使用的官方 Python SDK。<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/codex/releases/tag/rust-v0.177.3">原帖</a> · 2026-12-11
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

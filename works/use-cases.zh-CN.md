@@ -4,7 +4,7 @@
 
 用这个模型讲清楚一件事：讲解、模拟、课程。
 
-共 45 条。本页 45 条。
+共 46 条。本页 46 条。
 
 <table>
 <tr>
@@ -233,6 +233,17 @@
 <br><a href="https://x.com/csaba_kissi/status/2131845729417343070">原帖</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="covey_converge-397810"></a>
+<a href="https://x.com/Covey_Converge/status/2132886904576397810"><img src="https://pbs.twimg.com/amplify_video_thumb/2132886814348435456/img/Y5yTbrfBYeO2coAH.jpg" width="240" alt="把历史课变成可以走进去的实地参观"></a><br>
+<b><a href="https://x.com/Covey_Converge/status/2132886904576397810">把历史课变成可以走进去的实地参观</a></b><br>
+Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的场景，带有考察笔记和学习检查。<br>
+<sub>A Covey demo, made with GPT-6.3 Astra, that turns a history lesson into a place students can walk through, with field notes and a check of what they learned.</sub><br>
+<a href="https://x.com/Covey_Converge">@Covey_Converge</a>
+<br><a href="https://x.com/Covey_Converge/status/2132886904576397810">原帖</a> · 2026-12-16
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="csaba-kissi-546580"></a>
 <a href="https://x.com/csaba_kissi/status/2132127806020546580"><img src="https://pbs.twimg.com/amplify_video_thumb/2132127408446648321/img/tbAwhwWvfmrTm7Zc.jpg" width="240" alt="四冲程发动机讲解视频"></a><br>
 <b><a href="https://x.com/csaba_kissi/status/2132127806020546580">四冲程发动机讲解视频</a></b><br>
@@ -241,8 +252,6 @@
 <a href="https://x.com/csaba_kissi">@csaba_kissi</a>
 <br><a href="https://x.com/csaba_kissi/status/2132127806020546580">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jwt0625-594851"></a>
 <a href="https://x.com/jwt0625/status/2132035976738594851"><img src="https://pbs.twimg.com/amplify_video_thumb/2132033902424596480/img/noqItqgqmRFqp9ye.jpg" width="240" alt="原子探针断层扫描讲解视频"></a><br>
@@ -261,6 +270,8 @@
 <a href="https://x.com/swiat_ai">@swiat_ai</a>
 <br><a href="https://x.com/swiat_ai/status/2132053765712699692">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="gogofly23-745005"></a>
 <a href="https://x.com/GoGoFly23/status/2132672010341745005"><img src="https://pbs.twimg.com/amplify_video_thumb/2132471138446159872/img/64qklYNc3I9SdZL7.jpg" width="240" alt="在 Creo 中建模的 289 零件并联平台"></a><br>
@@ -270,8 +281,6 @@
 <a href="https://x.com/GoGoFly23">@GoGoFly23</a>
 <br><a href="https://x.com/GoGoFly23/status/2132672010341745005">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chiragrx07-020110"></a>
 <a href="https://x.com/Chiragrx07/status/2132120221356020110"><img src="https://pbs.twimg.com/amplify_video_thumb/2132119964358443008/img/z5pcInRefwouhrgd.jpg" width="240" alt="带四种同步杂音的跳动心脏"></a><br>
@@ -290,6 +299,8 @@
 <a href="https://x.com/Arin_Yumi">@Arin_Yumi</a>
 <br><a href="https://x.com/Arin_Yumi/status/2131807235844329978">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="op7418-505865"></a>
 <a href="https://x.com/op7418/status/2131667425284505865"><img src="https://pbs.twimg.com/amplify_video_thumb/2131667074900721664/img/oRbFF2wbb0q-AwOW.jpg" width="240" alt="SVG 矢量动画科普视频"></a><br>
@@ -299,8 +310,6 @@
 <a href="https://x.com/op7418">@op7418</a>
 <br><a href="https://x.com/op7418/status/2131667425284505865">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="alexutopia-815328"></a>
 <a href="https://x.com/alexutopia/status/2131862496021815328"><img src="https://pbs.twimg.com/amplify_video_thumb/2131852312821874688/img/UmeDG_YlJ_DRVMTc.jpg" width="240" alt="给孩子讲 AI 的科普短片"></a><br>
@@ -319,6 +328,8 @@
 <a href="https://x.com/daigakuyounoaka">@daigakuyounoaka</a>
 <br><a href="https://x.com/daigakuyounoaka/status/2131787646703948251">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="polpotgaming4-034016"></a>
 <a href="https://x.com/Polpotgaming4/status/2132061629538034016"><img src="https://pbs.twimg.com/amplify_video_thumb/2132061596910583808/img/MsbtnO7sKzzngdAD.jpg" width="240" alt="一次生成的 Kurzgesagt 风格视频"></a><br>
@@ -328,8 +339,6 @@
 <a href="https://x.com/Polpotgaming4">@Polpotgaming4</a>
 <br><a href="https://x.com/Polpotgaming4/status/2132061629538034016">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="christianreber-886382"></a>
 <a href="https://x.com/christianreber/status/2132084080346886382"><img src="https://pbs.twimg.com/amplify_video_thumb/2132083687197933568/img/afzvwPFTqVJWxdsY.jpg" width="240" alt="和 9 岁、11 岁孩子一起写代码"></a><br>
@@ -348,6 +357,8 @@
 <a href="https://x.com/LanzhiAI">@LanzhiAI</a>
 <br><a href="https://x.com/LanzhiAI/status/2132019442691277103">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="shaunralston-777513"></a>
 <a href="https://x.com/shaunralston/status/2131856442512777513"><img src="https://pbs.twimg.com/amplify_video_thumb/2131856391413649408/img/GinIfLgdzHmalWkA.jpg" width="240" alt="Pentatonix《Hallelujah》互动拆解"></a><br>
@@ -357,8 +368,6 @@
 <a href="https://x.com/shaunralston">@shaunralston</a>
 <br><a href="https://x.com/shaunralston/status/2131856442512777513">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="drnassiriafshar-063031"></a>
 <a href="https://x.com/DrNassiriAfshar/status/2131913666778063031"><img src="https://pbs.twimg.com/amplify_video_thumb/2131913654199373824/img/2QtIfnzoV5-WH9Ez.jpg" width="240" alt="纯代码做的医学动画"></a><br>
@@ -377,6 +386,8 @@
 <a href="https://x.com/justin_hart">@justin_hart</a>
 <br><a href="https://x.com/justin_hart/status/2131977249846935698">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="meta8mate-169127"></a>
 <a href="https://x.com/Meta8Mate/status/2131698434189169127"><img src="https://pbs.twimg.com/amplify_video_thumb/2131698402333507584/img/vUdUwF3MhT_ZX22e.jpg" width="240" alt="量子危机科普短片"></a><br>
@@ -386,8 +397,6 @@
 <a href="https://x.com/Meta8Mate">@Meta8Mate</a>
 <br><a href="https://x.com/Meta8Mate/status/2131698434189169127">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nanchang-x-164275"></a>
 <a href="https://x.com/nanchang_x/status/2131582995178164275"><img src="https://pbs.twimg.com/amplify_video_thumb/2131582774100553728/img/y7_jOgXzb66-Yrja.jpg" width="240" alt="轻度模式下做的太阳系到宇宙演示"></a><br>
@@ -406,6 +415,8 @@ Astra 数学建模能力的 28 秒演示，帖子没有更多细节。<br>
 <a href="https://x.com/mylifcc">@mylifcc</a>
 <br><a href="https://x.com/mylifcc/status/2131647357578289598">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="abhineetbiju-536963"></a>
 <a href="https://x.com/AbhineetBiju/status/2131507483747536963"><img src="https://pbs.twimg.com/amplify_video_thumb/2131494166647738368/img/fUcIClywt8Oq0Ez3.jpg" width="240" alt="红黑树的电影感讲解片"></a><br>
@@ -415,8 +426,6 @@ Astra 数学建模能力的 28 秒演示，帖子没有更多细节。<br>
 <a href="https://x.com/AbhineetBiju">@AbhineetBiju</a>
 <br><a href="https://x.com/AbhineetBiju/status/2131507483747536963">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="norabestai-207784"></a>
 <a href="https://x.com/NoraBestAI/status/2131688516191207784"><img src="https://pbs.twimg.com/amplify_video_thumb/2131688028137721856/img/FxlJH2rQHeNh7whD.jpg" width="240" alt="学而思风格的猫咪科普视频"></a><br>
@@ -436,6 +445,8 @@ Astra 数学建模能力的 28 秒演示，帖子没有更多细节。<br>
 <br><a href="https://x.com/Decoded08/status/2132076811538289091">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>Draw 1,000 clients around a central API. Give me an Outage button.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="okbinnie-818797"></a>
 <a href="https://x.com/okbinnie/status/2131504412111818797"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504209774403584/img/Ab1MM7I-kpwUtJdH.jpg" width="240" alt="在 Codex 里做的 Transformer 讲解"></a><br>
@@ -445,5 +456,7 @@ Astra 数学建模能力的 28 秒演示，帖子没有更多细节。<br>
 <a href="https://x.com/okbinnie">@okbinnie</a>
 <br><a href="https://x.com/okbinnie/status/2131504412111818797">原帖</a> · 2026-12-11
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

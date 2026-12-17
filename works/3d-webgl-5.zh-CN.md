@@ -4,7 +4,7 @@
 
 三维场景、WebGL 和空间作品。
 
-共 564 条。本页 84 条。
+共 568 条。本页 88 条。
 
 [上一页](3d-webgl-4.zh-CN.md) · 5 / 5 · [English](3d-webgl-5.md)
 
@@ -117,6 +117,17 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <details><summary>提示词</summary><p>３Dの着せ替え作っといて</p></details>
 </td>
 <td width="33%" valign="top">
+<a id="buildwahab-764957"></a>
+<a href="https://x.com/Buildwahab/status/2132848929716764957"><img src="https://pbs.twimg.com/amplify_video_thumb/2132848806588977152/img/3o6q5U9AboIcjS-_.jpg" width="240" alt="CHRONOS：滚动穿越十个文明"></a><br>
+<b><a href="https://x.com/Buildwahab/status/2132848929716764957">CHRONOS：滚动穿越十个文明</a></b><br>
+CHRONOS 是一个交互式 3D 体验，包含 10 个文明和 9 次时代过渡，用 GPT-6.3 Astra、Three.js、Blender 和 GLSL 制作。作者说已上线并开源。<br>
+<sub>CHRONOS is an interactive 3D experience with 10 living civilizations and 9 time transitions, built with GPT-6.3 Astra, Three.js, Blender and GLSL. The author says it is live and o…</sub><br>
+<a href="https://x.com/Buildwahab">@Buildwahab</a>
+<br><a href="https://x.com/Buildwahab/status/2132848929716764957">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="jrpj2010-319926"></a>
 <a href="https://x.com/jrpj2010/status/2131507196366319926"><img src="https://pbs.twimg.com/amplify_video_thumb/2131506626050097152/img/_lrORgVbLHlds6Qs.jpg" width="240" alt="Three.js 做的侏罗纪世界微缩景"></a><br>
 <b><a href="https://x.com/jrpj2010/status/2131507196366319926">Three.js 做的侏罗纪世界微缩景</a></b><br>
@@ -125,8 +136,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/jrpj2010">@jrpj2010</a>
 <br><a href="https://x.com/jrpj2010/status/2131507196366319926">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chlovelyn-396305"></a>
 <a href="https://x.com/chlovelyn/status/2131669887227396305"><img src="https://pbs.twimg.com/amplify_video_thumb/2131633225617559552/img/TJjgD_qj_VyJ_zII.jpg" width="240" alt="纯代码做的地球推离木星"></a><br>
@@ -145,6 +154,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/leo114119">@leo114119</a>
 <br><a href="https://x.com/leo114119/status/2131690533240328210">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="untethered-x-966205"></a>
 <a href="https://x.com/Untethered_X/status/2131659527212966205"><img src="https://pbs.twimg.com/amplify_video_thumb/2131659261235412992/img/UqwtkRCmIAW-LMla.jpg" width="240" alt="只用 Python 做的 20 秒 Blender 镜头"></a><br>
@@ -154,8 +165,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/Untethered_X">@Untethered_X</a>
 <br><a href="https://x.com/Untethered_X/status/2131659527212966205">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aurora0x3f-259238"></a>
 <a href="https://x.com/Aurora0x3f/status/2131935887458259238"><img src="https://pbs.twimg.com/amplify_video_thumb/2131935404245032960/img/4ZoigEz1adzD_rVq.jpg" width="240" alt="千里阳光号海贼船"></a><br>
@@ -174,6 +183,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/cellinlab">@cellinlab</a>
 <br><a href="https://x.com/cellinlab/status/2131922110729830686">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="yy7613-540823"></a>
 <a href="https://x.com/yy7613/status/2132094536889540823"><img src="https://pbs.twimg.com/amplify_video_thumb/2132094441347514368/img/l6tmNt_z0gwAKcJn.jpg" width="240" alt="跳舞的圣诞 3D 角色"></a><br>
@@ -183,8 +194,15 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/yy7613">@yy7613</a>
 <br><a href="https://x.com/yy7613/status/2132094536889540823">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="givros-273978"></a>
+<a href="https://x.com/givros/status/2133219098981273978"><img src="https://pbs.twimg.com/amplify_video_thumb/2133218879925071872/img/KsA8C5DEdZwZIfaF.jpg" width="240" alt="一座法国湖泊"></a><br>
+<b><a href="https://x.com/givros/status/2133219098981273978">一座法国湖泊</a></b><br>
+一个用 GPT 6.3 Astra 创作的法国湖泊场景。<br>
+<sub>A French lake scene created with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/givros">@givros</a>
+<br><a href="https://x.com/givros/status/2133219098981273978">原帖</a> · 2026-12-16
+</td>
 <td width="33%" valign="top">
 <a id="moonlitfoxlab-615760"></a>
 <a href="https://x.com/MoonlitFoxLab/status/2129786974697615760"><img src="https://pbs.twimg.com/amplify_video_thumb/2129785846782169088/img/IIVtqDbSSe2KAyS0.jpg" width="240" alt="一次生成的米兰大教堂复刻"></a><br>
@@ -195,6 +213,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <br><a href="https://x.com/MoonlitFoxLab/status/2129786974697615760">原帖</a> · 2026-12-07
 <details><summary>提示词</summary><p>复刻米兰大教堂</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="densitylucky-229932"></a>
 <a href="https://x.com/Densitylucky/status/2131502013624229932"><img src="https://pbs.twimg.com/amplify_video_thumb/2131500386838306816/img/4aF_mZ-nOg8S2yUG.jpg" width="240" alt="WebGPU 实时渲染的戴森球建造"></a><br>
@@ -213,8 +233,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/srikanthvaluri">@srikanthvaluri</a>
 <br><a href="https://x.com/srikanthvaluri/status/2131466803415326831">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="daniel-bernath-341108"></a>
 <a href="https://x.com/Daniel_Bernath_/status/2131544021986341108"><img src="https://pbs.twimg.com/amplify_video_thumb/2131543408229621760/img/Lz3vnXI9XRHX4lam.jpg" width="240" alt="在 E2B MicroVM 里写成的 3D 场景"></a><br>
@@ -224,6 +242,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/Daniel_Bernath_">@Daniel_Bernath_</a>
 <br><a href="https://x.com/Daniel_Bernath_/status/2131544021986341108">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="koko-frontdev-769766"></a>
 <a href="https://x.com/koko_frontDev/status/2131643911055769766"><img src="https://pbs.twimg.com/amplify_video_thumb/2131643873416114176/img/3L89a5n-wi-LYTGv.jpg" width="240" alt="一张红龙参考图做出的 3D 模型"></a><br>
@@ -242,8 +262,6 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/qingzhoucloud">@qingzhoucloud</a>
 <br><a href="https://x.com/qingzhoucloud/status/2131701848323006749">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="skynet-tiantian-649720"></a>
 <a href="https://x.com/skynet_tiantian/status/2131691026947649720"><img src="https://pbs.twimg.com/amplify_video_thumb/2131685676051750912/img/kUZ-DocqCOE31n0R.jpg" width="240" alt="Blender 无头模式渲染的天门山穿越"></a><br>
@@ -253,6 +271,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/skynet_tiantian">@skynet_tiantian</a>
 <br><a href="https://x.com/skynet_tiantian/status/2131691026947649720">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="happy20250912-260725"></a>
 <a href="https://x.com/happy20250912/status/2132111488387260725"><img src="https://pbs.twimg.com/amplify_video_thumb/2132111455097110528/img/C6gE7jcoz1PViu_T.jpg" width="240" alt="三维动画版《清明上河图》"></a><br>
@@ -261,6 +281,15 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <sub>A 3D animation recreating Along the River During the Qingming Festival; the author ran persistent mode with sub-agents driving local Blender, using a quarter of a weekly quota.</sub><br>
 <a href="https://x.com/happy20250912">@happy20250912</a>
 <br><a href="https://x.com/happy20250912/status/2132111488387260725">原帖</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="haruk9an-727669"></a>
+<a href="https://x.com/Haruk9an/status/2133361676149727669"><img src="https://pbs.twimg.com/amplify_video_thumb/2133359113996283904/img/wEMuNxtt7WxhmXjK.jpg" width="240" alt="WINGSUIT：实时 3D 飞行体验"></a><br>
+<b><a href="https://x.com/Haruk9an/status/2133361676149727669">WINGSUIT：实时 3D 飞行体验</a></b><br>
+WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴着水面滑翔，用 GPT-6.3 Astra 和 Three.js 制作。<br>
+<sub>WINGSUIT is a 38-second real-time 3D browser experience of diving between cliffs and gliding over water, built with GPT-6.3 Astra and Three.js.</sub><br>
+<a href="https://x.com/Haruk9an">@Haruk9an</a>
+<br><a href="https://x.com/Haruk9an/status/2133361676149727669">原帖</a> · 2026-12-17
 </td>
 <td width="33%" valign="top">
 <a id="snooptyx-522339"></a>
@@ -824,6 +853,19 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <a href="https://x.com/yupengfei990919">@yupengfei990919</a>
 <br><a href="https://x.com/yupengfei990919/status/2131551114403467775">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="abyssalld-164530"></a>
+<a href="https://x.com/abyssallD/status/2133365287907164530"><img src="https://pbs.twimg.com/amplify_video_thumb/2133364127389147136/img/z5maTKNWKLj1zl-3.jpg" width="240" alt="从 Red Rocket 到 diner 的辐射风格场景"></a><br>
+<b><a href="https://x.com/abyssallD/status/2133365287907164530">从 Red Rocket 到 diner 的辐射风格场景</a></b><br>
+GPT-6.3 Astra 搭建的辐射风格末世场景，包括 Red Rocket 加油站、diner 室内和拖车营地。<br>
+<sub>A Fallout-style post-apocalyptic location built by GPT-6.3 Astra, including a Red Rocket station, a diner interior, and a trailer camp.</sub><br>
+<a href="https://x.com/abyssallD">@abyssallD</a>
+<br><a href="https://x.com/abyssallD/status/2133365287907164530">原帖</a> · 2026-12-17
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 

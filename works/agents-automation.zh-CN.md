@@ -4,7 +4,7 @@
 
 智能体和自动化流程。
 
-共 99 条。本页 99 条。
+共 100 条。本页 100 条。
 
 <table>
 <tr>
@@ -966,5 +966,18 @@ Box 让模型读取存放在 Box 里的交易资料室，以账簿和发票为�
 <a href="https://x.com/imikerussell">@imikerussell</a>
 <br><a href="https://x.com/imikerussell/status/2131510278424551483">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="diptohq-858493"></a>
+<a href="https://x.com/diptohq/status/2133241571004858493"><img src="https://pbs.twimg.com/amplify_video_thumb/2133241300996493312/img/el7ls3Pz7DMQQgcI.jpg" width="240" alt="Mirage：在房间里和 Codex 对话"></a><br>
+<b><a href="https://x.com/diptohq/status/2133241571004858493">Mirage：在房间里和 Codex 对话</a></b><br>
+一个用 GPT-6.3 Astra 做的 Mirage 演示，作者走到一个 Codex 对话前用语音让它改抱枕和地毯。配音来自 Caramel-2。<br>
+<sub>A Mirage demo made with GPT-6.3 Astra where the author walks up to a Codex thread and talks to it, asking it to change pillows and a rug. Voiced by Caramel-2.</sub><br>
+<a href="https://x.com/diptohq">@diptohq</a>
+<br><a href="https://x.com/diptohq/status/2133241571004858493">原帖</a> · 2026-12-17
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
