@@ -4,7 +4,7 @@
 
 网页、界面和前端。
 
-共 91 条。本页 91 条。
+共 92 条。本页 92 条。
 
 <table>
 <tr>
@@ -894,7 +894,15 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/tripaw_eth">@tripaw_eth</a>
 <br><a href="https://x.com/tripaw_eth/status/2133363422016454827">原帖</a> · <a href="https://wish.zz.place/">演示</a> · 2026-12-17
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-2133587533187490072"></a>
+<a href="https://x.com/MikeTigger65/status/2133587533187490072"><img src="https://ai-radio.cc/assets/worlds/studio.webp" width="240" alt="Mike’s AI Radio 的 17 个声音世界"></a><br>
+<b><a href="https://x.com/MikeTigger65/status/2133587533187490072">Mike’s AI Radio 的 17 个声音世界</a></b><br>
+在用 GPT-6.3 Astra 重新设计的 ai-radio.cc 上，从重金属滚动到乡村音乐时，插画场景和试听片段会同步切换。<br>
+<sub>On ai-radio.cc, scrolling from heavy metal to country changes both the illustrated scene and the music preview in this GPT-6.3 Astra redesign.</sub><br>
+<a href="https://x.com/MikeTigger65">@MikeTigger65</a>
+<br><a href="https://x.com/MikeTigger65/status/2133587533187490072">原帖</a> · 2026-12-17
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -84,7 +84,7 @@ GPT-6.3 Astra 是 OpenAI 面向硬任务的旗舰模型。[模型页](https://de
 
 ### 网站与界面
 
-网页、界面和前端。 这里先列 9 条，共 91 条。
+网页、界面和前端。 这里先列 9 条，共 92 条。
 
 <table>
 <tr>
@@ -176,7 +176,7 @@ GPT-6.3 Astra 是 OpenAI 面向硬任务的旗舰模型。[模型页](https://de
 </tr>
 </table>
 
-[全部 91 条](works/websites-ui.zh-CN.md)
+[全部 92 条](works/websites-ui.zh-CN.md)
 
 <a id="games"></a>
 

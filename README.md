@@ -84,7 +84,7 @@ Works you can open or watch. Each shelf below shows a short list and links to th
 
 ### Websites & UI
 
-Sites, interfaces, and front-end work. Showing 9 of 91.
+Sites, interfaces, and front-end work. Showing 9 of 92.
 
 <table>
 <tr>
@@ -176,7 +176,7 @@ A 14-second design from one prompt in the motion_so harness; the author says Ast
 </tr>
 </table>
 
-[All 91](works/websites-ui.md)
+[All 92](works/websites-ui.md)
 
 <a id="games"></a>
 

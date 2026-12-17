@@ -4,7 +4,7 @@
 
 Sites, interfaces, and front-end work.
 
-91 works. This page shows 91.
+92 works. This page shows 92.
 
 <table>
 <tr>
@@ -894,7 +894,15 @@ A walkable Chinese scroll scene called 鹤汀·琉璃宫, made while trying GPT-
 <a href="https://x.com/tripaw_eth">@tripaw_eth</a>
 <br><a href="https://x.com/tripaw_eth/status/2133363422016454827">Post</a> · <a href="https://wish.zz.place/">Demo</a> · 2026-12-17
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-2133587533187490072"></a>
+<a href="https://x.com/MikeTigger65/status/2133587533187490072"><img src="https://ai-radio.cc/assets/worlds/studio.webp" width="240" alt="Mike’s AI Radio — 17 sound worlds"></a><br>
+<b><a href="https://x.com/MikeTigger65/status/2133587533187490072">Mike’s AI Radio — 17 sound worlds</a></b><br>
+On ai-radio.cc, scrolling from heavy metal to country changes both the illustrated scene and the music preview in this GPT-6.3 Astra redesign.<br>
+<sub>在用 GPT-6.3 Astra 重新设计的 ai-radio.cc 上，从重金属滚动到乡村音乐时，插画场景和试听片段会同步切换。</sub><br>
+<a href="https://x.com/MikeTigger65">@MikeTigger65</a>
+<br><a href="https://x.com/MikeTigger65/status/2133587533187490072">Post</a> · 2026-12-17
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
