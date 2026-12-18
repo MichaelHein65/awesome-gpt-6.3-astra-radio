@@ -4,12 +4,30 @@
 
 3D scenes, WebGL, and spatial work.
 
-568 works. This page shows 120.
+580 works. This page shows 120.
 
 [Previous](3d-webgl.md) · 2 / 5 · [Next](3d-webgl-3.md) · [简体中文](3d-webgl-2.zh-CN.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="second_bassoon-317378"></a>
+<a href="https://x.com/second_bassoon/status/2132548414831317378"><img src="https://pbs.twimg.com/amplify_video_thumb/2132544351687348224/img/UJz0-W524yfelxzp.jpg" width="240" alt="Beethoven's last residence, the Schwarzspanierhaus, rebuilt"></a><br>
+<b><a href="https://x.com/second_bassoon/status/2132548414831317378">Beethoven's last residence, the Schwarzspanierhaus, rebuilt</a></b><br>
+A 3D reconstruction of the Schwarzspanierhaus, Beethoven's last residence, made from historical images with GPT-6.3 Astra in persistent mode. The author says it took about 5 hours…<br>
+<sub>根据历史图片重建的贝多芬最后居所 Schwarzspanierhaus 3D 场景，用 GPT-6.3 Astra 持久模式完成。作者说大约花了 5 小时，没有做修改。</sub><br>
+<a href="https://x.com/second_bassoon">@second_bassoon</a>
+<br><a href="https://x.com/second_bassoon/status/2132548414831317378">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="hamidoai1-147030"></a>
+<a href="https://x.com/HamidoAI1/status/2131787161708147030"><img src="https://pbs.twimg.com/amplify_video_thumb/2131786506540888064/img/PcoevykcBXhSEUW_.jpg" width="240" alt="A walkable Italian market square"></a><br>
+<b><a href="https://x.com/HamidoAI1/status/2131787161708147030">A walkable Italian market square</a></b><br>
+A photorealistic Italian market square with a live 24mm viewfinder interface and WASD walking to the docks, which the author says came from one prompt.<br>
+<sub>一个写实的意大利集市广场，带实时 24mm 取景器界面，可用 WASD 走到码头；作者说由一条提示词生成。</sub><br>
+<a href="https://x.com/HamidoAI1">@HamidoAI1</a>
+<br><a href="https://x.com/HamidoAI1/status/2131787161708147030">Post</a> · 2026-12-12
+</td>
 <td width="33%" valign="top">
 <a id="xueqiaoxu-629352"></a>
 <a href="https://x.com/xueqiaoxu/status/2132955113333629352"><img src="https://pbs.twimg.com/amplify_video_thumb/2132954476856360960/img/D-C_O6jSnz49eI_L.jpg" width="240" alt="OpenPiano, a WebGL MIDI piano player"></a><br>
@@ -19,6 +37,8 @@ An open-source, photorealistic MIDI piano player in three.js WebGL, which an age
 <a href="https://x.com/xueqiaoxu">@xueqiaoxu</a>
 <br><a href="https://x.com/xueqiaoxu/status/2132955113333629352">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="stargridcompass-403707"></a>
 <a href="https://x.com/Stargridcompass/status/2131371871954403707"><img src="https://pbs.twimg.com/amplify_video_thumb/2131371272093433856/img/dEYoYu6s-06spblg.jpg" width="240" alt="A starry sky from the Persistent level maxed out"></a><br>
@@ -37,8 +57,6 @@ A 2-minute scenery piece; the author says one instruction and about 2 hours, wit
 <a href="https://x.com/Gould0100">@Gould0100</a>
 <br><a href="https://x.com/Gould0100/status/2131972214295875682">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="higgsfield-ai-700403"></a>
 <a href="https://x.com/higgsfield_ai/status/2131675348559700403"><img src="https://pbs.twimg.com/amplify_video_thumb/2131675293027020800/img/pazakY47NBERJwLq.jpg" width="240" alt="A scene made with Blender and Higgsfield"></a><br>
@@ -48,6 +66,8 @@ A 21-second video made with GPT-6.3 Astra, Blender and Higgsfield; the post does
 <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a>
 <br><a href="https://x.com/higgsfield_ai/status/2131675348559700403">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="zhusenze-xyz-858802"></a>
 <a href="https://x.com/zhusenze_xyz/status/2131994825532858802"><img src="https://pbs.twimg.com/amplify_video_thumb/2131992367888773120/img/8VQwtqg3AV_WgQKT.jpg" width="240" alt="A path tracer on Metal, reproduced in 2.5 hours"></a><br>
@@ -67,8 +87,6 @@ The author asked only for a walkable Japanese town and got this 19-second result
 <br><a href="https://x.com/minoaimino/status/2131955172922544374">Post</a> · 2026-12-13
 <details><summary>Prompt</summary><p>ウォークスルーできる日本の街を作って</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="higgsfield-ai-076718"></a>
 <a href="https://x.com/higgsfield_ai/status/2131520535398076718"><img src="https://pbs.twimg.com/amplify_video_thumb/2131520040348573696/img/uQxlZYXblPgkf8YR.jpg" width="240" alt="Code-based 3D on Higgsfield"></a><br>
@@ -78,6 +96,8 @@ A 22-second code-built 3D piece on Higgsfield, posted with the claim that Astra 
 <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a>
 <br><a href="https://x.com/higgsfield_ai/status/2131520535398076718">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mattstr10050461-008753"></a>
 <a href="https://x.com/MattStr10050461/status/2131831037127008753"><img src="https://pbs.twimg.com/amplify_video_thumb/2131826284665917440/img/_LoMg5FjWcKE8YZZ.jpg" width="240" alt="Real-to-sim in MuJoCo from one video"></a><br>
@@ -96,8 +116,6 @@ A 29-second piece themed on the Classic of Mountains and Seas, which the author 
 <a href="https://x.com/laopai1990">@laopai1990</a>
 <br><a href="https://x.com/laopai1990/status/2131586503298183579">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jetbrains-334235"></a>
 <a href="https://x.com/jetbrains/status/2131465293692334235"><img src="https://pbs.twimg.com/amplify_video_thumb/2131462028623540224/img/nwR1X6ylH7MNPjUv.jpg" width="240" alt="A Three.js scene from one prompt in JetBrains Air"></a><br>
@@ -107,6 +125,8 @@ A 36-second Three.js scene that JetBrains says was made in JetBrains Air from a 
 <a href="https://x.com/jetbrains">@jetbrains</a>
 <br><a href="https://x.com/jetbrains/status/2131465293692334235">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="leodev-421025"></a>
 <a href="https://x.com/leodev/status/2131538684738421025"><img src="https://pbs.twimg.com/amplify_video_thumb/2131538444555890688/img/2hyKDe6bgSI1-k3L.jpg" width="240" alt="A full neighborhood built in Blender with a GPU"></a><br>
@@ -125,8 +145,6 @@ A winter sim where you drive a snow groomer to groom a trail up to a Christmas t
 <a href="https://x.com/vib3coded">@vib3coded</a>
 <br><a href="https://x.com/vib3coded/status/2130080037332295856">Post</a> · 2026-12-07
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rewind02-877584"></a>
 <a href="https://x.com/rewind02/status/2131727221823877584"><img src="https://pbs.twimg.com/amplify_video_thumb/2131726663662665728/img/IK8qul_cDQuSZz_u.jpg" width="240" alt="A Blender clip made with Astra"></a><br>
@@ -136,6 +154,8 @@ A 16-second Blender clip made with GPT-6.3 Astra; the post doesn't say what it s
 <a href="https://x.com/rewind02">@rewind02</a>
 <br><a href="https://x.com/rewind02/status/2131727221823877584">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="finiyang-133750"></a>
 <p><em>No still preview</em></p>
@@ -154,8 +174,6 @@ A 40-second 3D piece. The author credits a pipeline that runs from Astra through
 <a href="https://x.com/chongdashu">@chongdashu</a>
 <br><a href="https://x.com/chongdashu/status/2132032608813093243">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="joemianosf-365339"></a>
 <a href="https://x.com/joemianosf/status/2131954281016365339"><img src="https://pbs.twimg.com/amplify_video_thumb/2131951001653637120/img/x-xO9zHs8bBIR4Q4.jpg" width="240" alt="A 3D miniature lap of Laguna Seca"></a><br>
@@ -165,6 +183,8 @@ Using the author's onboard footage, the model produced a miniature 3D version of
 <a href="https://x.com/joemianosf">@joemianosf</a>
 <br><a href="https://x.com/joemianosf/status/2131954281016365339">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="adilinthewild-717117"></a>
 <a href="https://x.com/adilinthewild/status/2131512002866717117"><img src="https://pbs.twimg.com/amplify_video_thumb/2131511164702191616/img/GdLYOWZfnXcC78os.jpg" width="240" alt="A shot built as code with Higgsfield"></a><br>
@@ -183,8 +203,6 @@ A 100-second render of one New York block on 14th St between 6th Ave and Park; t
 <a href="https://x.com/gavinpurcell">@gavinpurcell</a>
 <br><a href="https://x.com/gavinpurcell/status/2131844274006409349">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="leodev-075333"></a>
 <a href="https://x.com/leodev/status/2131476360766075333"><img src="https://pbs.twimg.com/amplify_video_thumb/2131476012978331648/img/pS0sPpGSO1Sci5wY.jpg" width="240" alt="The Big Bang rendered in 8K with six subagents"></a><br>
@@ -194,6 +212,8 @@ A 28-second Big Bang rendered through CUDA in native 8K; the author says six sub
 <a href="https://x.com/leodev">@leodev</a>
 <br><a href="https://x.com/leodev/status/2131476360766075333">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kanaworks-ai-772865"></a>
 <a href="https://x.com/KanaWorks_AI/status/2131971943192772865"><img src="https://pbs.twimg.com/amplify_video_thumb/2131971586970566656/img/XAEVcHW-Z-zxZLX4.jpg" width="240" alt="A CG cat with over a million hairs"></a><br>
@@ -211,6 +231,15 @@ A 30-second city film with 14 camera shots; the author says it holds 3,140 objec
 <sub>一支 30 秒的城市短片，含 14 个镜头；作者说经过十多版修改，共 3,140 个物体、超过 3000 万个三角面。</sub><br>
 <a href="https://x.com/ebzzhu66666">@ebzzhu66666</a>
 <br><a href="https://x.com/ebzzhu66666/status/2131686868831850521">Post</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="teddyaisi-509798"></a>
+<a href="https://x.com/teddyaisi/status/2133562241014509798"><img src="https://pbs.twimg.com/amplify_video_thumb/2133558831750025217/img/dItzrW-DY42fkhQB.jpg" width="240" alt="A coastal harbor where boats climb to an elevated canal"></a><br>
+<b><a href="https://x.com/teddyaisi/status/2133562241014509798">A coastal harbor where boats climb to an elevated canal</a></b><br>
+A coastal town harbor where boats climb 20 meters to reach an elevated canal, built and refined in pure C++ with a custom Metal ray tracer, using GPT-6.3-Astra.<br>
+<sub>一座海港小镇，小船要升高 20 米才能进入高架运河；用纯 C++ 和自研 Metal 光线追踪器制作并打磨，使用了 GPT-6.3-Astra。</sub><br>
+<a href="https://x.com/teddyaisi">@teddyaisi</a>
+<br><a href="https://x.com/teddyaisi/status/2133562241014509798">Post</a> · 2026-12-17
 </td>
 </tr>
 <tr>
@@ -1145,36 +1174,6 @@ The Red Fort recreated in 3D by the model in Codex; the author says it was one s
 <sub>模型在 Codex 里重建了印度红堡的 3D 场景；作者说一次完成、全靠代码，并提到模型对视频和音频的感知。</sub><br>
 <a href="https://x.com/KrishnaBuildsAI">@KrishnaBuildsAI</a>
 <br><a href="https://x.com/KrishnaBuildsAI/status/2131698233122636147">Post</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="lucian-03-730286"></a>
-<a href="https://x.com/lucian__03/status/2131599875028730286"><img src="https://pbs.twimg.com/amplify_video_thumb/2131599579934228480/img/QzRn7qBnL6tpAgrD.jpg" width="240" alt="A Three.js piece from an open request"></a><br>
-<b><a href="https://x.com/lucian__03/status/2131599875028730286">A Three.js piece from an open request</a></b><br>
-The author asked the model to make whatever it was most confident about in Three.js; the author says it took 20 minutes, all code, with no follow-up edits.<br>
-<sub>作者让模型用 Three.js 做它最有把握的东西；作者说用了 20 分钟，全是代码，没有再提修改。</sub><br>
-<a href="https://x.com/lucian__03">@lucian__03</a>
-<br><a href="https://x.com/lucian__03/status/2131599875028730286">Post</a> · 2026-12-12
-<details><summary>Prompt</summary><p>Three.js로 네가 가장 자신 있는 걸 만들어봐.</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="zyphorrl-921551"></a>
-<a href="https://x.com/Zyphorrl/status/2131781987471921551"><img src="https://pbs.twimg.com/amplify_video_thumb/2131781900184305664/img/fhTp0CBxqdXax_gE.jpg" width="240" alt="A wooden chair on a hill through four seasons"></a><br>
-<b><a href="https://x.com/Zyphorrl/status/2131781987471921551">A wooden chair on a hill through four seasons</a></b><br>
-A 33-second scene of one wooden chair on a hill passing through four seasons; the author says it gets many small details right.<br>
-<sub>一段 33 秒的场景，山坡上一把木椅经历四季；作者说它把许多小细节处理得很对。</sub><br>
-<a href="https://x.com/Zyphorrl">@Zyphorrl</a>
-<br><a href="https://x.com/Zyphorrl/status/2131781987471921551">Post</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="0xcortexl-655173"></a>
-<a href="https://x.com/0xCortexl/status/2131745735674655173"><img src="https://pbs.twimg.com/amplify_video_thumb/2131742415841103872/img/V9ltqcISe1yzjFib.jpg" width="240" alt="A mech cinematic from three sentences"></a><br>
-<b><a href="https://x.com/0xCortexl/status/2131745735674655173">A mech cinematic from three sentences</a></b><br>
-A 15-second mech cinematic described as made from 3 sentences in one evening, with 412,000 polygons, 96 bones and 14 materials. Shared by someone else.<br>
-<sub>一段 15 秒机甲动画，据称由三句话一晚做成，含 41.2 万多边形、96 根骨骼、14 种材质；由他人转发。</sub><br>
-<a href="https://x.com/0xCortexl">@0xCortexl</a>
-<br><a href="https://x.com/0xCortexl/status/2131745735674655173">Post</a> · 2026-12-12
 </td>
 </tr>
 </table>

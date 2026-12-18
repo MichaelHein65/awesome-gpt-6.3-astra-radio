@@ -84,7 +84,7 @@ Works you can open or watch. Each shelf below shows a short list and links to th
 
 ### Websites & UI
 
-Sites, interfaces, and front-end work. Showing 9 of 92.
+Sites, interfaces, and front-end work. Showing 9 of 94.
 
 <table>
 <tr>
@@ -176,13 +176,13 @@ A 14-second design from one prompt in the motion_so harness; the author says Ast
 </tr>
 </table>
 
-[All 92](works/websites-ui.md)
+[All 94](works/websites-ui.md)
 
 <a id="games"></a>
 
 ### Games
 
-Games and other playable pieces. Showing 9 of 383.
+Games and other playable pieces. Showing 9 of 406.
 
 <table>
 <tr>
@@ -275,13 +275,13 @@ A Three.js game in which pirate ships trade cannon fire, built from a one-line r
 </tr>
 </table>
 
-[All 383](works/games.md)
+[All 406](works/games.md)
 
 <a id="3d-webgl"></a>
 
 ### 3D & WebGL
 
-3D scenes, WebGL, and spatial work. Showing 9 of 568.
+3D scenes, WebGL, and spatial work. Showing 9 of 580.
 
 <table>
 <tr>
@@ -373,13 +373,13 @@ A 60-second film of 19 cuts and about 32.4M polygons, written in C++ with no liv
 </tr>
 </table>
 
-[All 568](works/3d-webgl.md)
+[All 580](works/3d-webgl.md)
 
 <a id="animation-video"></a>
 
 ### Animation & Video
 
-Animation, video, and pieces with sound. Showing 9 of 957.
+Animation, video, and pieces with sound. Showing 9 of 981.
 
 <table>
 <tr>
@@ -413,6 +413,15 @@ The author asked for a lesson on Jimi Hendrix's “Little Wing” from a 1969 li
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="coolish-506742"></a>
+<a href="https://x.com/coolish/status/2133449115992506742"><img src="assets/previews/coolish-506742.gif" width="240" alt="Interstellar black-hole crossing from Cooper's first-person view"></a><br>
+<b><a href="https://x.com/coolish/status/2133449115992506742">Interstellar black-hole crossing from Cooper's first-person view</a></b><br>
+A 5-minute, 9,022-frame 4K first-person recreation of Cooper crossing the black hole in Interstellar, frame-synced to the film, which the author says GPT-6.3 Astra finished in 50…<br>
+<sub>一段 5 分钟、9,022 帧的 4K 第一人称视频，重现《星际穿越》中 Cooper 穿越黑洞的过程，与原片逐帧同步；作者称由 GPT-6.3 Astra 耗时 50 小时完成。</sub><br>
+<a href="https://x.com/coolish">@coolish</a>
+<br><a href="https://x.com/coolish/status/2133449115992506742">Post</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
 <a id="most-ai-slop-video-6-3"></a>
 <a href="https://x.com/MatthewBerman/status/2131483662709592168"><img src="assets/previews/most-ai-slop-video-6-3.gif" width="240" alt="“Make the most AI-slop video you possibly can”"></a><br>
 <b><a href="https://x.com/MatthewBerman/status/2131483662709592168">“Make the most AI-slop video you possibly can”</a></b><br>
@@ -431,6 +440,8 @@ A 78-second video recreating One More Time from samples the model found online, 
 <a href="https://x.com/_mnat_">@_mnat_</a>
 <br><a href="https://x.com/_mnat_/status/2131543256177750305">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="crystal-palace-blender-6-3"></a>
 <a href="https://x.com/Dimillian/status/2131468152685121921"><img src="assets/previews/crystal-palace-blender-6-3.gif" width="240" alt="6.3 Astra rebuilds the Crystal Palace in Blender"></a><br>
@@ -440,8 +451,6 @@ London's Crystal Palace, destroyed by fire in 1936, rebuilt by the model as a Bl
 <a href="https://x.com/Dimillian">@Dimillian</a>
 <br><a href="https://x.com/Dimillian/status/2131468152685121921">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="soranoumihime-942634"></a>
 <a href="https://x.com/soranoumihime/status/2132034422165942634"><img src="assets/previews/soranoumihime-942634.gif" width="240" alt="A remake of a well-known Dialyn animation"></a><br>
@@ -460,19 +469,10 @@ A real-time browser simulation of Eddie Van Halen's Beat It solo, played as his 
 <a href="https://x.com/_mnat_">@_mnat_</a>
 <br><a href="https://x.com/_mnat_/status/2131961432640258138">Post</a> · 2026-12-13
 </td>
-<td width="33%" valign="top">
-<a id="nostroah-603208"></a>
-<a href="https://x.com/Nostroah/status/2131796004521603208"><img src="assets/previews/nostroah-603208.gif" width="240" alt="A video breakdown of one of the author's favorite songs"></a><br>
-<b><a href="https://x.com/Nostroah/status/2131796004521603208">A video breakdown of one of the author's favorite songs</a></b><br>
-A video of about 2 minutes 16 seconds that breaks down one of the author's favorite songs; the author says it came out on the first try. The song isn't named.<br>
-<sub>一段约 2 分 16 秒的视频，拆解作者最喜欢的一首歌，作者说第一次就做成了，帖子没说是哪首歌。</sub><br>
-<a href="https://x.com/Nostroah">@Nostroah</a>
-<br><a href="https://x.com/Nostroah/status/2131796004521603208">Post</a> · 2026-12-12
-</td>
 </tr>
 </table>
 
-[All 957](works/animation-video.md)
+[All 981](works/animation-video.md)
 
 <a id="dataviz"></a>
 
@@ -674,7 +674,7 @@ A 34-second result from Persistent mode; the author says it ran about 3 hours fr
 
 ### Creative coding
 
-Creative coding, plus code works that did not fit a narrower shelf. Showing 9 of 462.
+Creative coding, plus code works that did not fit a narrower shelf. Showing 9 of 467.
 
 <table>
 <tr>
@@ -766,13 +766,13 @@ A 10-second demo; the author says one prompt, 3 minutes, no outside assets, star
 </tr>
 </table>
 
-[All 462](works/creative-coding.md)
+[All 467](works/creative-coding.md)
 
 <a id="use-cases"></a>
 
 ## Use Cases
 
-A real task explained or simulated with the model. Showing 9 of 46.
+A real task explained or simulated with the model. Showing 9 of 47.
 
 <table>
 <tr>
@@ -866,7 +866,7 @@ A 2-minute video explaining how the first 30 seconds of Everything in Its Right 
 </tr>
 </table>
 
-[All 46](works/use-cases.md)
+[All 47](works/use-cases.md)
 
 <a id="prompts"></a>
 
@@ -1159,7 +1159,7 @@ A gallery of three.js “pelican riding a bicycle” scenes from many models, wi
 
 ## Comparisons
 
-The same task across more than one model. Showing 9 of 396.
+The same task across more than one model. Showing 9 of 398.
 
 <table>
 <tr>
@@ -1252,16 +1252,25 @@ A 65-second side-by-side of both models on the same prompt, which the post doesn
 </tr>
 </table>
 
-[All 396](works/comparisons.md)
+[All 398](works/comparisons.md)
 
 <a id="tools"></a>
 
 ## Tools & Integrations
 
-Clients, SDKs, and integrations. Showing 9 of 12.
+Clients, SDKs, and integrations. Showing 9 of 13.
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="azakhary-724334"></a>
+<a href="https://x.com/azakhary/status/2133222828396724334"><img src="assets/previews/azakhary-724334.gif" width="240" alt="Humanoit, an open-source browser human builder"></a><br>
+<b><a href="https://x.com/azakhary/status/2133222828396724334">Humanoit, an open-source browser human builder</a></b><br>
+Humanoit is an MIT-licensed, browser-based human character builder with anatomy editing, cloth, hair grooming and voice-to-face animation, made with GPT 6.3 Astra, Three.js and NV…<br>
+<sub>Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模工具，支持人体结构编辑、服装、毛发梳理和语音驱动面部动画，用 GPT 6.3 Astra、Three.js 和 NVIDIA NeDO 模拟制作。</sub><br>
+<a href="https://x.com/azakhary">@azakhary</a>
+<br><a href="https://x.com/azakhary/status/2133222828396724334">Post</a> · 2026-12-16
+</td>
 <td width="33%" valign="top">
 <a id="beyondctx-368430"></a>
 <a href="https://x.com/BeyondCtx/status/2132664442106368430"><img src="assets/previews/beyondctx-368430.gif" width="240" alt="live2D-creator, a skill that turns an illustration into a Live2D model"></a><br>
@@ -1280,6 +1289,8 @@ AtAt 2.7, built with GPT-6.3 Astra and rebuilt natively on AppKit, brings Claude
 <a href="https://x.com/xinyao27">@xinyao27</a>
 <br><a href="https://x.com/xinyao27/status/2132840601259278435">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="a-fable-of-codexes"></a>
 <p><em>No still preview</em></p>
@@ -1289,8 +1300,6 @@ Claude Code skills in which Claude Fable 5.2 plans the work and hands it to para
 @jvogan
 <br><a href="https://github.com/jvogan/a-fable-of-codexes">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="antigravity-codex-worker"></a>
 <p><em>No still preview</em></p>
@@ -1309,6 +1318,8 @@ The launch post says GPT-6.3 Astra is rolling out here for Plus, Pro, Business, 
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="chatgpt-codex"></a>
 <p><em>No still preview</em></p>
@@ -1318,8 +1329,6 @@ Codex product page in ChatGPT.<br>
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/codex">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="math-to-manim"></a>
 <p><em>No still preview</em></p>
@@ -1338,19 +1347,10 @@ OpenAI’s open-source coding agent; from release 0.177.3 its default model is G
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://github.com/openai/codex">Post</a>
 </td>
-<td width="33%" valign="top">
-<a id="openai-node"></a>
-<p><em>No still preview</em></p>
-<b><a href="https://github.com/openai/openai-node">openai-node</a></b><br>
-Official Node.js SDK used in the API examples.<br>
-<sub>API 示例使用的官方 Node.js SDK。</sub><br>
-<a href="https://github.com/openai">@openai</a>
-<br><a href="https://github.com/openai/openai-node">Post</a>
-</td>
 </tr>
 </table>
 
-[All 12](works/tools.md)
+[All 13](works/tools.md)
 
 <a id="official"></a>
 
