@@ -4,7 +4,7 @@
 
 游戏和可玩的交互。
 
-共 383 条。本页 120 条。
+共 406 条。本页 120 条。
 
 [上一页](games.zh-CN.md) · 2 / 4 · [下一页](games-3.zh-CN.md) · [English](games-2.md)
 
@@ -58,6 +58,17 @@
 <br><a href="https://x.com/Aiminithoughts/status/2131778489392972223">原帖</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="chirovisuals-718731"></a>
+<a href="https://x.com/chirovisuals/status/2133286175762718731"><img src="https://pbs.twimg.com/amplify_video_thumb/2133285372071215104/img/AFRfW19WVCL_AZbr.jpg" width="240" alt="Hushwater 浏览器游戏"></a><br>
+<b><a href="https://x.com/chirovisuals/status/2133286175762718731">Hushwater 浏览器游戏</a></b><br>
+一个用 GPT-6.3 Astra 和 Tripo 制作的浏览器游戏，可通过作者提供的链接在线游玩。<br>
+<sub>A browser game built with GPT-6.3 Astra and Tripo, playable at the author's live link.</sub><br>
+<a href="https://x.com/chirovisuals">@chirovisuals</a>
+<br><a href="https://x.com/chirovisuals/status/2133286175762718731">原帖</a> · <a href="https://hushwater.chirostudio.xyz/">演示</a> · 2026-12-16
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="rpnickson-970072"></a>
 <a href="https://x.com/rpnickson/status/2131504090370970072"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504006732328960/img/fujjdc2-jGhZdb86.jpg" width="240" alt="15 分钟做出的游戏"></a><br>
 <b><a href="https://x.com/rpnickson/status/2131504090370970072">15 分钟做出的游戏</a></b><br>
@@ -66,8 +77,6 @@
 <a href="https://x.com/rpnickson">@rpnickson</a>
 <br><a href="https://x.com/rpnickson/status/2131504090370970072">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="clad3815-059308"></a>
 <a href="https://x.com/Clad3815/status/2131467821117059308"><img src="https://pbs.twimg.com/amplify_video_thumb/2131467715873275904/img/TA8qLtMDIfSgaYUi.jpg" width="240" alt="抢先体验期间的 3 分多钟游戏视频"></a><br>
@@ -86,6 +95,8 @@
 <a href="https://x.com/hakmgpt">@hakmgpt</a>
 <br><a href="https://x.com/hakmgpt/status/2131519495709880637">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="fekdaoui-361045"></a>
 <a href="https://x.com/fekdaoui/status/2131727164479361045"><img src="https://pbs.twimg.com/amplify_video_thumb/2131726968554950657/img/F24bqJXrytPtyI0J.jpg" width="240" alt="单个 HTML 文件里的赛车游戏"></a><br>
@@ -95,8 +106,6 @@
 <a href="https://x.com/fekdaoui">@fekdaoui</a>
 <br><a href="https://x.com/fekdaoui/status/2131727164479361045">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="neoldu-052742"></a>
 <a href="https://x.com/neoldu/status/2131630131685052742"><img src="https://pbs.twimg.com/amplify_video_thumb/2131623288275132416/img/_090KbYdfQHkufPB.jpg" width="240" alt="用 2% 额度 50 分钟做成的游戏"></a><br>
@@ -115,6 +124,8 @@
 <a href="https://x.com/jl19831113">@jl19831113</a>
 <br><a href="https://x.com/jl19831113/status/2132040928324137192">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="majidmanzarpour-221781"></a>
 <a href="https://x.com/majidmanzarpour/status/2131769885617221781"><img src="https://pbs.twimg.com/amplify_video_thumb/2131769838770982912/img/_ILEa55GSjr8UIAD.jpg" width="240" alt="自己找免费素材的 Three.js 游戏"></a><br>
@@ -124,8 +135,6 @@
 <a href="https://x.com/majidmanzarpour">@majidmanzarpour</a>
 <br><a href="https://x.com/majidmanzarpour/status/2131769885617221781">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="amirhossein693-412399"></a>
 <a href="https://x.com/amirhossein693/status/2132096841617412399"><img src="https://pbs.twimg.com/amplify_video_thumb/2132092952201613312/img/tX-OJ39AJGOvsH86.jpg" width="240" alt="波斯语和英语的 3D 互动《小王子》"></a><br>
@@ -144,6 +153,8 @@
 <a href="https://x.com/Digiato">@Digiato</a>
 <br><a href="https://x.com/Digiato/status/2132032210806939773">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="vib3coded-150079"></a>
 <p><em>无静帧预览</em></p>
@@ -153,8 +164,6 @@ GPT-6.3 Astra（XHigh）搭配 Tripo 生成的赛车模型做的冬季拉力赛�
 <a href="https://x.com/vib3coded">@vib3coded</a>
 <br><a href="https://x.com/vib3coded/status/2130774108917150079">原帖</a> · 2026-12-09
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rubzem-343465"></a>
 <a href="https://x.com/Rubzem/status/2131878649125343465"><img src="https://pbs.twimg.com/amplify_video_thumb/2131878468254400512/img/Nbtq0Sx06YAQFWVL.jpg" width="240" alt="一天做成的开放世界赛车游戏"></a><br>
@@ -173,6 +182,8 @@ GPT-6.3 Astra（XHigh）搭配 Tripo 生成的赛车模型做的冬季拉力赛�
 <a href="https://x.com/innopro_">@innopro_</a>
 <br><a href="https://x.com/innopro_/status/2131613621465596310">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nilni-420767"></a>
 <a href="https://x.com/_nilni/status/2131881125442420767"><img src="https://pbs.twimg.com/amplify_video_thumb/2131881076528443392/img/oPb_vDtssMDmV-lB.jpg" width="240" alt="驾驶巴黎地铁的游戏"></a><br>
@@ -182,8 +193,6 @@ GPT-6.3 Astra（XHigh）搭配 Tripo 生成的赛车模型做的冬季拉力赛�
 <a href="https://x.com/_nilni">@_nilni</a>
 <br><a href="https://x.com/_nilni/status/2131881125442420767">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kloss_xyz-559030"></a>
 <a href="https://x.com/kloss_xyz/status/2132762397643559030"><img src="https://pbs.twimg.com/amplify_video_thumb/2132762345512513536/img/eekfsEAGSZb6yXmc.jpg" width="240" alt="三个单 HTML 文件的浏览器小游戏"></a><br>
@@ -202,6 +211,8 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/hakimieiqbal">@hakimieiqbal</a>
 <br><a href="https://x.com/hakimieiqbal/status/2131722525256134906">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="skinscom-518906"></a>
 <a href="https://x.com/skinscom/status/2131905375519518906"><img src="https://pbs.twimg.com/amplify_video_thumb/2131905294766657536/img/MxO8YHYVgxBCxH2O.jpg" width="240" alt="一条提示十分钟做出的游戏"></a><br>
@@ -211,8 +222,6 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/skinscom">@skinscom</a>
 <br><a href="https://x.com/skinscom/status/2131905375519518906">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="k2sbhai-618251"></a>
 <a href="https://x.com/k2sbhai/status/2131781882895618251"><img src="https://pbs.twimg.com/amplify_video_thumb/2131780608481472514/img/0gmNGMn6Lk59zPaH.jpg" width="240" alt="模型做的搞笑小游戏"></a><br>
@@ -231,6 +240,8 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/krishhgg">@krishhgg</a>
 <br><a href="https://x.com/krishhgg/status/2131897385949221055">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="letstalkparsiq-633496"></a>
 <a href="https://x.com/Letstalkparsiq/status/2131960331509633496"><img src="https://pbs.twimg.com/amplify_video_thumb/2131959950121529344/img/8eVhVuxr6hZ4QGx3.jpg" width="240" alt="用 UE 5.9 和 fal 跑 8 小时做的游戏"></a><br>
@@ -240,8 +251,6 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/Letstalkparsiq">@Letstalkparsiq</a>
 <br><a href="https://x.com/Letstalkparsiq/status/2131960331509633496">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jl19831113-108153"></a>
 <a href="https://x.com/jl19831113/status/2131742684008108153"><img src="https://pbs.twimg.com/amplify_video_thumb/2131742644917399552/img/Z9SnXwGsTr9QMdrW.jpg" width="240" alt="开放世界变形机甲游戏概念"></a><br>
@@ -260,6 +269,8 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/dannyofcrypto">@dannyofcrypto</a>
 <br><a href="https://x.com/dannyofcrypto/status/2132752093752786946">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="orange-cat-299-030249"></a>
 <a href="https://x.com/orange_cat_299/status/2131636635809030249"><img src="https://pbs.twimg.com/amplify_video_thumb/2131634724682772480/img/sCzG96opG27IGByx.jpg" width="240" alt="一时兴起做的游戏，实现很快"></a><br>
@@ -269,8 +280,6 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/orange_cat_299">@orange_cat_299</a>
 <br><a href="https://x.com/orange_cat_299/status/2131636635809030249">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kikanbou-dob-616699"></a>
 <a href="https://x.com/kikanbou_dob/status/2131962519086616699"><img src="https://pbs.twimg.com/amplify_video_thumb/2131962373061869568/img/HmZFvdlfgC87YVyE.jpg" width="240" alt="一次做成的 RPG Maker MZ 短篇"></a><br>
@@ -289,6 +298,8 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/MMaxFan">@MMaxFan</a>
 <br><a href="https://x.com/MMaxFan/status/2131656233010753642">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="parazar-371287"></a>
 <a href="https://x.com/parazar/status/2132853978975371287"><img src="https://pbs.twimg.com/media/HZlsFhkWwAA92a1.jpg" width="240" alt="Urban Skate：可玩的滑板 Demo"></a><br>
@@ -298,8 +309,6 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/parazar">@parazar</a>
 <br><a href="https://x.com/parazar/status/2132853978975371287">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="dom-scholz-712756"></a>
 <a href="https://x.com/dom_scholz/status/2131521935389712756"><img src="https://pbs.twimg.com/amplify_video_thumb/2131521505913720832/img/Qs84J9WxbwZJzd-7.jpg" width="240" alt="30 分钟做出的 Three.js 网页游戏"></a><br>
@@ -318,6 +327,8 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/alwayspriyesh">@alwayspriyesh</a>
 <br><a href="https://x.com/alwayspriyesh/status/2131764510654640587">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="maymunakli-998887"></a>
 <a href="https://x.com/maymunakli/status/2131884361758998887"><img src="https://pbs.twimg.com/amplify_video_thumb/2131883402844364800/img/WH4dxKEc2gq-tBKo.jpg" width="240" alt="带水下任务的剧情游戏"></a><br>
@@ -327,8 +338,6 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/maymunakli">@maymunakli</a>
 <br><a href="https://x.com/maymunakli/status/2131884361758998887">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="indigox-069657"></a>
 <a href="https://x.com/indigox/status/2131501771940069657"><img src="https://pbs.twimg.com/amplify_video_thumb/2131501313129164800/img/56yOSnR2qN10XiQQ.jpg" width="240" alt="沙盒游戏 Aftershock：什么都能砸"></a><br>
@@ -347,6 +356,8 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/orlandopedro">@orlandopedro</a>
 <br><a href="https://x.com/orlandopedro/status/2131711068921643396">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="chapter0423-188280"></a>
 <a href="https://x.com/CHAPTER0423/status/2132106346938188280"><img src="https://pbs.twimg.com/amplify_video_thumb/2132106232756596737/img/g8AmdVq2dcLRd8f8.jpg" width="240" alt="复刻《Daytona USA》高级赛道"></a><br>
@@ -356,8 +367,6 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/CHAPTER0423">@CHAPTER0423</a>
 <br><a href="https://x.com/CHAPTER0423/status/2132106346938188280">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chrishkai-619864"></a>
 <a href="https://x.com/ChrisHKAI/status/2131690528005619864"><img src="https://pbs.twimg.com/amplify_video_thumb/2131687430105542656/img/5ScNnMjO6mcDjXJC.jpg" width="240" alt="一段审美更好的游戏短片"></a><br>
@@ -367,6 +376,17 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/ChrisHKAI">@ChrisHKAI</a>
 <br><a href="https://x.com/ChrisHKAI/status/2131690528005619864">原帖</a> · 2026-12-12
 </td>
+<td width="33%" valign="top">
+<a id="rionaifantasy-168607"></a>
+<a href="https://x.com/rionaifantasy/status/2133578382357168607"><img src="https://pbs.twimg.com/amplify_video_thumb/2133561687924207616/img/3DgIhzlpTQoxLCUJ.jpg" width="240" alt="《海底两万里》3D 浏览器游戏"></a><br>
+<b><a href="https://x.com/rionaifantasy/status/2133578382357168607">《海底两万里》3D 浏览器游戏</a></b><br>
+一款基于《海底两万里》的免费 3D 浏览器游戏，含 6 章和 10 个 Boss；作者一人用 17 天，借助 GPT 6.3 Astra、Opus 5.6、Gemini 4 Neon 和 Tripo API 完成。<br>
+<sub>A free 3D browser game based on Twenty Thousand Leagues Under the Seas, with 6 chapters and 10 bosses, built solo in 17 days with GPT 6.3 Astra, Opus 5.6, Gemini 4 Neon and the Tr…</sub><br>
+<a href="https://x.com/rionaifantasy">@rionaifantasy</a>
+<br><a href="https://x.com/rionaifantasy/status/2133578382357168607">原帖</a> · 2026-12-17
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="senneko1320-803617"></a>
 <a href="https://x.com/SenNeko1320/status/2131650186040803617"><img src="https://pbs.twimg.com/amplify_video_thumb/2131650167405502464/img/QFGwCJlG2wcFt6Ug.jpg" width="240" alt="为游戏内使用做的超高档位动画"></a><br>
@@ -385,8 +405,6 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/Mr_Salio">@Mr_Salio</a>
 <br><a href="https://x.com/Mr_Salio/status/2132091587068866987">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kiyoshi-shin-489812"></a>
 <a href="https://x.com/kiyoshi_shin/status/2131826236519489812"><img src="https://pbs.twimg.com/amplify_video_thumb/2131825088458829824/img/BiIcHSFeTuw8-EaE.jpg" width="240" alt="Godot 实机画面：Astra 对比 Neon"></a><br>
@@ -396,6 +414,8 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/kiyoshi_shin">@kiyoshi_shin</a>
 <br><a href="https://x.com/kiyoshi_shin/status/2131826236519489812">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="vadim-kesha1-907163"></a>
 <a href="https://x.com/vadim_kesha1/status/2131821868264907163"><img src="https://pbs.twimg.com/amplify_video_thumb/2131821420124483584/img/cKiFlx_Zr6R4kkUX.jpg" width="240" alt="50 分钟 4 美元做成的 3D 僵尸射击游戏"></a><br>
@@ -414,8 +434,6 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/vib3coded">@vib3coded</a>
 <br><a href="https://x.com/vib3coded/status/2131933685738016863">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="baraito-565859"></a>
 <a href="https://x.com/Baraito_/status/2131711061539565859"><img src="https://pbs.twimg.com/amplify_video_thumb/2131208160291786752/img/p1CcsZY_hUvup3jC.jpg" width="240" alt="让 Astra 跑两小时做出的游戏"></a><br>
@@ -425,6 +443,8 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/Baraito_">@Baraito_</a>
 <br><a href="https://x.com/Baraito_/status/2131711061539565859">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jl19831113-540677"></a>
 <a href="https://x.com/jl19831113/status/2131672927460540677"><img src="https://pbs.twimg.com/amplify_video_thumb/2131672880555671552/img/k4SXDiISHgpplKo9.jpg" width="240" alt="中国仙侠风游戏"></a><br>
@@ -443,8 +463,6 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/0xnormal_">@0xnormal_</a>
 <br><a href="https://x.com/0xnormal_/status/2131738267196493849">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ishansharma7390-236578"></a>
 <a href="https://x.com/Ishansharma7390/status/2131762851522236578"><img src="https://pbs.twimg.com/amplify_video_thumb/2131762403654397952/img/u_Arfowj3nzZjnjl.jpg" width="240" alt="20 分钟做出的孟买 GTA 式游戏"></a><br>
@@ -454,6 +472,8 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/Ishansharma7390">@Ishansharma7390</a>
 <br><a href="https://x.com/Ishansharma7390/status/2131762851522236578">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="shiqway92-895308"></a>
 <a href="https://x.com/shiqway92/status/2131748273689895308"><img src="https://pbs.twimg.com/amplify_video_thumb/2131745012962533376/img/BxSOKX41S2ZGIDHq.jpg" width="240" alt="模型自己做再自己逃的 Roblox 恐怖游戏"></a><br>
@@ -472,8 +492,6 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/singenmochi11">@singenmochi11</a>
 <br><a href="https://x.com/singenmochi11/status/2132637932691624317">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="n1njacodex-588796"></a>
 <a href="https://x.com/N1njaCodex/status/2130261947807588796"><img src="https://pbs.twimg.com/amplify_video_thumb/2130261287430995969/img/Mj6yHSbCNGy3TEQ3.jpg" width="240" alt="带 Tripo 赛车的砾石拉力游戏"></a><br>
@@ -483,6 +501,8 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/N1njaCodex">@N1njaCodex</a>
 <br><a href="https://x.com/N1njaCodex/status/2130261947807588796">原帖</a> · <a href="https://studio.tripo3d.ai/?invite_code=ZROJ51&amp;irpid=8399052&amp;im_ref=&amp;sharedid=&amp;irgwc=1&amp;afsrc=1">演示</a> · 2026-12-08
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="dom-scholz-602043"></a>
 <a href="https://x.com/dom_scholz/status/2131536944001602043"><img src="https://pbs.twimg.com/amplify_video_thumb/2131535898068070400/img/oLgX3ey9sZcZVb-M.jpg" width="240" alt="跑测试时顺手做的游戏"></a><br>
@@ -501,8 +521,6 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/aiiii498">@aiiii498</a>
 <br><a href="https://x.com/aiiii498/status/2131676905854353818">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="angelbrodin-908369"></a>
 <a href="https://x.com/angelbrodin/status/2131849794754908369"><img src="https://pbs.twimg.com/amplify_video_thumb/2131849740958547968/img/AzjoH21rxNwde4bE.jpg" width="240" alt="独立游戏 Eternity Mart 及其预告片"></a><br>
@@ -512,6 +530,8 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/angelbrodin">@angelbrodin</a>
 <br><a href="https://x.com/angelbrodin/status/2131849794754908369">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="blackgirlbytes-918988"></a>
 <a href="https://x.com/blackgirlbytes/status/2131533677779918988"><img src="https://pbs.twimg.com/amplify_video_thumb/2131533274698690560/img/5nWEqc38GsXcM_91.jpg" width="240" alt="现场开发的语音版 Diner Dash"></a><br>
@@ -530,8 +550,6 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/haiz_ai">@haiz_ai</a>
 <br><a href="https://x.com/haiz_ai/status/2132124044703273370">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="shenfanlaogou-209366"></a>
 <a href="https://x.com/shenfanlaogou/status/2131521655793209366"><img src="https://pbs.twimg.com/amplify_video_thumb/2131521498208980992/img/6znI-0ZBvsY-cEnk.jpg" width="240" alt="第一人称联机射击游戏"></a><br>
@@ -541,6 +559,8 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/shenfanlaogou">@shenfanlaogou</a>
 <br><a href="https://x.com/shenfanlaogou/status/2131521655793209366">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="riyadinhoo-648747"></a>
 <a href="https://x.com/riyadinhoo_/status/2131825489463648747"><img src="https://pbs.twimg.com/amplify_video_thumb/2131825314565140480/img/3iP6pVJP2s7w04Fx.jpg" width="240" alt="一条关于 12 小时做成游戏的快讯"></a><br>
@@ -559,8 +579,6 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/GameFiLabs">@GameFiLabs</a>
 <br><a href="https://x.com/GameFiLabs/status/2131565432868082055">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="swqtjn-039314"></a>
 <a href="https://x.com/swqtjn/status/2131669567072039314"><img src="https://pbs.twimg.com/amplify_video_thumb/2131534279599415296/img/ut3gvv50lVzrXCBn.jpg" width="240" alt="一段游戏片段"></a><br>
@@ -570,6 +588,8 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/swqtjn">@swqtjn</a>
 <br><a href="https://x.com/swqtjn/status/2131669567072039314">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xgoldtooth-350157"></a>
 <a href="https://x.com/0xGoldTooth/status/2132566060050350157"><img src="https://pbs.twimg.com/amplify_video_thumb/2132546847579267072/img/6dwMCQuOjihrqMCj.jpg" width="240" alt="雪景中的第一个游戏"></a><br>
@@ -588,8 +608,6 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/k2sbhai">@k2sbhai</a>
 <br><a href="https://x.com/k2sbhai/status/2131773419624796487">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="samaote-300790"></a>
 <a href="https://x.com/samaote/status/2132839960680300790"><img src="https://pbs.twimg.com/amplify_video_thumb/2132839156896374784/img/InChFz8sxk_ROE1k.jpg" width="240" alt="配合 Suno 做的剧情向游戏"></a><br>
@@ -599,6 +617,8 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/samaote">@samaote</a>
 <br><a href="https://x.com/samaote/status/2132839960680300790">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="random-9a3f2-733063"></a>
 <a href="https://x.com/random_9a3f2/status/2131517822991733063"><img src="https://pbs.twimg.com/amplify_video_thumb/2131517531517075456/img/0sSRwHU86qAa2RzR.jpg" width="240" alt="FPS 游戏实机视频"></a><br>
@@ -617,8 +637,6 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/kloss_xyz">@kloss_xyz</a>
 <br><a href="https://x.com/kloss_xyz/status/2132729783993946162">原帖</a> · <a href="https://ridgeline.lol/">演示</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chongdashu-584773"></a>
 <a href="https://x.com/chongdashu/status/2131715650477584773"><img src="https://pbs.twimg.com/amplify_video_thumb/2131715575797956609/img/88zBeSfwwY8rSOx7.jpg" width="240" alt="把已有游戏扩展成六个章节"></a><br>
@@ -628,6 +646,8 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/chongdashu">@chongdashu</a>
 <br><a href="https://x.com/chongdashu/status/2131715650477584773">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rezait00-468638"></a>
 <a href="https://x.com/RezAIT00/status/2131851593683468638"><img src="https://pbs.twimg.com/amplify_video_thumb/2131849086185648128/img/RSnsYK2vpXkgvB2a.jpg" width="240" alt="Unreal Engine 5 做的合作生存游戏"></a><br>
@@ -646,6 +666,15 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/thebuggeddev">@thebuggeddev</a>
 <br><a href="https://x.com/thebuggeddev/status/2131957808308650367">原帖</a> · 2026-12-13
 </td>
+<td width="33%" valign="top">
+<a id="ivanainai-772337"></a>
+<a href="https://x.com/ivanainai/status/2133662422581772337"><img src="https://pbs.twimg.com/amplify_video_thumb/2133662272971038720/img/bMH9X0SBmXkCQ8Z7.jpg" width="240" alt="狐狸骑巨龙：3D 无尽跑酷"></a><br>
+<b><a href="https://x.com/ivanainai/status/2133662422581772337">狐狸骑巨龙：3D 无尽跑酷</a></b><br>
+一个单 HTML 文件的完整 3D 无尽跑酷游戏，小狐狸沿着巨龙的背穿过两个世界，用 GPT-6.3 Astra 花 2 小时制作。<br>
+<sub>A full 3D endless runner in one HTML file where a tiny fox runs along a giant dragon through two worlds, made with GPT-6.3 Astra in 2 hours.</sub><br>
+<a href="https://x.com/ivanainai">@ivanainai</a>
+<br><a href="https://x.com/ivanainai/status/2133662422581772337">原帖</a> · 2026-12-17
+</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
@@ -658,6 +687,15 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <br><a href="https://x.com/nicekate8888/status/2131585526897778900">原帖</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="haruk9an-578184"></a>
+<a href="https://x.com/Haruk9an/status/2133540805461578184"><img src="https://pbs.twimg.com/amplify_video_thumb/2133536765163999232/img/OZgJi8MgMYoa3Z0c.jpg" width="240" alt="《PAPER WORLD》：可玩的日本秋日之旅"></a><br>
+<b><a href="https://x.com/Haruk9an/status/2133540805461578184">《PAPER WORLD》：可玩的日本秋日之旅</a></b><br>
+《PAPER WORLD》是一段可玩的日本秋日旅程，从一张纸上的红色保时捷开始，用 GPT-6.3 Astra、Three.js 和 ElevenLabs 制作。<br>
+<sub>PAPER WORLD is a playable journey through autumn in Japan that begins with a red Porsche on a sheet of paper, built with GPT-6.3 Astra, Three.js and ElevenLabs.</sub><br>
+<a href="https://x.com/Haruk9an">@Haruk9an</a>
+<br><a href="https://x.com/Haruk9an/status/2133540805461578184">原帖</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
 <a id="lummox-eth-376074"></a>
 <a href="https://x.com/Lummox_eth/status/2131767529282376074"><img src="https://pbs.twimg.com/amplify_video_thumb/2131767482532630528/img/km1Zxvqtjs2zj2s6.jpg" width="240" alt="一段没有说明的游戏演示"></a><br>
 <b><a href="https://x.com/Lummox_eth/status/2131767529282376074">一段没有说明的游戏演示</a></b><br>
@@ -666,6 +704,8 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/Lummox_eth">@Lummox_eth</a>
 <br><a href="https://x.com/Lummox_eth/status/2131767529282376074">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ashizawakamome-419215"></a>
 <a href="https://x.com/AshizawaKamome/status/2131911246832419215"><img src="https://pbs.twimg.com/amplify_video_thumb/2131909916202004480/img/qIlGSwSwhu1mS6LQ.jpg" width="240" alt="一夜打磨出的开放世界游戏"></a><br>
@@ -675,8 +715,6 @@ TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付
 <a href="https://x.com/AshizawaKamome">@AshizawaKamome</a>
 <br><a href="https://x.com/AshizawaKamome/status/2131911246832419215">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="pixellabai-220256"></a>
 <a href="https://x.com/PixelLabAI/status/2131493969943220256"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493462335696896/img/zNzzzEGVbI7E__jp.jpg" width="240" alt="用 PixelLab 素材做的惊喜游戏"></a><br>
@@ -695,6 +733,8 @@ PixelLab 让模型自由发挥做一款游戏，精灵图、场景、音乐和�
 <a href="https://x.com/cutercircle1">@cutercircle1</a>
 <br><a href="https://x.com/cutercircle1/status/2131731444339036499">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="cfenghub-659267"></a>
 <a href="https://x.com/cfenghub/status/2131654082234659267"><img src="https://pbs.twimg.com/amplify_video_thumb/2131587495804706816/img/g3b5ZpwfANYBLIso.jpg" width="240" alt="15 关的 3D 跑酷手游"></a><br>
@@ -704,8 +744,6 @@ PixelLab 让模型自由发挥做一款游戏，精灵图、场景、音乐和�
 <a href="https://x.com/cfenghub">@cfenghub</a>
 <br><a href="https://x.com/cfenghub/status/2131654082234659267">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="juanjosc-077358"></a>
 <a href="https://x.com/JuanjoSC/status/2131678778355077358"><img src="https://pbs.twimg.com/amplify_video_thumb/2131677325741694976/img/b6uZMH-cOizs6oig.jpg" width="240" alt="一个提示词做出写实 FPS 和预告片"></a><br>
@@ -726,6 +764,8 @@ PixelLab 让模型自由发挥做一款游戏，精灵图、场景、音乐和�
 <br><a href="https://x.com/Av1dlive/status/2132106300284878972">原帖</a> · <a href="https://vesperborn.vercel.app/">演示</a> · 2026-12-13
 <details><summary>提示词</summary><p>Want you to make a Warframe-style game using Unreal Engine, Blender, your image capabilities, and GPT images.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lanshu-592024"></a>
 <a href="https://x.com/lanshu/status/2131520819851592024"><img src="https://pbs.twimg.com/amplify_video_thumb/2131516273293238272/img/QxU7DlNQpSQvpgXP.jpg" width="240" alt="一句话 32 分钟做出的游戏"></a><br>
@@ -735,8 +775,6 @@ PixelLab 让模型自由发挥做一款游戏，精灵图、场景、音乐和�
 <a href="https://x.com/lanshu">@lanshu</a>
 <br><a href="https://x.com/lanshu/status/2131520819851592024">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lengs4189-358447"></a>
 <a href="https://x.com/lengs4189/status/2131647663456358447"><img src="https://pbs.twimg.com/amplify_video_thumb/2131646703032016896/img/oDSaeV8x8XabTpcD.jpg" width="240" alt="由 81 张卡牌图做的卡牌游戏"></a><br>
@@ -755,6 +793,8 @@ PixelLab 让模型自由发挥做一款游戏，精灵图、场景、音乐和�
 <a href="https://x.com/haribote0073">@haribote0073</a>
 <br><a href="https://x.com/haribote0073/status/2131869094098186585">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="independenteco-191790"></a>
 <a href="https://x.com/IndependentEco/status/2131569783653191790"><img src="https://pbs.twimg.com/amplify_video_thumb/2131569141551153152/img/kD5R97TImTJofyMH.jpg" width="240" alt="30 分钟冲刺做成的游戏"></a><br>
@@ -764,8 +804,6 @@ PixelLab 让模型自由发挥做一款游戏，精灵图、场景、音乐和�
 <a href="https://x.com/IndependentEco">@IndependentEco</a>
 <br><a href="https://x.com/IndependentEco/status/2131569783653191790">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xrishi-507293"></a>
 <a href="https://x.com/0xRishi/status/2131805386512507293"><img src="https://pbs.twimg.com/amplify_video_thumb/2131803869256593408/img/P_OgNkzEFjwZ46Q4.jpg" width="240" alt="把 OG Snipes 改编成两款新游戏"></a><br>
@@ -784,6 +822,8 @@ PixelLab 让模型自由发挥做一款游戏，精灵图、场景、音乐和�
 <a href="https://x.com/Buildwahab">@Buildwahab</a>
 <br><a href="https://x.com/Buildwahab/status/2131773833447375315">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="magdiel-rb-431280"></a>
 <a href="https://x.com/magdiel_rb/status/2131778637204431280"><img src="https://pbs.twimg.com/amplify_video_thumb/2131778276708274176/img/vpOJnRZWpvu5F5xJ.jpg" width="240" alt="Rio Theft Auto：GTA 式游戏"></a><br>
@@ -793,8 +833,6 @@ PixelLab 让模型自由发挥做一款游戏，精灵图、场景、音乐和�
 <a href="https://x.com/magdiel_rb">@magdiel_rb</a>
 <br><a href="https://x.com/magdiel_rb/status/2131778637204431280">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ninjasurprise-358141"></a>
 <a href="https://x.com/Ninjasurprise_/status/2131811193526358141"><img src="https://pbs.twimg.com/amplify_video_thumb/2131811146067800064/img/vMlHyXEf1ibhI44I.jpg" width="240" alt="10 小时内做成的梦想宝可梦游戏"></a><br>
@@ -813,6 +851,8 @@ PixelLab 让模型自由发挥做一款游戏，精灵图、场景、音乐和�
 <a href="https://x.com/leo114119">@leo114119</a>
 <br><a href="https://x.com/leo114119/status/2131731543391437207">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nolarth-722498"></a>
 <a href="https://x.com/nolarth/status/2131652314821722498"><img src="https://pbs.twimg.com/amplify_video_thumb/2131651062100639744/img/uYnxweBkSjGHrezD.jpg" width="240" alt="50 分钟做出的游戏"></a><br>
@@ -822,8 +862,6 @@ PixelLab 让模型自由发挥做一款游戏，精灵图、场景、音乐和�
 <a href="https://x.com/nolarth">@nolarth</a>
 <br><a href="https://x.com/nolarth/status/2131652314821722498">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="navidrad9-409637"></a>
 <a href="https://x.com/NavidRad9/status/2132070686898409637"><img src="https://pbs.twimg.com/amplify_video_thumb/2132070645047709696/img/3qXZrvP4YSq1yRVX.jpg" width="240" alt="类 GTA 的开放世界游戏"></a><br>
@@ -842,6 +880,8 @@ PixelLab 让模型自由发挥做一款游戏，精灵图、场景、音乐和�
 <a href="https://x.com/uru9un">@uru9un</a>
 <br><a href="https://x.com/uru9un/status/2132034466457792893">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jl19831113-515518"></a>
 <a href="https://x.com/jl19831113/status/2131710380787515518"><img src="https://pbs.twimg.com/amplify_video_thumb/2131710347329552384/img/xZWjuUzosEBdTsb1.jpg" width="240" alt="未来开放世界机器人 RPG 概念"></a><br>
@@ -851,8 +891,6 @@ PixelLab 让模型自由发挥做一款游戏，精灵图、场景、音乐和�
 <a href="https://x.com/jl19831113">@jl19831113</a>
 <br><a href="https://x.com/jl19831113/status/2131710380787515518">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="midori-tatsuta-288062"></a>
 <a href="https://x.com/midori_tatsuta/status/2131616322828288062"><img src="https://pbs.twimg.com/amplify_video_thumb/2131615030307397632/img/ySifufDn1W3DtGG2.jpg" width="240" alt="夜里在 Blender 里搭出的游戏基础"></a><br>
@@ -871,6 +909,8 @@ PixelLab 让模型自由发挥做一款游戏，精灵图、场景、音乐和�
 <a href="https://x.com/op7418">@op7418</a>
 <br><a href="https://x.com/op7418/status/2131779460785680877">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jigyodebug-975433"></a>
 <a href="https://x.com/jigyodebug/status/2131909098488975433"><img src="https://pbs.twimg.com/amplify_video_thumb/2131909046802485248/img/6P0NYUesomiZi42C.jpg" width="240" alt="约一小时做出的游戏"></a><br>
@@ -880,8 +920,6 @@ PixelLab 让模型自由发挥做一款游戏，精灵图、场景、音乐和�
 <a href="https://x.com/jigyodebug">@jigyodebug</a>
 <br><a href="https://x.com/jigyodebug/status/2131909098488975433">原帖</a> · <a href="https://heisei-game-castle.pages.dev/">演示</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="alex_vainshtein-949889"></a>
 <a href="https://x.com/Alex_Vainshtein/status/2132465792406949889"><img src="https://pbs.twimg.com/amplify_video_thumb/2132465478664601600/img/IvfzYMkp4zp4II1J.jpg" width="240" alt="可玩的浏览器 FPS Demo"></a><br>
@@ -900,6 +938,8 @@ PixelLab 让模型自由发挥做一款游戏，精灵图、场景、音乐和�
 <a href="https://x.com/HowlingGeek0">@HowlingGeek0</a>
 <br><a href="https://x.com/HowlingGeek0/status/2133320755631051056">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="chapter0423-958589"></a>
 <a href="https://x.com/CHAPTER0423/status/2131675129444958589"><img src="https://pbs.twimg.com/amplify_video_thumb/2131675102056189952/img/PvuM2bfayZJgiiqG.jpg" width="240" alt="6.3 做出并微调的游戏赛道"></a><br>
@@ -909,8 +949,6 @@ PixelLab 让模型自由发挥做一款游戏，精灵图、场景、音乐和�
 <a href="https://x.com/CHAPTER0423">@CHAPTER0423</a>
 <br><a href="https://x.com/CHAPTER0423/status/2131675129444958589">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="j4kcdq-885274"></a>
 <a href="https://x.com/j4kcdq/status/2131729804835885274"><img src="https://pbs.twimg.com/amplify_video_thumb/2131728715579346944/img/pYE07wcFYiOvrrcz.jpg" width="240" alt="三小时从零搭出的 GTA 式游戏"></a><br>
@@ -929,6 +967,8 @@ PixelLab 让模型自由发挥做一款游戏，精灵图、场景、音乐和�
 <a href="https://x.com/PenguinWeb3">@PenguinWeb3</a>
 <br><a href="https://x.com/PenguinWeb3/status/2131724115522531371">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tabrodi-315526"></a>
 <a href="https://x.com/TAbrodi/status/2131879741959315526"><img src="https://pbs.twimg.com/amplify_video_thumb/2131879260344172544/img/fC1MHRBrbnRYp6Qc.jpg" width="240" alt="在 Spawn 上 15 分钟复刻的游戏"></a><br>
@@ -938,8 +978,6 @@ PixelLab 让模型自由发挥做一款游戏，精灵图、场景、音乐和�
 <a href="https://x.com/TAbrodi">@TAbrodi</a>
 <br><a href="https://x.com/TAbrodi/status/2131879741959315526">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="maxq5xs-022978"></a>
 <p><em>无静帧预览</em></p>
@@ -958,6 +996,8 @@ GPT-6.3 Astra 生成的小游戏《越轨》，机甲沿着山间轨道竞速，
 <a href="https://x.com/nerfpajke">@nerfpajke</a>
 <br><a href="https://x.com/nerfpajke/status/2131524096257085853">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="macarray-496167"></a>
 <a href="https://x.com/MacArray/status/2131737379740496167"><img src="https://pbs.twimg.com/amplify_video_thumb/2131736921206571008/img/9rikHFORhxs1ZepX.jpg" width="240" alt="骑车逃离 AI 实验室的 3D 游戏"></a><br>
@@ -967,8 +1007,6 @@ GPT-6.3 Astra 生成的小游戏《越轨》，机甲沿着山间轨道竞速，
 <a href="https://x.com/MacArray">@MacArray</a>
 <br><a href="https://x.com/MacArray/status/2131737379740496167">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="sandbaseai-137661"></a>
 <a href="https://x.com/SandbaseAI/status/2131743373237137661"><img src="https://pbs.twimg.com/amplify_video_thumb/2131736180786159616/img/sik0wZU431d9yeDg.jpg" width="240" alt="鹈鹕骑自行车的 3D 游戏"></a><br>
@@ -987,6 +1025,8 @@ GPT-6.3 Astra 生成的小游戏《越轨》，机甲沿着山间轨道竞速，
 <a href="https://x.com/AleiahLock">@AleiahLock</a>
 <br><a href="https://x.com/AleiahLock/status/2131795942235947375">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="onwuh12-622860"></a>
 <a href="https://x.com/OnwUh12/status/2131655096811622860"><img src="https://pbs.twimg.com/amplify_video_thumb/2131655052985303040/img/y0Yx5pbfR2v9QhU4.jpg" width="240" alt="猫咪叠冰淇淋游戏 Neko Mori Ice"></a><br>
@@ -996,8 +1036,6 @@ GPT-6.3 Astra 生成的小游戏《越轨》，机甲沿着山间轨道竞速，
 <a href="https://x.com/OnwUh12">@OnwUh12</a>
 <br><a href="https://x.com/OnwUh12/status/2131655096811622860">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="alexmichael-336165"></a>
 <a href="https://x.com/alexmichael/status/2131478105273336165"><img src="https://pbs.twimg.com/amplify_video_thumb/2131478009999659009/img/oyvijnRWnz-WNTbj.jpg" width="240" alt="浏览器里可玩的 3D 游戏"></a><br>
@@ -1016,6 +1054,8 @@ GPT-6.3 Astra 生成的小游戏《越轨》，机甲沿着山间轨道竞速，
 <a href="https://x.com/tamami_smile_vt">@tamami_smile_vt</a>
 <br><a href="https://x.com/tamami_smile_vt/status/2131813950488797337">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="texhnogatsby-348943"></a>
 <a href="https://x.com/texhnogatsby/status/2131623957866348943"><img src="https://pbs.twimg.com/amplify_video_thumb/2131622806152507392/img/P0rIDdFtgAFLp4kV.jpg" width="240" alt="耗掉半周额度的 Godot 4 游戏"></a><br>
@@ -1024,6 +1064,24 @@ GPT-6.3 Astra 生成的小游戏《越轨》，机甲沿着山间轨道竞速，
 <sub>A 55-second Godot 4 game; the author says it used 409 million tokens and 20 subagents, about half the weekly limit.</sub><br>
 <a href="https://x.com/texhnogatsby">@texhnogatsby</a>
 <br><a href="https://x.com/texhnogatsby/status/2131623957866348943">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="j4kcdq-239161"></a>
+<a href="https://x.com/j4kcdq/status/2133518507795239161"><img src="https://pbs.twimg.com/amplify_video_thumb/2133517413014716416/img/GoJbtZ3dzDfEtj7K.jpg" width="240" alt="迷你版《赛博朋克 2077》宣传片"></a><br>
+<b><a href="https://x.com/j4kcdq/status/2133518507795239161">迷你版《赛博朋克 2077》宣传片</a></b><br>
+迷你版《赛博朋克 2077》的宣传片，作者和 GPT-6.3 Astra 用一天半制作，并计划上线网页版。<br>
+<sub>A trailer for a mini Cyberpunk 2077 made in a day and a half with GPT-6.3 Astra, which the author planned to put online as a web version.</sub><br>
+<a href="https://x.com/j4kcdq">@j4kcdq</a>
+<br><a href="https://x.com/j4kcdq/status/2133518507795239161">原帖</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
+<a id="wagscap-356475"></a>
+<a href="https://x.com/WagsCap/status/2133617930055356475"><img src="https://pbs.twimg.com/amplify_video_thumb/2133617880873025536/img/Cx9QOYvA2MBMWulb.jpg" width="240" alt="AI 自制游戏中的自由跳跃"></a><br>
+<b><a href="https://x.com/WagsCap/status/2133617930055356475">AI 自制游戏中的自由跳跃</a></b><br>
+作者在自己用 AI 做的游戏中实现了自由跳跃，使用 GPT-6.3 Astra、Unity 和 Blender。<br>
+<sub>Free jumping added to the author's own AI-built game, made with GPT-6.3 Astra, Unity and Blender.</sub><br>
+<a href="https://x.com/WagsCap">@WagsCap</a>
+<br><a href="https://x.com/WagsCap/status/2133617930055356475">原帖</a> · 2026-12-17
 </td>
 </tr>
 <tr>
@@ -1111,64 +1169,6 @@ GPT 6.3 Astra 用 Blender、Codex 和 Three.js 一天做出来的挖矿模拟游
 <sub>A zombie arena game the author says Astra made in one shot; a demo link is included.</sub><br>
 <a href="https://x.com/25THPRMR">@25THPRMR</a>
 <br><a href="https://x.com/25THPRMR/status/2131526072986460421">原帖</a> · <a href="https://www.spawn.co/@25th/back-door/play">演示</a> · 2026-12-11
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="0xtanlang-805982"></a>
-<a href="https://x.com/0xTanlang/status/2131767279511805982"><img src="https://pbs.twimg.com/amplify_video_thumb/2131750193246896128/img/y4NE5IrstJhCDkaC.jpg" width="240" alt="3D 丧尸枪战游戏《末班车》重制版"></a><br>
-<b><a href="https://x.com/0xTanlang/status/2131767279511805982">3D 丧尸枪战游戏《末班车》重制版</a></b><br>
-作者用 GPT-6.3 Astra 和 Codex 重做的 3D 丧尸枪战游戏《末班车》，说离线包不到 13 MB。<br>
-<sub>The author remade a 3D zombie shooting game called Last Bus with the model and Codex; they say the offline build is under 13 MB.</sub><br>
-<a href="https://x.com/0xTanlang">@0xTanlang</a>
-<br><a href="https://x.com/0xTanlang/status/2131767279511805982">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="treki33-543150"></a>
-<a href="https://x.com/Treki33/status/2131786748078543150"><img src="https://pbs.twimg.com/amplify_video_thumb/2131786658764992512/img/VszYvpvzzMtNhMjZ.jpg" width="240" alt="1 小时 11 分钟做成的单文件游戏"></a><br>
-<b><a href="https://x.com/Treki33/status/2131786748078543150">1 小时 11 分钟做成的单文件游戏</a></b><br>
-一段 51 秒的游戏视频，由他人转发，据称作者用 1 小时 11 分钟做成，是一个小于 15 MB 的 HTML 文件。<br>
-<sub>A 51-second game shared by someone else, who says the maker built it in 1 hour 11 minutes as one HTML file under 15 MB.</sub><br>
-<a href="https://x.com/Treki33">@Treki33</a>
-<br><a href="https://x.com/Treki33/status/2131786748078543150">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="aurexlabss-499865"></a>
-<a href="https://x.com/Aurexlabss/status/2131633490567499865"><img src="https://pbs.twimg.com/amplify_video_thumb/2131633475719700480/img/lZYSIEuR1M0o8pDS.jpg" width="240" alt="发布一天后的游戏片段"></a><br>
-<b><a href="https://x.com/Aurexlabss/status/2131633490567499865">发布一天后的游戏片段</a></b><br>
-一段 38 秒的游戏片段，发在模型发布约 24 小时后；帖子没描述游戏内容。<br>
-<sub>A 38-second game clip posted about 24 hours after the model came out; the post does not describe the game.</sub><br>
-<a href="https://x.com/Aurexlabss">@Aurexlabss</a>
-<br><a href="https://x.com/Aurexlabss/status/2131633490567499865">原帖</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="harshithlucky3-398595"></a>
-<a href="https://x.com/HarshithLucky3/status/2131746469296398595"><img src="https://pbs.twimg.com/amplify_video_thumb/2131746163120652288/img/Z6t4CLMnKg67WEiN.jpg" width="240" alt="赛博朋克风的类 GTA 演示"></a><br>
-<b><a href="https://x.com/HarshithLucky3/status/2131746469296398595">赛博朋克风的类 GTA 演示</a></b><br>
-一段 2 分 12 秒的赛博朋克类 GTA 游戏演示；发帖人说 Gemini 4 Neon 给它打了 9/10。<br>
-<sub>A 2:12 cyberpunk game demo in the style of GTA; the poster adds that Gemini 4 Neon rated it 9/10.</sub><br>
-<a href="https://x.com/HarshithLucky3">@HarshithLucky3</a>
-<br><a href="https://x.com/HarshithLucky3/status/2131746469296398595">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="wholeye22302-916139"></a>
-<a href="https://x.com/WholeYe22302/status/2131785923985916139"><img src="https://pbs.twimg.com/amplify_video_thumb/2131784688511713280/img/T3HHO0OvCwHaXULv.jpg" width="240" alt="自己做的类我的世界游戏"></a><br>
-<b><a href="https://x.com/WholeYe22302/status/2131785923985916139">自己做的类我的世界游戏</a></b><br>
-一段 13 秒的视频，是作者自己做的我的世界版本。<br>
-<sub>A 13-second clip of the author's own version of Minecraft.</sub><br>
-<a href="https://x.com/WholeYe22302">@WholeYe22302</a>
-<br><a href="https://x.com/WholeYe22302/status/2131785923985916139">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="apurishimono-264412"></a>
-<a href="https://x.com/apurishimono/status/2132045379659264412"><img src="https://pbs.twimg.com/amplify_video_thumb/2132044663926542336/img/PuGaf62YSe482hUD.jpg" width="240" alt="把儿时构想变成现实的游戏"></a><br>
-<b><a href="https://x.com/apurishimono/status/2132045379659264412">把儿时构想变成现实的游戏</a></b><br>
-一段 22 秒的游戏片段，作者说用 GPT-6.3 Astra 把儿时的构想变成了现实。<br>
-<sub>A 22-second game clip; the author says a childhood idea came to life with GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/apurishimono">@apurishimono</a>
-<br><a href="https://x.com/apurishimono/status/2132045379659264412">原帖</a> · 2026-12-13
 </td>
 </tr>
 </table>

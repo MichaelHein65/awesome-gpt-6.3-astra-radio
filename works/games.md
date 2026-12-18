@@ -4,7 +4,7 @@
 
 Games and other playable pieces.
 
-383 works. This page shows 120.
+406 works. This page shows 120.
 
 1 / 4 · [Next](games-2.md) · [简体中文](games.zh-CN.md)
 

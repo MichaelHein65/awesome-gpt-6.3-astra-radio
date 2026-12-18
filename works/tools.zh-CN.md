@@ -4,10 +4,19 @@
 
 客户端、SDK 和集成。
 
-共 12 条。本页 12 条。
+共 13 条。本页 13 条。
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="azakhary-724334"></a>
+<a href="https://x.com/azakhary/status/2133222828396724334"><img src="https://pbs.twimg.com/amplify_video_thumb/2133211746189922305/img/maNRaIzjhCBg528f.jpg" width="240" alt="Humanoit：开源的浏览器人体建模工具"></a><br>
+<b><a href="https://x.com/azakhary/status/2133222828396724334">Humanoit：开源的浏览器人体建模工具</a></b><br>
+Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模工具，支持人体结构编辑、服装、毛发梳理和语音驱动面部动画，用 GPT 6.3 Astra、Three.js 和 NVIDIA NeDO 模拟制作。<br>
+<sub>Humanoit is an MIT-licensed, browser-based human character builder with anatomy editing, cloth, hair grooming and voice-to-face animation, made with GPT 6.3 Astra, Three.js and NV…</sub><br>
+<a href="https://x.com/azakhary">@azakhary</a>
+<br><a href="https://x.com/azakhary/status/2133222828396724334">原帖</a> · 2026-12-16
+</td>
 <td width="33%" valign="top">
 <a id="beyondctx-368430"></a>
 <a href="https://x.com/BeyondCtx/status/2132664442106368430"><img src="https://pbs.twimg.com/amplify_video_thumb/2132578542668136448/img/YO_wQYEudnn1W70d.jpg" width="240" alt="live2D-creator：把插画变成 Live2D 模型的 Skill"></a><br>
@@ -26,6 +35,8 @@
 <a href="https://x.com/xinyao27">@xinyao27</a>
 <br><a href="https://x.com/xinyao27/status/2132840601259278435">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="a-fable-of-codexes"></a>
 <p><em>无静帧预览</em></p>
@@ -35,8 +46,6 @@
 @jvogan
 <br><a href="https://github.com/jvogan/a-fable-of-codexes">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="antigravity-codex-worker"></a>
 <p><em>无静帧预览</em></p>
@@ -55,6 +64,8 @@
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="chatgpt-codex"></a>
 <p><em>无静帧预览</em></p>
@@ -64,8 +75,6 @@ ChatGPT 中的 Codex 产品页。<br>
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/codex">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="math-to-manim"></a>
 <p><em>无静帧预览</em></p>
@@ -84,6 +93,8 @@ OpenAI 开源的编程 Agent；0.177.3 版起默认模型就是 GPT‑6.3 Astra�
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://github.com/openai/codex">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="openai-node"></a>
 <p><em>无静帧预览</em></p>
@@ -93,8 +104,6 @@ API 示例使用的官方 Node.js SDK。<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-node">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="openai-python"></a>
 <p><em>无静帧预览</em></p>
@@ -113,6 +122,8 @@ API 示例使用的官方 Python SDK。<br>
 @RezAIT00
 <br><a href="https://github.com/RezAIT00/agent-demos">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="codex-cli-0-177-3"></a>
 <p><em>无静帧预览</em></p>
@@ -122,5 +133,7 @@ API 示例使用的官方 Python SDK。<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/codex/releases/tag/rust-v0.177.3">原帖</a> · 2026-12-11
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
