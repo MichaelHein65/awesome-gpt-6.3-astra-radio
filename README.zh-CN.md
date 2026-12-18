@@ -84,7 +84,7 @@ GPT-6.3 Astra 是 OpenAI 面向硬任务的旗舰模型。[模型页](https://de
 
 ### 网站与界面
 
-网页、界面和前端。 这里先列 9 条，共 91 条。
+网页、界面和前端。 这里先列 9 条，共 93 条。
 
 <table>
 <tr>
@@ -176,13 +176,13 @@ GPT-6.3 Astra 是 OpenAI 面向硬任务的旗舰模型。[模型页](https://de
 </tr>
 </table>
 
-[全部 91 条](works/websites-ui.zh-CN.md)
+[全部 93 条](works/websites-ui.zh-CN.md)
 
 <a id="games"></a>
 
 ### 游戏
 
-游戏和可玩的交互。 这里先列 9 条，共 383 条。
+游戏和可玩的交互。 这里先列 9 条，共 406 条。
 
 <table>
 <tr>
@@ -275,13 +275,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 383 条](works/games.zh-CN.md)
+[全部 406 条](works/games.zh-CN.md)
 
 <a id="3d-webgl"></a>
 
 ### 3D 与 WebGL
 
-三维场景、WebGL 和空间作品。 这里先列 9 条，共 568 条。
+三维场景、WebGL 和空间作品。 这里先列 9 条，共 580 条。
 
 <table>
 <tr>
@@ -373,13 +373,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 568 条](works/3d-webgl.zh-CN.md)
+[全部 580 条](works/3d-webgl.zh-CN.md)
 
 <a id="animation-video"></a>
 
 ### 动画与视频
 
-动画、影像和带声音的作品。 这里先列 9 条，共 957 条。
+动画、影像和带声音的作品。 这里先列 9 条，共 981 条。
 
 <table>
 <tr>
@@ -413,6 +413,15 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="coolish-506742"></a>
+<a href="https://x.com/coolish/status/2133449115992506742"><img src="assets/previews/coolish-506742.gif" width="240" alt="《星际穿越》Cooper 第一视角穿越黑洞"></a><br>
+<b><a href="https://x.com/coolish/status/2133449115992506742">《星际穿越》Cooper 第一视角穿越黑洞</a></b><br>
+一段 5 分钟、9,022 帧的 4K 第一人称视频，重现《星际穿越》中 Cooper 穿越黑洞的过程，与原片逐帧同步；作者称由 GPT-6.3 Astra 耗时 50 小时完成。<br>
+<sub>A 5-minute, 9,022-frame 4K first-person recreation of Cooper crossing the black hole in Interstellar, frame-synced to the film, which the author says GPT-6.3 Astra finished in 50…</sub><br>
+<a href="https://x.com/coolish">@coolish</a>
+<br><a href="https://x.com/coolish/status/2133449115992506742">原帖</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
 <a id="most-ai-slop-video-6-3"></a>
 <a href="https://x.com/MatthewBerman/status/2131483662709592168"><img src="assets/previews/most-ai-slop-video-6-3.gif" width="240" alt="「做一支 AI 味最重的视频」"></a><br>
 <b><a href="https://x.com/MatthewBerman/status/2131483662709592168">「做一支 AI 味最重的视频」</a></b><br>
@@ -431,6 +440,8 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 <a href="https://x.com/_mnat_">@_mnat_</a>
 <br><a href="https://x.com/_mnat_/status/2131543256177750305">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="crystal-palace-blender-6-3"></a>
 <a href="https://x.com/Dimillian/status/2131468152685121921"><img src="assets/previews/crystal-palace-blender-6-3.gif" width="240" alt="6.3 Astra 在 Blender 里复原水晶宫"></a><br>
@@ -440,8 +451,6 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 <a href="https://x.com/Dimillian">@Dimillian</a>
 <br><a href="https://x.com/Dimillian/status/2131468152685121921">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="soranoumihime-942634"></a>
 <a href="https://x.com/soranoumihime/status/2132034422165942634"><img src="assets/previews/soranoumihime-942634.gif" width="240" alt="从零复刻 Dialyn 的知名动画"></a><br>
@@ -460,19 +469,10 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 <a href="https://x.com/_mnat_">@_mnat_</a>
 <br><a href="https://x.com/_mnat_/status/2131961432640258138">原帖</a> · 2026-12-13
 </td>
-<td width="33%" valign="top">
-<a id="nostroah-603208"></a>
-<a href="https://x.com/Nostroah/status/2131796004521603208"><img src="assets/previews/nostroah-603208.gif" width="240" alt="拆解一首心爱歌曲的分析视频"></a><br>
-<b><a href="https://x.com/Nostroah/status/2131796004521603208">拆解一首心爱歌曲的分析视频</a></b><br>
-一段约 2 分 16 秒的视频，拆解作者最喜欢的一首歌，作者说第一次就做成了，帖子没说是哪首歌。<br>
-<sub>A video of about 2 minutes 16 seconds that breaks down one of the author's favorite songs; the author says it came out on the first try. The song isn't named.</sub><br>
-<a href="https://x.com/Nostroah">@Nostroah</a>
-<br><a href="https://x.com/Nostroah/status/2131796004521603208">原帖</a> · 2026-12-12
-</td>
 </tr>
 </table>
 
-[全部 957 条](works/animation-video.zh-CN.md)
+[全部 981 条](works/animation-video.zh-CN.md)
 
 <a id="dataviz"></a>
 
@@ -674,7 +674,7 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 
 ### 创意编程
 
-创意编程，以及没有更窄分类的代码作品。 这里先列 9 条，共 462 条。
+创意编程，以及没有更窄分类的代码作品。 这里先列 9 条，共 467 条。
 
 <table>
 <tr>
@@ -766,13 +766,13 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 462 条](works/creative-coding.zh-CN.md)
+[全部 467 条](works/creative-coding.zh-CN.md)
 
 <a id="use-cases"></a>
 
 ## 使用场景
 
-用这个模型讲清楚一件事：讲解、模拟、课程。 这里先列 9 条，共 46 条。
+用这个模型讲清楚一件事：讲解、模拟、课程。 这里先列 9 条，共 47 条。
 
 <table>
 <tr>
@@ -866,7 +866,7 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 46 条](works/use-cases.zh-CN.md)
+[全部 47 条](works/use-cases.zh-CN.md)
 
 <a id="prompts"></a>
 
@@ -1159,7 +1159,7 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 
 ## 对比
 
-同一任务、多个模型的对照。 这里先列 9 条，共 396 条。
+同一任务、多个模型的对照。 这里先列 9 条，共 398 条。
 
 <table>
 <tr>
@@ -1252,16 +1252,25 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 </tr>
 </table>
 
-[全部 396 条](works/comparisons.zh-CN.md)
+[全部 398 条](works/comparisons.zh-CN.md)
 
 <a id="tools"></a>
 
 ## 工具与集成
 
-客户端、SDK 和集成。 这里先列 9 条，共 12 条。
+客户端、SDK 和集成。 这里先列 9 条，共 13 条。
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="azakhary-724334"></a>
+<a href="https://x.com/azakhary/status/2133222828396724334"><img src="assets/previews/azakhary-724334.gif" width="240" alt="Humanoit：开源的浏览器人体建模工具"></a><br>
+<b><a href="https://x.com/azakhary/status/2133222828396724334">Humanoit：开源的浏览器人体建模工具</a></b><br>
+Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模工具，支持人体结构编辑、服装、毛发梳理和语音驱动面部动画，用 GPT 6.3 Astra、Three.js 和 NVIDIA NeDO 模拟制作。<br>
+<sub>Humanoit is an MIT-licensed, browser-based human character builder with anatomy editing, cloth, hair grooming and voice-to-face animation, made with GPT 6.3 Astra, Three.js and NV…</sub><br>
+<a href="https://x.com/azakhary">@azakhary</a>
+<br><a href="https://x.com/azakhary/status/2133222828396724334">原帖</a> · 2026-12-16
+</td>
 <td width="33%" valign="top">
 <a id="beyondctx-368430"></a>
 <a href="https://x.com/BeyondCtx/status/2132664442106368430"><img src="assets/previews/beyondctx-368430.gif" width="240" alt="live2D-creator：把插画变成 Live2D 模型的 Skill"></a><br>
@@ -1280,6 +1289,8 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 <a href="https://x.com/xinyao27">@xinyao27</a>
 <br><a href="https://x.com/xinyao27/status/2132840601259278435">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="a-fable-of-codexes"></a>
 <p><em>无静帧预览</em></p>
@@ -1289,8 +1300,6 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 @jvogan
 <br><a href="https://github.com/jvogan/a-fable-of-codexes">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="antigravity-codex-worker"></a>
 <p><em>无静帧预览</em></p>
@@ -1309,6 +1318,8 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="chatgpt-codex"></a>
 <p><em>无静帧预览</em></p>
@@ -1318,8 +1329,6 @@ ChatGPT 中的 Codex 产品页。<br>
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/codex">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="math-to-manim"></a>
 <p><em>无静帧预览</em></p>
@@ -1338,19 +1347,10 @@ OpenAI 开源的编程 Agent；0.177.3 版起默认模型就是 GPT‑6.3 Astra�
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://github.com/openai/codex">原帖</a>
 </td>
-<td width="33%" valign="top">
-<a id="openai-node"></a>
-<p><em>无静帧预览</em></p>
-<b><a href="https://github.com/openai/openai-node">openai-node</a></b><br>
-API 示例使用的官方 Node.js SDK。<br>
-<sub>Official Node.js SDK used in the API examples.</sub><br>
-<a href="https://github.com/openai">@openai</a>
-<br><a href="https://github.com/openai/openai-node">原帖</a>
-</td>
 </tr>
 </table>
 
-[全部 12 条](works/tools.zh-CN.md)
+[全部 13 条](works/tools.zh-CN.md)
 
 <a id="official"></a>
 

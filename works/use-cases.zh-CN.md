@@ -4,7 +4,7 @@
 
 用这个模型讲清楚一件事：讲解、模拟、课程。
 
-共 46 条。本页 46 条。
+共 47 条。本页 47 条。
 
 <table>
 <tr>
@@ -456,7 +456,15 @@ Astra 数学建模能力的 28 秒演示，帖子没有更多细节。<br>
 <a href="https://x.com/okbinnie">@okbinnie</a>
 <br><a href="https://x.com/okbinnie/status/2131504412111818797">原帖</a> · 2026-12-11
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="pierrebarreau05-503555"></a>
+<a href="https://x.com/pierrebarreau05/status/2133629398301503555"><img src="https://pbs.twimg.com/amplify_video_thumb/2133626689213063168/img/NNrXekja6K3-8fOv.jpg" width="240" alt="Harambot：开源 3D 打印机器猴"></a><br>
+<b><a href="https://x.com/pierrebarreau05/status/2133629398301503555">Harambot：开源 3D 打印机器猴</a></b><br>
+Harambot 是一个开源的 3D 打印机器猴，由 Raspberry Pi 3 A+ 驱动，作为圣诞礼物用 GPT-6.3 Astra 制作。<br>
+<sub>Harambot is an open-source 3D-printed robot monkey powered by a Raspberry Pi 3 A+, built with GPT-6.3 Astra as a Christmas gift.</sub><br>
+<a href="https://x.com/pierrebarreau05">@pierrebarreau05</a>
+<br><a href="https://x.com/pierrebarreau05/status/2133629398301503555">原帖</a> · 2026-12-17
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

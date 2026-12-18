@@ -4,10 +4,19 @@
 
 Clients, SDKs, and integrations.
 
-12 works. This page shows 12.
+13 works. This page shows 13.
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="azakhary-724334"></a>
+<a href="https://x.com/azakhary/status/2133222828396724334"><img src="https://pbs.twimg.com/amplify_video_thumb/2133211746189922305/img/maNRaIzjhCBg528f.jpg" width="240" alt="Humanoit, an open-source browser human builder"></a><br>
+<b><a href="https://x.com/azakhary/status/2133222828396724334">Humanoit, an open-source browser human builder</a></b><br>
+Humanoit is an MIT-licensed, browser-based human character builder with anatomy editing, cloth, hair grooming and voice-to-face animation, made with GPT 6.3 Astra, Three.js and NV…<br>
+<sub>Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模工具，支持人体结构编辑、服装、毛发梳理和语音驱动面部动画，用 GPT 6.3 Astra、Three.js 和 NVIDIA NeDO 模拟制作。</sub><br>
+<a href="https://x.com/azakhary">@azakhary</a>
+<br><a href="https://x.com/azakhary/status/2133222828396724334">Post</a> · 2026-12-16
+</td>
 <td width="33%" valign="top">
 <a id="beyondctx-368430"></a>
 <a href="https://x.com/BeyondCtx/status/2132664442106368430"><img src="https://pbs.twimg.com/amplify_video_thumb/2132578542668136448/img/YO_wQYEudnn1W70d.jpg" width="240" alt="live2D-creator, a skill that turns an illustration into a Live2D model"></a><br>
@@ -26,6 +35,8 @@ AtAt 2.7, built with GPT-6.3 Astra and rebuilt natively on AppKit, brings Claude
 <a href="https://x.com/xinyao27">@xinyao27</a>
 <br><a href="https://x.com/xinyao27/status/2132840601259278435">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="a-fable-of-codexes"></a>
 <p><em>No still preview</em></p>
@@ -35,8 +46,6 @@ Claude Code skills in which Claude Fable 5.2 plans the work and hands it to para
 @jvogan
 <br><a href="https://github.com/jvogan/a-fable-of-codexes">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="antigravity-codex-worker"></a>
 <p><em>No still preview</em></p>
@@ -55,6 +64,8 @@ The launch post says GPT-6.3 Astra is rolling out here for Plus, Pro, Business, 
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="chatgpt-codex"></a>
 <p><em>No still preview</em></p>
@@ -64,8 +75,6 @@ Codex product page in ChatGPT.<br>
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/codex">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="math-to-manim"></a>
 <p><em>No still preview</em></p>
@@ -84,6 +93,8 @@ OpenAI’s open-source coding agent; from release 0.177.3 its default model is G
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://github.com/openai/codex">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="openai-node"></a>
 <p><em>No still preview</em></p>
@@ -93,8 +104,6 @@ Official Node.js SDK used in the API examples.<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-node">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="openai-python"></a>
 <p><em>No still preview</em></p>
@@ -113,6 +122,8 @@ Fixed prompts for coding agents and each model’s full output (HTML, video, not
 @RezAIT00
 <br><a href="https://github.com/RezAIT00/agent-demos">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="codex-cli-0-177-3"></a>
 <p><em>No still preview</em></p>
@@ -122,5 +133,7 @@ Release notes: GPT-6.3 Astra becomes the default model in the bundled catalog, a
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/codex/releases/tag/rust-v0.177.3">Post</a> · 2026-12-11
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

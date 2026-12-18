@@ -4,7 +4,7 @@
 
 A real task explained or simulated with the model.
 
-46 works. This page shows 46.
+47 works. This page shows 47.
 
 <table>
 <tr>
@@ -456,7 +456,15 @@ A 16-second look at a lesson on how transformers work; the author says the model
 <a href="https://x.com/okbinnie">@okbinnie</a>
 <br><a href="https://x.com/okbinnie/status/2131504412111818797">Post</a> · 2026-12-11
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="pierrebarreau05-503555"></a>
+<a href="https://x.com/pierrebarreau05/status/2133629398301503555"><img src="https://pbs.twimg.com/amplify_video_thumb/2133626689213063168/img/NNrXekja6K3-8fOv.jpg" width="240" alt="Harambot, an open-source 3D-printed robot monkey"></a><br>
+<b><a href="https://x.com/pierrebarreau05/status/2133629398301503555">Harambot, an open-source 3D-printed robot monkey</a></b><br>
+Harambot is an open-source 3D-printed robot monkey powered by a Raspberry Pi 3 A+, built with GPT-6.3 Astra as a Christmas gift.<br>
+<sub>Harambot 是一个开源的 3D 打印机器猴，由 Raspberry Pi 3 A+ 驱动，作为圣诞礼物用 GPT-6.3 Astra 制作。</sub><br>
+<a href="https://x.com/pierrebarreau05">@pierrebarreau05</a>
+<br><a href="https://x.com/pierrebarreau05/status/2133629398301503555">Post</a> · 2026-12-17
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
