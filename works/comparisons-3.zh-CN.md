@@ -4,7 +4,7 @@
 
 同一任务、多个模型的对照。
 
-共 398 条。本页 120 条。
+共 400 条。本页 120 条。
 
 [上一页](comparisons-2.zh-CN.md) · 3 / 4 · [下一页](comparisons-4.zh-CN.md) · [English](comparisons-3.md)
 

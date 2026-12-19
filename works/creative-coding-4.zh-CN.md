@@ -4,7 +4,7 @@
 
 创意编程，以及没有更窄分类的代码作品。
 
-共 467 条。本页 107 条。
+共 472 条。本页 112 条。
 
 [上一页](creative-coding-3.zh-CN.md) · 4 / 4 · [English](creative-coding-4.md)
 
@@ -698,6 +698,26 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <br><a href="https://x.com/masamunecode/status/2133361277972230436">原帖</a> · 2026-12-17
 </td>
 <td width="33%" valign="top">
+<a id="_carletex_-440417"></a>
+<a href="https://x.com/_carletex_/status/2134033079186440417"><img src="https://pbs.twimg.com/media/HZ2bD9kWAAIN5qY.jpg" width="240" alt="和孩子一起编的绘本"></a><br>
+<b><a href="https://x.com/_carletex_/status/2134033079186440417">和孩子一起编的绘本</a></b><br>
+一本用 GPT 6.3 Astra 制作的绘本，内容是作者和孩子一起编的故事，作为圣诞礼物。<br>
+<sub>A picture book made with GPT 6.3 Astra from a story the author made up with their kid, as a Christmas present.</sub><br>
+<a href="https://x.com/_carletex_">@_carletex_</a>
+<br><a href="https://x.com/_carletex_/status/2134033079186440417">原帖</a> · 2026-12-18
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="allin1828-299469"></a>
+<a href="https://x.com/Allin1828/status/2133899851377299469"><img src="https://pbs.twimg.com/amplify_video_thumb/2133898817607176192/img/FdSufP1gIFHj-7-w.jpg" width="240" alt="HTML 绘制的麒麟"></a><br>
+<b><a href="https://x.com/Allin1828/status/2133899851377299469">HTML 绘制的麒麟</a></b><br>
+一个由 GPT-6.3 Astra 用 HTML 绘制的麒麟，作为代码生成画面的测试展示。<br>
+<sub>A qilin rendered as HTML by GPT-6.3 Astra, shown as a test of code-generated visuals.</sub><br>
+<a href="https://x.com/Allin1828">@Allin1828</a>
+<br><a href="https://x.com/Allin1828/status/2133899851377299469">原帖</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
 <a id="ayushkumar82274-916087"></a>
 <a href="https://x.com/AYUSHKUMAR82274/status/2131505031228916087"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504136176992256/img/bQKxkvX0hdu4yYRr.jpg" width="240" alt="一段没有说明的 73 秒视频"></a><br>
 <b><a href="https://x.com/AYUSHKUMAR82274/status/2131505031228916087">一段没有说明的 73 秒视频</a></b><br>
@@ -706,8 +726,6 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a>
 <br><a href="https://x.com/AYUSHKUMAR82274/status/2131505031228916087">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="staley-leo-082400"></a>
 <a href="https://x.com/staley_leo/status/2131522675982082400"><img src="https://pbs.twimg.com/amplify_video_thumb/2131522493659914240/img/uQbamPuOjKS9r0mY.jpg" width="240" alt="一段没有说明的 2.5 分钟视频"></a><br>
@@ -717,6 +735,8 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/staley_leo">@staley_leo</a>
 <br><a href="https://x.com/staley_leo/status/2131522675982082400">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="shangdu2005-377781"></a>
 <a href="https://x.com/shangdu2005/status/2131577279650377781"><img src="https://pbs.twimg.com/amplify_video_thumb/2131575645239123968/img/b-Swz2ZWjFSeFf7C.jpg" width="240" alt="几分钟生成的短片"></a><br>
@@ -735,8 +755,6 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/dilemma017">@dilemma017</a>
 <br><a href="https://x.com/dilemma017/status/2133239845623578880">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="xie-dl-860880"></a>
 <a href="https://x.com/xie_Dl/status/2130215202381860880"><img src="https://pbs.twimg.com/amplify_video_thumb/2130196563733663744/img/ZeCTEPfW-2gKOg33.jpg" width="240" alt="一段没有说明的 49 秒视频"></a><br>
@@ -746,6 +764,8 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/xie_Dl">@xie_Dl</a>
 <br><a href="https://x.com/xie_Dl/status/2130215202381860880">原帖</a> · 2026-12-08
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="arianitg99-289298"></a>
 <a href="https://x.com/arianitg99/status/2131526702979289298"><img src="https://pbs.twimg.com/amplify_video_thumb/2131524476298743809/img/AYe1403bUTtCwGsv.jpg" width="240" alt="结构工程应用"></a><br>
@@ -764,8 +784,6 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a>
 <br><a href="https://x.com/AYUSHKUMAR82274/status/2131513207470879099">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chrishardman-901881"></a>
 <a href="https://x.com/chrishardman/status/2131500644678901881"><img src="https://pbs.twimg.com/amplify_video_thumb/2131500584167780352/img/kbHTj_nMQzTRb3uo.jpg" width="240" alt="一段没有说明的 35 秒视频"></a><br>
@@ -775,6 +793,8 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/chrishardman">@chrishardman</a>
 <br><a href="https://x.com/chrishardman/status/2131500644678901881">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="emptiset-297738"></a>
 <a href="https://x.com/emptiset/status/2131478946982297738"><img src="https://pbs.twimg.com/amplify_video_thumb/2131477918060871680/img/pC9XZ1gCUSvfuiGK.jpg" width="240" alt="在 Max 档跑鹈鹕测试"></a><br>
@@ -793,8 +813,6 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/geongeorgek">@geongeorgek</a>
 <br><a href="https://x.com/geongeorgek/status/2131497029671252006">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ikura-no-oyaji-996038"></a>
 <a href="https://x.com/ikura_no_oyaji/status/2131530014520996038"><img src="https://pbs.twimg.com/amplify_video_thumb/2131529993863958529/img/410D5j81maiOP482.jpg" width="240" alt="皮塔哥拉装置式的连锁机关"></a><br>
@@ -804,6 +822,8 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/ikura_no_oyaji">@ikura_no_oyaji</a>
 <br><a href="https://x.com/ikura_no_oyaji/status/2131530014520996038">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="michaelzsguo-926866"></a>
 <a href="https://x.com/Michaelzsguo/status/2131511342242926866"><img src="https://pbs.twimg.com/amplify_video_thumb/2131499797244682240/img/3p1iv7GnRj_1HxgM.jpg" width="240" alt="用沙画讲述美国 250 年历史"></a><br>
@@ -822,8 +842,6 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/MottyShanu">@MottyShanu</a>
 <br><a href="https://x.com/MottyShanu/status/2131494697273331884">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kale243222-515770"></a>
 <a href="https://x.com/kale243222/status/2131559546753515770"><img src="https://pbs.twimg.com/amplify_video_thumb/2131559455930396672/img/0RP81IEvhC7cnNEr.jpg" width="240" alt="纯代码的鹈鹕测试"></a><br>
@@ -833,6 +851,8 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/kale243222">@kale243222</a>
 <br><a href="https://x.com/kale243222/status/2131559546753515770">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ssss-cryptoman-524721"></a>
 <a href="https://x.com/SSSS_CRYPTOMAN/status/2131550151957524721"><img src="https://pbs.twimg.com/amplify_video_thumb/2131549208415223808/img/v4q2uM7h5pcVyw4m.jpg" width="240" alt="用代码画出的达芬奇风格素描延时"></a><br>
@@ -851,8 +871,6 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/1nhkjltx">@1nhkjltx</a>
 <br><a href="https://x.com/1nhkjltx/status/2129545484318679121">原帖</a> · 2026-12-06
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hoshimori-dev-295812"></a>
 <a href="https://x.com/hoshimori_dev/status/2130392685190295812"><img src="https://pbs.twimg.com/amplify_video_thumb/2130391315183800320/img/RCGirPiVmFmNxrsK.jpg" width="240" alt="一次生成的片段和发布预测"></a><br>
@@ -862,6 +880,8 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/hoshimori_dev">@hoshimori_dev</a>
 <br><a href="https://x.com/hoshimori_dev/status/2130392685190295812">原帖</a> · 2026-12-08
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="abhay-768672"></a>
 <a href="https://x.com/abhay/status/2131510367121768672"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510076901126144/img/6g84MFwK9xH5FJjz.jpg" width="240" alt="两个新手提示词做的 90 秒作品"></a><br>
@@ -880,8 +900,6 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/jpn_eagle">@jpn_eagle</a>
 <br><a href="https://x.com/jpn_eagle/status/2131527924138590437">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lhahaw-978163"></a>
 <a href="https://x.com/lhahaw/status/2131504509641978163"><img src="https://pbs.twimg.com/amplify_video_thumb/2131503757364166656/img/3GGLivqGrLjHKeFm.jpg" width="240" alt="Max 档位 10 分钟的 20 秒作品"></a><br>
@@ -891,6 +909,8 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/lhahaw">@lhahaw</a>
 <br><a href="https://x.com/lhahaw/status/2131504509641978163">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ogkaim-511946"></a>
 <a href="https://x.com/OGKAIM/status/2131492772729511946"><img src="https://pbs.twimg.com/amplify_video_thumb/2131490175687766016/img/BApnajhJ1gOPknwt.jpg" width="240" alt="Plus 上 Extra High 跑 28 分钟"></a><br>
@@ -909,8 +929,6 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/Rufuszone">@Rufuszone</a>
 <br><a href="https://x.com/Rufuszone/status/2131527035206123545">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="soyukke-game-734874"></a>
 <a href="https://x.com/soyukke_game/status/2131505854419734874"><img src="https://pbs.twimg.com/amplify_video_thumb/2131505725017133056/img/CwpjRjumA-RdIHl4.jpg" width="240" alt="作者觉得被提示词限制的 xhigh 作品"></a><br>
@@ -920,6 +938,8 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/soyukke_game">@soyukke_game</a>
 <br><a href="https://x.com/soyukke_game/status/2131505854419734874">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="holytrinity-595354"></a>
 <a href="https://x.com/holytrinity/status/2131564161683595354"><img src="https://pbs.twimg.com/amplify_video_thumb/2131564033211772928/img/R8mxeeScVRTqZixl.jpg" width="240" alt="肯尼迪遇刺的脑舞重现"></a><br>
@@ -938,8 +958,6 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/Michaelzsguo">@Michaelzsguo</a>
 <br><a href="https://x.com/Michaelzsguo/status/2131553749780906293">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="zhaorj99-197570"></a>
 <a href="https://x.com/zhaorj99/status/2133662069929197570"><img src="https://pbs.twimg.com/amplify_video_thumb/2133661221488570368/img/z0LWElU7upiEcOwY.jpg" width="240" alt="risograph 风格的圣诞作品"></a><br>
@@ -949,6 +967,8 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/zhaorj99">@zhaorj99</a>
 <br><a href="https://x.com/zhaorj99/status/2133662069929197570">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="wzzzynk-203163"></a>
 <a href="https://x.com/wzzzynk/status/2129269136480203163"><img src="https://pbs.twimg.com/amplify_video_thumb/2129268494009237504/img/9K8FRr_3kEs3DLFR.jpg" width="240" alt="灰度测试的 5 秒片段"></a><br>
@@ -967,8 +987,6 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/DDGX28">@DDGX28</a>
 <br><a href="https://x.com/DDGX28/status/2131519452709544121">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="eichiyorozu-106533"></a>
 <a href="https://x.com/eichiyorozu/status/2133224311012106533"><img src="https://pbs.twimg.com/amplify_video_thumb/2133223884870799360/img/K_nOFkuHaYZCXJT6.jpg" width="240" alt="从 1 到 2,048 个声波合成的《铃儿响叮当》"></a><br>
@@ -978,6 +996,8 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/eichiyorozu">@eichiyorozu</a>
 <br><a href="https://x.com/eichiyorozu/status/2133224311012106533">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hudashuaige1-610987"></a>
 <a href="https://x.com/hudashuaige1/status/2133348031743610987"><img src="https://pbs.twimg.com/amplify_video_thumb/2133347917390135296/img/hx7GFInruhJ2G1K2.jpg" width="240" alt="在浏览器里实时渲染的直播重构"></a><br>
@@ -996,8 +1016,6 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/aiislove666">@aiislove666</a>
 <br><a href="https://x.com/aiislove666/status/2131488610218315953">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jasonmichalas-738328"></a>
 <a href="https://x.com/JasonMichalas/status/2131546462626738328"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546395916021760/img/0Eay3D0uG4U5s-a0.jpg" width="240" alt="一段没有说明的 30 秒视频"></a><br>
@@ -1007,6 +1025,8 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/JasonMichalas">@JasonMichalas</a>
 <br><a href="https://x.com/JasonMichalas/status/2131546462626738328">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="evmlord-159928"></a>
 <a href="https://x.com/EVMlord/status/2133163837696159928"><img src="https://pbs.twimg.com/amplify_video_thumb/2133163700110450689/img/6mb0f65y7jMPfAH-.jpg" width="240" alt="用 Three.js 和 TSL 在 WebGPU 上渲染的浏览器场景"></a><br>
@@ -1025,8 +1045,6 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/Heynnnancylab">@Heynnnancylab</a>
 <br><a href="https://x.com/Heynnnancylab/status/2132972218334556327">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="blisskgh1om-358720"></a>
 <a href="https://x.com/Blisskgh1om/status/2133414257291358720"><img src="https://pbs.twimg.com/amplify_video_thumb/2133405731747745792/img/LhuycF25rU7WI6O1.jpg" width="240" alt="用代码讲述珠穆朗玛峰的故事"></a><br>
@@ -1035,6 +1053,26 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <sub>A 71.5-second film telling 460 million years of Mount Everest, from an ancient ocean to the summit, built entirely through code with GPT-6.3 Astra.</sub><br>
 <a href="https://x.com/Blisskgh1om">@Blisskgh1om</a>
 <br><a href="https://x.com/Blisskgh1om/status/2133414257291358720">原帖</a> · 2026-12-17
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="oliviermichon-909287"></a>
+<a href="https://x.com/oliviermichon/status/2133666786226909287"><img src="https://pbs.twimg.com/amplify_video_thumb/2133665711566303232/img/StnqzLqC0Xl7wm0h.jpg" width="240" alt="一万多个开源堆叠像素素材"></a><br>
+<b><a href="https://x.com/oliviermichon/status/2133666786226909287">一万多个开源堆叠像素素材</a></b><br>
+一套开源的一万多个堆叠像素素材，并附带制作更多素材的 skills，用 Nano Banana 3 和 Astra 6.3 制作。<br>
+<sub>An open-source set of more than 10,000 stacked pixel assets plus skills to make more, made with Nano Banana 3 and Astra 6.3.</sub><br>
+<a href="https://x.com/oliviermichon">@oliviermichon</a>
+<br><a href="https://x.com/oliviermichon/status/2133666786226909287">原帖</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
+<a id="wentaopeng1-397947"></a>
+<a href="https://x.com/WenTaoPeng1/status/2133669447487397947"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133669435881738241/pu/img/J_i694IJ_iYlaofm.jpg" width="240" alt="画一条鱼让它游起来"></a><br>
+<b><a href="https://x.com/WenTaoPeng1/status/2133669447487397947">画一条鱼让它游起来</a></b><br>
+一个用 GPT-6.3 Astra 做的小玩具：在小显示器上画一条鱼，放进键盘旁的玻璃鱼缸，它就会游动，蝴蝶也可以。<br>
+<sub>A GPT-6.3 Astra toy where you sketch a fish on a small monitor, place it in a glass tank beside the keyboard, and it swims; butterflies work too.</sub><br>
+<a href="https://x.com/WenTaoPeng1">@WenTaoPeng1</a>
+<br><a href="https://x.com/WenTaoPeng1/status/2133669447487397947">原帖</a> · 2026-12-17
 </td>
 <td width="33%" valign="top">
 <a id="xichoyng1-252508"></a>
@@ -1045,6 +1083,18 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/xichoyng1">@xichoyng1</a>
 <br><a href="https://x.com/xichoyng1/status/2133348751683252508">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="wentaopeng1-635659"></a>
+<a href="https://x.com/WenTaoPeng1/status/2133789570986635659"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133789556126191616/pu/img/w0lxxUWLYkNQMX30.jpg" width="240" alt="互动元素周期表"></a><br>
+<b><a href="https://x.com/WenTaoPeng1/status/2133789570986635659">互动元素周期表</a></b><br>
+一个用 GPT-6.3 Astra 制作并发布在 Kiwoo 上的互动元素周期表，可以取出元素、查看原子内部、加热样品直到熔化和沸腾。<br>
+<sub>An interactive periodic table built with GPT-6.3 Astra and published on Kiwoo, where you pull out an element, look inside its atom, and heat a sample until it melts and boils.</sub><br>
+<a href="https://x.com/WenTaoPeng1">@WenTaoPeng1</a>
+<br><a href="https://x.com/WenTaoPeng1/status/2133789570986635659">原帖</a> · <a href="https://kiwoo.ai/play">演示</a> · 2026-12-18
+</td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -4,12 +4,146 @@
 
 游戏和可玩的交互。
 
-共 406 条。本页 120 条。
+共 489 条。本页 120 条。
 
-[上一页](games-2.zh-CN.md) · 3 / 4 · [下一页](games-4.zh-CN.md) · [English](games-3.md)
+[上一页](games-2.zh-CN.md) · 3 / 5 · [下一页](games-4.zh-CN.md) · [English](games-3.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="texhnogatsby-348943"></a>
+<a href="https://x.com/texhnogatsby/status/2131623957866348943"><img src="https://pbs.twimg.com/amplify_video_thumb/2131622806152507392/img/P0rIDdFtgAFLp4kV.jpg" width="240" alt="耗掉半周额度的 Godot 4 游戏"></a><br>
+<b><a href="https://x.com/texhnogatsby/status/2131623957866348943">耗掉半周额度的 Godot 4 游戏</a></b><br>
+一段 55 秒的 Godot 4 游戏视频；作者说用了 4.09 亿 token 和 20 个子智能体，约占周额度的一半。<br>
+<sub>A 55-second Godot 4 game; the author says it used 409 million tokens and 20 subagents, about half the weekly limit.</sub><br>
+<a href="https://x.com/texhnogatsby">@texhnogatsby</a>
+<br><a href="https://x.com/texhnogatsby/status/2131623957866348943">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="j4kcdq-239161"></a>
+<a href="https://x.com/j4kcdq/status/2133518507795239161"><img src="https://pbs.twimg.com/amplify_video_thumb/2133517413014716416/img/GoJbtZ3dzDfEtj7K.jpg" width="240" alt="迷你版《赛博朋克 2077》宣传片"></a><br>
+<b><a href="https://x.com/j4kcdq/status/2133518507795239161">迷你版《赛博朋克 2077》宣传片</a></b><br>
+迷你版《赛博朋克 2077》的宣传片，作者和 GPT-6.3 Astra 用一天半制作，并计划上线网页版。<br>
+<sub>A trailer for a mini Cyberpunk 2077 made in a day and a half with GPT-6.3 Astra, which the author planned to put online as a web version.</sub><br>
+<a href="https://x.com/j4kcdq">@j4kcdq</a>
+<br><a href="https://x.com/j4kcdq/status/2133518507795239161">原帖</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
+<a id="bhavani_00007-127460"></a>
+<a href="https://x.com/Bhavani_00007/status/2133902603285127460"><img src="https://pbs.twimg.com/amplify_video_thumb/2133891539881660416/img/bXucQibXZ_qipQQG.jpg" width="240" alt="GTA 6 Lite：迈阿密浏览器游戏"></a><br>
+<b><a href="https://x.com/Bhavani_00007/status/2133902603285127460">GTA 6 Lite：迈阿密浏览器游戏</a></b><br>
+GTA 6 Lite 是用 GPT-6.3 Astra 约一小时做出的 Three.js 浏览器游戏，可以在迈阿密开车、换车、游泳和驾驶直升机。<br>
+<sub>GTA 6 Lite, a Three.js browser game built with GPT-6.3 Astra in about an hour, where you drive around Miami, switch cars, swim and fly helicopters.</sub><br>
+<a href="https://x.com/Bhavani_00007">@Bhavani_00007</a>
+<br><a href="https://x.com/Bhavani_00007/status/2133902603285127460">原帖</a> · 2026-12-18
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="wagscap-356475"></a>
+<a href="https://x.com/WagsCap/status/2133617930055356475"><img src="https://pbs.twimg.com/amplify_video_thumb/2133617880873025536/img/Cx9QOYvA2MBMWulb.jpg" width="240" alt="AI 自制游戏中的自由跳跃"></a><br>
+<b><a href="https://x.com/WagsCap/status/2133617930055356475">AI 自制游戏中的自由跳跃</a></b><br>
+作者在自己用 AI 做的游戏中实现了自由跳跃，使用 GPT-6.3 Astra、Unity 和 Blender。<br>
+<sub>Free jumping added to the author's own AI-built game, made with GPT-6.3 Astra, Unity and Blender.</sub><br>
+<a href="https://x.com/WagsCap">@WagsCap</a>
+<br><a href="https://x.com/WagsCap/status/2133617930055356475">原帖</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
+<a id="sadalbert10-871157"></a>
+<a href="https://x.com/SadAlbert10/status/2131708437272871157"><img src="https://pbs.twimg.com/amplify_video_thumb/2131707872535052288/img/tJx1Xd9Z6tpaUZMs.jpg" width="240" alt="不用 Blender 和 GPU 做的 20 MB 游戏"></a><br>
+<b><a href="https://x.com/SadAlbert10/status/2131708437272871157">不用 Blender 和 GPU 做的 20 MB 游戏</a></b><br>
+一款约 20 MB 的游戏，作者说模型没用 Blender 也没用 GPU 就做出来了，帖子没介绍玩法。<br>
+<sub>A game of about 20 MB that the author says the model built without Blender or a GPU; the post doesn't describe the gameplay.</sub><br>
+<a href="https://x.com/SadAlbert10">@SadAlbert10</a>
+<br><a href="https://x.com/SadAlbert10/status/2131708437272871157">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="yungcontent-866872"></a>
+<a href="https://x.com/yungcontent/status/2131826670474866872"><img src="https://pbs.twimg.com/amplify_video_thumb/2131825044242448385/img/VMbi94DQybgS7Val.jpg" width="240" alt="关于韩国城一夜的 10 段游戏小品"></a><br>
+<b><a href="https://x.com/yungcontent/status/2131826670474866872">关于韩国城一夜的 10 段游戏小品</a></b><br>
+一款制作中的游戏：主角烂醉游荡，总看见并不在场的家人。共 10 段小品，基于 Three.js 在浏览器里实时运行。<br>
+<sub>A game in progress about a man on a bender who keeps seeing his family. It has 10 vignettes running in real time in the browser, built on Three.js.</sub><br>
+<a href="https://x.com/yungcontent">@yungcontent</a>
+<br><a href="https://x.com/yungcontent/status/2131826670474866872">原帖</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="jason23818126-006818"></a>
+<a href="https://x.com/Jason23818126/status/2131924566218006818"><img src="https://pbs.twimg.com/amplify_video_thumb/2131863678379278336/img/sP4NiKXIjM75D5R7.jpg" width="240" alt="2 小时做成的 3D 海岛钓鱼游戏"></a><br>
+<b><a href="https://x.com/Jason23818126/status/2131924566218006818">2 小时做成的 3D 海岛钓鱼游戏</a></b><br>
+一款 3D 海岛钓鱼游戏；作者说 2 小时做成，用了 Codex、Blender、Three.js，Playwright 自动试玩，部署在 Cloudflare Pages。<br>
+<sub>A 3D island fishing game; the author says it was built in 2 hours using Codex, Blender, Three.js, Playwright testing and free Cloudflare Pages hosting.</sub><br>
+<a href="https://x.com/Jason23818126">@Jason23818126</a>
+<br><a href="https://x.com/Jason23818126/status/2131924566218006818">原帖</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="anstapnever-102988"></a>
+<a href="https://x.com/anstapnever/status/2132935824497102988"><img src="https://pbs.twimg.com/amplify_video_thumb/2132929119939915776/img/QXvx2KytrYSVC9KS.jpg" width="240" alt="浏览器挖矿模拟游戏"></a><br>
+<b><a href="https://x.com/anstapnever/status/2132935824497102988">浏览器挖矿模拟游戏</a></b><br>
+GPT 6.3 Astra 用 Blender、Codex 和 Three.js 一天做出来的挖矿模拟游戏，可在浏览器中游玩。<br>
+<sub>A mining simulator built in one day by GPT 6.3 Astra with Blender, Codex and Three.js, playable in the browser.</sub><br>
+<a href="https://x.com/anstapnever">@anstapnever</a>
+<br><a href="https://x.com/anstapnever/status/2132935824497102988">原帖</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
+<a id="fedesarquis-030944"></a>
+<a href="https://x.com/fedesarquis/status/2134022834834030944"><img src="https://pbs.twimg.com/amplify_video_thumb/2134022628784439296/img/Iyf51hjkJvQVpf47.jpg" width="240" alt="遵守交规的送披萨游戏"></a><br>
+<b><a href="https://x.com/fedesarquis/status/2134022834834030944">遵守交规的送披萨游戏</a></b><br>
+一款必须遵守交通规则的送披萨游戏，游戏、配音和预告片都由 GPT-6.3 Astra 制作。<br>
+<sub>A pizza delivery game where you must respect traffic laws, with the game, voices and trailer built by GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/fedesarquis">@fedesarquis</a>
+<br><a href="https://x.com/fedesarquis/status/2134022834834030944">原帖</a> · 2026-12-18
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="mylifcc-245259"></a>
+<a href="https://x.com/mylifcc/status/2131479165413245259"><img src="https://pbs.twimg.com/amplify_video_thumb/2131478485860560896/img/KkCsdqTPHae_UB3I.jpg" width="240" alt="27 个街区的山城魔方"></a><br>
+<b><a href="https://x.com/mylifcc/status/2131479165413245259">27 个街区的山城魔方</a></b><br>
+一段 43 秒的山城主题魔方，有 27 个独立街区，九个层面都能拧动。<br>
+<sub>A 43-second interactive cube themed on the mountain city, with 27 separate street blocks and nine layers that can all be twisted.</sub><br>
+<a href="https://x.com/mylifcc">@mylifcc</a>
+<br><a href="https://x.com/mylifcc/status/2131479165413245259">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="tylerxdev-550132"></a>
+<a href="https://x.com/tylerxdev/status/2131815632681550132"><img src="https://pbs.twimg.com/amplify_video_thumb/2131815409313853440/img/S0tCJtmmsGtqKoxO.jpg" width="240" alt="朋友用 GPT-6.3 Astra 随手做的游戏"></a><br>
+<b><a href="https://x.com/tylerxdev/status/2131815632681550132">朋友用 GPT-6.3 Astra 随手做的游戏</a></b><br>
+分享者的朋友用 GPT-6.3 Astra 做的游戏，片长 36 秒，帖子没有描述游戏内容。<br>
+<sub>A 36-second clip of a game one of the sharer's friends made with GPT-6.3 Astra; the post doesn't describe the game.</sub><br>
+<a href="https://x.com/tylerxdev">@tylerxdev</a>
+<br><a href="https://x.com/tylerxdev/status/2131815632681550132">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="adsonlee1-264211"></a>
+<a href="https://x.com/adsonlee1/status/2131921143435264211"><img src="https://pbs.twimg.com/amplify_video_thumb/2131920784755163136/img/WBxkMwvzmO7qq6Va.jpg" width="240" alt="由几张图做出的游戏演示和宣传片"></a><br>
+<b><a href="https://x.com/adsonlee1/status/2131921143435264211">由几张图做出的游戏演示和宣传片</a></b><br>
+一款猫咪游戏演示，作者说由几张图在 20 分钟内做成，模型还顺手做了一支 15 秒宣传片。<br>
+<sub>A cat game demo that the author says came from a few images in 20 minutes, plus a 15-second promo video the model made too.</sub><br>
+<a href="https://x.com/adsonlee1">@adsonlee1</a>
+<br><a href="https://x.com/adsonlee1/status/2131921143435264211">原帖</a> · 2026-12-13
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="bil0090-186217"></a>
+<a href="https://x.com/bil0090/status/2132914924477186217"><img src="https://pbs.twimg.com/amplify_video_thumb/2132914425229111296/img/LI3Pqe_9nzD5_vae.jpg" width="240" alt="持久模式下 24 小时做成的游戏"></a><br>
+<b><a href="https://x.com/bil0090/status/2132914924477186217">持久模式下 24 小时做成的游戏</a></b><br>
+作者说完全用 GPT 6.3 Astra 持久模式在 24 小时内做成的游戏，之后又迭代了约 12 轮，演示视频也由 Astra 制作。<br>
+<sub>A game the author says was built in 24 hours entirely with GPT 6.3 Astra in persistent mode, with about 12 follow-ups and a demo also made by Astra.</sub><br>
+<a href="https://x.com/bil0090">@bil0090</a>
+<br><a href="https://x.com/bil0090/status/2132914924477186217">原帖</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
+<a id="25thprmr-460421"></a>
+<a href="https://x.com/25THPRMR/status/2131526072986460421"><img src="https://pbs.twimg.com/amplify_video_thumb/2131521280830480385/img/TDcnvMIGxTKuCOt8.jpg" width="240" alt="一次生成的僵尸竞技场游戏"></a><br>
+<b><a href="https://x.com/25THPRMR/status/2131526072986460421">一次生成的僵尸竞技场游戏</a></b><br>
+一款僵尸竞技场游戏，作者说 Astra 一次生成；附有演示链接。<br>
+<sub>A zombie arena game the author says Astra made in one shot; a demo link is included.</sub><br>
+<a href="https://x.com/25THPRMR">@25THPRMR</a>
+<br><a href="https://x.com/25THPRMR/status/2131526072986460421">原帖</a> · <a href="https://www.spawn.co/@25th/back-door/play">演示</a> · 2026-12-11
+</td>
 <td width="33%" valign="top">
 <a id="0xtanlang-805982"></a>
 <a href="https://x.com/0xTanlang/status/2131767279511805982"><img src="https://pbs.twimg.com/amplify_video_thumb/2131750193246896128/img/y4NE5IrstJhCDkaC.jpg" width="240" alt="3D 丧尸枪战游戏《末班车》重制版"></a><br>
@@ -19,6 +153,8 @@
 <a href="https://x.com/0xTanlang">@0xTanlang</a>
 <br><a href="https://x.com/0xTanlang/status/2131767279511805982">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="treki33-543150"></a>
 <a href="https://x.com/Treki33/status/2131786748078543150"><img src="https://pbs.twimg.com/amplify_video_thumb/2131786658764992512/img/VszYvpvzzMtNhMjZ.jpg" width="240" alt="1 小时 11 分钟做成的单文件游戏"></a><br>
@@ -37,8 +173,6 @@
 <a href="https://x.com/Aurexlabss">@Aurexlabss</a>
 <br><a href="https://x.com/Aurexlabss/status/2131633490567499865">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="harshithlucky3-398595"></a>
 <a href="https://x.com/HarshithLucky3/status/2131746469296398595"><img src="https://pbs.twimg.com/amplify_video_thumb/2131746163120652288/img/Z6t4CLMnKg67WEiN.jpg" width="240" alt="赛博朋克风的类 GTA 演示"></a><br>
@@ -48,6 +182,8 @@
 <a href="https://x.com/HarshithLucky3">@HarshithLucky3</a>
 <br><a href="https://x.com/HarshithLucky3/status/2131746469296398595">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="wholeye22302-916139"></a>
 <a href="https://x.com/WholeYe22302/status/2131785923985916139"><img src="https://pbs.twimg.com/amplify_video_thumb/2131784688511713280/img/T3HHO0OvCwHaXULv.jpg" width="240" alt="自己做的类我的世界游戏"></a><br>
@@ -66,8 +202,6 @@
 <a href="https://x.com/apurishimono">@apurishimono</a>
 <br><a href="https://x.com/apurishimono/status/2132045379659264412">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="pixverse-105061"></a>
 <a href="https://x.com/PixVerse/status/2132113591256105061"><img src="https://pbs.twimg.com/amplify_video_thumb/2132113570146205696/img/WZPs8HOUqKwyG_ez.jpg" width="240" alt="小猫像麻糬一样拉伸的治愈小游戏"></a><br>
@@ -77,6 +211,8 @@
 <a href="https://x.com/PixVerse">@PixVerse</a>
 <br><a href="https://x.com/PixVerse/status/2132113591256105061">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="arina-tishina-634617"></a>
 <a href="https://x.com/Arina_tishina/status/2131497304947634617"><img src="https://pbs.twimg.com/amplify_video_thumb/2131497209581748225/img/GGn7MGcBJtP2pEk_.jpg" width="240" alt="一段 9 秒的游戏片段"></a><br>
@@ -94,6 +230,15 @@
 <sub>A cinematic cut of a playable game recreating the Top Gun: Maverick opening sequence. The author says it took 3 hours.</sub><br>
 <a href="https://x.com/DanPMorgan">@DanPMorgan</a>
 <br><a href="https://x.com/DanPMorgan/status/2131817894698717379">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="meaningful-228966"></a>
+<a href="https://x.com/meaningful/status/2133896508865228966"><img src="https://pbs.twimg.com/amplify_video_thumb/2133896290501308416/img/5n603AZjBMiOJ5lR.jpg" width="240" alt="驾驶火车驶过九孔桥"></a><br>
+<b><a href="https://x.com/meaningful/status/2133896508865228966">驾驶火车驶过九孔桥</a></b><br>
+一个浏览器火车驾驶体验，沿斯里兰卡九孔桥从 Ella 到 Demodara，使用 OpenStreetMap 上 8 公里真实轨道，用 Astra 6.3 制作。<br>
+<sub>A browser train ride over Sri Lanka's Nine Arch Bridge, from Ella to Demodara, on 8 km of real track from OpenStreetMap, built with Astra 6.3.</sub><br>
+<a href="https://x.com/meaningful">@meaningful</a>
+<br><a href="https://x.com/meaningful/status/2133896508865228966">原帖</a> · <a href="https://ceylonrail.yasithfernando.com">演示</a> · 2026-12-18
 </td>
 </tr>
 <tr>
@@ -261,6 +406,17 @@
 <br><a href="https://x.com/Word_Legends_/status/2132100530235376053">原帖</a> · 2026-12-13
 </td>
 <td width="33%" valign="top">
+<a id="semichenkko-304666"></a>
+<a href="https://x.com/semichenkko/status/2133644460051304666"><img src="https://pbs.twimg.com/amplify_video_thumb/2133644167280492545/img/KAjcJJSrYPjBO1nW.jpg" width="240" alt="夜间超市 3D 恐怖游戏"></a><br>
+<b><a href="https://x.com/semichenkko/status/2133644460051304666">夜间超市 3D 恐怖游戏</a></b><br>
+一款发生在夜间超市的可玩 3D 恐怖游戏，有可互动物体、动态光照和物理效果，用 Astra 6.3 和 Tripo H3.5 制作。<br>
+<sub>A playable 3D horror game set in a supermarket at night, with interactive objects, dynamic lighting and physics, built with Astra 6.3 and Tripo H3.5.</sub><br>
+<a href="https://x.com/semichenkko">@semichenkko</a>
+<br><a href="https://x.com/semichenkko/status/2133644460051304666">原帖</a> · 2026-12-17
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="abdullah-ops1-907707"></a>
 <a href="https://x.com/Abdullah_Ops1/status/2131773338506907707"><img src="https://pbs.twimg.com/amplify_video_thumb/2131771963664154624/img/Ulbkks7zRpzu-ewx.jpg" width="240" alt="MEHWAR：画出来就能玩"></a><br>
 <b><a href="https://x.com/Abdullah_Ops1/status/2131773338506907707">MEHWAR：画出来就能玩</a></b><br>
@@ -269,8 +425,6 @@
 <a href="https://x.com/Abdullah_Ops1">@Abdullah_Ops1</a>
 <br><a href="https://x.com/Abdullah_Ops1/status/2131773338506907707">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kunal-twts-599029"></a>
 <a href="https://x.com/kunal_twts/status/2131582599814599029"><img src="https://pbs.twimg.com/amplify_video_thumb/2131581665327882240/img/-7jwRxUu5Dn8mSmU.jpg" width="240" alt="飞行途中做的 18 段视频和游戏"></a><br>
@@ -289,6 +443,8 @@
 <a href="https://x.com/takeborn299">@takeborn299</a>
 <br><a href="https://x.com/takeborn299/status/2131591179812950154">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="vibecreai-051148"></a>
 <a href="https://x.com/VibeCreAI/status/2131875000630051148"><img src="https://pbs.twimg.com/amplify_video_thumb/2131874833046663168/img/kYuonmMgXzhm5_7q.jpg" width="240" alt="耗时 18 小时做成的 3D 游戏"></a><br>
@@ -298,8 +454,6 @@
 <a href="https://x.com/VibeCreAI">@VibeCreAI</a>
 <br><a href="https://x.com/VibeCreAI/status/2131875000630051148">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="eiycamara-954800"></a>
 <a href="https://x.com/eIycamara/status/2131906565795954800"><img src="https://pbs.twimg.com/amplify_video_thumb/2131905384944156673/img/GQfXCR8tWDooXeAC.jpg" width="240" alt="东京凌晨 2:17 的浏览器作品"></a><br>
@@ -318,6 +472,8 @@
 <a href="https://x.com/SandbaseAI">@SandbaseAI</a>
 <br><a href="https://x.com/SandbaseAI/status/2131917519015559446">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="alphawolfprmr-422700"></a>
 <a href="https://x.com/AlphaWolfPRMR/status/2131861175629422700"><img src="https://pbs.twimg.com/amplify_video_thumb/2131861129982869504/img/cfAMKURh2xmfan6o.jpg" width="240" alt="受《Spyro》启发的儿童龙游戏"></a><br>
@@ -327,8 +483,6 @@ Astra 在 Spawn 上做的受《Spyro》启发的龙游戏，34 秒；作者做�
 <a href="https://x.com/AlphaWolfPRMR">@AlphaWolfPRMR</a>
 <br><a href="https://x.com/AlphaWolfPRMR/status/2131861175629422700">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="canaai-999-179674"></a>
 <a href="https://x.com/CaNaAI_999/status/2131701511034179674"><img src="https://pbs.twimg.com/amplify_video_thumb/2131691980359151616/img/mWigJ1g4Ys8D3xRG.jpg" width="240" alt="基于作者自制 MV 的音游"></a><br>
@@ -347,6 +501,8 @@ Astra 在 Spawn 上做的受《Spyro》启发的龙游戏，34 秒；作者做�
 <a href="https://x.com/chrisjdimarco">@chrisjdimarco</a>
 <br><a href="https://x.com/chrisjdimarco/status/2131885375790760227">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="remoteugur-876085"></a>
 <a href="https://x.com/remoteugur/status/2131724668268876085"><img src="https://pbs.twimg.com/amplify_video_thumb/2131724418703327233/img/nK1qiy84aL5MtM4E.jpg" width="240" alt="一句话做出的格斗游戏"></a><br>
@@ -356,8 +512,6 @@ Astra 在 Spawn 上做的受《Spyro》启发的龙游戏，34 秒；作者做�
 <a href="https://x.com/remoteugur">@remoteugur</a>
 <br><a href="https://x.com/remoteugur/status/2131724668268876085">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tori-kizi-684110"></a>
 <a href="https://x.com/tori_kizi/status/2132035966336684110"><img src="https://pbs.twimg.com/amplify_video_thumb/2132035801819299840/img/HB9b-1TB7rlmrqEe.jpg" width="240" alt="一次输出的小游戏"></a><br>
@@ -376,6 +530,8 @@ Astra 在 Spawn 上做的受《Spyro》启发的龙游戏，34 秒；作者做�
 <a href="https://x.com/0xTanlang">@0xTanlang</a>
 <br><a href="https://x.com/0xTanlang/status/2131751172973400122">原帖</a> · <a href="https://sunbreak-gt.vercel.app/">演示</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kasiwa-p-325717"></a>
 <a href="https://x.com/Kasiwa_p/status/2131809732839325717"><img src="https://pbs.twimg.com/amplify_video_thumb/2131809600370565120/img/u4uvQKb_O3sZK_cI.jpg" width="240" alt="一次生成的卡丁车风赛车体验版"></a><br>
@@ -385,8 +541,6 @@ Astra 在 Spawn 上做的受《Spyro》启发的龙游戏，34 秒；作者做�
 <a href="https://x.com/Kasiwa_p">@Kasiwa_p</a>
 <br><a href="https://x.com/Kasiwa_p/status/2131809732839325717">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="usecrayon-566268"></a>
 <a href="https://x.com/usecrayon/status/2131821598143566268"><img src="https://pbs.twimg.com/amplify_video_thumb/2131821405448949760/img/qBFWVn6g1EHhc52t.jpg" width="240" alt="送信、潜水、飞向轨道的海岛游戏"></a><br>
@@ -405,6 +559,8 @@ Astra 在 Spawn 上做的受《Spyro》启发的龙游戏，34 秒；作者做�
 <a href="https://x.com/jev_chat">@jev_chat</a>
 <br><a href="https://x.com/jev_chat/status/2132075446833713487">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rcyxie11-108227"></a>
 <a href="https://x.com/rcyxie11/status/2132092122237108227"><img src="https://pbs.twimg.com/amplify_video_thumb/2132092013164314624/img/aSXFywwfUehRW2zN.jpg" width="240" alt="有虎鲸和鲨鱼的浏览器潜艇游戏"></a><br>
@@ -415,8 +571,6 @@ Astra 在 Spawn 上做的受《Spyro》启发的龙游戏，34 秒；作者做�
 <br><a href="https://x.com/rcyxie11/status/2132092122237108227">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>Can you add more marine life? I want to see some orcas and some great white sharks.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="egebese-076437"></a>
 <a href="https://x.com/egebese/status/2132892393297076437"><img src="https://pbs.twimg.com/amplify_video_thumb/2132891851422052352/img/Nmn8Em0IMtCZKrFK.jpg" width="240" alt="偏守望先锋风格的游戏"></a><br>
@@ -435,6 +589,8 @@ Astra 在 Spawn 上做的受《Spyro》启发的龙游戏，34 秒；作者做�
 <a href="https://x.com/soyukke_game">@soyukke_game</a>
 <br><a href="https://x.com/soyukke_game/status/2131538274745467304">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="agoeldi-865654"></a>
 <a href="https://x.com/agoeldi/status/2131809366533865654"><img src="https://pbs.twimg.com/amplify_video_thumb/2131808002546008064/img/SNKUSzWpLizNNU0s.jpg" width="240" alt="以作者家乡为背景的类 GTA 游戏与预告片"></a><br>
@@ -444,8 +600,6 @@ Astra 在 Spawn 上做的受《Spyro》启发的龙游戏，34 秒；作者做�
 <a href="https://x.com/agoeldi">@agoeldi</a>
 <br><a href="https://x.com/agoeldi/status/2131809366533865654">原帖</a> · <a href="https://agoeldi.com/alpenrush">演示</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jessicanono1-378737"></a>
 <a href="https://x.com/jessicanono1/status/2131755333089378737"><img src="https://pbs.twimg.com/amplify_video_thumb/2131755266026708992/img/gswmf7T2CU6JnBDk.jpg" width="240" alt="一句话做出的游戏"></a><br>
@@ -464,6 +618,8 @@ Astra 在 Spawn 上做的受《Spyro》启发的龙游戏，34 秒；作者做�
 <a href="https://x.com/julianwhatif">@julianwhatif</a>
 <br><a href="https://x.com/julianwhatif/status/2131749934319739329">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="keitowebai-024779"></a>
 <a href="https://x.com/keitowebai/status/2131611101205024779"><img src="https://pbs.twimg.com/amplify_video_thumb/2131610365444399104/img/sQv_N2YitXXx78Nu.jpg" width="240" alt="Astra 自己做、玩并解说的 MOBA"></a><br>
@@ -473,8 +629,6 @@ Astra 在 Spawn 上做的受《Spyro》启发的龙游戏，34 秒；作者做�
 <a href="https://x.com/keitowebai">@keitowebai</a>
 <br><a href="https://x.com/keitowebai/status/2131611101205024779">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="leo114119-538698"></a>
 <a href="https://x.com/leo114119/status/2131611251239538698"><img src="https://pbs.twimg.com/amplify_video_thumb/2131571344890540032/img/wLk6xVZEV4wYsMDr.jpg" width="240" alt="一句话做出网页版《跑跑卡丁车》"></a><br>
@@ -493,6 +647,8 @@ Astra 在 Spawn 上做的受《Spyro》启发的龙游戏，34 秒；作者做�
 <a href="https://x.com/flxrnc">@flxrnc</a>
 <br><a href="https://x.com/flxrnc/status/2132108823578231186">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hajimetwi3-763812"></a>
 <a href="https://x.com/hajimetwi3/status/2131909211382763812"><img src="https://pbs.twimg.com/amplify_video_thumb/2131908233799573504/img/vJJGJ_1OEG-M5Rrb.jpg" width="240" alt="原生 C++ 的雨夜赛博朋克街道漫步"></a><br>
@@ -503,8 +659,6 @@ Astra 在 Spawn 上做的受《Spyro》启发的龙游戏，34 秒；作者做�
 <br><a href="https://x.com/hajimetwi3/status/2131909211382763812">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>C++で、雨の降るサイバーパンクな街を、ただ歩くだけが見たい！！</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="xiaozhang0218-972478"></a>
 <a href="https://x.com/xiaozhang0218/status/2131946818543972478"><img src="https://pbs.twimg.com/amplify_video_thumb/2131744939684106240/img/vmKmUD5A62KVBrSQ.jpg" width="240" alt="纯代码写成的《权力的游戏：巨龙》"></a><br>
@@ -513,6 +667,26 @@ Astra 在 Spawn 上做的受《Spyro》启发的龙游戏，34 秒；作者做�
 <sub>A 60-second look at a Game of Thrones dragon game; the author says it was generated purely in code.</sub><br>
 <a href="https://x.com/xiaozhang0218">@xiaozhang0218</a>
 <br><a href="https://x.com/xiaozhang0218/status/2131946818543972478">原帖</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="jorujes-020324"></a>
+<a href="https://x.com/jorujes/status/2133681695560020324"><img src="https://pbs.twimg.com/amplify_video_thumb/2133681604723646464/img/NHkQYKmneWbeVIr_.jpg" width="240" alt="16 位 RPG 风格的 FFVII 开场"></a><br>
+<b><a href="https://x.com/jorujes/status/2133681695560020324">16 位 RPG 风格的 FFVII 开场</a></b><br>
+用 GPT-6.3 Astra 把《最终幻想 VII》开场做成 16 位 RPG 风格，使用了粉丝 RPG Maker 重制版的精灵和 UI 素材。<br>
+<sub>The Final Fantasy VII opening recreated as a 16-bit RPG with GPT-6.3 Astra, using sprites and UI assets from a fan RPG Maker remake.</sub><br>
+<a href="https://x.com/jorujes">@jorujes</a>
+<br><a href="https://x.com/jorujes/status/2133681695560020324">原帖</a> · 2026-12-17
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="max7dev-905481"></a>
+<a href="https://x.com/max7dev/status/2133999191147905481"><img src="https://pbs.twimg.com/amplify_video_thumb/2133996810335109120/img/r0ORDLRq-4WjQO7V.jpg" width="240" alt="与 Rive 对比的喷气机游戏"></a><br>
+<b><a href="https://x.com/max7dev/status/2133999191147905481">与 Rive 对比的喷气机游戏</a></b><br>
+一款用 Devin 和 Astra 6.3 制作的喷气机游戏，用来比较 Rive 与作者之前鲨鱼游戏所用的自研引擎。<br>
+<sub>A jet game made with Devin and Astra 6.3, built to compare Rive with the custom engine used in the author's earlier shark game.</sub><br>
+<a href="https://x.com/max7dev">@max7dev</a>
+<br><a href="https://x.com/max7dev/status/2133999191147905481">原帖</a> · <a href="https://max7.dev/sunbreak/">演示</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
 <a id="finiyang-165693"></a>
@@ -875,6 +1049,17 @@ Astra 在 Spawn 上做的受《Spyro》启发的龙游戏，34 秒；作者做�
 <br><a href="https://x.com/primenic_eth/status/2131792558191755478">原帖</a> · <a href="https://superteam.fun/earn/hackathon/long-tail">演示</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="usecrayon-718757"></a>
+<a href="https://x.com/usecrayon/status/2134004623677718757"><img src="https://pbs.twimg.com/amplify_video_thumb/2134003718999961600/img/0P5QR6Bguge5w_5K.jpg" width="240" alt="Northline 卡车模拟器更新"></a><br>
+<b><a href="https://x.com/usecrayon/status/2134004623677718757">Northline 卡车模拟器更新</a></b><br>
+Northline 卡车模拟器的重大更新，新增车辆、雪地模式和警察巡逻，用 Crayon Pro、GPT 6.3 Astra、Neon 和 Three.js 制作。<br>
+<sub>A major update to Northline Truck Simulator with new vehicles, snow mode and police patrols, made with Crayon Pro, GPT 6.3 Astra, Neon and Three.js.</sub><br>
+<a href="https://x.com/usecrayon">@usecrayon</a>
+<br><a href="https://x.com/usecrayon/status/2134004623677718757">原帖</a> · 2026-12-18
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="brandontroberts-149711"></a>
 <a href="https://x.com/brandontroberts/status/2131530332562149711"><img src="https://pbs.twimg.com/amplify_video_thumb/2131530182750064640/img/nroKNHwtA0uyjRa0.jpg" width="240" alt="一段没有说明的 22 秒视频"></a><br>
 <b><a href="https://x.com/brandontroberts/status/2131530332562149711">一段没有说明的 22 秒视频</a></b><br>
@@ -883,8 +1068,6 @@ Astra 在 Spawn 上做的受《Spyro》启发的龙游戏，34 秒；作者做�
 <a href="https://x.com/brandontroberts">@brandontroberts</a>
 <br><a href="https://x.com/brandontroberts/status/2131530332562149711">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="creative-wotaku-913392"></a>
 <a href="https://x.com/creative_wotaku/status/2131620677014913392"><img src="https://pbs.twimg.com/amplify_video_thumb/2131620262571556864/img/p2oZGkV3P3T1G1bC.jpg" width="240" alt="出过的牌会成为下一个悬赏对象的卡牌游戏"></a><br>
@@ -902,6 +1085,26 @@ Astra 在 Spawn 上做的受《Spyro》启发的龙游戏，34 秒；作者做�
 <sub>A racing game running in a web page that the author says came from one prompt; the demo is 64 seconds.</sub><br>
 <a href="https://x.com/leo114119">@leo114119</a>
 <br><a href="https://x.com/leo114119/status/2131637676595884119">原帖</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="diegoarias941-629853"></a>
+<a href="https://x.com/diegoarias941/status/2133744505446629853"><img src="https://pbs.twimg.com/amplify_video_thumb/2133742604541964288/img/Rhuok9MvxQvn9IBt.jpg" width="240" alt="像素风游戏原型"></a><br>
+<b><a href="https://x.com/diegoarias941/status/2133744505446629853">像素风游戏原型</a></b><br>
+一段用 Exact 和 Astra 6.3 制作的像素风游戏原型画面，用来测试模型的像素画能力。<br>
+<sub>Footage of a prototype pixel art game made with Exact and Astra 6.3, shared as a test of the model's pixel art.</sub><br>
+<a href="https://x.com/diegoarias941">@diegoarias941</a>
+<br><a href="https://x.com/diegoarias941/status/2133744505446629853">原帖</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="tabrodi-090468"></a>
+<a href="https://x.com/TAbrodi/status/2133901961628090468"><img src="https://pbs.twimg.com/amplify_video_thumb/2133901464795791360/img/Xk6PMCylyy8A0-yS.jpg" width="240" alt="机甲幸存者类游戏"></a><br>
+<b><a href="https://x.com/TAbrodi/status/2133901961628090468">机甲幸存者类游戏</a></b><br>
+一款带机甲的幸存者类游戏，风格类似 Vampire Survivors，用 GPT-6.3 Astra 制作。<br>
+<sub>A survivors-like game with a mech, in the vein of Vampire Survivors, built with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/TAbrodi">@TAbrodi</a>
+<br><a href="https://x.com/TAbrodi/status/2133901961628090468">原帖</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
 <a id="dami16z-657871"></a>
@@ -972,209 +1175,6 @@ Astra 在 Spawn 上做的受《Spyro》启发的龙游戏，34 秒；作者做�
 <br><a href="https://x.com/thanhtin090995/status/2132665285513736376">原帖</a> · <a href="https://remix.gg/g/tiny-planet-rider">演示</a> · 2026-12-15
 </td>
 </tr>
-<tr>
-<td width="33%" valign="top">
-<a id="a_ampilogov-973222"></a>
-<a href="https://x.com/a_ampilogov/status/2133672585866973222"><img src="https://pbs.twimg.com/amplify_video_thumb/2133672196299993088/img/_EyY3bbNdMs1SFyY.jpg" width="240" alt="霸王龙横扫四座城市"></a><br>
-<b><a href="https://x.com/a_ampilogov/status/2133672585866973222">霸王龙横扫四座城市</a></b><br>
-一款霸王龙横扫伦敦、巴黎、迪拜和埃里温的游戏，可单人或与朋友一起玩，用 GPT-6.3 Astra 制作。<br>
-<sub>A game where a T-Rex rampages through London, Paris, Dubai and Yerevan, playable solo or with friends, built with GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/a_ampilogov">@a_ampilogov</a>
-<br><a href="https://x.com/a_ampilogov/status/2133672585866973222">原帖</a> · 2026-12-17
-</td>
-<td width="33%" valign="top">
-<a id="blcnyy-942695"></a>
-<a href="https://x.com/BLCNYY/status/2133596840540942695"><img src="https://pbs.twimg.com/amplify_video_thumb/2133596617181679616/img/SNFoqxBPu-Xb2Waw.jpg" width="240" alt="Afterdrive：macOS 上可探索的城市"></a><br>
-<b><a href="https://x.com/BLCNYY/status/2133596840540942695">Afterdrive：macOS 上可探索的城市</a></b><br>
-Afterdrive 是一款用 C++ 和 Metal 开发的 macOS 原生驾驶游戏，背景是虚构城市 Port Meridian，有动态天气和昼夜循环，用 GPT-6.3 Astra 制作。<br>
-<sub>Afterdrive is a native macOS driving game in C++ and Metal set in the fictional city of Port Meridian, with dynamic weather and a day-night cycle, built with GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/BLCNYY">@BLCNYY</a>
-<br><a href="https://x.com/BLCNYY/status/2133596840540942695">原帖</a> · 2026-12-17
-</td>
-<td width="33%" valign="top">
-<a id="finiyang-458935"></a>
-<a href="https://x.com/FiniYang/status/2129925618439458935"><img src="https://pbs.twimg.com/amplify_video_thumb/2129925315489157120/img/xEH4nrRx5DhumcW8.jpg" width="240" alt="半透明果冻手办版 Claw'd"></a><br>
-<b><a href="https://x.com/FiniYang/status/2129925618439458935">半透明果冻手办版 Claw'd</a></b><br>
-把 Claw'd 做成可以戳的半透明 3D 果冻手办，单个 HTML 文件只有 650 KB，没用外部贴图和现成模型。<br>
-<sub>Claw'd turned into a translucent 3D jelly figure you can poke, in a single 650 KB HTML file with no external textures or premade models.</sub><br>
-<a href="https://x.com/FiniYang">@FiniYang</a>
-<br><a href="https://x.com/FiniYang/status/2129925618439458935">原帖</a> · 2026-12-07
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="sattyeth-338093"></a>
-<a href="https://x.com/SattyEth/status/2131535221472338093"><img src="https://pbs.twimg.com/amplify_video_thumb/2131535169752322048/img/hdSvGRyvdVnB2SsM.jpg" width="240" alt="一句话做出的 10 秒游戏片段"></a><br>
-<b><a href="https://x.com/SattyEth/status/2131535221472338093">一句话做出的 10 秒游戏片段</a></b><br>
-一段 10 秒的视频，作者用一个提示词要来；作者说模型自己写代码、以 60 帧渲染并制作了声音。<br>
-<sub>A 10-second clip the author asked for in one prompt; they say the model wrote the code, rendered at 60 fps and made the sound.</sub><br>
-<a href="https://x.com/SattyEth">@SattyEth</a>
-<br><a href="https://x.com/SattyEth/status/2131535221472338093">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="beyondtheboxcn-644115"></a>
-<a href="https://x.com/BeyondTheBoxCN/status/2131909467910644115"><img src="https://pbs.twimg.com/amplify_video_thumb/2131562435266150400/img/r_NWh0X0g5lL17nb.jpg" width="240" alt="Iron Harbor City：砸城市的破坏游戏"></a><br>
-<b><a href="https://x.com/BeyondTheBoxCN/status/2131909467910644115">Iron Harbor City：砸城市的破坏游戏</a></b><br>
-一个绿色巨人砸裂马路、扔出租车、让楼房坍塌的游戏；作者说破坏物理用纯 Rust 写成，没用引擎或 PhysX。作品由他人制作。<br>
-<sub>A game where a green giant cracks roads, throws taxis and collapses buildings; the author says the destruction physics were written in pure Rust, with no engine or PhysX. Someone…</sub><br>
-<a href="https://x.com/BeyondTheBoxCN">@BeyondTheBoxCN</a>
-<br><a href="https://x.com/BeyondTheBoxCN/status/2131909467910644115">原帖</a> · <a href="https://iron-harbor-city.notf0208.chatgpt.site/">演示</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="nelsonwerd-722730"></a>
-<a href="https://x.com/nelsonwerd/status/2133291081135722730"><img src="https://pbs.twimg.com/amplify_video_thumb/2133290517580644352/img/oRV1YJRvFGmHFmf_.jpg" width="240" alt="Unreal Engine 5.9 原型的早期实机画面"></a><br>
-<b><a href="https://x.com/nelsonwerd/status/2133291081135722730">Unreal Engine 5.9 原型的早期实机画面</a></b><br>
-Unreal Engine 5.9 中一个可玩 3D 原型的早期实机画面，作者从零开始学 Unreal，用 GPT-6.3 Astra 制作。<br>
-<sub>Early gameplay of a playable 3D prototype in Unreal Engine 5.9, made with GPT-6.3 Astra after starting with no Unreal experience.</sub><br>
-<a href="https://x.com/nelsonwerd">@nelsonwerd</a>
-<br><a href="https://x.com/nelsonwerd/status/2133291081135722730">原帖</a> · 2026-12-16
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="kirisando-529508"></a>
-<a href="https://x.com/kirisando/status/2131486328944529508"><img src="https://pbs.twimg.com/amplify_video_thumb/2131486068302077953/img/rcpzlk_9v5Vz0lzV.jpg" width="240" alt="发布当天转发的短片，无说明"></a><br>
-<b><a href="https://x.com/kirisando/status/2131486328944529508">发布当天转发的短片，无说明</a></b><br>
-一段别人做的 57 秒视频，在发布当天转发，帖子没说内容。<br>
-<sub>A 57-second video by someone else, shared on release day; the post doesn't say what it shows.</sub><br>
-<a href="https://x.com/kirisando">@kirisando</a>
-<br><a href="https://x.com/kirisando/status/2131486328944529508">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="nanajiang8888-020036"></a>
-<a href="https://x.com/nanajiang8888/status/2131520787329020036"><img src="https://pbs.twimg.com/amplify_video_thumb/2131520324365881344/img/5N8vj9N34eljgGek.jpg" width="240" alt="3D 鹈鹕游戏"></a><br>
-<b><a href="https://x.com/nanajiang8888/status/2131520787329020036">3D 鹈鹕游戏</a></b><br>
-一款以鹈鹕为主角的 3D 游戏，49 秒视频展示；作者原以为只有 Claude 能做出这种东西。<br>
-<sub>A 3D game starring a pelican, shown in a 49-second video; the author had assumed only Claude could make something like it.</sub><br>
-<a href="https://x.com/nanajiang8888">@nanajiang8888</a>
-<br><a href="https://x.com/nanajiang8888/status/2131520787329020036">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="leo114119-277794"></a>
-<a href="https://x.com/leo114119/status/2131720734309277794"><img src="https://pbs.twimg.com/amplify_video_thumb/2131713699127926784/img/0vc0wG-KWGAD72lL.jpg" width="240" alt="《墨界飞驰》：2D/3D 实时切换的赛车游戏"></a><br>
-<b><a href="https://x.com/leo114119/status/2131720734309277794">《墨界飞驰》：2D/3D 实时切换的赛车游戏</a></b><br>
-赛车游戏《墨界飞驰》，可在 2D 和 3D 之间实时切换；作者说 Astra 一次生成，并称赞其审美和色彩控制。<br>
-<sub>A racing game, Ink Realm Racer, that switches live between 2D and 3D; the author says Astra made it in one shot and praises its taste in color.</sub><br>
-<a href="https://x.com/leo114119">@leo114119</a>
-<br><a href="https://x.com/leo114119/status/2131720734309277794">原帖</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="qwjcool-614248"></a>
-<a href="https://x.com/qwjcool/status/2131621248228614248"><img src="https://pbs.twimg.com/amplify_video_thumb/2131619213454233600/img/0P-gBpOsFq5k7aIx.jpg" width="240" alt="《Token Skate》新增竹林赛道"></a><br>
-<b><a href="https://x.com/qwjcool/status/2131621248228614248">《Token Skate》新增竹林赛道</a></b><br>
-《Token Skate》新增赛道《竹影狂飙》；作者说卡通版用了 19 分 59 秒，Codex 写实版 17 分 41 秒，周额度用了不到 5%。<br>
-<sub>A bamboo track for the game Token Skate; the author says the cartoon version took 19m59s and a realistic one 17m41s via Codex, with under 5% of weekly quota.</sub><br>
-<a href="https://x.com/qwjcool">@qwjcool</a>
-<br><a href="https://x.com/qwjcool/status/2131621248228614248">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="tawohawa-365317"></a>
-<a href="https://x.com/TawohAwa/status/2131726071565365317"><img src="https://pbs.twimg.com/amplify_video_thumb/2131725718903980032/img/fGSlnn5ENlxiB7Mj.jpg" width="240" alt="在 Codex 里做的可玩小游戏"></a><br>
-<b><a href="https://x.com/TawohAwa/status/2131726071565365317">在 Codex 里做的可玩小游戏</a></b><br>
-作者在 Codex 里用 GPT-6.3 Astra 做的游戏，附试玩链接，帖子没说玩法。<br>
-<sub>A game the author built in Codex with GPT-6.3 Astra and shared a link to play; the post doesn't describe the gameplay.</sub><br>
-<a href="https://x.com/TawohAwa">@TawohAwa</a>
-<br><a href="https://x.com/TawohAwa/status/2131726071565365317">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="shimengkitchen-196984"></a>
-<a href="https://x.com/ShiMengKitchen/status/2131971131989196984"><img src="https://pbs.twimg.com/amplify_video_thumb/2131971043418161152/img/f8MIo9VGQkoisDaf.jpg" width="240" alt="给小猫炒番茄炒蛋的小游戏"></a><br>
-<b><a href="https://x.com/ShiMengKitchen/status/2131971131989196984">给小猫炒番茄炒蛋的小游戏</a></b><br>
-小游戏《油泼小馆》，给小猫炒番茄炒蛋、颠锅收汁、上菜；作者自称是 AI 新手。<br>
-<sub>A small game, Oil-Splash Cafe, where you stir-fry tomato and egg for a cat, toss the wok and serve; the author calls herself a beginner.</sub><br>
-<a href="https://x.com/ShiMengKitchen">@ShiMengKitchen</a>
-<br><a href="https://x.com/ShiMengKitchen/status/2131971131989196984">原帖</a> · 2026-12-13
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="ianneo-ai-637633"></a>
-<a href="https://x.com/ianneo_ai/status/2131538239626637633"><img src="https://pbs.twimg.com/amplify_video_thumb/2131538043693867008/img/LIfgEcS81ZfhXsH7.jpg" width="240" alt="乍看像游戏引擎实录的画面"></a><br>
-<b><a href="https://x.com/ianneo_ai/status/2131538239626637633">乍看像游戏引擎实录的画面</a></b><br>
-一段 60 秒的视频，作者第一眼以为是游戏引擎实录，其实出自 GPT-6.3 Astra；帖子没说具体场景。<br>
-<sub>A 60-second video the author first took for game-engine footage, though GPT-6.3 Astra produced it; the post doesn't say what the scene is.</sub><br>
-<a href="https://x.com/ianneo_ai">@ianneo_ai</a>
-<br><a href="https://x.com/ianneo_ai/status/2131538239626637633">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="cosmintrica-486157"></a>
-<a href="https://x.com/cosmintrica/status/2131556341030486157"><img src="https://pbs.twimg.com/amplify_video_thumb/2131556238018166784/img/CDRz8UYUPjQVEWam.jpg" width="240" alt="为作者的 Unreal 游戏拍一段镜头"></a><br>
-<b><a href="https://x.com/cosmintrica/status/2131556341030486157">为作者的 Unreal 游戏拍一段镜头</a></b><br>
-模型为作者的 Unreal Engine 游戏拍片：用 C++ 写了摄像机控制，一镜拍出 14 秒、420 帧；角色由 Tripo Studio 从一张图绑定。<br>
-<sub>The model filmed the author's Unreal Engine game, writing a C++ camera rig for one 14-second, 420-frame take; the character was rigged from one image in Tripo Studio.</sub><br>
-<a href="https://x.com/cosmintrica">@cosmintrica</a>
-<br><a href="https://x.com/cosmintrica/status/2131556341030486157">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="vaibhav-gareja-191570"></a>
-<a href="https://x.com/Vaibhav_Gareja/status/2131610488308191570"><img src="https://pbs.twimg.com/amplify_video_thumb/2131610159562833920/img/jmq-WehceGHhm2k4.jpg" width="240" alt="一次生成的破坏类游戏"></a><br>
-<b><a href="https://x.com/Vaibhav_Gareja/status/2131610488308191570">一次生成的破坏类游戏</a></b><br>
-作者说 Astra 一次生成了这款破坏类游戏；演示约 54 秒。<br>
-<sub>A destruction game that the author says Astra made in one shot; the clip runs about 54 seconds.</sub><br>
-<a href="https://x.com/Vaibhav_Gareja">@Vaibhav_Gareja</a>
-<br><a href="https://x.com/Vaibhav_Gareja/status/2131610488308191570">原帖</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="duoyun-77-166082"></a>
-<a href="https://x.com/duoyun_77/status/2131990864281166082"><img src="https://pbs.twimg.com/amplify_video_thumb/2131664708734431232/img/9i0lLL6x93LBKcqH.jpg" width="240" alt="Astra 先玩游戏，再重做它"></a><br>
-<b><a href="https://x.com/duoyun_77/status/2131990864281166082">Astra 先玩游戏，再重做它</a></b><br>
-作者让 Astra 先把一款游戏玩一遍，再重新做出来；视频约 90 秒。<br>
-<sub>The author had Astra play a game first and then rebuild it; the video runs about 90 seconds.</sub><br>
-<a href="https://x.com/duoyun_77">@duoyun_77</a>
-<br><a href="https://x.com/duoyun_77/status/2131990864281166082">原帖</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="envoldev-903963"></a>
-<a href="https://x.com/EnvolDev/status/2133701272863903963"><img src="https://pbs.twimg.com/amplify_video_thumb/2133435749529985024/img/wOPSM_T84DafXZZi.jpg" width="240" alt="FROSTFALL：单 HTML 文件生存恐怖游戏"></a><br>
-<b><a href="https://x.com/EnvolDev/status/2133701272863903963">FROSTFALL：单 HTML 文件生存恐怖游戏</a></b><br>
-FROSTFALL 是一款发生在已撤离极地科考站的生存恐怖游戏，用 GPT-6.3 Astra 制作，可在一个 1.42 MB 的 HTML 文件中离线运行。<br>
-<sub>FROSTFALL is a survival horror game set at an evacuated polar station, built with GPT-6.3 Astra and running offline in a single 1.42 MB HTML file.</sub><br>
-<a href="https://x.com/EnvolDev">@EnvolDev</a>
-<br><a href="https://x.com/EnvolDev/status/2133701272863903963">原帖</a> · 2026-12-17
-</td>
-<td width="33%" valign="top">
-<a id="justin1219666-780015"></a>
-<a href="https://x.com/Justin1219666/status/2133485718739780015"><img src="https://pbs.twimg.com/media/HZupozOaYAA7wxo.png" width="240" alt="叠猫猫游戏"></a><br>
-<b><a href="https://x.com/Justin1219666/status/2133485718739780015">叠猫猫游戏</a></b><br>
-一个把小猫尽量往高处叠的游戏，每只小猫都有自己的性格，会和玩家实时互动，用 GPT-6.3 Astra 制作。<br>
-<sub>A stacking game about piling cats as high as you can, where each cat has its own personality and reacts to the player, made with GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/Justin1219666">@Justin1219666</a>
-<br><a href="https://x.com/Justin1219666/status/2133485718739780015">原帖</a> · <a href="https://catstack-justinlll.bonnylemur256.chatgpt.site/">演示</a> · 2026-12-17
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="densitylucky-177120"></a>
-<a href="https://x.com/Densitylucky/status/2131486682025177120"><img src="https://pbs.twimg.com/amplify_video_thumb/2131484307504119808/img/Ok7TwcSctKcuFbzW.jpg" width="240" alt="带 8-bit 音乐的像素鹈鹕横版游戏"></a><br>
-<b><a href="https://x.com/Densitylucky/status/2131486682025177120">带 8-bit 音乐的像素鹈鹕横版游戏</a></b><br>
-像素风骑车鹈鹕，扩成了一款海滨横版小游戏，有 8-bit 芯片音乐和跳跃音效；作者说一次生成。<br>
-<sub>A pixel-art pelican on a bicycle that grew into a seaside side-scrolling game with 8-bit chiptune and jump sounds; the author says one shot.</sub><br>
-<a href="https://x.com/Densitylucky">@Densitylucky</a>
-<br><a href="https://x.com/Densitylucky/status/2131486682025177120">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="meow2149-625900"></a>
-<a href="https://x.com/meow2149/status/2131490628240625900"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487276123533312/img/YrvacSGHbRSncXig.jpg" width="240" alt="3D 滑板游戏 Sunbreak Skate"></a><br>
-<b><a href="https://x.com/meow2149/status/2131490628240625900">3D 滑板游戏 Sunbreak Skate</a></b><br>
-部署在 ChatGPT Sites 上的 3D 滑板游戏，可在线试玩；作者说模型对复杂需求和细节的处理比上一代更好。<br>
-<sub>A 3D skateboarding game deployed on ChatGPT Sites with an online demo; the author says the model handled the complex brief and fine details better than before.</sub><br>
-<a href="https://x.com/meow2149">@meow2149</a>
-<br><a href="https://x.com/meow2149/status/2131490628240625900">原帖</a> · <a href="https://sunbreak-skate-bay.toastydish.chatgpt.site/">演示</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="cosmintrica-728204"></a>
-<a href="https://x.com/cosmintrica/status/2131552730711728204"><img src="https://pbs.twimg.com/amplify_video_thumb/2131550677016915968/img/oFtu-TVuCr2aEBt3.jpg" width="240" alt="探索游戏马拉松作品的彩绘山丘之后"></a><br>
-<b><a href="https://x.com/cosmintrica/status/2131552730711728204">探索游戏马拉松作品的彩绘山丘之后</a></b><br>
-作者把参赛游戏另存为虚幻引擎 5.9 版本，男孩在 Tripo Studio 建模绑定，逐帧录制场景，有演示。<br>
-<sub>A separate Unreal Engine 5.9 copy of the author's AI MegaJam game, with a boy modeled in Tripo Studio; there is a demo, and the scene was recorded frame by frame.</sub><br>
-<a href="https://x.com/cosmintrica">@cosmintrica</a>
-<br><a href="https://x.com/cosmintrica/status/2131552730711728204">原帖</a> · 2026-12-12
-</td>
-</tr>
 </table>
 
-[上一页](games-2.zh-CN.md) · 3 / 4 · [下一页](games-4.zh-CN.md) · [English](games-3.md)
+[上一页](games-2.zh-CN.md) · 3 / 5 · [下一页](games-4.zh-CN.md) · [English](games-3.md)

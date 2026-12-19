@@ -4,7 +4,7 @@
 
 The same task across more than one model.
 
-398 works. This page shows 120.
+400 works. This page shows 120.
 
 [Previous](comparisons-2.md) · 3 / 4 · [Next](comparisons-4.md) · [简体中文](comparisons-3.zh-CN.md)
 

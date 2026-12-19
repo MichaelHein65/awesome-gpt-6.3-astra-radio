@@ -4,7 +4,7 @@
 
 用这个模型讲清楚一件事：讲解、模拟、课程。
 
-共 47 条。本页 47 条。
+共 51 条。本页 51 条。
 
 <table>
 <tr>
@@ -165,6 +165,15 @@
 <br><a href="https://x.com/123dghas/status/2131748133667545138">原帖</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="olachancemd-498634"></a>
+<a href="https://x.com/olachancemd/status/2133925500980498634"><img src="https://pbs.twimg.com/amplify_video_thumb/2133924738573496320/img/BudWzkDFVHZyVfYN.jpg" width="240" alt="免费头部 CT 教学模拟器"></a><br>
+<b><a href="https://x.com/olachancemd/status/2133925500980498634">免费头部 CT 教学模拟器</a></b><br>
+一个用 Astra 6.3 制作的免费头部 CT 模拟器，展示包含颅骨、大脑和脑室的 3D 头部，从颅底到颅顶逐层切开，旁边对照真实 CT 切片。<br>
+<sub>A free head CT simulator made with Astra 6.3, showing a 3D head with skull, brain and ventricles sliced from base to vertex beside the matching real CT slice.</sub><br>
+<a href="https://x.com/olachancemd">@olachancemd</a>
+<br><a href="https://x.com/olachancemd/status/2133925500980498634">原帖</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
 <a id="0xfflock-016234"></a>
 <a href="https://x.com/0xfflock/status/2131511433167016234"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510193544626176/img/TYTcelcQWx6SKkD1.jpg" width="240" alt="用 fframes 渲染的概念可视化讲解"></a><br>
 <b><a href="https://x.com/0xfflock/status/2131511433167016234">用 fframes 渲染的概念可视化讲解</a></b><br>
@@ -173,6 +182,8 @@
 <a href="https://x.com/0xfflock">@0xfflock</a>
 <br><a href="https://x.com/0xfflock/status/2131511433167016234">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="deryatr-921185"></a>
 <a href="https://x.com/DeryaTR_/status/2131924562853921185"><img src="https://pbs.twimg.com/amplify_video_thumb/2131899840669855744/img/IX0Ny3M09ZpZ_ZC6.jpg" width="240" alt="蝴蝶图鉴：可互动的 3D 野外指南"></a><br>
@@ -182,8 +193,6 @@
 <a href="https://x.com/DeryaTR_">@DeryaTR_</a>
 <br><a href="https://x.com/DeryaTR_/status/2131924562853921185">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="omarsar0-801925"></a>
 <a href="https://x.com/omarsar0/status/2131836634903801925"><img src="https://pbs.twimg.com/amplify_video_thumb/2131836043175264258/img/gClHE9nfS3Klv3Vr.jpg" width="240" alt="讲解注意力机制的动画视频"></a><br>
@@ -203,6 +212,8 @@
 <a href="https://x.com/xiaoyuboi">@xiaoyuboi</a>
 <br><a href="https://x.com/xiaoyuboi/status/2131655290156417501">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="crazykaomei-210886"></a>
 <a href="https://x.com/CrazyKaomei/status/2131632746955210886"><img src="https://pbs.twimg.com/amplify_video_thumb/2131632379336990720/img/BC9nZFrjc_rWqIEJ.jpg" width="240" alt="用 explainer-video 技能做的解说视频"></a><br>
@@ -212,8 +223,6 @@
 <a href="https://x.com/CrazyKaomei">@CrazyKaomei</a>
 <br><a href="https://x.com/CrazyKaomei/status/2131632746955210886">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rvm0n-645597"></a>
 <a href="https://x.com/rvm0n_/status/2131728130058645597"><img src="https://pbs.twimg.com/amplify_video_thumb/2131727141939105792/img/qJxEjptqLC-3JPeX.jpg" width="240" alt="斯克里亚宾练习曲讲解视频"></a><br>
@@ -232,6 +241,8 @@
 <a href="https://x.com/csaba_kissi">@csaba_kissi</a>
 <br><a href="https://x.com/csaba_kissi/status/2131845729417343070">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="covey_converge-397810"></a>
 <a href="https://x.com/Covey_Converge/status/2132886904576397810"><img src="https://pbs.twimg.com/amplify_video_thumb/2132886814348435456/img/Y5yTbrfBYeO2coAH.jpg" width="240" alt="把历史课变成可以走进去的实地参观"></a><br>
@@ -241,8 +252,6 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/Covey_Converge">@Covey_Converge</a>
 <br><a href="https://x.com/Covey_Converge/status/2132886904576397810">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="csaba-kissi-546580"></a>
 <a href="https://x.com/csaba_kissi/status/2132127806020546580"><img src="https://pbs.twimg.com/amplify_video_thumb/2132127408446648321/img/tbAwhwWvfmrTm7Zc.jpg" width="240" alt="四冲程发动机讲解视频"></a><br>
@@ -261,6 +270,8 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/jwt0625">@jwt0625</a>
 <br><a href="https://x.com/jwt0625/status/2132035976738594851">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="swiat-ai-699692"></a>
 <a href="https://x.com/swiat_ai/status/2132053765712699692"><img src="https://pbs.twimg.com/amplify_video_thumb/2132052848351346689/img/lm7ubgEJAstDONJt.jpg" width="240" alt="一段讲解动画"></a><br>
@@ -270,8 +281,6 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/swiat_ai">@swiat_ai</a>
 <br><a href="https://x.com/swiat_ai/status/2132053765712699692">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="gogofly23-745005"></a>
 <a href="https://x.com/GoGoFly23/status/2132672010341745005"><img src="https://pbs.twimg.com/amplify_video_thumb/2132471138446159872/img/64qklYNc3I9SdZL7.jpg" width="240" alt="在 Creo 中建模的 289 零件并联平台"></a><br>
@@ -290,6 +299,8 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/Chiragrx07">@Chiragrx07</a>
 <br><a href="https://x.com/Chiragrx07/status/2132120221356020110">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="arin-yumi-329978"></a>
 <a href="https://x.com/Arin_Yumi/status/2131807235844329978"><img src="https://pbs.twimg.com/amplify_video_thumb/2131807111021801472/img/3Y06jd-Z3O9Kjm4M.jpg" width="240" alt="10 分钟的日本时政讲解片"></a><br>
@@ -299,8 +310,6 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/Arin_Yumi">@Arin_Yumi</a>
 <br><a href="https://x.com/Arin_Yumi/status/2131807235844329978">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="op7418-505865"></a>
 <a href="https://x.com/op7418/status/2131667425284505865"><img src="https://pbs.twimg.com/amplify_video_thumb/2131667074900721664/img/oRbFF2wbb0q-AwOW.jpg" width="240" alt="SVG 矢量动画科普视频"></a><br>
@@ -319,6 +328,8 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/alexutopia">@alexutopia</a>
 <br><a href="https://x.com/alexutopia/status/2131862496021815328">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="daigakuyounoaka-948251"></a>
 <a href="https://x.com/daigakuyounoaka/status/2131787646703948251"><img src="https://pbs.twimg.com/amplify_video_thumb/2131787013456347136/img/wy45z_RQWJMjhtW-.jpg" width="240" alt="作者自己论文的讲解视频"></a><br>
@@ -328,8 +339,6 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/daigakuyounoaka">@daigakuyounoaka</a>
 <br><a href="https://x.com/daigakuyounoaka/status/2131787646703948251">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="polpotgaming4-034016"></a>
 <a href="https://x.com/Polpotgaming4/status/2132061629538034016"><img src="https://pbs.twimg.com/amplify_video_thumb/2132061596910583808/img/MsbtnO7sKzzngdAD.jpg" width="240" alt="一次生成的 Kurzgesagt 风格视频"></a><br>
@@ -348,6 +357,8 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/christianreber">@christianreber</a>
 <br><a href="https://x.com/christianreber/status/2132084080346886382">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lanzhiai-277103"></a>
 <a href="https://x.com/LanzhiAI/status/2132019442691277103"><img src="https://pbs.twimg.com/amplify_video_thumb/2132018169074032640/img/sWybh53v6hcB_Rjy.jpg" width="240" alt="全自动的中英双语儿童互动绘本"></a><br>
@@ -357,8 +368,6 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/LanzhiAI">@LanzhiAI</a>
 <br><a href="https://x.com/LanzhiAI/status/2132019442691277103">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="shaunralston-777513"></a>
 <a href="https://x.com/shaunralston/status/2131856442512777513"><img src="https://pbs.twimg.com/amplify_video_thumb/2131856391413649408/img/GinIfLgdzHmalWkA.jpg" width="240" alt="Pentatonix《Hallelujah》互动拆解"></a><br>
@@ -377,6 +386,8 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/DrNassiriAfshar">@DrNassiriAfshar</a>
 <br><a href="https://x.com/DrNassiriAfshar/status/2131913666778063031">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="justin-hart-935698"></a>
 <a href="https://x.com/justin_hart/status/2131977249846935698"><img src="https://pbs.twimg.com/amplify_video_thumb/2131977117135237120/img/hsg8SAvsdtes3RRk.jpg" width="240" alt="解释一条天文帖子的 9 分钟纪录片"></a><br>
@@ -386,8 +397,6 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/justin_hart">@justin_hart</a>
 <br><a href="https://x.com/justin_hart/status/2131977249846935698">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="meta8mate-169127"></a>
 <a href="https://x.com/Meta8Mate/status/2131698434189169127"><img src="https://pbs.twimg.com/amplify_video_thumb/2131698402333507584/img/vUdUwF3MhT_ZX22e.jpg" width="240" alt="量子危机科普短片"></a><br>
@@ -406,6 +415,8 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/nanchang_x">@nanchang_x</a>
 <br><a href="https://x.com/nanchang_x/status/2131582995178164275">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mylifcc-289598"></a>
 <a href="https://x.com/mylifcc/status/2131647357578289598"><img src="https://pbs.twimg.com/amplify_video_thumb/2131646738100531200/img/aIu2zp4mTfi7jwmo.jpg" width="240" alt="28 秒演示 Astra 的数学建模"></a><br>
@@ -415,8 +426,6 @@ Astra 数学建模能力的 28 秒演示，帖子没有更多细节。<br>
 <a href="https://x.com/mylifcc">@mylifcc</a>
 <br><a href="https://x.com/mylifcc/status/2131647357578289598">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="abhineetbiju-536963"></a>
 <a href="https://x.com/AbhineetBiju/status/2131507483747536963"><img src="https://pbs.twimg.com/amplify_video_thumb/2131494166647738368/img/fUcIClywt8Oq0Ez3.jpg" width="240" alt="红黑树的电影感讲解片"></a><br>
@@ -435,6 +444,8 @@ Astra 数学建模能力的 28 秒演示，帖子没有更多细节。<br>
 <a href="https://x.com/NoraBestAI">@NoraBestAI</a>
 <br><a href="https://x.com/NoraBestAI/status/2131688516191207784">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="decoded08-289091"></a>
 <a href="https://x.com/Decoded08/status/2132076811538289091"><img src="https://pbs.twimg.com/amplify_video_thumb/2132076787983081472/img/E9jTpyymMdldFe3N.jpg" width="240" alt="带故障按钮的重试风暴模拟器"></a><br>
@@ -445,8 +456,15 @@ Astra 数学建模能力的 28 秒演示，帖子没有更多细节。<br>
 <br><a href="https://x.com/Decoded08/status/2132076811538289091">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>Draw 1,000 clients around a central API. Give me an Outage button.</p></details>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="santi_-767222"></a>
+<a href="https://x.com/santi_/status/2134056010658767222"><img src="https://pbs.twimg.com/amplify_video_thumb/2134054872093990912/img/vYwknZbF69KhWyu-.jpg" width="240" alt="免费儿童学习应用"></a><br>
+<b><a href="https://x.com/santi_/status/2134056010658767222">免费儿童学习应用</a></b><br>
+一个用 Astra 6.3 制作的免费学习应用，面向 4 到 12 岁儿童，包含互动电路、化学实验、3D 地球科学、编程谜题和阅读任务。<br>
+<sub>A free learning app built with Astra 6.3 for children aged 4 to 12, with interactive circuits, chemistry labs, 3D Earth science, coding puzzles and reading quests.</sub><br>
+<a href="https://x.com/santi_">@santi_</a>
+<br><a href="https://x.com/santi_/status/2134056010658767222">原帖</a> · 2026-12-18
+</td>
 <td width="33%" valign="top">
 <a id="okbinnie-818797"></a>
 <a href="https://x.com/okbinnie/status/2131504412111818797"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504209774403584/img/Ab1MM7I-kpwUtJdH.jpg" width="240" alt="在 Codex 里做的 Transformer 讲解"></a><br>
@@ -456,6 +474,8 @@ Astra 数学建模能力的 28 秒演示，帖子没有更多细节。<br>
 <a href="https://x.com/okbinnie">@okbinnie</a>
 <br><a href="https://x.com/okbinnie/status/2131504412111818797">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="pierrebarreau05-503555"></a>
 <a href="https://x.com/pierrebarreau05/status/2133629398301503555"><img src="https://pbs.twimg.com/amplify_video_thumb/2133626689213063168/img/NNrXekja6K3-8fOv.jpg" width="240" alt="Harambot：开源 3D 打印机器猴"></a><br>
@@ -465,6 +485,23 @@ Harambot 是一个开源的 3D 打印机器猴，由 Raspberry Pi 3 A+ 驱动，
 <a href="https://x.com/pierrebarreau05">@pierrebarreau05</a>
 <br><a href="https://x.com/pierrebarreau05/status/2133629398301503555">原帖</a> · 2026-12-17
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="iamjoao117-989559"></a>
+<a href="https://x.com/iamjoao117/status/2133950924917989559"><img src="https://pbs.twimg.com/amplify_video_thumb/2133950807816986624/img/j0ybrpBr4JILzNpV.jpg" width="240" alt="爵士钢琴教学应用"></a><br>
+<b><a href="https://x.com/iamjoao117/status/2133950924917989559">爵士钢琴教学应用</a></b><br>
+一个用 GPT-6.3 Astra 和 Fable 5.2 制作的钢琴应用，用于学习 Robert Glasper 风格的爵士钢琴，显示每个手指的位置以及每个和弦成立的原因。<br>
+<sub>A piano app built with GPT-6.3 Astra and Fable 5.2 to learn jazz piano in a Robert Glasper style, showing where each finger goes and why each chord works.</sub><br>
+<a href="https://x.com/iamjoao117">@iamjoao117</a>
+<br><a href="https://x.com/iamjoao117/status/2133950924917989559">原帖</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="samhinson_-331938"></a>
+<a href="https://x.com/samhinson_/status/2134030223901331938"><img src="https://pbs.twimg.com/amplify_video_thumb/2134029338051825664/img/ARoyL3WcDA2jI3Xj.jpg" width="240" alt="《魔戒》逐章插画回顾"></a><br>
+<b><a href="https://x.com/samhinson_/status/2134030223901331938">《魔戒》逐章插画回顾</a></b><br>
+用 GPT 6.3 Astra 通过一个提示词制作的《魔戒》逐章插画回顾，只在作者读完该章后生成，避免剧透。<br>
+<sub>Illustrated recaps of each Lord of the Rings chapter, built with GPT 6.3 Astra from one prompt and generated only after the author reads the chapter, to avoid spoilers.</sub><br>
+<a href="https://x.com/samhinson_">@samhinson_</a>
+<br><a href="https://x.com/samhinson_/status/2134030223901331938">原帖</a> · 2026-12-18
+</td>
 </tr>
 </table>
