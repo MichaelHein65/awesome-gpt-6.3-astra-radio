@@ -84,7 +84,7 @@ GPT-6.3 Astra 是 OpenAI 面向硬任务的旗舰模型。[模型页](https://de
 
 ### 网站与界面
 
-网页、界面和前端。 这里先列 9 条，共 93 条。
+网页、界面和前端。 这里先列 9 条，共 103 条。
 
 <table>
 <tr>
@@ -176,13 +176,13 @@ GPT-6.3 Astra 是 OpenAI 面向硬任务的旗舰模型。[模型页](https://de
 </tr>
 </table>
 
-[全部 93 条](works/websites-ui.zh-CN.md)
+[全部 103 条](works/websites-ui.zh-CN.md)
 
 <a id="games"></a>
 
 ### 游戏
 
-游戏和可玩的交互。 这里先列 9 条，共 406 条。
+游戏和可玩的交互。 这里先列 9 条，共 489 条。
 
 <table>
 <tr>
@@ -275,13 +275,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 406 条](works/games.zh-CN.md)
+[全部 489 条](works/games.zh-CN.md)
 
 <a id="3d-webgl"></a>
 
 ### 3D 与 WebGL
 
-三维场景、WebGL 和空间作品。 这里先列 9 条，共 580 条。
+三维场景、WebGL 和空间作品。 这里先列 9 条，共 610 条。
 
 <table>
 <tr>
@@ -373,13 +373,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 580 条](works/3d-webgl.zh-CN.md)
+[全部 610 条](works/3d-webgl.zh-CN.md)
 
 <a id="animation-video"></a>
 
 ### 动画与视频
 
-动画、影像和带声音的作品。 这里先列 9 条，共 981 条。
+动画、影像和带声音的作品。 这里先列 9 条，共 1016 条。
 
 <table>
 <tr>
@@ -472,7 +472,7 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 981 条](works/animation-video.zh-CN.md)
+[全部 1016 条](works/animation-video.zh-CN.md)
 
 <a id="dataviz"></a>
 
@@ -576,7 +576,7 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 
 ### 智能体与自动化
 
-智能体和自动化流程。 这里先列 9 条，共 100 条。
+智能体和自动化流程。 这里先列 9 条，共 101 条。
 
 <table>
 <tr>
@@ -668,13 +668,13 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 </tr>
 </table>
 
-[全部 100 条](works/agents-automation.zh-CN.md)
+[全部 101 条](works/agents-automation.zh-CN.md)
 
 <a id="creative-coding"></a>
 
 ### 创意编程
 
-创意编程，以及没有更窄分类的代码作品。 这里先列 9 条，共 467 条。
+创意编程，以及没有更窄分类的代码作品。 这里先列 9 条，共 472 条。
 
 <table>
 <tr>
@@ -766,13 +766,13 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 467 条](works/creative-coding.zh-CN.md)
+[全部 472 条](works/creative-coding.zh-CN.md)
 
 <a id="use-cases"></a>
 
 ## 使用场景
 
-用这个模型讲清楚一件事：讲解、模拟、课程。 这里先列 9 条，共 47 条。
+用这个模型讲清楚一件事：讲解、模拟、课程。 这里先列 9 条，共 51 条。
 
 <table>
 <tr>
@@ -866,7 +866,7 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 47 条](works/use-cases.zh-CN.md)
+[全部 51 条](works/use-cases.zh-CN.md)
 
 <a id="prompts"></a>
 
@@ -1159,7 +1159,7 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 
 ## 对比
 
-同一任务、多个模型的对照。 这里先列 9 条，共 398 条。
+同一任务、多个模型的对照。 这里先列 9 条，共 400 条。
 
 <table>
 <tr>
@@ -1252,13 +1252,13 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 </tr>
 </table>
 
-[全部 398 条](works/comparisons.zh-CN.md)
+[全部 400 条](works/comparisons.zh-CN.md)
 
 <a id="tools"></a>
 
 ## 工具与集成
 
-客户端、SDK 和集成。 这里先列 9 条，共 13 条。
+客户端、SDK 和集成。 这里先列 9 条，共 20 条。
 
 <table>
 <tr>
@@ -1272,6 +1272,15 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <br><a href="https://x.com/azakhary/status/2133222828396724334">原帖</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="andrewmason-268396"></a>
+<a href="https://x.com/andrewmason/status/2133964453444268396"><img src="assets/previews/andrewmason-268396.gif" width="240" alt="室内乐练习 iPad 应用"></a><br>
+<b><a href="https://x.com/andrewmason/status/2133964453444268396">室内乐练习 iPad 应用</a></b><br>
+一个给钢琴家练习室内乐和视奏的 iPad 应用，用 Astra 6.3 制作，帖子串里介绍了制作过程。<br>
+<sub>An iPad app for pianists to practice chamber music and sight reading, made with Astra 6.3, with a thread on how it was built.</sub><br>
+<a href="https://x.com/andrewmason">@andrewmason</a>
+<br><a href="https://x.com/andrewmason/status/2133964453444268396">原帖</a> · <a href="https://apps.apple.com/us/app/classical-piano-play-along/id6847455158">演示</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
 <a id="beyondctx-368430"></a>
 <a href="https://x.com/BeyondCtx/status/2132664442106368430"><img src="assets/previews/beyondctx-368430.gif" width="240" alt="live2D-creator：把插画变成 Live2D 模型的 Skill"></a><br>
 <b><a href="https://x.com/BeyondCtx/status/2132664442106368430">live2D-creator：把插画变成 Live2D 模型的 Skill</a></b><br>
@@ -1279,6 +1288,26 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <sub>An open-source Agent Skill, live2D-creator, that helps GPT-6.3 Astra plan layers, separate them and build an initial Live2D rig from a single illustration, shown with a blinking d…</sub><br>
 <a href="https://x.com/BeyondCtx">@BeyondCtx</a>
 <br><a href="https://x.com/BeyondCtx/status/2132664442106368430">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="cyphrgm-601676"></a>
+<a href="https://x.com/CyphrGM/status/2133899848172601676"><img src="https://pbs.twimg.com/media/HZ0imcWWAAALFC1.jpg" width="240" alt="本地运行的交易终端"></a><br>
+<b><a href="https://x.com/CyphrGM/status/2133899848172601676">本地运行的交易终端</a></b><br>
+一个用 Astra 6.3 制作、在本地运行的交易终端，后台由 Astra 提供分析。<br>
+<sub>A trading terminal built with Astra 6.3 that runs locally, with Astra in the background offering insights.</sub><br>
+<a href="https://x.com/CyphrGM">@CyphrGM</a>
+<br><a href="https://x.com/CyphrGM/status/2133899848172601676">原帖</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="hakimieiqbal-457941"></a>
+<a href="https://x.com/hakimieiqbal/status/2133897369737457941"><img src="assets/previews/hakimieiqbal-457941.gif" width="240" alt="用文字提示编辑的音乐混音工作室"></a><br>
+<b><a href="https://x.com/hakimieiqbal/status/2133897369737457941">用文字提示编辑的音乐混音工作室</a></b><br>
+一个用 GPT-6.3 Astra 制作的互动音乐制作工作室，有 8 条音轨、静音和独奏、版本历史和 WAV 导出，可以用自然语言修改编曲。<br>
+<sub>An interactive music production studio built with GPT-6.3 Astra, with 8 tracks, mute and solo, version history and WAV export, where the arrangement can be edited in natural langu…</sub><br>
+<a href="https://x.com/hakimieiqbal">@hakimieiqbal</a>
+<br><a href="https://x.com/hakimieiqbal/status/2133897369737457941">原帖</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
 <a id="xinyao27-278435"></a>
@@ -1292,65 +1321,36 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a id="a-fable-of-codexes"></a>
-<p><em>无静帧预览</em></p>
-<b><a href="https://github.com/jvogan/a-fable-of-codexes">A Fable of Codexes：Claude 指挥一队 6.3 Codex 工人</a></b><br>
-一组 Claude Code skill：让 Claude Fable 5.2 拆分任务，派给并行跑 GPT‑6.3 Astra 的 Codex 工人，每次合并前都有审查。<br>
-<sub>Claude Code skills in which Claude Fable 5.2 plans the work and hands it to parallel Codex workers running GPT‑6.3 Astra, with a review before each merge.</sub><br>
-@jvogan
-<br><a href="https://github.com/jvogan/a-fable-of-codexes">原帖</a>
+<a id="codewithoreanu-026130"></a>
+<a href="https://x.com/codewithoreanu/status/2133941003489026130"><img src="assets/previews/codewithoreanu-026130.gif" width="240" alt="把任意网站变成 3D 游戏的工具"></a><br>
+<b><a href="https://x.com/codewithoreanu/status/2133941003489026130">把任意网站变成 3D 游戏的工具</a></b><br>
+一个用 GPT-6.3 Astra 制作的网站，可以把任意网站变成可玩的 3D 游戏。<br>
+<sub>A website built with GPT-6.3 Astra that turns any website into a playable 3D game.</sub><br>
+<a href="https://x.com/codewithoreanu">@codewithoreanu</a>
+<br><a href="https://x.com/codewithoreanu/status/2133941003489026130">原帖</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
-<a id="antigravity-codex-worker"></a>
-<p><em>无静帧预览</em></p>
-<b><a href="https://github.com/lbc9168/antigravity-codex-worker">antigravity-codex-worker</a></b><br>
-一个 Antigravity skill：把本地 Codex CLI 当作沙箱里的工人来调用，默认用 GPT‑6.3 Astra、medium 推理强度。<br>
-<sub>An Antigravity skill that runs the local Codex CLI as a sandboxed worker, using GPT‑6.3 Astra at medium effort by default.</sub><br>
-@lbc9168
-<br><a href="https://github.com/lbc9168/antigravity-codex-worker">原帖</a>
+<a id="herozazhang-265482"></a>
+<a href="https://x.com/HerozaZhang/status/2133878849872265482"><img src="assets/previews/herozazhang-265482.gif" width="240" alt="用代码演奏乐器的 AI 智能体"></a><br>
+<b><a href="https://x.com/HerozaZhang/status/2133878849872265482">用代码演奏乐器的 AI 智能体</a></b><br>
+一个用一条 Astra 6.3 提示词做出的 AI 智能体，通过代码演奏虚拟乐器，有 479 个音色预设，并能实时可视化每个音符。<br>
+<sub>An AI agent built with one Astra 6.3 prompt that plays virtual instruments through code, with 479 sound presets and a real-time visualization of every note.</sub><br>
+<a href="https://x.com/HerozaZhang">@HerozaZhang</a>
+<br><a href="https://x.com/HerozaZhang/status/2133878849872265482">原帖</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
-<a id="chatgpt"></a>
-<p><em>无静帧预览</em></p>
-<b><a href="https://chatgpt.com/">ChatGPT</a></b><br>
-发布说明写明，Plus、Pro、Business、Edu、Enterprise 会在这里用上 GPT-6.3 Astra。<br>
-<sub>The launch post says GPT-6.3 Astra is rolling out here for Plus, Pro, Business, Edu, and Enterprise.</sub><br>
-<a href="https://openai.com">@OpenAI</a>
-<br><a href="https://chatgpt.com/">原帖</a>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="chatgpt-codex"></a>
-<p><em>无静帧预览</em></p>
-<b><a href="https://chatgpt.com/codex">ChatGPT 里的 Codex</a></b><br>
-ChatGPT 中的 Codex 产品页。<br>
-<sub>Codex product page in ChatGPT.</sub><br>
-<a href="https://openai.com">@OpenAI</a>
-<br><a href="https://chatgpt.com/codex">原帖</a>
-</td>
-<td width="33%" valign="top">
-<a id="math-to-manim"></a>
-<p><em>无静帧预览</em></p>
-<b><a href="https://github.com/HarleyCoops/Math-To-Manim">Math-To-Manim：数学动画，附 6.3 部署包</a></b><br>
-从文字生成 Manim 数学和物理动画的流水线；GPT‑6.3 Astra 版负责梳理概念、画分镜、检查渲染结果。<br>
-<sub>A text-to-Manim pipeline for math and physics animations; its GPT‑6.3 Astra package plans the concepts, storyboards them and checks the renders.</sub><br>
-@HarleyCoops
-<br><a href="https://github.com/HarleyCoops/Math-To-Manim">原帖</a>
-</td>
-<td width="33%" valign="top">
-<a id="openai-codex-cli"></a>
-<p><em>无静帧预览</em></p>
-<b><a href="https://github.com/openai/codex">Codex CLI</a></b><br>
-OpenAI 开源的编程 Agent；0.177.3 版起默认模型就是 GPT‑6.3 Astra。<br>
-<sub>OpenAI’s open-source coding agent; from release 0.177.3 its default model is GPT‑6.3 Astra.</sub><br>
-<a href="https://openai.com">@OpenAI</a>
-<br><a href="https://github.com/openai/codex">原帖</a>
+<a id="meowtastic77547-280272"></a>
+<a href="https://x.com/Meowtastic77547/status/2133879975820280272"><img src="assets/previews/meowtastic77547-280272.gif" width="240" alt="Meow-O 桌面猫咪"></a><br>
+<b><a href="https://x.com/Meowtastic77547/status/2133879975820280272">Meow-O 桌面猫咪</a></b><br>
+Meow-O 是一只 Windows 桌面 3D 猫咪，模型用 GPT-6.3 Astra 在 Codex 中制作，运行在 DeepSeek Harness 上，不需要 API key。<br>
+<sub>Meow-O, a 3D cat on the Windows desktop whose model was made with GPT-6.3 Astra in Codex, running in DeepSeek Harness without an API key.</sub><br>
+<a href="https://x.com/Meowtastic77547">@Meowtastic77547</a>
+<br><a href="https://x.com/Meowtastic77547/status/2133879975820280272">原帖</a> · 2026-12-18
 </td>
 </tr>
 </table>
 
-[全部 13 条](works/tools.zh-CN.md)
+[全部 20 条](works/tools.zh-CN.md)
 
 <a id="official"></a>
 

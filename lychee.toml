@@ -24,4 +24,7 @@ exclude = [
   '^https?://t\.co',
   '^https://api\.apipod\.ai/v1$',
   '^https://api\.apipod\.ai/v1/chat/completions$',
+  # Product Hunt answers link checkers and GitHub Actions with 403.
+  # https://www.producthunt.com/products/adrift is a public page.
+  '^https://www\.producthunt\.com/products/adrift/?$',
 ]

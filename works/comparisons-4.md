@@ -4,7 +4,7 @@
 
 The same task across more than one model.
 
-398 works. This page shows 38.
+400 works. This page shows 40.
 
 [Previous](comparisons-3.md) · 4 / 4 · [简体中文](comparisons-4.zh-CN.md)
 
@@ -374,6 +374,26 @@ A 20-second comparison with the same prompt for both models; the post doesn't na
 <br><a href="https://x.com/sjparthi93/status/2130983806022873317">Post</a> · 2026-12-10
 </td>
 <td width="33%" valign="top">
+<a id="ankitamenonsays-309311"></a>
+<a href="https://x.com/AnkitaMenonSays/status/2134024960146309311"><img src="https://pbs.twimg.com/amplify_video_thumb/2134024795436027904/img/XaylXtz_dSUd-czX.jpg" width="240" alt="Claude Fable 5.2 vs GPT 6.3 Astra on a 404 page"></a><br>
+<b><a href="https://x.com/AnkitaMenonSays/status/2134024960146309311">Claude Fable 5.2 vs GPT 6.3 Astra on a 404 page</a></b><br>
+A comparison of 404 error pages made by Claude Fable 5.2 and GPT 6.3 Astra from the exact same prompt.<br>
+<sub>用完全相同的提示词，对比 Claude Fable 5.2 和 GPT 6.3 Astra 生成的 404 错误页面。</sub><br>
+<a href="https://x.com/AnkitaMenonSays">@AnkitaMenonSays</a>
+<br><a href="https://x.com/AnkitaMenonSays/status/2134024960146309311">Post</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="aryan_mud-883414"></a>
+<a href="https://x.com/aryan_mud/status/2134062873894883414"><img src="https://pbs.twimg.com/amplify_video_thumb/2134062744852672512/img/_6kqymCZzr0e4r_x.jpg" width="240" alt="Fable 5.2 vs GPT-6.3 Astra at chess"></a><br>
+<b><a href="https://x.com/aryan_mud/status/2134062873894883414">Fable 5.2 vs GPT-6.3 Astra at chess</a></b><br>
+A chess match between Fable 5.2 high and GPT-6.3 Astra high, with every move graded by Stockfish and the money spent recorded; Fable won by checkmate on move 56.<br>
+<sub>Fable 5.2 high 与 GPT-6.3 Astra high 的国际象棋对局，每步由 Stockfish 评分并记录花费，Fable 在第 56 步将死获胜。</sub><br>
+<a href="https://x.com/aryan_mud">@aryan_mud</a>
+<br><a href="https://x.com/aryan_mud/status/2134062873894883414">Post</a> · 2026-12-18
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="marek_dubovsky-888514"></a>
 <a href="https://x.com/Marek_Dubovsky/status/2133721943517888514"><img src="https://pbs.twimg.com/amplify_video_thumb/2133721918549192704/img/Ul88KcDRbjAamzIW.jpg" width="240" alt="A playable 3D browser city from one prompt"></a><br>
 <b><a href="https://x.com/Marek_Dubovsky/status/2133721943517888514">A playable 3D browser city from one prompt</a></b><br>
@@ -382,6 +402,7 @@ A playable 3D city for the browser built by GPT-6.3 Astra from one prompt and re
 <a href="https://x.com/Marek_Dubovsky">@Marek_Dubovsky</a>
 <br><a href="https://x.com/Marek_Dubovsky/status/2133721943517888514">Post</a> · <a href="https://dubovskylabs.com/gta-benchmark/index.html">Demo</a> · 2026-12-18
 </td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
