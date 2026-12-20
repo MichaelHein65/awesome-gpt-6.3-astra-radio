@@ -4,7 +4,7 @@
 
 客户端、SDK 和集成。
 
-共 13 条。本页 13 条。
+共 20 条。本页 20 条。
 
 <table>
 <tr>
@@ -18,6 +18,15 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <br><a href="https://x.com/azakhary/status/2133222828396724334">原帖</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="andrewmason-268396"></a>
+<a href="https://x.com/andrewmason/status/2133964453444268396"><img src="https://pbs.twimg.com/amplify_video_thumb/2133964245897543686/img/23w7uuZS3kFblw-9.jpg" width="240" alt="室内乐练习 iPad 应用"></a><br>
+<b><a href="https://x.com/andrewmason/status/2133964453444268396">室内乐练习 iPad 应用</a></b><br>
+一个给钢琴家练习室内乐和视奏的 iPad 应用，用 Astra 6.3 制作，帖子串里介绍了制作过程。<br>
+<sub>An iPad app for pianists to practice chamber music and sight reading, made with Astra 6.3, with a thread on how it was built.</sub><br>
+<a href="https://x.com/andrewmason">@andrewmason</a>
+<br><a href="https://x.com/andrewmason/status/2133964453444268396">原帖</a> · <a href="https://apps.apple.com/us/app/classical-piano-play-along/id6847455158">演示</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
 <a id="beyondctx-368430"></a>
 <a href="https://x.com/BeyondCtx/status/2132664442106368430"><img src="https://pbs.twimg.com/amplify_video_thumb/2132578542668136448/img/YO_wQYEudnn1W70d.jpg" width="240" alt="live2D-creator：把插画变成 Live2D 模型的 Skill"></a><br>
 <b><a href="https://x.com/BeyondCtx/status/2132664442106368430">live2D-creator：把插画变成 Live2D 模型的 Skill</a></b><br>
@@ -25,6 +34,26 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <sub>An open-source Agent Skill, live2D-creator, that helps GPT-6.3 Astra plan layers, separate them and build an initial Live2D rig from a single illustration, shown with a blinking d…</sub><br>
 <a href="https://x.com/BeyondCtx">@BeyondCtx</a>
 <br><a href="https://x.com/BeyondCtx/status/2132664442106368430">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="cyphrgm-601676"></a>
+<a href="https://x.com/CyphrGM/status/2133899848172601676"><img src="https://pbs.twimg.com/media/HZ0imcWWAAALFC1.jpg" width="240" alt="本地运行的交易终端"></a><br>
+<b><a href="https://x.com/CyphrGM/status/2133899848172601676">本地运行的交易终端</a></b><br>
+一个用 Astra 6.3 制作、在本地运行的交易终端，后台由 Astra 提供分析。<br>
+<sub>A trading terminal built with Astra 6.3 that runs locally, with Astra in the background offering insights.</sub><br>
+<a href="https://x.com/CyphrGM">@CyphrGM</a>
+<br><a href="https://x.com/CyphrGM/status/2133899848172601676">原帖</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="hakimieiqbal-457941"></a>
+<a href="https://x.com/hakimieiqbal/status/2133897369737457941"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133897339282542592/pu/img/AFZPVwUVtn50AGqt.jpg" width="240" alt="用文字提示编辑的音乐混音工作室"></a><br>
+<b><a href="https://x.com/hakimieiqbal/status/2133897369737457941">用文字提示编辑的音乐混音工作室</a></b><br>
+一个用 GPT-6.3 Astra 制作的互动音乐制作工作室，有 8 条音轨、静音和独奏、版本历史和 WAV 导出，可以用自然语言修改编曲。<br>
+<sub>An interactive music production studio built with GPT-6.3 Astra, with 8 tracks, mute and solo, version history and WAV export, where the arrangement can be edited in natural langu…</sub><br>
+<a href="https://x.com/hakimieiqbal">@hakimieiqbal</a>
+<br><a href="https://x.com/hakimieiqbal/status/2133897369737457941">原帖</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
 <a id="xinyao27-278435"></a>
@@ -37,6 +66,15 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a id="codewithoreanu-026130"></a>
+<a href="https://x.com/codewithoreanu/status/2133941003489026130"><img src="https://pbs.twimg.com/amplify_video_thumb/2133940981804277761/img/eqnvhVf4-M76GlJi.jpg" width="240" alt="把任意网站变成 3D 游戏的工具"></a><br>
+<b><a href="https://x.com/codewithoreanu/status/2133941003489026130">把任意网站变成 3D 游戏的工具</a></b><br>
+一个用 GPT-6.3 Astra 制作的网站，可以把任意网站变成可玩的 3D 游戏。<br>
+<sub>A website built with GPT-6.3 Astra that turns any website into a playable 3D game.</sub><br>
+<a href="https://x.com/codewithoreanu">@codewithoreanu</a>
+<br><a href="https://x.com/codewithoreanu/status/2133941003489026130">原帖</a> · 2026-12-18
+</td>
 <td width="33%" valign="top">
 <a id="a-fable-of-codexes"></a>
 <p><em>无静帧预览</em></p>
@@ -55,6 +93,8 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 @lbc9168
 <br><a href="https://github.com/lbc9168/antigravity-codex-worker">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="chatgpt"></a>
 <p><em>无静帧预览</em></p>
@@ -64,8 +104,6 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chatgpt-codex"></a>
 <p><em>无静帧预览</em></p>
@@ -84,6 +122,8 @@ ChatGPT 中的 Codex 产品页。<br>
 @HarleyCoops
 <br><a href="https://github.com/HarleyCoops/Math-To-Manim">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="openai-codex-cli"></a>
 <p><em>无静帧预览</em></p>
@@ -93,8 +133,6 @@ OpenAI 开源的编程 Agent；0.177.3 版起默认模型就是 GPT‑6.3 Astra�
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://github.com/openai/codex">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="openai-node"></a>
 <p><em>无静帧预览</em></p>
@@ -113,6 +151,8 @@ API 示例使用的官方 Python SDK。<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-python">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rezait00-agent-demos"></a>
 <p><em>无静帧预览</em></p>
@@ -122,8 +162,6 @@ API 示例使用的官方 Python SDK。<br>
 @RezAIT00
 <br><a href="https://github.com/RezAIT00/agent-demos">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="codex-cli-0-177-3"></a>
 <p><em>无静帧预览</em></p>
@@ -133,7 +171,35 @@ API 示例使用的官方 Python SDK。<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/codex/releases/tag/rust-v0.177.3">原帖</a> · 2026-12-11
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="herozazhang-265482"></a>
+<a href="https://x.com/HerozaZhang/status/2133878849872265482"><img src="https://pbs.twimg.com/amplify_video_thumb/2133878657773096960/img/Qbm2t4uBGmKhu2v7.jpg" width="240" alt="用代码演奏乐器的 AI 智能体"></a><br>
+<b><a href="https://x.com/HerozaZhang/status/2133878849872265482">用代码演奏乐器的 AI 智能体</a></b><br>
+一个用一条 Astra 6.3 提示词做出的 AI 智能体，通过代码演奏虚拟乐器，有 479 个音色预设，并能实时可视化每个音符。<br>
+<sub>An AI agent built with one Astra 6.3 prompt that plays virtual instruments through code, with 479 sound presets and a real-time visualization of every note.</sub><br>
+<a href="https://x.com/HerozaZhang">@HerozaZhang</a>
+<br><a href="https://x.com/HerozaZhang/status/2133878849872265482">原帖</a> · 2026-12-18
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="meowtastic77547-280272"></a>
+<a href="https://x.com/Meowtastic77547/status/2133879975820280272"><img src="https://pbs.twimg.com/amplify_video_thumb/2133395305257451520/img/-G-qjXlEri8434Sg.jpg" width="240" alt="Meow-O 桌面猫咪"></a><br>
+<b><a href="https://x.com/Meowtastic77547/status/2133879975820280272">Meow-O 桌面猫咪</a></b><br>
+Meow-O 是一只 Windows 桌面 3D 猫咪，模型用 GPT-6.3 Astra 在 Codex 中制作，运行在 DeepSeek Harness 上，不需要 API key。<br>
+<sub>Meow-O, a 3D cat on the Windows desktop whose model was made with GPT-6.3 Astra in Codex, running in DeepSeek Harness without an API key.</sub><br>
+<a href="https://x.com/Meowtastic77547">@Meowtastic77547</a>
+<br><a href="https://x.com/Meowtastic77547/status/2133879975820280272">原帖</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="otheomiranda-076409"></a>
+<a href="https://x.com/oTheomiranda/status/2133992400444076409"><img src="https://pbs.twimg.com/amplify_video_thumb/2133991934049865728/img/UshkiBG5Hgu5EsDN.jpg" width="240" alt="Motion Studio 二三维动效应用"></a><br>
+<b><a href="https://x.com/oTheomiranda/status/2133992400444076409">Motion Studio 二三维动效应用</a></b><br>
+Motion Studio 是用 GPT-6.3 Astra 制作的 2D/3D 动效设计应用，可以用代码做动画、调整参数、打开 Blender 项目并导出到 After Effects。<br>
+<sub>Motion Studio, a 2D/3D motion design app built with GPT-6.3 Astra, for animating with code, tweaking parameters, opening Blender projects and exporting to After Effects.</sub><br>
+<a href="https://x.com/oTheomiranda">@oTheomiranda</a>
+<br><a href="https://x.com/oTheomiranda/status/2133992400444076409">原帖</a> · 2026-12-18
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

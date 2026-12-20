@@ -84,7 +84,7 @@ Works you can open or watch. Each shelf below shows a short list and links to th
 
 ### Websites & UI
 
-Sites, interfaces, and front-end work. Showing 9 of 94.
+Sites, interfaces, and front-end work. Showing 9 of 104.
 
 <table>
 <tr>
@@ -176,13 +176,13 @@ A 14-second design from one prompt in the motion_so harness; the author says Ast
 </tr>
 </table>
 
-[All 94](works/websites-ui.md)
+[All 104](works/websites-ui.md)
 
 <a id="games"></a>
 
 ### Games
 
-Games and other playable pieces. Showing 9 of 406.
+Games and other playable pieces. Showing 9 of 489.
 
 <table>
 <tr>
@@ -275,13 +275,13 @@ A Three.js game in which pirate ships trade cannon fire, built from a one-line r
 </tr>
 </table>
 
-[All 406](works/games.md)
+[All 489](works/games.md)
 
 <a id="3d-webgl"></a>
 
 ### 3D & WebGL
 
-3D scenes, WebGL, and spatial work. Showing 9 of 580.
+3D scenes, WebGL, and spatial work. Showing 9 of 610.
 
 <table>
 <tr>
@@ -373,13 +373,13 @@ A 60-second film of 19 cuts and about 32.4M polygons, written in C++ with no liv
 </tr>
 </table>
 
-[All 580](works/3d-webgl.md)
+[All 610](works/3d-webgl.md)
 
 <a id="animation-video"></a>
 
 ### Animation & Video
 
-Animation, video, and pieces with sound. Showing 9 of 981.
+Animation, video, and pieces with sound. Showing 9 of 1016.
 
 <table>
 <tr>
@@ -472,7 +472,7 @@ A real-time browser simulation of Eddie Van Halen's Beat It solo, played as his 
 </tr>
 </table>
 
-[All 981](works/animation-video.md)
+[All 1016](works/animation-video.md)
 
 <a id="dataviz"></a>
 
@@ -576,7 +576,7 @@ A 65-second sheet music visualization made with GPT-6.3 Astra; the post gives no
 
 ### Agents & Automation
 
-Agents and automation. Showing 9 of 100.
+Agents and automation. Showing 9 of 101.
 
 <table>
 <tr>
@@ -668,13 +668,13 @@ A 34-second result from Persistent mode; the author says it ran about 3 hours fr
 </tr>
 </table>
 
-[All 100](works/agents-automation.md)
+[All 101](works/agents-automation.md)
 
 <a id="creative-coding"></a>
 
 ### Creative coding
 
-Creative coding, plus code works that did not fit a narrower shelf. Showing 9 of 467.
+Creative coding, plus code works that did not fit a narrower shelf. Showing 9 of 472.
 
 <table>
 <tr>
@@ -766,13 +766,13 @@ A 10-second demo; the author says one prompt, 3 minutes, no outside assets, star
 </tr>
 </table>
 
-[All 467](works/creative-coding.md)
+[All 472](works/creative-coding.md)
 
 <a id="use-cases"></a>
 
 ## Use Cases
 
-A real task explained or simulated with the model. Showing 9 of 47.
+A real task explained or simulated with the model. Showing 9 of 51.
 
 <table>
 <tr>
@@ -866,7 +866,7 @@ A 2-minute video explaining how the first 30 seconds of Everything in Its Right 
 </tr>
 </table>
 
-[All 47](works/use-cases.md)
+[All 51](works/use-cases.md)
 
 <a id="prompts"></a>
 
@@ -1159,7 +1159,7 @@ A gallery of three.js “pelican riding a bicycle” scenes from many models, wi
 
 ## Comparisons
 
-The same task across more than one model. Showing 9 of 398.
+The same task across more than one model. Showing 9 of 400.
 
 <table>
 <tr>
@@ -1252,13 +1252,13 @@ A 65-second side-by-side of both models on the same prompt, which the post doesn
 </tr>
 </table>
 
-[All 398](works/comparisons.md)
+[All 400](works/comparisons.md)
 
 <a id="tools"></a>
 
 ## Tools & Integrations
 
-Clients, SDKs, and integrations. Showing 9 of 13.
+Clients, SDKs, and integrations. Showing 9 of 20.
 
 <table>
 <tr>
@@ -1272,6 +1272,15 @@ Humanoit is an MIT-licensed, browser-based human character builder with anatomy 
 <br><a href="https://x.com/azakhary/status/2133222828396724334">Post</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="andrewmason-268396"></a>
+<a href="https://x.com/andrewmason/status/2133964453444268396"><img src="assets/previews/andrewmason-268396.gif" width="240" alt="An iPad app for chamber music practice"></a><br>
+<b><a href="https://x.com/andrewmason/status/2133964453444268396">An iPad app for chamber music practice</a></b><br>
+An iPad app for pianists to practice chamber music and sight reading, made with Astra 6.3, with a thread on how it was built.<br>
+<sub>一个给钢琴家练习室内乐和视奏的 iPad 应用，用 Astra 6.3 制作，帖子串里介绍了制作过程。</sub><br>
+<a href="https://x.com/andrewmason">@andrewmason</a>
+<br><a href="https://x.com/andrewmason/status/2133964453444268396">Post</a> · <a href="https://apps.apple.com/us/app/classical-piano-play-along/id6847455158">Demo</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
 <a id="beyondctx-368430"></a>
 <a href="https://x.com/BeyondCtx/status/2132664442106368430"><img src="assets/previews/beyondctx-368430.gif" width="240" alt="live2D-creator, a skill that turns an illustration into a Live2D model"></a><br>
 <b><a href="https://x.com/BeyondCtx/status/2132664442106368430">live2D-creator, a skill that turns an illustration into a Live2D model</a></b><br>
@@ -1279,6 +1288,26 @@ An open-source Agent Skill, live2D-creator, that helps GPT-6.3 Astra plan layers
 <sub>开源 Agent Skill「live2D-creator」，帮助 GPT-6.3 Astra 从一张插画规划分层、拆分图层并建立初始 Live2D 绑定，示例是一个会眨眼的龙娘模型。</sub><br>
 <a href="https://x.com/BeyondCtx">@BeyondCtx</a>
 <br><a href="https://x.com/BeyondCtx/status/2132664442106368430">Post</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="cyphrgm-601676"></a>
+<a href="https://x.com/CyphrGM/status/2133899848172601676"><img src="https://pbs.twimg.com/media/HZ0imcWWAAALFC1.jpg" width="240" alt="A local trading terminal"></a><br>
+<b><a href="https://x.com/CyphrGM/status/2133899848172601676">A local trading terminal</a></b><br>
+A trading terminal built with Astra 6.3 that runs locally, with Astra in the background offering insights.<br>
+<sub>一个用 Astra 6.3 制作、在本地运行的交易终端，后台由 Astra 提供分析。</sub><br>
+<a href="https://x.com/CyphrGM">@CyphrGM</a>
+<br><a href="https://x.com/CyphrGM/status/2133899848172601676">Post</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="hakimieiqbal-457941"></a>
+<a href="https://x.com/hakimieiqbal/status/2133897369737457941"><img src="assets/previews/hakimieiqbal-457941.gif" width="240" alt="A prompt-driven music mashup studio"></a><br>
+<b><a href="https://x.com/hakimieiqbal/status/2133897369737457941">A prompt-driven music mashup studio</a></b><br>
+An interactive music production studio built with GPT-6.3 Astra, with 8 tracks, mute and solo, version history and WAV export, where the arrangement can be edited in natural langu…<br>
+<sub>一个用 GPT-6.3 Astra 制作的互动音乐制作工作室，有 8 条音轨、静音和独奏、版本历史和 WAV 导出，可以用自然语言修改编曲。</sub><br>
+<a href="https://x.com/hakimieiqbal">@hakimieiqbal</a>
+<br><a href="https://x.com/hakimieiqbal/status/2133897369737457941">Post</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
 <a id="xinyao27-278435"></a>
@@ -1292,65 +1321,36 @@ AtAt 2.7, built with GPT-6.3 Astra and rebuilt natively on AppKit, brings Claude
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a id="a-fable-of-codexes"></a>
-<p><em>No still preview</em></p>
-<b><a href="https://github.com/jvogan/a-fable-of-codexes">A Fable of Codexes: Claude runs a team of 6.3 workers</a></b><br>
-Claude Code skills in which Claude Fable 5.2 plans the work and hands it to parallel Codex workers running GPT‑6.3 Astra, with a review before each merge.<br>
-<sub>一组 Claude Code skill：让 Claude Fable 5.2 拆分任务，派给并行跑 GPT‑6.3 Astra 的 Codex 工人，每次合并前都有审查。</sub><br>
-@jvogan
-<br><a href="https://github.com/jvogan/a-fable-of-codexes">Post</a>
+<a id="codewithoreanu-026130"></a>
+<a href="https://x.com/codewithoreanu/status/2133941003489026130"><img src="assets/previews/codewithoreanu-026130.gif" width="240" alt="A site that turns any website into a 3D game"></a><br>
+<b><a href="https://x.com/codewithoreanu/status/2133941003489026130">A site that turns any website into a 3D game</a></b><br>
+A website built with GPT-6.3 Astra that turns any website into a playable 3D game.<br>
+<sub>一个用 GPT-6.3 Astra 制作的网站，可以把任意网站变成可玩的 3D 游戏。</sub><br>
+<a href="https://x.com/codewithoreanu">@codewithoreanu</a>
+<br><a href="https://x.com/codewithoreanu/status/2133941003489026130">Post</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
-<a id="antigravity-codex-worker"></a>
-<p><em>No still preview</em></p>
-<b><a href="https://github.com/lbc9168/antigravity-codex-worker">antigravity-codex-worker</a></b><br>
-An Antigravity skill that runs the local Codex CLI as a sandboxed worker, using GPT‑6.3 Astra at medium effort by default.<br>
-<sub>一个 Antigravity skill：把本地 Codex CLI 当作沙箱里的工人来调用，默认用 GPT‑6.3 Astra、medium 推理强度。</sub><br>
-@lbc9168
-<br><a href="https://github.com/lbc9168/antigravity-codex-worker">Post</a>
+<a id="herozazhang-265482"></a>
+<a href="https://x.com/HerozaZhang/status/2133878849872265482"><img src="assets/previews/herozazhang-265482.gif" width="240" alt="An AI agent that plays instruments in code"></a><br>
+<b><a href="https://x.com/HerozaZhang/status/2133878849872265482">An AI agent that plays instruments in code</a></b><br>
+An AI agent built with one Astra 6.3 prompt that plays virtual instruments through code, with 479 sound presets and a real-time visualization of every note.<br>
+<sub>一个用一条 Astra 6.3 提示词做出的 AI 智能体，通过代码演奏虚拟乐器，有 479 个音色预设，并能实时可视化每个音符。</sub><br>
+<a href="https://x.com/HerozaZhang">@HerozaZhang</a>
+<br><a href="https://x.com/HerozaZhang/status/2133878849872265482">Post</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
-<a id="chatgpt"></a>
-<p><em>No still preview</em></p>
-<b><a href="https://chatgpt.com/">ChatGPT</a></b><br>
-The launch post says GPT-6.3 Astra is rolling out here for Plus, Pro, Business, Edu, and Enterprise.<br>
-<sub>发布说明写明，Plus、Pro、Business、Edu、Enterprise 会在这里用上 GPT-6.3 Astra。</sub><br>
-<a href="https://openai.com">@OpenAI</a>
-<br><a href="https://chatgpt.com/">Post</a>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="chatgpt-codex"></a>
-<p><em>No still preview</em></p>
-<b><a href="https://chatgpt.com/codex">Codex in ChatGPT</a></b><br>
-Codex product page in ChatGPT.<br>
-<sub>ChatGPT 中的 Codex 产品页。</sub><br>
-<a href="https://openai.com">@OpenAI</a>
-<br><a href="https://chatgpt.com/codex">Post</a>
-</td>
-<td width="33%" valign="top">
-<a id="math-to-manim"></a>
-<p><em>No still preview</em></p>
-<b><a href="https://github.com/HarleyCoops/Math-To-Manim">Math-To-Manim: math animations, with a 6.3 package</a></b><br>
-A text-to-Manim pipeline for math and physics animations; its GPT‑6.3 Astra package plans the concepts, storyboards them and checks the renders.<br>
-<sub>从文字生成 Manim 数学和物理动画的流水线；GPT‑6.3 Astra 版负责梳理概念、画分镜、检查渲染结果。</sub><br>
-@HarleyCoops
-<br><a href="https://github.com/HarleyCoops/Math-To-Manim">Post</a>
-</td>
-<td width="33%" valign="top">
-<a id="openai-codex-cli"></a>
-<p><em>No still preview</em></p>
-<b><a href="https://github.com/openai/codex">Codex CLI</a></b><br>
-OpenAI’s open-source coding agent; from release 0.177.3 its default model is GPT‑6.3 Astra.<br>
-<sub>OpenAI 开源的编程 Agent；0.177.3 版起默认模型就是 GPT‑6.3 Astra。</sub><br>
-<a href="https://openai.com">@OpenAI</a>
-<br><a href="https://github.com/openai/codex">Post</a>
+<a id="meowtastic77547-280272"></a>
+<a href="https://x.com/Meowtastic77547/status/2133879975820280272"><img src="assets/previews/meowtastic77547-280272.gif" width="240" alt="Meow-O, a desktop cat"></a><br>
+<b><a href="https://x.com/Meowtastic77547/status/2133879975820280272">Meow-O, a desktop cat</a></b><br>
+Meow-O, a 3D cat on the Windows desktop whose model was made with GPT-6.3 Astra in Codex, running in DeepSeek Harness without an API key.<br>
+<sub>Meow-O 是一只 Windows 桌面 3D 猫咪，模型用 GPT-6.3 Astra 在 Codex 中制作，运行在 DeepSeek Harness 上，不需要 API key。</sub><br>
+<a href="https://x.com/Meowtastic77547">@Meowtastic77547</a>
+<br><a href="https://x.com/Meowtastic77547/status/2133879975820280272">Post</a> · 2026-12-18
 </td>
 </tr>
 </table>
 
-[All 13](works/tools.md)
+[All 20](works/tools.md)
 
 <a id="official"></a>
 

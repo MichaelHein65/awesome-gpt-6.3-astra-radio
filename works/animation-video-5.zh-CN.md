@@ -4,12 +4,22 @@
 
 动画、影像和带声音的作品。
 
-共 981 条。本页 120 条。
+共 1016 条。本页 120 条。
 
 [上一页](animation-video-4.zh-CN.md) · 5 / 9 · [下一页](animation-video-6.zh-CN.md) · [English](animation-video-5.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="xsuchanti-065794"></a>
+<a href="https://x.com/xsuchanti/status/2131733291804065794"><img src="https://pbs.twimg.com/amplify_video_thumb/2131732849938337793/img/hhR03HdUF-Erld8x.jpg" width="240" alt="第一个提示词试的 AI slop 视频"></a><br>
+<b><a href="https://x.com/xsuchanti/status/2131733291804065794">第一个提示词试的 AI slop 视频</a></b><br>
+一段 10 秒的视频，是作者订阅后的第一个提示词，只要求做一段 AI slop 视频。<br>
+<sub>A 10-second video from the author's first prompt after subscribing, which simply asked for an AI slop video.</sub><br>
+<a href="https://x.com/xsuchanti">@xsuchanti</a>
+<br><a href="https://x.com/xsuchanti/status/2131733291804065794">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>Create an AI Slop Video</p></details>
+</td>
 <td width="33%" valign="top">
 <a id="zhu185178-584455"></a>
 <a href="https://x.com/zhu185178/status/2131674578925584455"><img src="https://pbs.twimg.com/amplify_video_thumb/2131673666178215936/img/-FixTUAf9O87rmmQ.jpg" width="240" alt="由长提示词生成的 30 秒科幻短片"></a><br>
@@ -29,6 +39,8 @@
 <a href="https://x.com/almosthumanAIX">@almosthumanAIX</a>
 <br><a href="https://x.com/almosthumanAIX/status/2131947233218068487">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="miiimiiioo-330370"></a>
 <a href="https://x.com/miiimiiioo/status/2132105192095330370"><img src="https://pbs.twimg.com/amplify_video_thumb/2132103807924609024/img/xVGusAMRnH6aYOiw.jpg" width="240" alt="给之前 Suno 歌曲做的视频"></a><br>
@@ -38,8 +50,6 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/miiimiiioo">@miiimiiioo</a>
 <br><a href="https://x.com/miiimiiioo/status/2132105192095330370">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="youtiao99-841845"></a>
 <a href="https://x.com/youtiao99/status/2131991254468841845"><img src="https://pbs.twimg.com/media/HZZapKbbYAEW1NJ.jpg" width="240" alt="零视频经验者用提示词做的视频"></a><br>
@@ -58,6 +68,8 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/likka_ailive">@likka_ailive</a>
 <br><a href="https://x.com/likka_ailive/status/2129518466206257578">原帖</a> · 2026-12-06
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="alexmichael-032812"></a>
 <a href="https://x.com/alexmichael/status/2131473720896032812"><img src="https://pbs.twimg.com/amplify_video_thumb/2131473668546895872/img/WW8vXmevpeksWuXz.jpg" width="240" alt="GPT-6.3 Astra 直接听音频、看视频"></a><br>
@@ -67,8 +79,6 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/alexmichael">@alexmichael</a>
 <br><a href="https://x.com/alexmichael/status/2131473720896032812">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ai-teikoku-341375"></a>
 <a href="https://x.com/ai_teikoku/status/2131555385811341375"><img src="https://pbs.twimg.com/amplify_video_thumb/2131555284053336064/img/M5y3h_ew6UpU9Ox-.jpg" width="240" alt="三分钟的奇幻漫画视频"></a><br>
@@ -88,6 +98,8 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/DrNHJ">@DrNHJ</a>
 <br><a href="https://x.com/DrNHJ/status/2131677300353855755">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hataracox-827835"></a>
 <a href="https://x.com/hataracox/status/2131635501098827835"><img src="https://pbs.twimg.com/amplify_video_thumb/2131634551713853440/img/0uy007qzxNoabMR2.jpg" width="240" alt="26 分钟用代码生成的音画短片"></a><br>
@@ -97,8 +109,6 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/hataracox">@hataracox</a>
 <br><a href="https://x.com/hataracox/status/2131635501098827835">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="twdnetjp-673893"></a>
 <a href="https://x.com/twdnetjp/status/2131668389764673893"><img src="https://pbs.twimg.com/amplify_video_thumb/2131667164059033600/img/REVHCE3E4aVAa2JI.jpg" width="240" alt="由 Midjourney 图和模型写的脚本做成的短片"></a><br>
@@ -117,6 +127,8 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/vexsrol">@vexsrol</a>
 <br><a href="https://x.com/vexsrol/status/2131489330913026163">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hsprafrique-308580"></a>
 <a href="https://x.com/hsprafrique/status/2131783285118308580"><img src="https://pbs.twimg.com/amplify_video_thumb/2131783146366550016/img/_dbnfbaJ85SLAnBB.jpg" width="240" alt="猫推杯子的带声音视频"></a><br>
@@ -127,8 +139,6 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <br><a href="https://x.com/hsprafrique/status/2131783285118308580">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>show a cat pushing a glass</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lepadphone-032057"></a>
 <a href="https://x.com/lepadphone/status/2131549915017032057"><img src="https://pbs.twimg.com/amplify_video_thumb/2131548133650010112/img/kHLPOstgG_YAb7Q0.jpg" width="240" alt="Three.js 光线追踪短片，音乐也由代码生成"></a><br>
@@ -147,6 +157,8 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/SadAlbert10">@SadAlbert10</a>
 <br><a href="https://x.com/SadAlbert10/status/2131730967194906751">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="topviewaihq-535531"></a>
 <a href="https://x.com/TopviewAIhq/status/2131718074797535531"><img src="https://pbs.twimg.com/amplify_video_thumb/2131717856308162560/img/1FxKTLuxdhlpn4HA.jpg" width="240" alt="用 Topview 插件全自动做成的视频"></a><br>
@@ -156,8 +168,6 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/TopviewAIhq">@TopviewAIhq</a>
 <br><a href="https://x.com/TopviewAIhq/status/2131718074797535531">原帖</a> · <a href="https://www.topview.ai/canvas/1ad3404291774fe7acd684a75354e808">演示</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vexsrol-238250"></a>
 <a href="https://x.com/vexsrol/status/2131549316842238250"><img src="https://pbs.twimg.com/amplify_video_thumb/2131548485573136384/img/k9IsgsCVWMkamoFZ.jpg" width="240" alt="《Girl Meets Boy》音乐视频"></a><br>
@@ -176,6 +186,8 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/nukegala83">@nukegala83</a>
 <br><a href="https://x.com/nukegala83/status/2132036780132319599">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="quintanilha-215907"></a>
 <a href="https://x.com/quintanilha/status/2131483736273215907"><img src="https://pbs.twimg.com/amplify_video_thumb/2131483528885948416/img/QFOXH3g1_c3FYCoi.jpg" width="240" alt="QuantBrasil 最新版本介绍视频"></a><br>
@@ -185,8 +197,6 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/quintanilha">@quintanilha</a>
 <br><a href="https://x.com/quintanilha/status/2131483736273215907">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="frievea-060115"></a>
 <a href="https://x.com/frievea/status/2131855640998060115"><img src="https://pbs.twimg.com/amplify_video_thumb/2131855388660379648/img/qbQMip_2645WnHpX.jpg" width="240" alt="每页不到一分钟的 3D 动画幻灯片"></a><br>
@@ -205,6 +215,8 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/gavinpurcell">@gavinpurcell</a>
 <br><a href="https://x.com/gavinpurcell/status/2131566087997374681">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="geekcatx-130929"></a>
 <a href="https://x.com/GeekCatX/status/2131616779030130929"><img src="https://pbs.twimg.com/amplify_video_thumb/2131616124492296192/img/u44sOrShz9Lb6CzJ.jpg" width="240" alt="一个提示词做的 15 秒动效作品集"></a><br>
@@ -215,8 +227,6 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <br><a href="https://x.com/GeekCatX/status/2131616779030130929">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>做一段 15 秒的动态设计作品集，让人看出你是一个出色的动效设计师，最后交付一个 MP4 文件。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="imagineart-x-401003"></a>
 <a href="https://x.com/ImagineArt_X/status/2131630130078401003"><img src="https://pbs.twimg.com/amplify_video_thumb/2131589293550538752/img/e_HBV9JyuKtPMefO.jpg" width="240" alt="全由代码写成的雷暴场景"></a><br>
@@ -235,6 +245,8 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/Yuanxing_999">@Yuanxing_999</a>
 <br><a href="https://x.com/Yuanxing_999/status/2131552822093132025">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="gadi-neelesh-175023"></a>
 <a href="https://x.com/gadi_neelesh/status/2132093034150175023"><img src="https://pbs.twimg.com/amplify_video_thumb/2132092768759713793/img/eidixJ_m-V0WQtvp.jpg" width="240" alt="大教堂变成彩色玻璃鲸鱼再变回来"></a><br>
@@ -244,8 +256,6 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/gadi_neelesh">@gadi_neelesh</a>
 <br><a href="https://x.com/gadi_neelesh/status/2132093034150175023">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hqmank-336278"></a>
 <a href="https://x.com/hqmank/status/2131965904611336278"><img src="https://pbs.twimg.com/amplify_video_thumb/2131965762927763456/img/HfHaeWgzjQ2LiLgb.jpg" width="240" alt="jev-browser-skill 的 20 秒发布视频"></a><br>
@@ -265,6 +275,8 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/rascal8023">@rascal8023</a>
 <br><a href="https://x.com/rascal8023/status/2132105744497733908">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rtsky7-568838"></a>
 <a href="https://x.com/rtsky7/status/2131998038906568838"><img src="https://pbs.twimg.com/amplify_video_thumb/2131996642148831232/img/OvCbK4HihxjPYW7d.jpg" width="240" alt="一支 30 秒的 AI 短片"></a><br>
@@ -274,8 +286,6 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/rtsky7">@rtsky7</a>
 <br><a href="https://x.com/rtsky7/status/2131998038906568838">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="imikerussell-116177"></a>
 <a href="https://x.com/imikerussell/status/2131500027340116177"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131499791397834752/pu/img/MW-hIK7F_2mRO0kF.jpg" width="240" alt="每一帧都是代码的 18 秒视频"></a><br>
@@ -294,6 +304,8 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/ramos_casals">@ramos_casals</a>
 <br><a href="https://x.com/ramos_casals/status/2131489452740476931">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ecrivaine-k-106472"></a>
 <a href="https://x.com/ecrivaine_k/status/2131632124772106472"><img src="https://pbs.twimg.com/amplify_video_thumb/2131630276925353984/img/Qe_S2kGP4fFGRmgv.jpg" width="240" alt="用 Astra 重剪的七月音乐短片"></a><br>
@@ -303,8 +315,6 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/ecrivaine_k">@ecrivaine_k</a>
 <br><a href="https://x.com/ecrivaine_k/status/2131632124772106472">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ihamadfahad7-199210"></a>
 <a href="https://x.com/iHamadFahad7/status/2131772867331199210"><img src="https://pbs.twimg.com/amplify_video_thumb/2131772728994586624/img/IwLRzK_hrS8ifnDu.jpg" width="240" alt="梅西对埃及进球的战术分析视频"></a><br>
@@ -323,6 +333,8 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/mikenevermiss">@mikenevermiss</a>
 <br><a href="https://x.com/mikenevermiss/status/2131631951496847536">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nayuengin-923341"></a>
 <a href="https://x.com/nayuengin/status/2131562429217923341"><img src="https://pbs.twimg.com/amplify_video_thumb/2131551751019110400/img/pY_OdtyuylCfvHmZ.jpg" width="240" alt="解释某功能有什么好处的视频"></a><br>
@@ -332,8 +344,6 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/nayuengin">@nayuengin</a>
 <br><a href="https://x.com/nayuengin/status/2131562429217923341">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="renoiseai-108688"></a>
 <a href="https://x.com/renoiseai/status/2131749999428108688"><img src="https://pbs.twimg.com/amplify_video_thumb/2131747813772185600/img/lZAbkram8Lk3N4HC.jpg" width="240" alt="拆解镜头后用 HappyWan 重现"></a><br>
@@ -352,6 +362,8 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/shaunralston">@shaunralston</a>
 <br><a href="https://x.com/shaunralston/status/2131888299463840072">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="furkancavlakcom-688706"></a>
 <a href="https://x.com/furkancavlakcom/status/2132093404586688706"><img src="https://pbs.twimg.com/amplify_video_thumb/2132089371926941696/img/UKSiYYDZUlsVQjTE.jpg" width="240" alt="从零在 Blender 里做的第一集"></a><br>
@@ -361,8 +373,6 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/furkancavlakcom">@furkancavlakcom</a>
 <br><a href="https://x.com/furkancavlakcom/status/2132093404586688706">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lanshu-798950"></a>
 <a href="https://x.com/lanshu/status/2131951291840798950"><img src="https://pbs.twimg.com/amplify_video_thumb/2131950102537437184/img/sde0CY6puCcP3xbD.jpg" width="240" alt="加了本地合成配音的第二版"></a><br>
@@ -382,6 +392,8 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <br><a href="https://x.com/ZentrixHQ/status/2132063253068955735">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>A 30-second horizontal live-action paranormal horror film that looks like a disturbing home video from the 1990s.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="yokystudent-415424"></a>
 <a href="https://x.com/yokystudent/status/2133216491944415424"><img src="https://pbs.twimg.com/amplify_video_thumb/2133197710404800512/img/lAQEC57kkz7zQnje.jpg" width="240" alt="《The VroomVroom Way》"></a><br>
@@ -391,8 +403,6 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/yokystudent">@yokystudent</a>
 <br><a href="https://x.com/yokystudent/status/2133216491944415424">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="banteg-207893"></a>
 <a href="https://x.com/banteg/status/2131559788404207893"><img src="https://pbs.twimg.com/amplify_video_thumb/2131558988751798273/img/TXqpR1Qvj21fQBSP.jpg" width="240" alt="带 50 首曲目可视化的专辑采样器"></a><br>
@@ -411,6 +421,8 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/bernaferrari">@bernaferrari</a>
 <br><a href="https://x.com/bernaferrari/status/2131775285724897607">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="david-eficaz-354451"></a>
 <a href="https://x.com/David_eficaz/status/2131768778891354451"><img src="https://pbs.twimg.com/amplify_video_thumb/2131768350426513408/img/0bsKQHHYNoqzgLXY.jpg" width="240" alt="拆解梅西对埃及的进球"></a><br>
@@ -420,8 +432,6 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/David_eficaz">@David_eficaz</a>
 <br><a href="https://x.com/David_eficaz/status/2131768778891354451">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="keijitakeda-942215"></a>
 <a href="https://x.com/keijitakeda/status/2131668899854942215"><img src="https://pbs.twimg.com/amplify_video_thumb/2131667739601448960/img/enUM9qv29w4ZSa-O.jpg" width="240" alt="用 Suno 配乐的 SFC 宣传 MV"></a><br>
@@ -440,6 +450,8 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/shaunralston">@shaunralston</a>
 <br><a href="https://x.com/shaunralston/status/2131767368968020108">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="smokich0-611965"></a>
 <a href="https://x.com/smokich0/status/2131840848140611965"><img src="https://pbs.twimg.com/amplify_video_thumb/2131839146775719936/img/NOCJjMbJ3tqj8JOg.jpg" width="240" alt="与音乐高度同步的剪辑"></a><br>
@@ -449,8 +461,6 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/smokich0">@smokich0</a>
 <br><a href="https://x.com/smokich0/status/2131840848140611965">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="thesoragirls-201860"></a>
 <a href="https://x.com/thesoragirls/status/2131594911707201860"><img src="https://pbs.twimg.com/media/HZTyOhDXoAAIeGg.jpg" width="240" alt="看过发布视频后做的视频"></a><br>
@@ -469,6 +479,8 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/days_nyan">@days_nyan</a>
 <br><a href="https://x.com/days_nyan/status/2132026137715016025">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="gptrainy-750015"></a>
 <a href="https://x.com/GptRainy/status/2132047812359750015"><img src="https://pbs.twimg.com/amplify_video_thumb/2132047683431120896/img/UFTHJTTRE0UeZFMY.jpg" width="240" alt="一首 Hi-tech Psytrance 曲子"></a><br>
@@ -478,8 +490,6 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/GptRainy">@GptRainy</a>
 <br><a href="https://x.com/GptRainy/status/2132047812359750015">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="itnavi2022-730903"></a>
 <a href="https://x.com/itnavi2022/status/2132013021807730903"><img src="https://pbs.twimg.com/amplify_video_thumb/2132011874703261696/img/QEq7RHTm4ChdXSz3.jpg" width="240" alt="只用 Python 做出的 MV"></a><br>
@@ -498,6 +508,8 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/qingzhoucloud">@qingzhoucloud</a>
 <br><a href="https://x.com/qingzhoucloud/status/2131938399103934803">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rainandust-557487"></a>
 <a href="https://x.com/Rainandust/status/2132018594133557487"><img src="https://pbs.twimg.com/amplify_video_thumb/2132017842866487296/img/M4XNH_klDStjYmE5.jpg" width="240" alt="纯代码做的 Grok 宣传片"></a><br>
@@ -507,8 +519,6 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/Rainandust">@Rainandust</a>
 <br><a href="https://x.com/Rainandust/status/2132018594133557487">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="renoiseaijp-874513"></a>
 <a href="https://x.com/renoiseaijp/status/2131953280502874513"><img src="https://pbs.twimg.com/amplify_video_thumb/2131952784585166848/img/JJ97CjV_XBDMtjwL.jpg" width="240" alt="在 Renoise Desktop 里制作的曲目"></a><br>
@@ -527,6 +537,8 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/aijoey">@aijoey</a>
 <br><a href="https://x.com/aijoey/status/2131494424341541369">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nakazakifam-219336"></a>
 <a href="https://x.com/nakazakifam/status/2131497616693219336"><img src="https://pbs.twimg.com/amplify_video_thumb/2131495594178879489/img/kcrrKkq_3i_b4Nl0.jpg" width="240" alt="不用视频生成 AI 做的视频"></a><br>
@@ -536,8 +548,6 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/nakazakifam">@nakazakifam</a>
 <br><a href="https://x.com/nakazakifam/status/2131497616693219336">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="shotaasanosnow1-377414"></a>
 <a href="https://x.com/ShotaAsanoSnow1/status/2131513011953377414"><img src="https://pbs.twimg.com/amplify_video_thumb/2131512379272044544/img/PZOs4SSu0nfHWUdk.jpg" width="240" alt="过山车视频重建为带同步声音的 3D 视频"></a><br>
@@ -556,6 +566,8 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/LDT0545">@LDT0545</a>
 <br><a href="https://x.com/LDT0545/status/2131799746645770603">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="norbertdragan-294427"></a>
 <a href="https://x.com/NorbertDragan/status/2131876149349294427"><img src="https://pbs.twimg.com/amplify_video_thumb/2131875815201632256/img/uows8o16XS_N-u8Z.jpg" width="240" alt="在 VCV Rack 里搭出的 Ben Klock 曲目"></a><br>
@@ -565,8 +577,6 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/NorbertDragan">@NorbertDragan</a>
 <br><a href="https://x.com/NorbertDragan/status/2131876149349294427">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ritsuto-nft-vt-298456"></a>
 <a href="https://x.com/ritsuto_NFT_Vt/status/2131728668951298456"><img src="https://pbs.twimg.com/amplify_video_thumb/2131728552517390336/img/f1No6PhS-KfhktZd.jpg" width="240" alt="把作者人生做成的音乐 MV"></a><br>
@@ -585,6 +595,8 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/Smlay_ero">@Smlay_ero</a>
 <br><a href="https://x.com/Smlay_ero/status/2131597347155325405">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="sogami-chan-594641"></a>
 <a href="https://x.com/sogami__chan/status/2131891954040594641"><img src="https://pbs.twimg.com/amplify_video_thumb/2131891909786583040/img/47O3j4z_l0CL7Url.jpg" width="240" alt="《九龍夜泳》：无人机穿越废墟"></a><br>
@@ -594,8 +606,6 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/sogami__chan">@sogami__chan</a>
 <br><a href="https://x.com/sogami__chan/status/2131891954040594641">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="desksideworks-143978"></a>
 <a href="https://x.com/DesksideWorks/status/2131987703701143978"><img src="https://pbs.twimg.com/amplify_video_thumb/2131986700167774208/img/7KO6foZPeWaLSogB.jpg" width="240" alt="由模型做关键帧的角色动画"></a><br>
@@ -605,6 +615,17 @@ Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。<br>
 <a href="https://x.com/DesksideWorks">@DesksideWorks</a>
 <br><a href="https://x.com/DesksideWorks/status/2131987703701143978">原帖</a> · 2026-12-13
 </td>
+<td width="33%" valign="top">
+<a id="april_wangtong-269251"></a>
+<a href="https://x.com/April_Wangtong/status/2133966645748269251"><img src="https://pbs.twimg.com/amplify_video_thumb/2133950615168692224/img/9bCxt6XtCmV9DCVk.jpg" width="240" alt="大英博物馆中国文物的两千年回溯"></a><br>
+<b><a href="https://x.com/April_Wangtong/status/2133966645748269251">大英博物馆中国文物的两千年回溯</a></b><br>
+一部用 GPT 6.3 Astra 制作的作品，把大英博物馆的中国文物放回两千年的历史中，画面用 Three.js 和 GLSL 等代码生成，脚本由 Astra 撰写。<br>
+<sub>A piece made with GPT 6.3 Astra that sends Chinese artifacts in the British Museum back through 2,000 years of history, with visuals in Three.js and GLSL and a script written by A…</sub><br>
+<a href="https://x.com/April_Wangtong">@April_Wangtong</a>
+<br><a href="https://x.com/April_Wangtong/status/2133966645748269251">原帖</a> · 2026-12-18
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="qingzhoucloud-456613"></a>
 <a href="https://x.com/qingzhoucloud/status/2129497321633456613"><img src="https://pbs.twimg.com/amplify_video_thumb/2129490891031351296/img/5efTqBDtGSp5lL2B.jpg" width="240" alt="雨夜便利店预览视频"></a><br>
@@ -623,8 +644,6 @@ Pietro 用一条提示词、持续模式跑了 24 小时以上做出的 75 秒�
 <a href="https://x.com/codewithimanshu">@codewithimanshu</a>
 <br><a href="https://x.com/codewithimanshu/status/2131502452189036663">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="virgilerietsch-048603"></a>
 <a href="https://x.com/virgilerietsch/status/2131523698960048603"><img src="https://pbs.twimg.com/amplify_video_thumb/2131519940679139328/img/nSHgMPqlA-3Vx7I8.jpg" width="240" alt="视频模型反复失败后用 Blender 做的视频"></a><br>
@@ -634,6 +653,8 @@ Pietro 用一条提示词、持续模式跑了 24 小时以上做出的 75 秒�
 <a href="https://x.com/virgilerietsch">@virgilerietsch</a>
 <br><a href="https://x.com/virgilerietsch/status/2131523698960048603">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hii-roto-078635"></a>
 <a href="https://x.com/hii_roto/status/2131618061816078635"><img src="https://pbs.twimg.com/amplify_video_thumb/2131617249278689280/img/sPJ1ec5AfClByMkP.jpg" width="240" alt="手绘感有限动画实验第二版"></a><br>
@@ -654,8 +675,6 @@ Pietro 用一条提示词、持续模式跑了 24 小时以上做出的 75 秒�
 <br><a href="https://x.com/nalltama/status/2131716515460505614">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>ドパガキ向けの3Dアニメーション動画を作って</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nanyuan0412-200830"></a>
 <a href="https://x.com/nanyuan0412/status/2131615450048200830"><img src="https://pbs.twimg.com/amplify_video_thumb/2131611898361851905/img/s41jcNR6fWobxW9I.jpg" width="240" alt="用 Cycles 渲染的 60 秒青瓷主题短片"></a><br>
@@ -665,6 +684,8 @@ Pietro 用一条提示词、持续模式跑了 24 小时以上做出的 75 秒�
 <a href="https://x.com/nanyuan0412">@nanyuan0412</a>
 <br><a href="https://x.com/nanyuan0412/status/2131615450048200830">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="qizong007-099773"></a>
 <a href="https://x.com/qizong007/status/2131647632972099773"><img src="https://pbs.twimg.com/amplify_video_thumb/2131647022721896448/img/JR0w57W7rXV7uCIf.jpg" width="240" alt="作者家乡厦门的视频"></a><br>
@@ -683,8 +704,6 @@ Pietro 用一条提示词、持续模式跑了 24 小时以上做出的 75 秒�
 <a href="https://x.com/SSSS_CRYPTOMAN">@SSSS_CRYPTOMAN</a>
 <br><a href="https://x.com/SSSS_CRYPTOMAN/status/2131667916366188577">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="topviewaihq-832686"></a>
 <a href="https://x.com/TopviewAIhq/status/2131743373182832686"><img src="https://pbs.twimg.com/amplify_video_thumb/2131728195036835840/img/M_arSnMHqYSPHHnR.jpg" width="240" alt="Astra 加 Topview MCP 做的 AI 广告"></a><br>
@@ -694,6 +713,8 @@ Pietro 用一条提示词、持续模式跑了 24 小时以上做出的 75 秒�
 <a href="https://x.com/TopviewAIhq">@TopviewAIhq</a>
 <br><a href="https://x.com/TopviewAIhq/status/2131743373182832686">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rencrypta-639684"></a>
 <a href="https://x.com/Rencrypta/status/2131982215487639684"><img src="https://pbs.twimg.com/amplify_video_thumb/2131980497446187008/img/ILjpoHj-7AIkafLj.jpg" width="240" alt="持续模式下做的 Astra 电影预告片"></a><br>
@@ -712,8 +733,6 @@ Pietro 用一条提示词、持续模式跑了 24 小时以上做出的 75 秒�
 <a href="https://x.com/songzisong0103">@songzisong0103</a>
 <br><a href="https://x.com/songzisong0103/status/2132076782119764185">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="sukimastock-668524"></a>
 <a href="https://x.com/sukimastock/status/2131980488298668524"><img src="https://pbs.twimg.com/amplify_video_thumb/2131980333939621888/img/sAU2jmhBmlhljOPA.jpg" width="240" alt="由旧歌做成的像素风音乐视频"></a><br>
@@ -723,6 +742,8 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <a href="https://x.com/sukimastock">@sukimastock</a>
 <br><a href="https://x.com/sukimastock/status/2131980488298668524">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="zhoutalks-923837"></a>
 <a href="https://x.com/ZhouTalks/status/2132067166937923837"><img src="https://pbs.twimg.com/amplify_video_thumb/2132066810329735169/img/bjjZJlOvXs3kZ2Uk.jpg" width="240" alt="Astra 独自 53 分钟做完的 Blender 短片"></a><br>
@@ -741,8 +762,6 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <a href="https://x.com/syanovee">@syanovee</a>
 <br><a href="https://x.com/syanovee/status/2133617559299625302">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lisa-aiish-063250"></a>
 <a href="https://x.com/lisa_aiish/status/2131514871108063250"><img src="https://pbs.twimg.com/amplify_video_thumb/2131514492072943616/img/SlRE6IKA1n38omOB.jpg" width="240" alt="一条提示词做出的 3D 短片"></a><br>
@@ -752,6 +771,8 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <a href="https://x.com/lisa_aiish">@lisa_aiish</a>
 <br><a href="https://x.com/lisa_aiish/status/2131514871108063250">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="akiyoshisan-513822"></a>
 <a href="https://x.com/akiyoshisan/status/2131631519521513822"><img src="https://pbs.twimg.com/amplify_video_thumb/2131630963298070528/img/GNKAGLs-zmL2JlkR.jpg" width="240" alt="从演奏视频扒出贝斯谱"></a><br>
@@ -770,8 +791,6 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <a href="https://x.com/Ebtsam_des">@Ebtsam_des</a>
 <br><a href="https://x.com/Ebtsam_des/status/2131790120630251911">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="marulimoai-064588"></a>
 <a href="https://x.com/marulimoai/status/2131819065908064588"><img src="https://pbs.twimg.com/media/HZW_FGdbEAAaWoN.jpg" width="240" alt="在 Higgsfield 做的猫咪音乐 MV"></a><br>
@@ -781,6 +800,8 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <a href="https://x.com/marulimoai">@marulimoai</a>
 <br><a href="https://x.com/marulimoai/status/2131819065908064588">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="maxxrubin-652241"></a>
 <a href="https://x.com/maxxrubin_/status/2131828818004652241"><img src="https://pbs.twimg.com/amplify_video_thumb/2131827690567356416/img/ZGfbgu9BZqUxLGoB.jpg" width="240" alt="由影片片段剪成的 90 秒情景喜剧"></a><br>
@@ -799,8 +820,6 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <a href="https://x.com/TopviewAIhq">@TopviewAIhq</a>
 <br><a href="https://x.com/TopviewAIhq/status/2131690073200669155">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="keimaru25design-748014"></a>
 <a href="https://x.com/keimaru25design/status/2131972889297748014"><img src="https://pbs.twimg.com/amplify_video_thumb/2131972197325615104/img/7ritBH7Icg4OcLZN.jpg" width="240" alt="配乐和旁白由 Astra 做的视频"></a><br>
@@ -810,6 +829,8 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <a href="https://x.com/keimaru25design">@keimaru25design</a>
 <br><a href="https://x.com/keimaru25design/status/2131972889297748014">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kiratchi0328-530019"></a>
 <a href="https://x.com/Kiratchi0328/status/2131956824488530019"><img src="https://pbs.twimg.com/amplify_video_thumb/2131956557130952704/img/C2hKV28O0XqGkXLl.jpg" width="240" alt="用 Astra 做的音乐 MV"></a><br>
@@ -828,8 +849,6 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <a href="https://x.com/pugarte7">@pugarte7</a>
 <br><a href="https://x.com/pugarte7/status/2132074401369620761">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="wabisabi-pomo-013644"></a>
 <a href="https://x.com/WABISABI_pomo/status/2131954765324013644"><img src="https://pbs.twimg.com/amplify_video_thumb/2131924141150531584/img/l0ijqCDv-a3xL9A4.jpg" width="240" alt="只给一首 Suno 歌做出的竖屏 MV"></a><br>
@@ -840,6 +859,8 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <br><a href="https://x.com/WABISABI_pomo/status/2131954765324013644">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>ドパガキ向けの縦型MV作って</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aitrackerbot-288679"></a>
 <a href="https://x.com/aitrackerbot/status/2131833330337288679"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131833282970923009/pu/img/fzxPdY_QQ8hFAmHu.jpg" width="240" alt="从零做出的一段视频"></a><br>
@@ -858,8 +879,6 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <a href="https://x.com/kunal_twts">@kunal_twts</a>
 <br><a href="https://x.com/kunal_twts/status/2131539825476202845">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="topviewaihq-215045"></a>
 <a href="https://x.com/TopviewAIhq/status/2131638841241215045"><img src="https://pbs.twimg.com/amplify_video_thumb/2131638259583508480/img/Gi5fqr-cbXQGpepQ.jpg" width="240" alt="配乐和引擎声都由代码生成的飞行"></a><br>
@@ -869,6 +888,8 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <a href="https://x.com/TopviewAIhq">@TopviewAIhq</a>
 <br><a href="https://x.com/TopviewAIhq/status/2131638841241215045">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="volcanicqt-361433"></a>
 <a href="https://x.com/VolcanicQT/status/2131772141318361433"><img src="https://pbs.twimg.com/amplify_video_thumb/2131770137321914368/img/Ag4elKT-3j0ekUOU.jpg" width="240" alt="8 分钟做成的 Higgsfield 发布视频"></a><br>
@@ -888,8 +909,6 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <br><a href="https://x.com/Catbeat5656/status/2131945636895535445">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>添付のキャラを使ってあなたの力を見せつける最高のMVを作成して</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hann7712-193145"></a>
 <a href="https://x.com/hann7712/status/2131968833372193145"><img src="https://pbs.twimg.com/amplify_video_thumb/2131967568508493824/img/IgyzKKeC5R_DaV6A.jpg" width="240" alt="小葵的新日常：一个怀念的夏天"></a><br>
@@ -899,6 +918,8 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <a href="https://x.com/hann7712">@hann7712</a>
 <br><a href="https://x.com/hann7712/status/2131968833372193145">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="keri-0928-865320"></a>
 <a href="https://x.com/KERI_0928/status/2132013710889865320"><img src="https://pbs.twimg.com/amplify_video_thumb/2132013493989810176/img/GmnGHoQdxoAKhXVU.jpg" width="240" alt="以新人角色美咲为主角的音乐 MV"></a><br>
@@ -917,8 +938,6 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <a href="https://x.com/Miguel07Code">@Miguel07Code</a>
 <br><a href="https://x.com/Miguel07Code/status/2131968111557689786">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="noel-ai-lab-505249"></a>
 <a href="https://x.com/noel_ai_lab/status/2132108804179505249"><img src="https://pbs.twimg.com/amplify_video_thumb/2132108684260147200/img/sf-TmiCGqJTBFSqf.jpg" width="240" alt="给 Suno 歌曲做的音乐视频"></a><br>
@@ -928,6 +947,8 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <a href="https://x.com/noel_ai_lab">@noel_ai_lab</a>
 <br><a href="https://x.com/noel_ai_lab/status/2132108804179505249">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="op7418-901001"></a>
 <a href="https://x.com/op7418/status/2131964753899901001"><img src="https://pbs.twimg.com/amplify_video_thumb/2131964588556165120/img/9Wad-buYBTojzSka.jpg" width="240" alt="为游戏 demo 剪的宣传片"></a><br>
@@ -946,8 +967,6 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <a href="https://x.com/Pratyusshmd">@Pratyusshmd</a>
 <br><a href="https://x.com/Pratyusshmd/status/2132092436931563626">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="akramcodez-446214"></a>
 <a href="https://x.com/akramcodez/status/2131599278074446214"><img src="https://pbs.twimg.com/amplify_video_thumb/2131598342945927168/img/kRCoGdfWi0fOHqBb.jpg" width="240" alt="用 Astra 做的 40 秒视频"></a><br>
@@ -957,6 +976,8 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <a href="https://x.com/akramcodez">@akramcodez</a>
 <br><a href="https://x.com/akramcodez/status/2131599278074446214">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aliromman-677650"></a>
 <a href="https://x.com/aliromman/status/2131879518440677650"><img src="https://pbs.twimg.com/amplify_video_thumb/2131872643741622273/img/YXKOyp2V8q9HEwEy.jpg" width="240" alt="为 Carti 的《2024》做的视频"></a><br>
@@ -975,8 +996,6 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <a href="https://x.com/DDJCXX">@DDJCXX</a>
 <br><a href="https://x.com/DDJCXX/status/2131667354585350494">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="fab-world-works-061109"></a>
 <a href="https://x.com/FAB_WORLD_WORKS/status/2131736937665061109"><img src="https://pbs.twimg.com/amplify_video_thumb/2131736769897123840/img/lTsEhwGiwSKhvSGu.jpg" width="240" alt="把吉他段落和独奏转成谱"></a><br>
@@ -986,6 +1005,8 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <a href="https://x.com/FAB_WORLD_WORKS">@FAB_WORLD_WORKS</a>
 <br><a href="https://x.com/FAB_WORLD_WORKS/status/2131736937665061109">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hajime2ai-624635"></a>
 <a href="https://x.com/hajime2ai/status/2131611274706624635"><img src="https://pbs.twimg.com/amplify_video_thumb/2131610658697539584/img/_-LNExBsT0xXQSY0.jpg" width="240" alt="模型造钢琴弹《月光》"></a><br>
@@ -1004,8 +1025,6 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <a href="https://x.com/RainG999">@RainG999</a>
 <br><a href="https://x.com/RainG999/status/2131554335557607767">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="sandbaseai-510239"></a>
 <a href="https://x.com/SandbaseAI/status/2131682762457510239"><img src="https://pbs.twimg.com/amplify_video_thumb/2131682669868335105/img/xsWXK2J6WCrrk-gr.jpg" width="240" alt="模型给自己做的 20 秒广告"></a><br>
@@ -1015,6 +1034,8 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <a href="https://x.com/SandbaseAI">@SandbaseAI</a>
 <br><a href="https://x.com/SandbaseAI/status/2131682762457510239">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="suzacque-339094"></a>
 <a href="https://x.com/Suzacque/status/2131677079234339094"><img src="https://pbs.twimg.com/amplify_video_thumb/2131676738891796480/img/SvIsO0XGfAG42bTy.jpg" width="240" alt="用朱雀图标做的现实无法拍摄的画面"></a><br>
@@ -1034,8 +1055,6 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <a href="https://x.com/WholeYe22302">@WholeYe22302</a>
 <br><a href="https://x.com/WholeYe22302/status/2131747112010543340">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="xsuchanti-238023"></a>
 <a href="https://x.com/xsuchanti/status/2131811832839238023"><img src="https://pbs.twimg.com/amplify_video_thumb/2131811492446261248/img/DJHy-6NKKhkKDlxi.jpg" width="240" alt="尝试做的黑客帝国风视频"></a><br>
@@ -1045,6 +1064,8 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <a href="https://x.com/xsuchanti">@xsuchanti</a>
 <br><a href="https://x.com/xsuchanti/status/2131811832839238023">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="xaipilled-822167"></a>
 <a href="https://x.com/xAIpilled/status/2129597324980822167"><img src="https://pbs.twimg.com/amplify_video_thumb/2129597277354520576/img/O2L5o6x6VKKwKKWl.jpg" width="240" alt="《星际穿越》卡冈图雅与库珀空间站片段"></a><br>
@@ -1064,8 +1085,6 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <br><a href="https://x.com/Februar_dd/status/2131772714818142470">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>まず画像生成で稲沢歩実のチア衣装の膝から上のイラストを生成してください。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="javimgomez-252206"></a>
 <a href="https://x.com/JaviMGomez/status/2131823813650252206"><img src="https://pbs.twimg.com/amplify_video_thumb/2131823477808082945/img/7ejJhFd5OwV8WJCT.jpg" width="240" alt="UCAM 的非官方圣诞视频"></a><br>
@@ -1075,6 +1094,8 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <a href="https://x.com/JaviMGomez">@JaviMGomez</a>
 <br><a href="https://x.com/JaviMGomez/status/2131823813650252206">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kayana-hana-030747"></a>
 <a href="https://x.com/kayana_hana/status/2131728708256030747"><img src="https://pbs.twimg.com/amplify_video_thumb/2131726697015975936/img/b1v7dQkAaeX71vuJ.jpg" width="240" alt="又一支用 Astra 做的音乐视频"></a><br>
@@ -1093,8 +1114,6 @@ Astra 做的又一支音乐视频，约 5 分 18 秒。<br>
 <a href="https://x.com/Xiemaimai610">@Xiemaimai610</a>
 <br><a href="https://x.com/Xiemaimai610/status/2131628662210625635">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aishashok14-346063"></a>
 <a href="https://x.com/aishashok14/status/2131950782006346063"><img src="https://pbs.twimg.com/amplify_video_thumb/2131950707410694145/img/sfjCttlXnuWzoCPG.jpg" width="240" alt="意大利慢生活与知更鸟动画短片"></a><br>
@@ -1104,6 +1123,8 @@ Astra 做的又一支音乐视频，约 5 分 18 秒。<br>
 <a href="https://x.com/aishashok14">@aishashok14</a>
 <br><a href="https://x.com/aishashok14/status/2131950782006346063">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="deeen-codes-497183"></a>
 <a href="https://x.com/Deeen_Codes/status/2131997263962497183"><img src="https://pbs.twimg.com/amplify_video_thumb/2131807198258860032/img/LVdyuVmaO-VJJ644.jpg" width="240" alt="一段两分钟的演示视频"></a><br>
@@ -1122,8 +1143,6 @@ Astra 做的又一支音乐视频，约 5 分 18 秒。<br>
 <a href="https://x.com/is_r05">@is_r05</a>
 <br><a href="https://x.com/is_r05/status/2131931023441322185">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kamepee-7-642785"></a>
 <a href="https://x.com/kamepee_7/status/2131955474874642785"><img src="https://pbs.twimg.com/amplify_video_thumb/2131949081132228608/img/JZ07_k3b6CGEFiF_.jpg" width="240" alt="带安魂曲配乐的太空歌剧舰队炮战"></a><br>
@@ -1133,6 +1152,8 @@ Astra 做的又一支音乐视频，约 5 分 18 秒。<br>
 <a href="https://x.com/kamepee_7">@kamepee_7</a>
 <br><a href="https://x.com/kamepee_7/status/2131955474874642785">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="leviwoyun-339292"></a>
 <a href="https://x.com/Leviwoyun/status/2132005405442339292"><img src="https://pbs.twimg.com/amplify_video_thumb/2132004737587511296/img/veNZ9dMewoWws8Ce.jpg" width="240" alt="宁波 Grok Bot 线下聚会宣传片"></a><br>
@@ -1143,43 +1164,22 @@ Astra 做的又一支音乐视频，约 5 分 18 秒。<br>
 <br><a href="https://x.com/Leviwoyun/status/2132005405442339292">原帖</a> · 2026-12-13
 </td>
 <td width="33%" valign="top">
-<a id="basakzsy-784820"></a>
-<a href="https://x.com/basakzsy/status/2131522115836784820"><img src="https://pbs.twimg.com/amplify_video_thumb/2131521496610680832/img/zDFnykStD1IErsLX.jpg" width="240" alt="在自己谱的曲子里滑板的毛绒仓鼠"></a><br>
-<b><a href="https://x.com/basakzsy/status/2131522115836784820">在自己谱的曲子里滑板的毛绒仓鼠</a></b><br>
-从零雕出、有真实毛发并绑定骨骼的仓鼠，在迷你滑板公园里随模型自谱的音乐做动作；作者说用了 10 分钟。<br>
-<sub>A hamster sculpted from scratch with fur strands, rigged, in a mini skatepark, doing tricks to music the model composed; the author says it took 10 minutes.</sub><br>
-<a href="https://x.com/basakzsy">@basakzsy</a>
-<br><a href="https://x.com/basakzsy/status/2131522115836784820">原帖</a> · 2026-12-11
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="eliushq-000041"></a>
-<a href="https://x.com/EliusHQ/status/2131493996921000041"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487721663164416/img/psuBLu0h9BiiKuvY.jpg" width="240" alt="Astra 做的一分钟动画视频"></a><br>
-<b><a href="https://x.com/EliusHQ/status/2131493996921000041">Astra 做的一分钟动画视频</a></b><br>
-一段 1 分钟视频，用 Astra 做成；作者曾卖掉动画 YouTube 频道，称这说明自己没选错，帖子没描述内容。<br>
-<sub>A one-minute video made with Astra; the author, who sold animation YouTube channels, says it shows why they're doing fine, and the post doesn't describe the content.</sub><br>
-<a href="https://x.com/EliusHQ">@EliusHQ</a>
-<br><a href="https://x.com/EliusHQ/status/2131493996921000041">原帖</a> · 2026-12-11
+<a id="the_cozydev-823105"></a>
+<a href="https://x.com/The_CozyDev/status/2133630352769823105"><img src="https://pbs.twimg.com/amplify_video_thumb/2133630117654011904/img/MNwEcc8BW_2SdjG-.jpg" width="240" alt="Orbit：关于想法如何形成的短片"></a><br>
+<b><a href="https://x.com/The_CozyDev/status/2133630352769823105">Orbit：关于想法如何形成的短片</a></b><br>
+Orbit 是一部关于想法如何形成的短片，用 Codex 和 Blender（Astra 6.3）从一个提示词生成。<br>
+<sub>Orbit, a short film about how ideas are formed, made with Codex and Blender using Astra 6.3 from one prompt.</sub><br>
+<a href="https://x.com/The_CozyDev">@The_CozyDev</a>
+<br><a href="https://x.com/The_CozyDev/status/2133630352769823105">原帖</a> · 2026-12-17
 </td>
 <td width="33%" valign="top">
-<a id="sound4movement-866493"></a>
-<a href="https://x.com/sound4movement/status/2131478929831866493"><img src="https://pbs.twimg.com/amplify_video_thumb/2131478703473606657/img/P_4MJ2SHn6TeAwCe.jpg" width="240" alt="一人合唱团、钢琴与 Astra"></a><br>
-<b><a href="https://x.com/sound4movement/status/2131478929831866493">一人合唱团、钢琴与 Astra</a></b><br>
-一段 2 分钟的作品，结合了作者自己声音组成的合唱、钢琴演奏和 GPT-6.3 Astra。<br>
-<sub>A 2-minute piece combining a choir of the author's own voice, the author on piano, and GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/sound4movement">@sound4movement</a>
-<br><a href="https://x.com/sound4movement/status/2131478929831866493">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="aihonobono2023-818619"></a>
-<a href="https://x.com/aihonobono2023/status/2131856626298818619"><img src="https://pbs.twimg.com/amplify_video_thumb/2131762635964334080/img/OVYt279MU2wz8EP4.jpg" width="240" alt="ACE Music 做的 Shoegaze 曲目"></a><br>
-<b><a href="https://x.com/aihonobono2023/status/2131856626298818619">ACE Music 做的 Shoegaze 曲目</a></b><br>
-一首约 2.5 分钟的 Shoegaze 曲目；作者说开了自动设计、关了自动配乐，副歌强调高音人声时容易偏向日本摇滚。<br>
-<sub>A 2.5-minute shoegaze track; the author says auto-design was on and auto-score off, and that stressing high vocals in the chorus pushed it toward J-rock.</sub><br>
-<a href="https://x.com/aihonobono2023">@aihonobono2023</a>
-<br><a href="https://x.com/aihonobono2023/status/2131856626298818619">原帖</a> · 2026-12-12
-<details><summary>提示词</summary><p>Each vocal phrase hangs in the silence, answered by distant slide guitar and a much quieter second harmony.</p></details>
+<a id="dnyanpipasu-259464"></a>
+<a href="https://x.com/dnyanpipasu/status/2133788534960259464"><img src="https://pbs.twimg.com/amplify_video_thumb/2133785975172337664/img/YcV2CS0u7SeYVm2s.jpg" width="240" alt="《权力的游戏》风格的浦那片头"></a><br>
+<b><a href="https://x.com/dnyanpipasu/status/2133788534960259464">《权力的游戏》风格的浦那片头</a></b><br>
+一段《权力的游戏》风格的浦那城市片头，用 GPT 6.3 Astra 和 Blender 制作。<br>
+<sub>A Game of Thrones style opening sequence for the city of Pune, made with GPT 6.3 Astra and Blender.</sub><br>
+<a href="https://x.com/dnyanpipasu">@dnyanpipasu</a>
+<br><a href="https://x.com/dnyanpipasu/status/2133788534960259464">原帖</a> · 2026-12-18
 </td>
 </tr>
 </table>

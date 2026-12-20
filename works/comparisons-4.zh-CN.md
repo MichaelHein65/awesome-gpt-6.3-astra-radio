@@ -4,7 +4,7 @@
 
 同一任务、多个模型的对照。
 
-共 398 条。本页 38 条。
+共 400 条。本页 40 条。
 
 [上一页](comparisons-3.zh-CN.md) · 4 / 4 · [English](comparisons-4.md)
 
@@ -374,6 +374,26 @@ GPT-6.2 Astra 与 GPT-6.3 Astra 的 9 秒并列对比，纯代码制作；作者
 <br><a href="https://x.com/sjparthi93/status/2130983806022873317">原帖</a> · 2026-12-10
 </td>
 <td width="33%" valign="top">
+<a id="ankitamenonsays-309311"></a>
+<a href="https://x.com/AnkitaMenonSays/status/2134024960146309311"><img src="https://pbs.twimg.com/amplify_video_thumb/2134024795436027904/img/XaylXtz_dSUd-czX.jpg" width="240" alt="Claude Fable 5.2 与 GPT 6.3 Astra 的 404 页面对比"></a><br>
+<b><a href="https://x.com/AnkitaMenonSays/status/2134024960146309311">Claude Fable 5.2 与 GPT 6.3 Astra 的 404 页面对比</a></b><br>
+用完全相同的提示词，对比 Claude Fable 5.2 和 GPT 6.3 Astra 生成的 404 错误页面。<br>
+<sub>A comparison of 404 error pages made by Claude Fable 5.2 and GPT 6.3 Astra from the exact same prompt.</sub><br>
+<a href="https://x.com/AnkitaMenonSays">@AnkitaMenonSays</a>
+<br><a href="https://x.com/AnkitaMenonSays/status/2134024960146309311">原帖</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="aryan_mud-883414"></a>
+<a href="https://x.com/aryan_mud/status/2134062873894883414"><img src="https://pbs.twimg.com/amplify_video_thumb/2134062744852672512/img/_6kqymCZzr0e4r_x.jpg" width="240" alt="Fable 5.2 与 GPT-6.3 Astra 国际象棋对局"></a><br>
+<b><a href="https://x.com/aryan_mud/status/2134062873894883414">Fable 5.2 与 GPT-6.3 Astra 国际象棋对局</a></b><br>
+Fable 5.2 high 与 GPT-6.3 Astra high 的国际象棋对局，每步由 Stockfish 评分并记录花费，Fable 在第 56 步将死获胜。<br>
+<sub>A chess match between Fable 5.2 high and GPT-6.3 Astra high, with every move graded by Stockfish and the money spent recorded; Fable won by checkmate on move 56.</sub><br>
+<a href="https://x.com/aryan_mud">@aryan_mud</a>
+<br><a href="https://x.com/aryan_mud/status/2134062873894883414">原帖</a> · 2026-12-18
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="marek_dubovsky-888514"></a>
 <a href="https://x.com/Marek_Dubovsky/status/2133721943517888514"><img src="https://pbs.twimg.com/amplify_video_thumb/2133721918549192704/img/Ul88KcDRbjAamzIW.jpg" width="240" alt="一条提示词生成的可玩 3D 浏览器城市"></a><br>
 <b><a href="https://x.com/Marek_Dubovsky/status/2133721943517888514">一条提示词生成的可玩 3D 浏览器城市</a></b><br>
@@ -382,6 +402,7 @@ GPT-6.3 Astra 用一条提示词生成、经过 80 轮后续修改的可玩 3D �
 <a href="https://x.com/Marek_Dubovsky">@Marek_Dubovsky</a>
 <br><a href="https://x.com/Marek_Dubovsky/status/2133721943517888514">原帖</a> · <a href="https://dubovskylabs.com/gta-benchmark/index.html">演示</a> · 2026-12-18
 </td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

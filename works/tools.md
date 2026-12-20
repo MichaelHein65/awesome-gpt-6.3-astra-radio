@@ -4,7 +4,7 @@
 
 Clients, SDKs, and integrations.
 
-13 works. This page shows 13.
+20 works. This page shows 20.
 
 <table>
 <tr>
@@ -18,6 +18,15 @@ Humanoit is an MIT-licensed, browser-based human character builder with anatomy 
 <br><a href="https://x.com/azakhary/status/2133222828396724334">Post</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="andrewmason-268396"></a>
+<a href="https://x.com/andrewmason/status/2133964453444268396"><img src="https://pbs.twimg.com/amplify_video_thumb/2133964245897543686/img/23w7uuZS3kFblw-9.jpg" width="240" alt="An iPad app for chamber music practice"></a><br>
+<b><a href="https://x.com/andrewmason/status/2133964453444268396">An iPad app for chamber music practice</a></b><br>
+An iPad app for pianists to practice chamber music and sight reading, made with Astra 6.3, with a thread on how it was built.<br>
+<sub>一个给钢琴家练习室内乐和视奏的 iPad 应用，用 Astra 6.3 制作，帖子串里介绍了制作过程。</sub><br>
+<a href="https://x.com/andrewmason">@andrewmason</a>
+<br><a href="https://x.com/andrewmason/status/2133964453444268396">Post</a> · <a href="https://apps.apple.com/us/app/classical-piano-play-along/id6847455158">Demo</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
 <a id="beyondctx-368430"></a>
 <a href="https://x.com/BeyondCtx/status/2132664442106368430"><img src="https://pbs.twimg.com/amplify_video_thumb/2132578542668136448/img/YO_wQYEudnn1W70d.jpg" width="240" alt="live2D-creator, a skill that turns an illustration into a Live2D model"></a><br>
 <b><a href="https://x.com/BeyondCtx/status/2132664442106368430">live2D-creator, a skill that turns an illustration into a Live2D model</a></b><br>
@@ -25,6 +34,26 @@ An open-source Agent Skill, live2D-creator, that helps GPT-6.3 Astra plan layers
 <sub>开源 Agent Skill「live2D-creator」，帮助 GPT-6.3 Astra 从一张插画规划分层、拆分图层并建立初始 Live2D 绑定，示例是一个会眨眼的龙娘模型。</sub><br>
 <a href="https://x.com/BeyondCtx">@BeyondCtx</a>
 <br><a href="https://x.com/BeyondCtx/status/2132664442106368430">Post</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="cyphrgm-601676"></a>
+<a href="https://x.com/CyphrGM/status/2133899848172601676"><img src="https://pbs.twimg.com/media/HZ0imcWWAAALFC1.jpg" width="240" alt="A local trading terminal"></a><br>
+<b><a href="https://x.com/CyphrGM/status/2133899848172601676">A local trading terminal</a></b><br>
+A trading terminal built with Astra 6.3 that runs locally, with Astra in the background offering insights.<br>
+<sub>一个用 Astra 6.3 制作、在本地运行的交易终端，后台由 Astra 提供分析。</sub><br>
+<a href="https://x.com/CyphrGM">@CyphrGM</a>
+<br><a href="https://x.com/CyphrGM/status/2133899848172601676">Post</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="hakimieiqbal-457941"></a>
+<a href="https://x.com/hakimieiqbal/status/2133897369737457941"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133897339282542592/pu/img/AFZPVwUVtn50AGqt.jpg" width="240" alt="A prompt-driven music mashup studio"></a><br>
+<b><a href="https://x.com/hakimieiqbal/status/2133897369737457941">A prompt-driven music mashup studio</a></b><br>
+An interactive music production studio built with GPT-6.3 Astra, with 8 tracks, mute and solo, version history and WAV export, where the arrangement can be edited in natural langu…<br>
+<sub>一个用 GPT-6.3 Astra 制作的互动音乐制作工作室，有 8 条音轨、静音和独奏、版本历史和 WAV 导出，可以用自然语言修改编曲。</sub><br>
+<a href="https://x.com/hakimieiqbal">@hakimieiqbal</a>
+<br><a href="https://x.com/hakimieiqbal/status/2133897369737457941">Post</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
 <a id="xinyao27-278435"></a>
@@ -37,6 +66,15 @@ AtAt 2.7, built with GPT-6.3 Astra and rebuilt natively on AppKit, brings Claude
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a id="codewithoreanu-026130"></a>
+<a href="https://x.com/codewithoreanu/status/2133941003489026130"><img src="https://pbs.twimg.com/amplify_video_thumb/2133940981804277761/img/eqnvhVf4-M76GlJi.jpg" width="240" alt="A site that turns any website into a 3D game"></a><br>
+<b><a href="https://x.com/codewithoreanu/status/2133941003489026130">A site that turns any website into a 3D game</a></b><br>
+A website built with GPT-6.3 Astra that turns any website into a playable 3D game.<br>
+<sub>一个用 GPT-6.3 Astra 制作的网站，可以把任意网站变成可玩的 3D 游戏。</sub><br>
+<a href="https://x.com/codewithoreanu">@codewithoreanu</a>
+<br><a href="https://x.com/codewithoreanu/status/2133941003489026130">Post</a> · 2026-12-18
+</td>
 <td width="33%" valign="top">
 <a id="a-fable-of-codexes"></a>
 <p><em>No still preview</em></p>
@@ -55,6 +93,8 @@ An Antigravity skill that runs the local Codex CLI as a sandboxed worker, using 
 @lbc9168
 <br><a href="https://github.com/lbc9168/antigravity-codex-worker">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="chatgpt"></a>
 <p><em>No still preview</em></p>
@@ -64,8 +104,6 @@ The launch post says GPT-6.3 Astra is rolling out here for Plus, Pro, Business, 
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chatgpt-codex"></a>
 <p><em>No still preview</em></p>
@@ -84,6 +122,8 @@ A text-to-Manim pipeline for math and physics animations; its GPT‑6.3 Astra pa
 @HarleyCoops
 <br><a href="https://github.com/HarleyCoops/Math-To-Manim">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="openai-codex-cli"></a>
 <p><em>No still preview</em></p>
@@ -93,8 +133,6 @@ OpenAI’s open-source coding agent; from release 0.177.3 its default model is G
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://github.com/openai/codex">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="openai-node"></a>
 <p><em>No still preview</em></p>
@@ -113,6 +151,8 @@ Official Python SDK used in the API examples.<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-python">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rezait00-agent-demos"></a>
 <p><em>No still preview</em></p>
@@ -122,8 +162,6 @@ Fixed prompts for coding agents and each model’s full output (HTML, video, not
 @RezAIT00
 <br><a href="https://github.com/RezAIT00/agent-demos">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="codex-cli-0-177-3"></a>
 <p><em>No still preview</em></p>
@@ -133,7 +171,35 @@ Release notes: GPT-6.3 Astra becomes the default model in the bundled catalog, a
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/codex/releases/tag/rust-v0.177.3">Post</a> · 2026-12-11
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="herozazhang-265482"></a>
+<a href="https://x.com/HerozaZhang/status/2133878849872265482"><img src="https://pbs.twimg.com/amplify_video_thumb/2133878657773096960/img/Qbm2t4uBGmKhu2v7.jpg" width="240" alt="An AI agent that plays instruments in code"></a><br>
+<b><a href="https://x.com/HerozaZhang/status/2133878849872265482">An AI agent that plays instruments in code</a></b><br>
+An AI agent built with one Astra 6.3 prompt that plays virtual instruments through code, with 479 sound presets and a real-time visualization of every note.<br>
+<sub>一个用一条 Astra 6.3 提示词做出的 AI 智能体，通过代码演奏虚拟乐器，有 479 个音色预设，并能实时可视化每个音符。</sub><br>
+<a href="https://x.com/HerozaZhang">@HerozaZhang</a>
+<br><a href="https://x.com/HerozaZhang/status/2133878849872265482">Post</a> · 2026-12-18
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="meowtastic77547-280272"></a>
+<a href="https://x.com/Meowtastic77547/status/2133879975820280272"><img src="https://pbs.twimg.com/amplify_video_thumb/2133395305257451520/img/-G-qjXlEri8434Sg.jpg" width="240" alt="Meow-O, a desktop cat"></a><br>
+<b><a href="https://x.com/Meowtastic77547/status/2133879975820280272">Meow-O, a desktop cat</a></b><br>
+Meow-O, a 3D cat on the Windows desktop whose model was made with GPT-6.3 Astra in Codex, running in DeepSeek Harness without an API key.<br>
+<sub>Meow-O 是一只 Windows 桌面 3D 猫咪，模型用 GPT-6.3 Astra 在 Codex 中制作，运行在 DeepSeek Harness 上，不需要 API key。</sub><br>
+<a href="https://x.com/Meowtastic77547">@Meowtastic77547</a>
+<br><a href="https://x.com/Meowtastic77547/status/2133879975820280272">Post</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="otheomiranda-076409"></a>
+<a href="https://x.com/oTheomiranda/status/2133992400444076409"><img src="https://pbs.twimg.com/amplify_video_thumb/2133991934049865728/img/UshkiBG5Hgu5EsDN.jpg" width="240" alt="Motion Studio, a 2D/3D motion design app"></a><br>
+<b><a href="https://x.com/oTheomiranda/status/2133992400444076409">Motion Studio, a 2D/3D motion design app</a></b><br>
+Motion Studio, a 2D/3D motion design app built with GPT-6.3 Astra, for animating with code, tweaking parameters, opening Blender projects and exporting to After Effects.<br>
+<sub>Motion Studio 是用 GPT-6.3 Astra 制作的 2D/3D 动效设计应用，可以用代码做动画、调整参数、打开 Blender 项目并导出到 After Effects。</sub><br>
+<a href="https://x.com/oTheomiranda">@oTheomiranda</a>
+<br><a href="https://x.com/oTheomiranda/status/2133992400444076409">Post</a> · 2026-12-18
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
