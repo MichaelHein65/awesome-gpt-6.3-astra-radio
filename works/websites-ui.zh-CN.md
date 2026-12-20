@@ -4,7 +4,7 @@
 
 网页、界面和前端。
 
-共 103 条。本页 103 条。
+共 105 条。本页 105 条。
 
 <table>
 <tr>
@@ -303,6 +303,15 @@ GPT-6.3 Astra（路由）做的一只果冻质感鱿鱼，用时 13 分钟、花
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="dotey-224419"></a>
+<a href="https://x.com/dotey/status/2134194673623224419"><img src="https://pbs.twimg.com/amplify_video_thumb/2134194463194988544/img/NrX2BRx8VdxmVJza.jpg" width="240" alt="协作视频剪辑工具 Cutroom 原型"></a><br>
+<b><a href="https://x.com/dotey/status/2134194673623224419">协作视频剪辑工具 Cutroom 原型</a></b><br>
+GPT-6.3 Astra 分析 OpenAI 内部协作视频剪辑工具 Cutroom 的演示视频后做出的原型。<br>
+<sub>A prototype of Cutroom, OpenAI's internal collaborative video editing tool, built by GPT-6.3 Astra after analyzing a demo video of it.</sub><br>
+<a href="https://x.com/dotey">@dotey</a>
+<br><a href="https://x.com/dotey/status/2134194673623224419">原帖</a> · <a href="https://openartifacts.net/a/llilpd7lcn1wnl88gdl2">演示</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
 <a id="nayuengin-068393"></a>
 <a href="https://x.com/nayuengin/status/2131523629599068393"><img src="https://pbs.twimg.com/amplify_video_thumb/2131523162789806080/img/ObDseBuHtdUXarFm.jpg" width="240" alt="当场生成的八种不同网站"></a><br>
 <b><a href="https://x.com/nayuengin/status/2131523629599068393">当场生成的八种不同网站</a></b><br>
@@ -320,6 +329,8 @@ GPT-6.3 Astra（路由）做的一只果冻质感鱿鱼，用时 13 分钟、花
 <a href="https://x.com/koppkev">@koppkev</a>
 <br><a href="https://x.com/koppkev/status/2131738767455387987">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="korodesign-154175"></a>
 <a href="https://x.com/korodesign/status/2131712937610154175"><img src="https://pbs.twimg.com/amplify_video_thumb/2131712649859846144/img/cXDl_vb5lATxfZ9M.jpg" width="240" alt="证明 3D 全由代码建模的可操作网站"></a><br>
@@ -329,8 +340,6 @@ GPT-6.3 Astra（路由）做的一只果冻质感鱿鱼，用时 13 分钟、花
 <a href="https://x.com/korodesign">@korodesign</a>
 <br><a href="https://x.com/korodesign/status/2131712937610154175">原帖</a> · <a href="https://hand-lyart.vercel.app/">演示</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="yamachan-ai-log-783556"></a>
 <a href="https://x.com/yamachan_ai_log/status/2131730963973783556"><img src="https://pbs.twimg.com/amplify_video_thumb/2131730627049435136/img/9gHqThLEZh6p0KZf.jpg" width="240" alt="把商业模式做成 HTML 幻灯片"></a><br>
@@ -349,6 +358,8 @@ GPT-6.3 Astra（路由）做的一只果冻质感鱿鱼，用时 13 分钟、花
 <a href="https://x.com/titepommee">@titepommee</a>
 <br><a href="https://x.com/titepommee/status/2132871345281126519">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kplikethebird-842345"></a>
 <a href="https://x.com/kplikethebird/status/2131467795992842345"><img src="https://pbs.twimg.com/amplify_video_thumb/2131465825940869120/img/hwyeFQ-1tEWM7llQ.jpg" width="240" alt="经多轮反馈打磨的交互式导览"></a><br>
@@ -358,8 +369,6 @@ GPT-6.3 Astra（路由）做的一只果冻质感鱿鱼，用时 13 分钟、花
 <a href="https://x.com/kplikethebird">@kplikethebird</a>
 <br><a href="https://x.com/kplikethebird/status/2131467795992842345">原帖</a> · <a href="https://every.to/vibe-check/gpt-6-3">演示</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="iamtanzil-944398"></a>
 <a href="https://x.com/iamtanzil_/status/2131976786556944398"><img src="https://pbs.twimg.com/amplify_video_thumb/2131976420545138688/img/hXwMn6ZtMF5JphO1.jpg" width="240" alt="Astra 加 GPT Image 2.6 做的网页设计"></a><br>
@@ -378,6 +387,8 @@ GPT-6.3 Astra（路由）做的一只果冻质感鱿鱼，用时 13 分钟、花
 <a href="https://x.com/heyyashd">@heyyashd</a>
 <br><a href="https://x.com/heyyashd/status/2131550243976298762">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="finiyang-685831"></a>
 <p><em>无静帧预览</em></p>
@@ -387,8 +398,6 @@ GPT-6.3 Astra（路由）做的一只果冻质感鱿鱼，用时 13 分钟、花
 <a href="https://x.com/FiniYang">@FiniYang</a>
 <br><a href="https://x.com/FiniYang/status/2130657478895685831">原帖</a> · 2026-12-09
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="korodesign-515530"></a>
 <a href="https://x.com/korodesign/status/2131700335127515530"><img src="https://pbs.twimg.com/amplify_video_thumb/2131699615020023808/img/1xaqW_X7rKkLJgdb.jpg" width="240" alt="拆分图片并在 Three.js 里做成 2.5D"></a><br>
@@ -407,6 +416,8 @@ GPT-6.3 Astra（路由）做的一只果冻质感鱿鱼，用时 13 分钟、花
 <a href="https://x.com/0xGoldTooth">@0xGoldTooth</a>
 <br><a href="https://x.com/0xGoldTooth/status/2131722422487257495">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mirochill-256878"></a>
 <a href="https://x.com/mirochill/status/2129626507878256878"><img src="https://pbs.twimg.com/amplify_video_thumb/2129626442589761536/img/VmIgY5c3z7Bw4x9H.jpg" width="240" alt="展示改掉设计俗套的界面"></a><br>
@@ -416,8 +427,6 @@ GPT-6.3 Astra（路由）做的一只果冻质感鱿鱼，用时 13 分钟、花
 <a href="https://x.com/mirochill">@mirochill</a>
 <br><a href="https://x.com/mirochill/status/2129626507878256878">原帖</a> · 2026-12-06
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="korodesign-563099"></a>
 <a href="https://x.com/korodesign/status/2132026382838563099"><img src="https://pbs.twimg.com/amplify_video_thumb/2132016624140255232/img/hoSCc0ZetA25Dr8N.jpg" width="240" alt="可下载的印刷 PNG 与 3D 网页"></a><br>
@@ -436,6 +445,8 @@ GPT-6.3 Astra（路由）做的一只果冻质感鱿鱼，用时 13 分钟、花
 <a href="https://x.com/argofowl">@argofowl</a>
 <br><a href="https://x.com/argofowl/status/2131763221208195549">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="animatesyukifan-124825"></a>
 <a href="https://x.com/AnimatesYukiFan/status/2132052630994124825"><img src="https://pbs.twimg.com/amplify_video_thumb/2132052590515081217/img/oslF98QWK1QXdHiD.jpg" width="240" alt="根据一张角色设定图做的作品"></a><br>
@@ -445,8 +456,6 @@ GPT-6.3 Astra（路由）做的一只果冻质感鱿鱼，用时 13 分钟、花
 <a href="https://x.com/AnimatesYukiFan">@AnimatesYukiFan</a>
 <br><a href="https://x.com/AnimatesYukiFan/status/2132052630994124825">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="798145343h-185993"></a>
 <a href="https://x.com/798145343h/status/2131646396684185993"><img src="https://pbs.twimg.com/amplify_video_thumb/2131646071264976896/img/Uou-9y7-waqpCAIx.jpg" width="240" alt="十分钟做完的 3D 网页"></a><br>
@@ -465,6 +474,8 @@ GPT-6.3 Astra（路由）做的一只果冻质感鱿鱼，用时 13 分钟、花
 <a href="https://x.com/efferdco">@efferdco</a>
 <br><a href="https://x.com/efferdco/status/2131660952089350586">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="wjayesh-624943"></a>
 <a href="https://x.com/wjayesh/status/2131717450521624943"><img src="https://pbs.twimg.com/amplify_video_thumb/2131647284911988736/img/m_tFDZ2f12KA-xEx.jpg" width="240" alt="Codex Mac 应用里的语气可视化工具"></a><br>
@@ -474,8 +485,6 @@ GPT-6.3 Astra（路由）做的一只果冻质感鱿鱼，用时 13 分钟、花
 <a href="https://x.com/wjayesh">@wjayesh</a>
 <br><a href="https://x.com/wjayesh/status/2131717450521624943">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aziz4ai-790589"></a>
 <a href="https://x.com/aziz4ai/status/2131865731641790589"><img src="https://pbs.twimg.com/amplify_video_thumb/2131865557129416704/img/7XM3cxgxW0_IRRzz.jpg" width="240" alt="通过 Halaiapp MCP 做的界面动效"></a><br>
@@ -494,6 +503,8 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/uncle_render">@uncle_render</a>
 <br><a href="https://x.com/uncle_render/status/2131906169057034550">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="dex-ion10-212155"></a>
 <a href="https://x.com/DEX_ion10/status/2131776447220212155"><img src="https://pbs.twimg.com/amplify_video_thumb/2131775956939591680/img/Hhy8B8YcEcl-uyrG.jpg" width="240" alt="求职作品集的演示视频"></a><br>
@@ -503,8 +514,6 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/DEX_ion10">@DEX_ion10</a>
 <br><a href="https://x.com/DEX_ion10/status/2131776447220212155">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="clairevo-083497"></a>
 <a href="https://x.com/clairevo/status/2131523754757083497"><img src="https://pbs.twimg.com/amplify_video_thumb/2131523161292480512/img/3iBy5b2-IouHffCA.jpg" width="240" alt="打字机写作应用的节日版更新"></a><br>
@@ -523,6 +532,8 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/mylifcc">@mylifcc</a>
 <br><a href="https://x.com/mylifcc/status/2131484160024010801">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hamerti015-352275"></a>
 <a href="https://x.com/Hamerti015/status/2131943395677352275"><img src="https://pbs.twimg.com/amplify_video_thumb/2131941867470131200/img/hHvIK6PVL_HRPaYC.jpg" width="240" alt="3D 元素与 UI 动画混合的动效"></a><br>
@@ -532,8 +543,6 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/Hamerti015">@Hamerti015</a>
 <br><a href="https://x.com/Hamerti015/status/2131943395677352275">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="uru9un-828793"></a>
 <a href="https://x.com/uru9un/status/2131928179283828793"><img src="https://pbs.twimg.com/amplify_video_thumb/2131928139895054336/img/Q-5RFSDBZ2bcVmE9.jpg" width="240" alt="几乎瞬间做出的网页"></a><br>
@@ -552,6 +561,8 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/dantioxidants">@dantioxidants</a>
 <br><a href="https://x.com/dantioxidants/status/2133628816983498819">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="gabrielchua-829262"></a>
 <a href="https://x.com/gabrielchua/status/2131484369860829262"><img src="https://pbs.twimg.com/amplify_video_thumb/2131484028125736960/img/cVGYphIPyQfUrjtZ.jpg" width="240" alt="全部用代码渲染图像的幻灯片"></a><br>
@@ -561,8 +572,6 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/gabrielchua">@gabrielchua</a>
 <br><a href="https://x.com/gabrielchua/status/2131484369860829262">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="halukik-0520-266859"></a>
 <a href="https://x.com/halukik_0520/status/2131645414378266859"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131645177072955392/pu/img/wHCuueFZOKZ3ugeQ.jpg" width="240" alt="没有任何图片的虚构唱片机网站"></a><br>
@@ -581,6 +590,8 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/HamidoAI1">@HamidoAI1</a>
 <br><a href="https://x.com/HamidoAI1/status/2132023585313030426">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="maybeflorent-687374"></a>
 <a href="https://x.com/MaybeFlorent/status/2131864746462687374"><img src="https://pbs.twimg.com/amplify_video_thumb/2131863898521268224/img/Dli-nGoX8C7uJ81A.jpg" width="240" alt="把几个互动网站构想做成演示"></a><br>
@@ -590,8 +601,6 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/MaybeFlorent">@MaybeFlorent</a>
 <br><a href="https://x.com/MaybeFlorent/status/2131864746462687374">原帖</a> · <a href="https://supply.madebyoversight.com/sections">演示</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vercantez-450201"></a>
 <a href="https://x.com/Vercantez/status/2133592369295450201"><img src="https://pbs.twimg.com/amplify_video_thumb/2133591869661560833/img/FWD5RSNtE2X0DZo-.jpg" width="240" alt="用房源照片生成虚拟看房的应用"></a><br>
@@ -610,6 +619,8 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/beingsalluu">@beingsalluu</a>
 <br><a href="https://x.com/beingsalluu/status/2132126915951821162">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="melvynx-258518"></a>
 <a href="https://x.com/melvynx/status/2131641998499258518"><img src="https://pbs.twimg.com/amplify_video_thumb/2131641954693980160/img/RQGd1m7aCnl6ZW0v.jpg" width="240" alt="一次不太成功的落地页尝试"></a><br>
@@ -619,8 +630,6 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/melvynx">@melvynx</a>
 <br><a href="https://x.com/melvynx/status/2131641998499258518">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="motionsitesai-935849"></a>
 <a href="https://x.com/motionsitesai/status/2131961075012935849"><img src="https://pbs.twimg.com/amplify_video_thumb/2131961028099678208/img/c0k0Bzto4m9BNXoh.jpg" width="240" alt="一条提示词做出的网站动效"></a><br>
@@ -639,6 +648,8 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/yasirahmadnoori">@yasirahmadnoori</a>
 <br><a href="https://x.com/yasirahmadnoori/status/2131976038150291813">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="akshitvrma-043626"></a>
 <a href="https://x.com/AkshitVrma/status/2132106679903043626"><img src="https://pbs.twimg.com/amplify_video_thumb/2132106628875145216/img/6qmDl3NOBI2jJ81Q.jpg" width="240" alt="30 分钟给应用做的落地页"></a><br>
@@ -648,8 +659,6 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/AkshitVrma">@AkshitVrma</a>
 <br><a href="https://x.com/AkshitVrma/status/2132106679903043626">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="uniuni2923-775721"></a>
 <a href="https://x.com/UniUni2923/status/2131939057093775721"><img src="https://pbs.twimg.com/amplify_video_thumb/2131938118932779008/img/gUVTckShs4sFQ7mV.jpg" width="240" alt="辅助 AI 绘图与发 X 的应用"></a><br>
@@ -668,6 +677,8 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/nestymee">@nestymee</a>
 <br><a href="https://x.com/nestymee/status/2131709138287911276">原帖</a> · <a href="https://www.aesty.ai/">演示</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="techyaizen-209535"></a>
 <a href="https://x.com/TechyAizen/status/2133568548849209535"><img src="https://pbs.twimg.com/amplify_video_thumb/2133568525713416193/img/VYA8fT0IRi_qbthi.jpg" width="240" alt="匿名陌生人聊天网站"></a><br>
@@ -677,8 +688,6 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/TechyAizen">@TechyAizen</a>
 <br><a href="https://x.com/TechyAizen/status/2133568548849209535">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="iamtanzil-719742"></a>
 <a href="https://x.com/iamtanzil_/status/2131790682897719742"><img src="https://pbs.twimg.com/amplify_video_thumb/2131754084520894464/img/Df1ZPow0qFp7T98-.jpg" width="240" alt="Bruno Simon 风格的互动 3D 作品集"></a><br>
@@ -697,6 +706,8 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/ImagineArt_X">@ImagineArt_X</a>
 <br><a href="https://x.com/ImagineArt_X/status/2131854470166491402">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ldt0545-981345"></a>
 <a href="https://x.com/LDT0545/status/2131484394556981345"><img src="https://pbs.twimg.com/amplify_video_thumb/2131483668686241792/img/_atmYeq5fuodIFMU.jpg" width="240" alt="一段网页设计演示"></a><br>
@@ -706,8 +717,6 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/LDT0545">@LDT0545</a>
 <br><a href="https://x.com/LDT0545/status/2131484394556981345">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="densitylucky-292058"></a>
 <a href="https://x.com/Densitylucky/status/2131483116158292058"><img src="https://pbs.twimg.com/amplify_video_thumb/2131482770094563328/img/HWgDtoREvtXZ-ayq.jpg" width="240" alt="《星野画室》：重画星云的绘画应用"></a><br>
@@ -727,6 +736,8 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <br><a href="https://x.com/jamesperkins/status/2131577434386391104">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Create me a launch video in the same style and design as Unkey for our private app to app connections.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="veleria-ai-012450"></a>
 <a href="https://x.com/veleria_ai/status/2131737627712012450"><img src="https://pbs.twimg.com/amplify_video_thumb/2131737575702536192/img/5K8zKcfEXs8r0Hk8.jpg" width="240" alt="只给网址就做出的网站"></a><br>
@@ -736,8 +747,6 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/veleria_ai">@veleria_ai</a>
 <br><a href="https://x.com/veleria_ai/status/2131737627712012450">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="duange6099-695421"></a>
 <a href="https://x.com/duange6099/status/2131934507024695421"><img src="https://pbs.twimg.com/amplify_video_thumb/2131934047987535872/img/vmIsP_jyI6fc5GHg.jpg" width="240" alt="改版后的带货页面"></a><br>
@@ -756,6 +765,8 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/nana_ai_diary">@nana_ai_diary</a>
 <br><a href="https://x.com/nana_ai_diary/status/2131954765697307123">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="az1992albert-424331"></a>
 <a href="https://x.com/Az1992Albert/status/2131669387132424331"><img src="https://pbs.twimg.com/amplify_video_thumb/2131666539720089600/img/TjrvKOMK6oNIRaZY.jpg" width="240" alt="由三段屏幕录制做成的视频"></a><br>
@@ -765,8 +776,6 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/Az1992Albert">@Az1992Albert</a>
 <br><a href="https://x.com/Az1992Albert/status/2131669387132424331">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="phatlines-340582"></a>
 <a href="https://x.com/Phatlines_/status/2131725497407340582"><img src="https://pbs.twimg.com/amplify_video_thumb/2131692005411430400/img/_UOC_OQlxHDSk3vB.jpg" width="240" alt="用 Astra 和 Nano Banana 3 做的应用"></a><br>
@@ -785,6 +794,8 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/2201660_arora">@2201660_arora</a>
 <br><a href="https://x.com/2201660_arora/status/2131644974995587560">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="xiaox12xiao-970924"></a>
 <a href="https://x.com/xiaox12xiao/status/2132100646962970924"><img src="https://pbs.twimg.com/amplify_video_thumb/2132099920786329600/img/B26xVkCAlklqBuN0.jpg" width="240" alt="用 pixelcore 技能一句话做的动效"></a><br>
@@ -794,8 +805,6 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/xiaox12xiao">@xiaox12xiao</a>
 <br><a href="https://x.com/xiaox12xiao/status/2132100646962970924">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chddaniel-315179"></a>
 <a href="https://x.com/chddaniel/status/2131518232662315179"><img src="https://pbs.twimg.com/amplify_video_thumb/2131518214689718272/img/tSDhO6uxR8wt-hT4.jpg" width="240" alt="Web to App：把网站变成原生手机应用"></a><br>
@@ -814,6 +823,8 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/Pinsky">@Pinsky</a>
 <br><a href="https://x.com/Pinsky/status/2131491261932867969">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ceddc-707348"></a>
 <a href="https://x.com/ceddc/status/2131723434392707348"><img src="https://pbs.twimg.com/amplify_video_thumb/2131723090543431680/img/8X4V7shwqa6WGk2Z.jpg" width="240" alt="用 WebGL 更新的个人作品集网站"></a><br>
@@ -823,8 +834,6 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/ceddc">@ceddc</a>
 <br><a href="https://x.com/ceddc/status/2131723434392707348">原帖</a> · <a href="https://ceddc.ch/">演示</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="argofowl-451709"></a>
 <a href="https://x.com/argofowl/status/2131509313357451709"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504068271210496/img/VTqqxaQOFxoQHQep.jpg" width="240" alt="不再一眼看出是 GPT 做的网站"></a><br>
@@ -844,6 +853,8 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <br><a href="https://x.com/Jchammond_/status/2131490937201459288">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>build a really fun celebration kind of animation screen for the user</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="buildwahab-471489"></a>
 <a href="https://x.com/Buildwahab/status/2133897874702471489"><img src="https://pbs.twimg.com/amplify_video_thumb/2133895180940189696/img/MYIYr_5JG12xibO6.jpg" width="240" alt="会动起来的故事书"></a><br>
@@ -853,8 +864,6 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/Buildwahab">@Buildwahab</a>
 <br><a href="https://x.com/Buildwahab/status/2133897874702471489">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kureakurea01-000928"></a>
 <a href="https://x.com/kureakurea01/status/2131538314843000928"><img src="https://pbs.twimg.com/amplify_video_thumb/2131538286971895808/img/T3x6FLPWZVcLZtM-.jpg" width="240" alt="射击游戏 UI 与 HUD 套件"></a><br>
@@ -874,6 +883,8 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/michal_gren">@michal_gren</a>
 <br><a href="https://x.com/michal_gren/status/2131531894374166906">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="theadnaankhan-056318"></a>
 <a href="https://x.com/theadnaankhan/status/2131524364034056318"><img src="https://pbs.twimg.com/amplify_video_thumb/2131518199103451136/img/KhHOlQ2kkEcanWNc.jpg" width="240" alt="可交互的壁纸应用"></a><br>
@@ -883,8 +894,6 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/theadnaankhan">@theadnaankhan</a>
 <br><a href="https://x.com/theadnaankhan/status/2131524364034056318">原帖</a> · <a href="https://github.com/adukhan98/aetheria-mac">演示</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ayushkumar82274-570631"></a>
 <a href="https://x.com/AYUSHKUMAR82274/status/2131510756663570631"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510446377295872/img/cCDQRDEQvo4UM9Do.jpg" width="240" alt="可交互的家具店"></a><br>
@@ -903,6 +912,8 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/Phatlines_">@Phatlines_</a>
 <br><a href="https://x.com/Phatlines_/status/2133269197517922749">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="juanjosc-676667"></a>
 <a href="https://x.com/JuanjoSC/status/2131496757951676667"><img src="https://pbs.twimg.com/amplify_video_thumb/2131496068030308352/img/dpCWmMZH_VPOKfC8.jpg" width="240" alt="以帕德尔球为主题的演示"></a><br>
@@ -912,8 +923,6 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/JuanjoSC">@JuanjoSC</a>
 <br><a href="https://x.com/JuanjoSC/status/2131496757951676667">原帖</a> · <a href="https://que-pareja-padel.juanjosc.chatgpt.site/">演示</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xkaiai-808130"></a>
 <a href="https://x.com/0xkaiai/status/2133354571774808130"><img src="https://pbs.twimg.com/amplify_video_thumb/2133354374327898112/img/HWfi4R2puMU0G1Wl.jpg" width="240" alt="一条提示词做出的 3D Supra MK4 网站"></a><br>
@@ -932,6 +941,8 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/engrmejbaahmed">@engrmejbaahmed</a>
 <br><a href="https://x.com/engrmejbaahmed/status/2133367290121121985">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aljndrmrc-454565"></a>
 <a href="https://x.com/aljndrmrc/status/2134004798756454565"><img src="https://pbs.twimg.com/media/HZ2B_XNW0AEm_Eh.jpg" width="240" alt="现实版宝可梦图鉴"></a><br>
@@ -941,8 +952,6 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/aljndrmrc">@aljndrmrc</a>
 <br><a href="https://x.com/aljndrmrc/status/2134004798756454565">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="riottersdesign-118798"></a>
 <a href="https://x.com/riottersdesign/status/2134010786859118798"><img src="https://pbs.twimg.com/amplify_video_thumb/2134010460970135552/img/oXCAQ47KZ1aCA_RK.jpg" width="240" alt="riotthand：摄像头手势控制网站"></a><br>
@@ -961,6 +970,8 @@ riotthand 用 GPT-6.3 Astra 制作，不用鼠标键盘，只用手和摄像头�
 <a href="https://x.com/petlew1">@petlew1</a>
 <br><a href="https://x.com/petlew1/status/2133626054338359647">原帖</a> · <a href="https://getwhoa.app/scrolling">演示</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="poliklot-140272"></a>
 <a href="https://x.com/poliklot/status/2133607289257140272"><img src="https://pbs.twimg.com/amplify_video_thumb/2133607141541834753/img/r232VVUGi93WqJHK.jpg" width="240" alt="带巨大眼睛的作品集网站"></a><br>
@@ -970,8 +981,6 @@ riotthand 用 GPT-6.3 Astra 制作，不用鼠标键盘，只用手和摄像头�
 <a href="https://x.com/poliklot">@poliklot</a>
 <br><a href="https://x.com/poliklot/status/2133607289257140272">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tripaw_eth-454827"></a>
 <a href="https://x.com/tripaw_eth/status/2133363422016454827"><img src="https://pbs.twimg.com/amplify_video_thumb/2133362921497583616/img/V_iDHulBaaYmRAib.jpg" width="240" alt="《鹤汀·琉璃宫》：可以走进去的中式画卷"></a><br>
@@ -990,6 +999,8 @@ riotthand 用 GPT-6.3 Astra 制作，不用鼠标键盘，只用手和摄像头�
 <a href="https://x.com/clarapetramusic">@clarapetramusic</a>
 <br><a href="https://x.com/clarapetramusic/status/2133759219606454378">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jhon_maurilio-837822"></a>
 <a href="https://x.com/Jhon_Maurilio/status/2133908262667837822"><img src="https://pbs.twimg.com/amplify_video_thumb/2133677100280242176/img/GMS8e72fR0p63nqH.jpg" width="240" alt="像预告片一样的纳尼亚粉丝网站"></a><br>
@@ -999,8 +1010,6 @@ riotthand 用 GPT-6.3 Astra 制作，不用鼠标键盘，只用手和摄像头�
 <a href="https://x.com/Jhon_Maurilio">@Jhon_Maurilio</a>
 <br><a href="https://x.com/Jhon_Maurilio/status/2133908262667837822">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="yingchixia-394403"></a>
 <a href="https://x.com/yingchixia/status/2133831279892394403"><img src="https://pbs.twimg.com/media/HZzjzoda4AAgKfQ.jpg" width="240" alt="圣诞树贺卡网站"></a><br>
@@ -1010,7 +1019,14 @@ riotthand 用 GPT-6.3 Astra 制作，不用鼠标键盘，只用手和摄像头�
 <a href="https://x.com/yingchixia">@yingchixia</a>
 <br><a href="https://x.com/yingchixia/status/2133831279892394403">原帖</a> · 2026-12-18
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="entropicengine-724388"></a>
+<a href="https://x.com/entropicEngine/status/2134454062921724388"><img src="https://pbs.twimg.com/amplify_video_thumb/2134453598914301952/img/m0de7m43Lk3Aaz5t.jpg" width="240" alt="有花朵和蝴蝶的饮食记录应用"></a><br>
+<b><a href="https://x.com/entropicEngine/status/2134454062921724388">有花朵和蝴蝶的饮食记录应用</a></b><br>
+用 GPT-6.3 Astra 制作的饮食记录应用，每记录一天饮食就有一个花苞绽放，即使漏记一两天也仍会留下一枝花。<br>
+<sub>A food tracker built with GPT-6.3 Astra where a flower bud blooms for each day food is logged, and missing a day or two still leaves a sprig.</sub><br>
+<a href="https://x.com/entropicEngine">@entropicEngine</a>
+<br><a href="https://x.com/entropicEngine/status/2134454062921724388">原帖</a> · 2026-12-20
+</td>
 </tr>
 </table>

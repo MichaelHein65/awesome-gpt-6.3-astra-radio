@@ -4,11 +4,69 @@
 
 The same task across more than one model.
 
-400 works. This page shows 40.
+406 works. This page shows 46.
 
 [Previous](comparisons-3.md) · 4 / 4 · [简体中文](comparisons-4.zh-CN.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="akira-papa-it-642739"></a>
+<a href="https://x.com/akira_papa_IT/status/2131508518771642739"><img src="https://pbs.twimg.com/amplify_video_thumb/2131508419190480896/img/VmAZAQf9d7U9o9e1.jpg" width="240" alt="A 30-second self-introduction video"></a><br>
+<b><a href="https://x.com/akira_papa_IT/status/2131508518771642739">A 30-second self-introduction video</a></b><br>
+A 30-second self-introduction video made by GPT-6.3 Astra; the author invites viewers to compare it with the one from Claude Fable 5.2.<br>
+<sub>一支 30 秒的自我介绍视频，由 GPT-6.3 Astra 制作；作者请大家对比 Claude Fable 5.2 的版本。</sub><br>
+<a href="https://x.com/akira_papa_IT">@akira_papa_IT</a>
+<br><a href="https://x.com/akira_papa_IT/status/2131508518771642739">Post</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="every-320674"></a>
+<a href="https://x.com/every/status/2131498531668320674"><img src="https://pbs.twimg.com/amplify_video_thumb/2131498509568483328/img/pxojLqxmTTBev1zT.jpg" width="240" alt="A game from a toddler's playroom photo, Astra versus Opus 5.5"></a><br>
+<b><a href="https://x.com/every/status/2131498531668320674">A game from a toddler's playroom photo, Astra versus Opus 5.5</a></b><br>
+Both models turned a photo of a toddler's playroom into a game, with a playable demo; the 33-second clip asks which one is more fun.<br>
+<sub>两个模型把一张幼儿游戏室的照片做成游戏，有可玩的演示；33 秒视频让人比较哪个更好玩。</sub><br>
+<a href="https://x.com/every">@every</a>
+<br><a href="https://x.com/every/status/2131498531668320674">Post</a> · <a href="https://every.to/vibe-check/vibe-check-gpt-6-3-astra-is-good-that-s-still-not-enough">Demo</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="lumesssss-799446"></a>
+<a href="https://x.com/Lumesssss/status/2131509225251799446"><img src="https://pbs.twimg.com/amplify_video_thumb/2131509192028565504/img/Kr17e0NVVC_5LfJp.jpg" width="240" alt="One task across three models"></a><br>
+<b><a href="https://x.com/Lumesssss/status/2131509225251799446">One task across three models</a></b><br>
+A 21-second comparison of GPT-6.3 Astra, Claude Opus 5.5 and Gemini 4 Neon on one task; the author says Astra took 8 minutes at no cost.<br>
+<sub>一段 21 秒的对比视频：GPT-6.3 Astra、Claude Opus 5.5 与 Gemini 4 Neon 做同一任务；作者说 Astra 用了 8 分钟、没花钱。</sub><br>
+<a href="https://x.com/Lumesssss">@Lumesssss</a>
+<br><a href="https://x.com/Lumesssss/status/2131509225251799446">Post</a> · 2026-12-11
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="make-claude-899409"></a>
+<a href="https://x.com/make_claude/status/2131392748896899409"><img src="https://pbs.twimg.com/amplify_video_thumb/2131391572058984448/img/9DTXr8J6nZw-0ZSB.jpg" width="240" alt="Cost and time, Astra versus Opus 5.6"></a><br>
+<b><a href="https://x.com/make_claude/status/2131392748896899409">Cost and time, Astra versus Opus 5.6</a></b><br>
+A 26-second comparison; the author reports routed runs of $3.44 in 15 minutes for Astra and $9.22 in 31 minutes for Opus 5.6, and doubts the gap.<br>
+<sub>一段 26 秒的对比视频；作者称经路由后 Astra 花 3.44 美元、15 分钟，Opus 5.6 花 9.22 美元、31 分钟，并对差距表示怀疑。</sub><br>
+<a href="https://x.com/make_claude">@make_claude</a>
+<br><a href="https://x.com/make_claude/status/2131392748896899409">Post</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="zdz4vr-944300"></a>
+<a href="https://x.com/zdz4vr/status/2129236243531944300"><img src="https://pbs.twimg.com/amplify_video_thumb/2129232547402186752/img/pUWPVv7lp_oiTT2J.jpg" width="240" alt="A three-way test with 6.2 Astra and Fable 5.2"></a><br>
+<b><a href="https://x.com/zdz4vr/status/2129236243531944300">A three-way test with 6.2 Astra and Fable 5.2</a></b><br>
+A 30-second comparison of GPT-6.3 Astra with GPT-6.2 Astra and Claude Fable 5.2; the post doesn't say what task they were given.<br>
+<sub>30 秒对比视频，把 GPT-6.3 Astra 和 GPT-6.2 Astra、Claude Fable 5.2 放在一起，帖子没说任务是什么。</sub><br>
+<a href="https://x.com/zdz4vr">@zdz4vr</a>
+<br><a href="https://x.com/zdz4vr/status/2129236243531944300">Post</a> · 2026-12-05
+</td>
+<td width="33%" valign="top">
+<a id="xluchuan-296733"></a>
+<a href="https://x.com/xluchuan/status/2129458336324296733"><img src="https://pbs.twimg.com/amplify_video_thumb/2129429687348977664/img/Jrb8PbTh8hXxNeKR.jpg" width="240" alt="A three-way ranking of top models"></a><br>
+<b><a href="https://x.com/xluchuan/status/2129458336324296733">A three-way ranking of top models</a></b><br>
+A 20-second comparison in which the author ranks GPT-6.3 Astra first, Gemini 4 Krypton second and Claude Fable 5.2 third.<br>
+<sub>一段 20 秒的对比视频，作者把 GPT-6.3 Astra 排第一，Gemini 4 Krypton 第二，Claude Fable 5.2 第三。</sub><br>
+<a href="https://x.com/xluchuan">@xluchuan</a>
+<br><a href="https://x.com/xluchuan/status/2129458336324296733">Post</a> · 2026-12-06
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="dredd0x-340259"></a>

@@ -4,11 +4,69 @@
 
 三维场景、WebGL 和空间作品。
 
-共 610 条。本页 120 条。
+共 617 条。本页 120 条。
 
 [上一页](3d-webgl-3.zh-CN.md) · 4 / 6 · [下一页](3d-webgl-5.zh-CN.md) · [English](3d-webgl-4.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="cfenghub-159426"></a>
+<a href="https://x.com/cfenghub/status/2132069405270159426"><img src="https://pbs.twimg.com/amplify_video_thumb/2131911145485463552/img/WQm04VZGEQX73W_G.jpg" width="240" alt="Midjourney 参考图做的 Blender 场景"></a><br>
+<b><a href="https://x.com/cfenghub/status/2132069405270159426">Midjourney 参考图做的 Blender 场景</a></b><br>
+一段 8 秒的 Blender 场景，用一张 Midjourney 参考图和两条提示词完成；作者说建模、贴图、材质和灯光都在 Blender 里做。<br>
+<sub>An 8-second Blender scene made from one Midjourney reference image and two prompts; the author says modeling, texturing, shading and lighting were all done in Blender.</sub><br>
+<a href="https://x.com/cfenghub">@cfenghub</a>
+<br><a href="https://x.com/cfenghub/status/2132069405270159426">原帖</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="finiyang-016167"></a>
+<a href="https://x.com/FiniYang/status/2129754671460016167"><img src="https://pbs.twimg.com/amplify_video_thumb/2129616815764500480/img/sPEnsjSsps1-rqKk.jpg" width="240" alt="570 KB WebGL 2 单文件里的水母"></a><br>
+<b><a href="https://x.com/FiniYang/status/2129754671460016167">570 KB WebGL 2 单文件里的水母</a></b><br>
+一段 26 秒的水母，由单个 570 KB 文件用 WebGL 2 实时渲染，没有外部模型和贴图；作者说此前只有 Claude Fable 5.2 做到过。<br>
+<sub>A 26-second jellyfish rendered live in WebGL 2 from a single 570 KB file with no external models or textures; the author says only Claude Fable 5.2 managed it before.</sub><br>
+<a href="https://x.com/FiniYang">@FiniYang</a>
+<br><a href="https://x.com/FiniYang/status/2129754671460016167">原帖</a> · 2026-12-07
+</td>
+<td width="33%" valign="top">
+<a id="zhang-baoqing-022765"></a>
+<a href="https://x.com/zhang_baoqing/status/2131515578599022765"><img src="https://pbs.twimg.com/amplify_video_thumb/2131515226524934144/img/X5NhRjm-Odsoty3Q.jpg" width="240" alt="西湖雪景，1080p 与 4K 双版本"></a><br>
+<b><a href="https://x.com/zhang_baoqing/status/2131515578599022765">西湖雪景，1080p 与 4K 双版本</a></b><br>
+一段 24 秒的西湖雪景，用 MAX 档，同时给出 1080p 和 4K 两版。作者说用掉 Plus 5 小时额度的 30% 多。<br>
+<sub>A 24-second snowy West Lake scene on the MAX setting, delivered in 1080p and 4K. The author says it used just over 30% of the Plus 5-hour quota.</sub><br>
+<a href="https://x.com/zhang_baoqing">@zhang_baoqing</a>
+<br><a href="https://x.com/zhang_baoqing/status/2131515578599022765">原帖</a> · 2026-12-11
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="haileyailabs-713222"></a>
+<a href="https://x.com/HaileyAILabs/status/2131620194858713222"><img src="https://pbs.twimg.com/amplify_video_thumb/2131619655106318336/img/wy0kVY8y0nnor8u3.jpg" width="240" alt="562 KB 单个 HTML 里的电影感 3D 动画"></a><br>
+<b><a href="https://x.com/HaileyAILabs/status/2131620194858713222">562 KB 单个 HTML 里的电影感 3D 动画</a></b><br>
+一段 20 秒的 3D 动画，作者说纯代码写成，只有一个 562 KB 的 HTML 文件。<br>
+<sub>A 20-second 3D animation that the author says was written in pure code and fits in one 562 KB HTML file.</sub><br>
+<a href="https://x.com/HaileyAILabs">@HaileyAILabs</a>
+<br><a href="https://x.com/HaileyAILabs/status/2131620194858713222">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="lionman888888-499639"></a>
+<a href="https://x.com/lionman888888/status/2131652965874499639"><img src="https://pbs.twimg.com/amplify_video_thumb/2131650085280952320/img/8wWMuEltoC37t74-.jpg" width="240" alt="58 KB 单文件 HTML 的 24 秒动画"></a><br>
+<b><a href="https://x.com/lionman888888/status/2131652965874499639">58 KB 单文件 HTML 的 24 秒动画</a></b><br>
+一段 24 秒的 Three.js 动画，单个 58 KB HTML 文件；作者说在 Codex 跑了 18 分 25 秒、12.5 万 token，配乐换成自己的 Suno 曲。<br>
+<sub>A 24-second Three.js animation in one 58 KB HTML file; the author says it ran 18m25s in Codex on 125K tokens and carries their own Suno track.</sub><br>
+<a href="https://x.com/lionman888888">@lionman888888</a>
+<br><a href="https://x.com/lionman888888/status/2131652965874499639">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="sakatayasha-120295"></a>
+<a href="https://x.com/sakatayasha/status/2131608384076120295"><img src="https://pbs.twimg.com/amplify_video_thumb/2131608222519988224/img/MpL9fDVcQHb33jtz.jpg" width="240" alt="单个 HTML 文件里的日式浮空城堡岛"></a><br>
+<b><a href="https://x.com/sakatayasha/status/2131608384076120295">单个 HTML 文件里的日式浮空城堡岛</a></b><br>
+一座 3D 浮空城堡岛，有五层天守；作者说一个提示词、一个 HTML 文件，用了 1 小时 20 分钟和 6.5 美元 token。<br>
+<sub>A 3D floating castle island with a five-storey castle; the author says it is one prompt, one HTML file, took 1 hour 20 minutes and $6.5 in tokens.</sub><br>
+<a href="https://x.com/sakatayasha">@sakatayasha</a>
+<br><a href="https://x.com/sakatayasha/status/2131608384076120295">原帖</a> · 2026-12-12
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="smalkalbani-933078"></a>
@@ -1114,64 +1172,6 @@ Codex（xhigh）根据 3 张概念图用纯代码写出的雨夜 F1 一镜到底
 <sub>A 3D scene of a Suzhou garden written in pure code and shown as an interactive web page, with a demo link.</sub><br>
 <a href="https://x.com/skynet_tiantian">@skynet_tiantian</a>
 <br><a href="https://x.com/skynet_tiantian/status/2131724497103556907">原帖</a> · <a href="https://skynet2000.github.io/shuiyue-garden">演示</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="tqmiracle18260-495196"></a>
-<a href="https://x.com/TqMiracle18260/status/2131670471347495196"><img src="https://pbs.twimg.com/amplify_video_thumb/2131590748223209472/img/RZ-eIkpNKOmdbi8c.jpg" width="240" alt="做成类 Live2D 效果的插画"></a><br>
-<b><a href="https://x.com/TqMiracle18260/status/2131670471347495196">做成类 Live2D 效果的插画</a></b><br>
-一段 12 秒的角色动画。作者说 Nano Banana 3 拆出 PSD 部件，Python 和 C++ 做出 4.8 万三角面网格，用掉 Plus 额度的 40%。<br>
-<sub>A 12-second animated character. The author says Nano Banana 3 split the art into PSD parts, Python and C++ built a 48k-triangle mesh, using 40% of Plus quota.</sub><br>
-<a href="https://x.com/TqMiracle18260">@TqMiracle18260</a>
-<br><a href="https://x.com/TqMiracle18260/status/2131670471347495196">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="youcanplay10876-297414"></a>
-<a href="https://x.com/youcanplay10876/status/2131672402912297414"><img src="https://pbs.twimg.com/amplify_video_thumb/2131672273023029248/img/ZGkssQIc2jyKqre8.jpg" width="240" alt="为 Defold 建模、贴图并绑定的角色"></a><br>
-<b><a href="https://x.com/youcanplay10876/status/2131672402912297414">为 Defold 建模、贴图并绑定的角色</a></b><br>
-在 Defold 里做的 31 秒测试；作者说 Astra 完成建模、贴图和绑定，用单网格拓扑修好手指，只用了 20 美元套餐的一个 5 小时窗口。<br>
-<sub>A 31-second test in Defold; the author says Astra modeled, textured and rigged the character, fixed fingers via single-mesh topology, and used one 5-hour window on the $20 plan.</sub><br>
-<a href="https://x.com/youcanplay10876">@youcanplay10876</a>
-<br><a href="https://x.com/youcanplay10876/status/2131672402912297414">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="densitylucky-884856"></a>
-<a href="https://x.com/Densitylucky/status/2131515528946884856"><img src="https://pbs.twimg.com/amplify_video_thumb/2131511794506366976/img/IdiLW8bKpkXLXirk.jpg" width="240" alt="《失重边缘》：WebGPU 太空行走"></a><br>
-<b><a href="https://x.com/Densitylucky/status/2131515528946884856">《失重边缘》：WebGPU 太空行走</a></b><br>
-60 帧 WebGPU 太空行走，约 90 KB 单文件 HTML，含 15 万粒子、引力透镜和头盔 HUD；作者说一次生成，用时 36 分 50 秒。<br>
-<sub>A 60-fps WebGPU spacewalk in a single ~90 KB HTML file with 150,000 particles, gravitational lensing and a helmet HUD; the author says one shot, 36 min 50 s.</sub><br>
-<a href="https://x.com/Densitylucky">@Densitylucky</a>
-<br><a href="https://x.com/Densitylucky/status/2131515528946884856">原帖</a> · 2026-12-11
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="haileyailabs-208170"></a>
-<a href="https://x.com/HaileyAILabs/status/2131684258121208170"><img src="https://pbs.twimg.com/amplify_video_thumb/2131683724815368192/img/F0_RnAMrLYZUz-So.jpg" width="240" alt="带违反物理场景的唯美森林动画"></a><br>
-<b><a href="https://x.com/HaileyAILabs/status/2131684258121208170">带违反物理场景的唯美森林动画</a></b><br>
-一段 52 秒的森林动画；作者本想做唯美森林，顺便试试 Astra 能否做出违反物理规律的场景。<br>
-<sub>A 52-second forest animation; the author set out to make a pretty one and also test whether Astra could do scenes that break physics.</sub><br>
-<a href="https://x.com/HaileyAILabs">@HaileyAILabs</a>
-<br><a href="https://x.com/HaileyAILabs/status/2131684258121208170">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="jackson77li-887742"></a>
-<a href="https://x.com/Jackson77li/status/2131562900141887742"><img src="https://pbs.twimg.com/amplify_video_thumb/2131562247671689216/img/SzAiwBnw6NXJZ6Im.jpg" width="240" alt="一条提示词做出的两分钟 3D 作品"></a><br>
-<b><a href="https://x.com/Jackson77li/status/2131562900141887742">一条提示词做出的两分钟 3D 作品</a></b><br>
-一段 2 分钟的 3D 作品，作者说一条提示词、无素材、无人工干预；帖子没描述画面。<br>
-<sub>A 2-minute 3D piece that the author says came from one prompt with no assets and no human intervention; the post doesn't describe the scene.</sub><br>
-<a href="https://x.com/Jackson77li">@Jackson77li</a>
-<br><a href="https://x.com/Jackson77li/status/2131562900141887742">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="samgreyai-013166"></a>
-<a href="https://x.com/SamgreyAi/status/2131846459398013166"><img src="https://pbs.twimg.com/amplify_video_thumb/2131846289272819712/img/Cv2qyC2Bihr1DqU5.jpg" width="240" alt="Unreal、fal 与 Blender 做的 84 秒影像"></a><br>
-<b><a href="https://x.com/SamgreyAi/status/2131846459398013166">Unreal、fal 与 Blender 做的 84 秒影像</a></b><br>
-用 Unreal Engine、fal 和 Blender 做的 84 秒作品，作者说花了 12 小时。<br>
-<sub>An 84-second piece made with Unreal Engine, fal and Blender; the author says it took 12 hours of work.</sub><br>
-<a href="https://x.com/SamgreyAi">@SamgreyAi</a>
-<br><a href="https://x.com/SamgreyAi/status/2131846459398013166">原帖</a> · 2026-12-12
 </td>
 </tr>
 </table>

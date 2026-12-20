@@ -4,12 +4,79 @@
 
 三维场景、WebGL 和空间作品。
 
-共 610 条。本页 120 条。
+共 617 条。本页 120 条。
 
 [上一页](3d-webgl-4.zh-CN.md) · 5 / 6 · [下一页](3d-webgl-6.zh-CN.md) · [English](3d-webgl-5.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="tqmiracle18260-495196"></a>
+<a href="https://x.com/TqMiracle18260/status/2131670471347495196"><img src="https://pbs.twimg.com/amplify_video_thumb/2131590748223209472/img/RZ-eIkpNKOmdbi8c.jpg" width="240" alt="做成类 Live2D 效果的插画"></a><br>
+<b><a href="https://x.com/TqMiracle18260/status/2131670471347495196">做成类 Live2D 效果的插画</a></b><br>
+一段 12 秒的角色动画。作者说 Nano Banana 3 拆出 PSD 部件，Python 和 C++ 做出 4.8 万三角面网格，用掉 Plus 额度的 40%。<br>
+<sub>A 12-second animated character. The author says Nano Banana 3 split the art into PSD parts, Python and C++ built a 48k-triangle mesh, using 40% of Plus quota.</sub><br>
+<a href="https://x.com/TqMiracle18260">@TqMiracle18260</a>
+<br><a href="https://x.com/TqMiracle18260/status/2131670471347495196">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="youcanplay10876-297414"></a>
+<a href="https://x.com/youcanplay10876/status/2131672402912297414"><img src="https://pbs.twimg.com/amplify_video_thumb/2131672273023029248/img/ZGkssQIc2jyKqre8.jpg" width="240" alt="为 Defold 建模、贴图并绑定的角色"></a><br>
+<b><a href="https://x.com/youcanplay10876/status/2131672402912297414">为 Defold 建模、贴图并绑定的角色</a></b><br>
+在 Defold 里做的 31 秒测试；作者说 Astra 完成建模、贴图和绑定，用单网格拓扑修好手指，只用了 20 美元套餐的一个 5 小时窗口。<br>
+<sub>A 31-second test in Defold; the author says Astra modeled, textured and rigged the character, fixed fingers via single-mesh topology, and used one 5-hour window on the $20 plan.</sub><br>
+<a href="https://x.com/youcanplay10876">@youcanplay10876</a>
+<br><a href="https://x.com/youcanplay10876/status/2131672402912297414">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="leo114119-184852"></a>
+<a href="https://x.com/leo114119/status/2134152018424184852"><img src="https://pbs.twimg.com/amplify_video_thumb/2134151717155741696/img/-YDOkrm7idVC7g6l.jpg" width="240" alt="三星堆搬进浏览器"></a><br>
+<b><a href="https://x.com/leo114119/status/2134152018424184852">三星堆搬进浏览器</a></b><br>
+用 GPT-6.3 Astra 以纯代码在浏览器中复原的三星堆，涵盖 1 到 8 号祭祀坑和 32 件核心文物，有雨夜场景、可拖拽的剖面和古城全景。<br>
+<sub>A code-built browser reconstruction of the Sanxingdui site made with GPT-6.3 Astra, covering sacrificial pits 1 to 8 and 32 key artifacts, with a rainy night view, draggable cutaw…</sub><br>
+<a href="https://x.com/leo114119">@leo114119</a>
+<br><a href="https://x.com/leo114119/status/2134152018424184852">原帖</a> · 2026-12-19
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="densitylucky-884856"></a>
+<a href="https://x.com/Densitylucky/status/2131515528946884856"><img src="https://pbs.twimg.com/amplify_video_thumb/2131511794506366976/img/IdiLW8bKpkXLXirk.jpg" width="240" alt="《失重边缘》：WebGPU 太空行走"></a><br>
+<b><a href="https://x.com/Densitylucky/status/2131515528946884856">《失重边缘》：WebGPU 太空行走</a></b><br>
+60 帧 WebGPU 太空行走，约 90 KB 单文件 HTML，含 15 万粒子、引力透镜和头盔 HUD；作者说一次生成，用时 36 分 50 秒。<br>
+<sub>A 60-fps WebGPU spacewalk in a single ~90 KB HTML file with 150,000 particles, gravitational lensing and a helmet HUD; the author says one shot, 36 min 50 s.</sub><br>
+<a href="https://x.com/Densitylucky">@Densitylucky</a>
+<br><a href="https://x.com/Densitylucky/status/2131515528946884856">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="haileyailabs-208170"></a>
+<a href="https://x.com/HaileyAILabs/status/2131684258121208170"><img src="https://pbs.twimg.com/amplify_video_thumb/2131683724815368192/img/F0_RnAMrLYZUz-So.jpg" width="240" alt="带违反物理场景的唯美森林动画"></a><br>
+<b><a href="https://x.com/HaileyAILabs/status/2131684258121208170">带违反物理场景的唯美森林动画</a></b><br>
+一段 52 秒的森林动画；作者本想做唯美森林，顺便试试 Astra 能否做出违反物理规律的场景。<br>
+<sub>A 52-second forest animation; the author set out to make a pretty one and also test whether Astra could do scenes that break physics.</sub><br>
+<a href="https://x.com/HaileyAILabs">@HaileyAILabs</a>
+<br><a href="https://x.com/HaileyAILabs/status/2131684258121208170">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="jackson77li-887742"></a>
+<a href="https://x.com/Jackson77li/status/2131562900141887742"><img src="https://pbs.twimg.com/amplify_video_thumb/2131562247671689216/img/SzAiwBnw6NXJZ6Im.jpg" width="240" alt="一条提示词做出的两分钟 3D 作品"></a><br>
+<b><a href="https://x.com/Jackson77li/status/2131562900141887742">一条提示词做出的两分钟 3D 作品</a></b><br>
+一段 2 分钟的 3D 作品，作者说一条提示词、无素材、无人工干预；帖子没描述画面。<br>
+<sub>A 2-minute 3D piece that the author says came from one prompt with no assets and no human intervention; the post doesn't describe the scene.</sub><br>
+<a href="https://x.com/Jackson77li">@Jackson77li</a>
+<br><a href="https://x.com/Jackson77li/status/2131562900141887742">原帖</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="samgreyai-013166"></a>
+<a href="https://x.com/SamgreyAi/status/2131846459398013166"><img src="https://pbs.twimg.com/amplify_video_thumb/2131846289272819712/img/Cv2qyC2Bihr1DqU5.jpg" width="240" alt="Unreal、fal 与 Blender 做的 84 秒影像"></a><br>
+<b><a href="https://x.com/SamgreyAi/status/2131846459398013166">Unreal、fal 与 Blender 做的 84 秒影像</a></b><br>
+用 Unreal Engine、fal 和 Blender 做的 84 秒作品，作者说花了 12 小时。<br>
+<sub>An 84-second piece made with Unreal Engine, fal and Blender; the author says it took 12 hours of work.</sub><br>
+<a href="https://x.com/SamgreyAi">@SamgreyAi</a>
+<br><a href="https://x.com/SamgreyAi/status/2131846459398013166">原帖</a> · 2026-12-12
+</td>
 <td width="33%" valign="top">
 <a id="stevibe-780599"></a>
 <a href="https://x.com/stevibe/status/2131609012206780599"><img src="https://pbs.twimg.com/amplify_video_thumb/2131608679363620864/img/qiyr5Mi8J4niB_w6.jpg" width="240" alt="单个 HTML 文件里的主题乐园"></a><br>
@@ -28,6 +95,8 @@
 <a href="https://x.com/TopviewAIhq">@TopviewAIhq</a>
 <br><a href="https://x.com/TopviewAIhq/status/2131655039210938741">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="niramayo2096-168796"></a>
 <a href="https://x.com/niramayo2096/status/2132081851569168796"><img src="https://pbs.twimg.com/amplify_video_thumb/2132075859230298112/img/nhMWnjMEezZnkaKs.jpg" width="240" alt="Three.js 场景"></a><br>
@@ -37,8 +106,6 @@
 <a href="https://x.com/niramayo2096">@niramayo2096</a>
 <br><a href="https://x.com/niramayo2096/status/2132081851569168796">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="qingzhoucloud-613701"></a>
 <a href="https://x.com/qingzhoucloud/status/2129563478956613701"><img src="https://pbs.twimg.com/amplify_video_thumb/2129563244046213120/img/mSRsbZgSw14Uw9UQ.jpg" width="240" alt="埃菲尔铁塔建造过程（0.5 倍速）"></a><br>
@@ -57,6 +124,8 @@
 <a href="https://x.com/Stargridcompass">@Stargridcompass</a>
 <br><a href="https://x.com/Stargridcompass/status/2131524438013378971">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tonykipkemboi-752408"></a>
 <a href="https://x.com/tonykipkemboi/status/2131523552813752408"><img src="https://pbs.twimg.com/amplify_video_thumb/2131522488240672769/img/MenFxWC1y8YCoxIR.jpg" width="240" alt="Ultra 档位做的 Three.js 场景"></a><br>
@@ -66,8 +135,6 @@
 <a href="https://x.com/tonykipkemboi">@tonykipkemboi</a>
 <br><a href="https://x.com/tonykipkemboi/status/2131523552813752408">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="xanderlluca-086069"></a>
 <a href="https://x.com/xanderlluca/status/2131523376477086069"><img src="https://pbs.twimg.com/amplify_video_thumb/2131523255572049920/img/FuhwQbG3gUqUPKeh.jpg" width="240" alt="把缆车视频变成 36 万个动态 3D 点"></a><br>
@@ -86,6 +153,8 @@
 <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a>
 <br><a href="https://x.com/Alex_Vainshtein/status/2131869813915914703">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lumenxbt-355551"></a>
 <a href="https://x.com/lumenxbt/status/2131887841374355551"><img src="https://pbs.twimg.com/amplify_video_thumb/2131887754539638784/img/4hdmAVSP5geB24Wx.jpg" width="240" alt="Unreal Engine 里悬崖上的玻璃宫殿"></a><br>
@@ -95,8 +164,6 @@ Unreal Engine 里的冬季场景，黄昏悬崖上有一座玻璃宫殿；帖子
 <a href="https://x.com/lumenxbt">@lumenxbt</a>
 <br><a href="https://x.com/lumenxbt/status/2131887841374355551">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mxllkm-099696"></a>
 <a href="https://x.com/mxllkm/status/2131623330302099696"><img src="https://pbs.twimg.com/media/HZUFyxlaoAAk3af.jpg" width="240" alt="一句提示词生成的电影感 3D 场景"></a><br>
@@ -115,6 +182,8 @@ Unreal Engine 里的冬季场景，黄昏悬崖上有一座玻璃宫殿；帖子
 <a href="https://x.com/mxllkm">@mxllkm</a>
 <br><a href="https://x.com/mxllkm/status/2131614893031961028">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rohitspeakshere-229617"></a>
 <a href="https://x.com/rohitspeakshere/status/2131611815801229617"><img src="https://pbs.twimg.com/amplify_video_thumb/2131611481338970112/img/4vALmuWmtPAVqCbe.jpg" width="240" alt="用代码搭出的写实太阳朋克世界"></a><br>
@@ -124,8 +193,6 @@ Unreal Engine 里的冬季场景，黄昏悬崖上有一座玻璃宫殿；帖子
 <a href="https://x.com/rohitspeakshere">@rohitspeakshere</a>
 <br><a href="https://x.com/rohitspeakshere/status/2131611815801229617">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="seti553191-539340"></a>
 <a href="https://x.com/SeTi553191/status/2131609716497539340"><img src="https://pbs.twimg.com/amplify_video_thumb/2131606358567112704/img/JioyvJ9mFASZBge7.jpg" width="240" alt="纯 Three.js 代码搭的场景"></a><br>
@@ -144,6 +211,8 @@ Unreal Engine 里的冬季场景，黄昏悬崖上有一座玻璃宫殿；帖子
 <a href="https://x.com/sidodtv">@sidodtv</a>
 <br><a href="https://x.com/sidodtv/status/2131802046001230307">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lanzhiai-800188"></a>
 <a href="https://x.com/LanzhiAI/status/2131976705086800188"><img src="https://pbs.twimg.com/amplify_video_thumb/2131973406283255809/img/Q1v1o9rPcpw7Zf2s.jpg" width="240" alt="用 C++、UE5 和 Blender 重做《云海鲸歌》"></a><br>
@@ -153,8 +222,6 @@ Unreal Engine 里的冬季场景，黄昏悬崖上有一座玻璃宫殿；帖子
 <a href="https://x.com/LanzhiAI">@LanzhiAI</a>
 <br><a href="https://x.com/LanzhiAI/status/2131976705086800188">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="bogeforai-251031"></a>
 <a href="https://x.com/bogeForAI/status/2131484340123251031"><img src="https://pbs.twimg.com/amplify_video_thumb/2131483552785338368/img/QZoKnF1sg3GJrVmu.jpg" width="240" alt="Max 档位的 3D 骑车鹈鹕"></a><br>
@@ -173,6 +240,8 @@ Unreal Engine 里的冬季场景，黄昏悬崖上有一座玻璃宫殿；帖子
 <a href="https://x.com/lepadphone">@lepadphone</a>
 <br><a href="https://x.com/lepadphone/status/2131520908150067623">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hamidoai1-170959"></a>
 <a href="https://x.com/HamidoAI1/status/2131719852717170959"><img src="https://pbs.twimg.com/amplify_video_thumb/2131719480958980096/img/i-0uztLjvhxsxKtk.jpg" width="240" alt="从零渲染的五场景序列"></a><br>
@@ -182,8 +251,6 @@ Unreal Engine 里的冬季场景，黄昏悬崖上有一座玻璃宫殿；帖子
 <a href="https://x.com/HamidoAI1">@HamidoAI1</a>
 <br><a href="https://x.com/HamidoAI1/status/2131719852717170959">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="suncoil-842774"></a>
 <a href="https://x.com/SunCoil/status/2131658242157842774"><img src="https://pbs.twimg.com/amplify_video_thumb/2131657928314953728/img/Mfht8N4EYaOXN2-f.jpg" width="240" alt="复原圆明园海晏堂的尝试"></a><br>
@@ -202,6 +269,8 @@ Unreal Engine 里的冬季场景，黄昏悬崖上有一座玻璃宫殿；帖子
 <a href="https://x.com/Vincentcqjt">@Vincentcqjt</a>
 <br><a href="https://x.com/Vincentcqjt/status/2131713318960414726">原帖</a> · <a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/">演示</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="29meat-ai-685698"></a>
 <a href="https://x.com/29meat_ai/status/2132049262049685698"><img src="https://pbs.twimg.com/amplify_video_thumb/2132026986600230913/img/2K8-EbIb6CjxThDf.jpg" width="240" alt="夜里并驰的红色 FD 与蓝色 R34"></a><br>
@@ -211,8 +280,6 @@ Unreal Engine 里的冬季场景，黄昏悬崖上有一座玻璃宫殿；帖子
 <a href="https://x.com/29meat_ai">@29meat_ai</a>
 <br><a href="https://x.com/29meat_ai/status/2132049262049685698">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ai-caixia-020797"></a>
 <a href="https://x.com/ai_caixia/status/2131941936043020797"><img src="https://pbs.twimg.com/amplify_video_thumb/2131624287073411072/img/eBE8sRkMuJjpORux.jpg" width="240" alt="含 9840 个物体的 1.5 平方公里场景"></a><br>
@@ -232,6 +299,8 @@ Blender 里 9840 个物体、1.5 平方公里的场景，视频 2 分钟；转�
 <br><a href="https://x.com/furoku/status/2131908350170570876">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>３Dの着せ替え作っといて</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="buildwahab-764957"></a>
 <a href="https://x.com/Buildwahab/status/2132848929716764957"><img src="https://pbs.twimg.com/amplify_video_thumb/2132848806588977152/img/3o6q5U9AboIcjS-_.jpg" width="240" alt="CHRONOS：滚动穿越十个文明"></a><br>
@@ -241,8 +310,6 @@ CHRONOS 是一个交互式 3D 体验，包含 10 个文明和 9 次时代过渡�
 <a href="https://x.com/Buildwahab">@Buildwahab</a>
 <br><a href="https://x.com/Buildwahab/status/2132848929716764957">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="psyhiris-369842"></a>
 <a href="https://x.com/psyhiris/status/2133623269538369842"><img src="https://pbs.twimg.com/amplify_video_thumb/2133408019744686080/img/l-HFbCEWivRiSs5l.jpg" width="240" alt="复古未来风麦当劳场景"></a><br>
@@ -261,6 +328,8 @@ CHRONOS 是一个交互式 3D 体验，包含 10 个文明和 9 次时代过渡�
 <a href="https://x.com/jrpj2010">@jrpj2010</a>
 <br><a href="https://x.com/jrpj2010/status/2131507196366319926">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="chlovelyn-396305"></a>
 <a href="https://x.com/chlovelyn/status/2131669887227396305"><img src="https://pbs.twimg.com/amplify_video_thumb/2131633225617559552/img/TJjgD_qj_VyJ_zII.jpg" width="240" alt="纯代码做的地球推离木星"></a><br>
@@ -270,8 +339,6 @@ CHRONOS 是一个交互式 3D 体验，包含 10 个文明和 9 次时代过渡�
 <a href="https://x.com/chlovelyn">@chlovelyn</a>
 <br><a href="https://x.com/chlovelyn/status/2131669887227396305">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="leo114119-328210"></a>
 <a href="https://x.com/leo114119/status/2131690533240328210"><img src="https://pbs.twimg.com/amplify_video_thumb/2131670975867752448/img/NET11MVG1zInk9MI.jpg" width="240" alt="网页里生成的雪景微缩场景"></a><br>
@@ -290,6 +357,8 @@ CHRONOS 是一个交互式 3D 体验，包含 10 个文明和 9 次时代过渡�
 <a href="https://x.com/Untethered_X">@Untethered_X</a>
 <br><a href="https://x.com/Untethered_X/status/2131659527212966205">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aurora0x3f-259238"></a>
 <a href="https://x.com/Aurora0x3f/status/2131935887458259238"><img src="https://pbs.twimg.com/amplify_video_thumb/2131935404245032960/img/4ZoigEz1adzD_rVq.jpg" width="240" alt="千里阳光号海贼船"></a><br>
@@ -299,8 +368,6 @@ CHRONOS 是一个交互式 3D 体验，包含 10 个文明和 9 次时代过渡�
 <a href="https://x.com/Aurora0x3f">@Aurora0x3f</a>
 <br><a href="https://x.com/Aurora0x3f/status/2131935887458259238">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cellinlab-830686"></a>
 <a href="https://x.com/cellinlab/status/2131922110729830686"><img src="https://pbs.twimg.com/amplify_video_thumb/2131922050428309504/img/4h-kaR5T_9Br8EFn.jpg" width="240" alt="Astra Ultra 的一脚蹬压力测试"></a><br>
@@ -319,6 +386,8 @@ CHRONOS 是一个交互式 3D 体验，包含 10 个文明和 9 次时代过渡�
 <a href="https://x.com/yy7613">@yy7613</a>
 <br><a href="https://x.com/yy7613/status/2132094536889540823">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="givros-273978"></a>
 <a href="https://x.com/givros/status/2133219098981273978"><img src="https://pbs.twimg.com/amplify_video_thumb/2133218879925071872/img/KsA8C5DEdZwZIfaF.jpg" width="240" alt="一座法国湖泊"></a><br>
@@ -328,8 +397,6 @@ CHRONOS 是一个交互式 3D 体验，包含 10 个文明和 9 次时代过渡�
 <a href="https://x.com/givros">@givros</a>
 <br><a href="https://x.com/givros/status/2133219098981273978">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="richertmark-295923"></a>
 <a href="https://x.com/RichertMark/status/2133970561336295923"><img src="https://pbs.twimg.com/amplify_video_thumb/2133956593318289409/img/XQqWG5_pv3qj5PEq.jpg" width="240" alt="销魂城的调查办公室"></a><br>
@@ -349,6 +416,8 @@ CHRONOS 是一个交互式 3D 体验，包含 10 个文明和 9 次时代过渡�
 <br><a href="https://x.com/MoonlitFoxLab/status/2129786974697615760">原帖</a> · 2026-12-07
 <details><summary>提示词</summary><p>复刻米兰大教堂</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="densitylucky-229932"></a>
 <a href="https://x.com/Densitylucky/status/2131502013624229932"><img src="https://pbs.twimg.com/amplify_video_thumb/2131500386838306816/img/4aF_mZ-nOg8S2yUG.jpg" width="240" alt="WebGPU 实时渲染的戴森球建造"></a><br>
@@ -358,8 +427,6 @@ CHRONOS 是一个交互式 3D 体验，包含 10 个文明和 9 次时代过渡�
 <a href="https://x.com/Densitylucky">@Densitylucky</a>
 <br><a href="https://x.com/Densitylucky/status/2131502013624229932">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="srikanthvaluri-326831"></a>
 <a href="https://x.com/srikanthvaluri/status/2131466803415326831"><img src="https://pbs.twimg.com/amplify_video_thumb/2131466649014587392/img/_E05Xx_Da929TC-W.jpg" width="240" alt="3D 复原的 1900 年代海滨浴场"></a><br>
@@ -378,6 +445,8 @@ CHRONOS 是一个交互式 3D 体验，包含 10 个文明和 9 次时代过渡�
 <a href="https://x.com/Daniel_Bernath_">@Daniel_Bernath_</a>
 <br><a href="https://x.com/Daniel_Bernath_/status/2131544021986341108">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="koko-frontdev-769766"></a>
 <a href="https://x.com/koko_frontDev/status/2131643911055769766"><img src="https://pbs.twimg.com/amplify_video_thumb/2131643873416114176/img/3L89a5n-wi-LYTGv.jpg" width="240" alt="一张红龙参考图做出的 3D 模型"></a><br>
@@ -387,8 +456,6 @@ CHRONOS 是一个交互式 3D 体验，包含 10 个文明和 9 次时代过渡�
 <a href="https://x.com/koko_frontDev">@koko_frontDev</a>
 <br><a href="https://x.com/koko_frontDev/status/2131643911055769766">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="qingzhoucloud-006749"></a>
 <a href="https://x.com/qingzhoucloud/status/2131701848323006749"><img src="https://pbs.twimg.com/amplify_video_thumb/2131695636810694658/img/BOaofh5bKQwjyM-w.jpg" width="240" alt="横跨几座海岛的巨型过山车"></a><br>
@@ -407,6 +474,8 @@ CHRONOS 是一个交互式 3D 体验，包含 10 个文明和 9 次时代过渡�
 <a href="https://x.com/skynet_tiantian">@skynet_tiantian</a>
 <br><a href="https://x.com/skynet_tiantian/status/2131691026947649720">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="happy20250912-260725"></a>
 <a href="https://x.com/happy20250912/status/2132111488387260725"><img src="https://pbs.twimg.com/amplify_video_thumb/2132111455097110528/img/C6gE7jcoz1PViu_T.jpg" width="240" alt="三维动画版《清明上河图》"></a><br>
@@ -416,8 +485,6 @@ CHRONOS 是一个交互式 3D 体验，包含 10 个文明和 9 次时代过渡�
 <a href="https://x.com/happy20250912">@happy20250912</a>
 <br><a href="https://x.com/happy20250912/status/2132111488387260725">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="haruk9an-727669"></a>
 <a href="https://x.com/Haruk9an/status/2133361676149727669"><img src="https://pbs.twimg.com/amplify_video_thumb/2133359113996283904/img/wEMuNxtt7WxhmXjK.jpg" width="240" alt="WINGSUIT：实时 3D 飞行体验"></a><br>
@@ -436,6 +503,8 @@ WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴
 <a href="https://x.com/MCharles55230">@MCharles55230</a>
 <br><a href="https://x.com/MCharles55230/status/2133595974690132307">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jasonmichalas-862764"></a>
 <a href="https://x.com/JasonMichalas/status/2133982076839862764"><img src="https://pbs.twimg.com/amplify_video_thumb/2133981365938884608/img/OUZCOLZojmNkM8kG.jpg" width="240" alt="巨龟背上的文明"></a><br>
@@ -445,8 +514,6 @@ WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴
 <a href="https://x.com/JasonMichalas">@JasonMichalas</a>
 <br><a href="https://x.com/JasonMichalas/status/2133982076839862764">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="snooptyx-522339"></a>
 <a href="https://x.com/SnooptyX/status/2131504616743522339"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504534115733504/img/2asNJpER-xJb-ONF.jpg" width="240" alt="33 分钟做成的 Three.js 作品"></a><br>
@@ -465,6 +532,8 @@ WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴
 <a href="https://x.com/shanghaidaily">@shanghaidaily</a>
 <br><a href="https://x.com/shanghaidaily/status/2131658357455151526">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="srikanthvaluri-128887"></a>
 <a href="https://x.com/srikanthvaluri/status/2131799891169128887"><img src="https://pbs.twimg.com/amplify_video_thumb/2131799270915448832/img/ie6PgQeal_FmM3d3.jpg" width="240" alt="Three.js 山姆·奥特曼肖像习作"></a><br>
@@ -474,8 +543,6 @@ WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴
 <a href="https://x.com/srikanthvaluri">@srikanthvaluri</a>
 <br><a href="https://x.com/srikanthvaluri/status/2131799891169128887">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="surfmind-524955"></a>
 <a href="https://x.com/surfmind_/status/2131624546310524955"><img src="https://pbs.twimg.com/amplify_video_thumb/2131624360163094528/img/nLwJ9i09PbgLBpK_.jpg" width="240" alt="可拆解的 3D 陀飞轮手表"></a><br>
@@ -494,6 +561,8 @@ WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴
 <a href="https://x.com/Densitylucky">@Densitylucky</a>
 <br><a href="https://x.com/Densitylucky/status/2132096342113816958">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kong-hank-068201"></a>
 <a href="https://x.com/Kong_Hank/status/2131978420255068201"><img src="https://pbs.twimg.com/amplify_video_thumb/2131928565901877248/img/1mrQ6F9ZRvFmvHL9.jpg" width="240" alt="通过 MCP 操控 Blender 做的建模动画"></a><br>
@@ -503,8 +572,6 @@ WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴
 <a href="https://x.com/Kong_Hank">@Kong_Hank</a>
 <br><a href="https://x.com/Kong_Hank/status/2131978420255068201">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="leaf-sanren-741321"></a>
 <a href="https://x.com/leaf_sanren/status/2131953880598741321"><img src="https://pbs.twimg.com/amplify_video_thumb/2131953360983162880/img/ViCbNnHid4SwEk2F.jpg" width="240" alt="94,248 个体素的 3D 视错觉雕塑"></a><br>
@@ -523,6 +590,8 @@ WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴
 <a href="https://x.com/aakkshhayy">@aakkshhayy</a>
 <br><a href="https://x.com/aakkshhayy/status/2131521678429872485">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aleiahlock-201632"></a>
 <a href="https://x.com/AleiahLock/status/2131513831046201632"><img src="https://pbs.twimg.com/amplify_video_thumb/2131513697474383872/img/yagVm6vYGuIbTLkv.jpg" width="240" alt="在 Blender 里复原苏特罗浴场"></a><br>
@@ -532,8 +601,6 @@ WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴
 <a href="https://x.com/AleiahLock">@AleiahLock</a>
 <br><a href="https://x.com/AleiahLock/status/2131513831046201632">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ayushkumar82274-262598"></a>
 <a href="https://x.com/AYUSHKUMAR82274/status/2131506023580262598"><img src="https://pbs.twimg.com/amplify_video_thumb/2131505814951391232/img/KWFy0o3tF8Q3_YZN.jpg" width="240" alt="一个机械工程类 3D 模型"></a><br>
@@ -552,6 +619,8 @@ WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴
 <a href="https://x.com/baran__robin">@baran__robin</a>
 <br><a href="https://x.com/baran__robin/status/2131496934342902196">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="densitylucky-825226"></a>
 <a href="https://x.com/Densitylucky/status/2131510609149825226"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510564660895744/img/l_WBaZ97nV4nIA7A.jpg" width="240" alt="WebGPU 第一人称海难场景"></a><br>
@@ -561,8 +630,6 @@ WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴
 <a href="https://x.com/Densitylucky">@Densitylucky</a>
 <br><a href="https://x.com/Densitylucky/status/2131510609149825226">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="quimedesu-914358"></a>
 <a href="https://x.com/quimedesu/status/2131505280319914358"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504803381469184/img/AuuZTzGxjeU1lEhJ.jpg" width="240" alt="悬崖城市上空的 4K 巨龙镜头"></a><br>
@@ -581,6 +648,8 @@ WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴
 <a href="https://x.com/Densitylucky">@Densitylucky</a>
 <br><a href="https://x.com/Densitylucky/status/2131765101678190801">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="itsfazley-622473"></a>
 <a href="https://x.com/itsfazley/status/2131763830749622473"><img src="https://pbs.twimg.com/amplify_video_thumb/2131719270107332608/img/18CNg0QchrZHgqd_.jpg" width="240" alt="约 21 分钟做成的 Three.js 程序化场景"></a><br>
@@ -590,8 +659,6 @@ WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴
 <a href="https://x.com/itsfazley">@itsfazley</a>
 <br><a href="https://x.com/itsfazley/status/2131763830749622473">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mulight-485470"></a>
 <a href="https://x.com/Mulight/status/2131712945604485470"><img src="https://pbs.twimg.com/amplify_video_thumb/2131710296553410560/img/TffNeQHlf-Tx3I1D.jpg" width="240" alt="在 Blender 里重做的《复仇者联盟 4》名场面"></a><br>
@@ -610,6 +677,8 @@ WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴
 <a href="https://x.com/RealFedeURU">@RealFedeURU</a>
 <br><a href="https://x.com/RealFedeURU/status/2131722458491187254">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jackson77li-167201"></a>
 <a href="https://x.com/Jackson77li/status/2132044672684167201"><img src="https://pbs.twimg.com/amplify_video_thumb/2132043218518990848/img/TI7EmcUmKN7n7IVV.jpg" width="240" alt="地下火星基地，作者觉得差点意思"></a><br>
@@ -619,8 +688,6 @@ WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴
 <a href="https://x.com/Jackson77li">@Jackson77li</a>
 <br><a href="https://x.com/Jackson77li/status/2132044672684167201">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="xiaox12xiao-662338"></a>
 <a href="https://x.com/xiaox12xiao/status/2132117838609662338"><img src="https://pbs.twimg.com/amplify_video_thumb/2132102554423369728/img/HsSFsfY7bZ01dkuS.jpg" width="240" alt="用场景展示的 GPT 发展史"></a><br>
@@ -639,6 +706,8 @@ WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴
 <a href="https://x.com/bei351009016">@bei351009016</a>
 <br><a href="https://x.com/bei351009016/status/2129237936231080442">原帖</a> · 2026-12-05
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lomdaso-049720"></a>
 <a href="https://x.com/lomdaso/status/2129695129393049720"><img src="https://pbs.twimg.com/amplify_video_thumb/2129695110539390976/img/0sjkVAp9RDa4ntiS.jpg" width="240" alt="埃菲尔铁塔的建造过程"></a><br>
@@ -648,8 +717,6 @@ WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴
 <a href="https://x.com/lomdaso">@lomdaso</a>
 <br><a href="https://x.com/lomdaso/status/2129695129393049720">原帖</a> · 2026-12-06
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jasonmichalas-849223"></a>
 <a href="https://x.com/JasonMichalas/status/2130771888766849223"><img src="https://pbs.twimg.com/amplify_video_thumb/2130771845636870144/img/2RJogY1zfU0R3yTq.jpg" width="240" alt="沙漠里飞驰的怪兽卡车"></a><br>
@@ -668,6 +735,8 @@ WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴
 <a href="https://x.com/0xKenny1st">@0xKenny1st</a>
 <br><a href="https://x.com/0xKenny1st/status/2131506191893197081">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="gus-aragon-567830"></a>
 <a href="https://x.com/gus_aragon/status/2131525768060567830"><img src="https://pbs.twimg.com/amplify_video_thumb/2131525564880093184/img/iIs5SLU9Zb8-_wJr.jpg" width="240" alt="军用无人机追逐 F5 龙卷风"></a><br>
@@ -677,8 +746,6 @@ WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴
 <a href="https://x.com/gus_aragon">@gus_aragon</a>
 <br><a href="https://x.com/gus_aragon/status/2131525768060567830">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="toyotamasan-903516"></a>
 <a href="https://x.com/toyotamasan/status/2131532044668903516"><img src="https://pbs.twimg.com/amplify_video_thumb/2131530964564357120/img/lMuAfz8foPK1O-9i.jpg" width="240" alt="3D 复原江户城"></a><br>
@@ -697,6 +764,8 @@ WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴
 <a href="https://x.com/amjustadam">@amjustadam</a>
 <br><a href="https://x.com/amjustadam/status/2131549758497898496">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hamidoai1-916714"></a>
 <a href="https://x.com/HamidoAI1/status/2131738412226916714"><img src="https://pbs.twimg.com/amplify_video_thumb/2131738181347237888/img/3RQEmB2O9V6PpTGb.jpg" width="240" alt="互动式航天与数据中心 3D 可视化"></a><br>
@@ -706,8 +775,6 @@ WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴
 <a href="https://x.com/HamidoAI1">@HamidoAI1</a>
 <br><a href="https://x.com/HamidoAI1/status/2131738412226916714">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kuritian24-079364"></a>
 <a href="https://x.com/kuritian24/status/2131704741701079364"><img src="https://pbs.twimg.com/amplify_video_thumb/2131704115164295168/img/RxBP5ymcq6xnjOJK.jpg" width="240" alt="一张正面照生成的 Three.js 奥特曼头像"></a><br>
@@ -726,6 +793,8 @@ WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴
 <a href="https://x.com/foxnet2000">@foxnet2000</a>
 <br><a href="https://x.com/foxnet2000/status/2132075399136088569">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="teovito-041807"></a>
 <a href="https://x.com/teovito/status/2133608174968041807"><img src="https://pbs.twimg.com/amplify_video_thumb/2133563205083615232/img/sm8-WB3bIYicdT1h.jpg" width="240" alt="浏览器里可飞行的太阳系"></a><br>
@@ -735,8 +804,6 @@ WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴
 <a href="https://x.com/teovito">@teovito</a>
 <br><a href="https://x.com/teovito/status/2133608174968041807">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chrysanthemumxx-641233"></a>
 <a href="https://x.com/chrysanthemumXX/status/2129503078055641233"><img src="https://pbs.twimg.com/amplify_video_thumb/2129502210186936320/img/gSsC-EX_gjUb_4Zw.jpg" width="240" alt="《量子泡沫中的机械文明跃迁》"></a><br>
@@ -755,6 +822,8 @@ WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴
 <a href="https://x.com/Vaibhav_Gareja">@Vaibhav_Gareja</a>
 <br><a href="https://x.com/Vaibhav_Gareja/status/2131479621480903035">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="madmadhere-344086"></a>
 <a href="https://x.com/madmadhere/status/2131545905195344086"><img src="https://pbs.twimg.com/amplify_video_thumb/2131545589041258496/img/tBAAD513uB43ff7P.jpg" width="240" alt="模型自查并修正的 3D 渲染"></a><br>
@@ -764,8 +833,6 @@ WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴
 <a href="https://x.com/madmadhere">@madmadhere</a>
 <br><a href="https://x.com/madmadhere/status/2131545905195344086">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vc-kxs-128494"></a>
 <a href="https://x.com/VC_kxs/status/2131611522103128494"><img src="https://pbs.twimg.com/amplify_video_thumb/2131611394646949888/img/BPRytDoL1ktRNLa-.jpg" width="240" alt="由 900 多年前画作做成的可漫游城市"></a><br>
@@ -784,6 +851,8 @@ WINGSUIT 是一段 38 秒的浏览器实时 3D 体验，在悬崖间俯冲、贴
 <a href="https://x.com/vonzoxo">@vonzoxo</a>
 <br><a href="https://x.com/vonzoxo/status/2131684260641939623">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xbyraven-140522"></a>
 <a href="https://x.com/0xbyraven/status/2133615711998140522"><img src="https://pbs.twimg.com/amplify_video_thumb/2133536347168079872/img/icJk-0bGiDBobYW7.jpg" width="240" alt="Nightfall：加油站场景"></a><br>
@@ -793,8 +862,6 @@ Nightfall 是作者搭建的加油站场景，柜台上留了一张便条，使�
 <a href="https://x.com/0xbyraven">@0xbyraven</a>
 <br><a href="https://x.com/0xbyraven/status/2133615711998140522">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="dadtheebuilder-433462"></a>
 <a href="https://x.com/dadtheebuilder/status/2129794445755433462"><img src="https://pbs.twimg.com/amplify_video_thumb/2129794025595219968/img/zlX7jL-kMF-EHw77.jpg" width="240" alt="一个 Three.js 与 WebGL 场景"></a><br>
@@ -813,6 +880,8 @@ Nightfall 是作者搭建的加油站场景，柜台上留了一张便条，使�
 <a href="https://x.com/coreh">@coreh</a>
 <br><a href="https://x.com/coreh/status/2131512665075790278">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ivan-makarov-568557"></a>
 <a href="https://x.com/ivan_makarov/status/2131515764901568557"><img src="https://pbs.twimg.com/amplify_video_thumb/2131514804846440448/img/ifoUEs5iq7KZCGz4.jpg" width="240" alt="从一张照片还原的 Blender 场景"></a><br>
@@ -822,8 +891,6 @@ Nightfall 是作者搭建的加油站场景，柜台上留了一张便条，使�
 <a href="https://x.com/ivan_makarov">@ivan_makarov</a>
 <br><a href="https://x.com/ivan_makarov/status/2131515764901568557">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="balderi26875-843663"></a>
 <a href="https://x.com/BalderI26875/status/2133593326678843663"><img src="https://pbs.twimg.com/amplify_video_thumb/2133593280830951425/img/ZkDnR7U3cq24uhhA.jpg" width="240" alt="走进 PDF 户型图"></a><br>
@@ -842,6 +909,8 @@ Nightfall 是作者搭建的加油站场景，柜台上留了一张便条，使�
 <a href="https://x.com/dilemma017">@dilemma017</a>
 <br><a href="https://x.com/dilemma017/status/2133385038951522514">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="youtangx-627611"></a>
 <a href="https://x.com/YouTangX/status/2134072817293627611"><img src="https://pbs.twimg.com/amplify_video_thumb/2134072566251950081/img/g91R6tLm7A-7WErv.jpg" width="240" alt="盛唐洛阳还原"></a><br>
@@ -851,8 +920,6 @@ Nightfall 是作者搭建的加油站场景，柜台上留了一张便条，使�
 <a href="https://x.com/YouTangX">@YouTangX</a>
 <br><a href="https://x.com/YouTangX/status/2134072817293627611">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kisalay-721565"></a>
 <a href="https://x.com/Kisalay_/status/2131506990677721565"><img src="https://pbs.twimg.com/amplify_video_thumb/2131506846821494784/img/3bxG4w_Z-xsiQCS0.jpg" width="240" alt="纯代码做的 65 秒 Three.js 作品"></a><br>
@@ -871,6 +938,8 @@ Nightfall 是作者搭建的加油站场景，柜台上留了一张便条，使�
 <a href="https://x.com/LEOONEIK">@LEOONEIK</a>
 <br><a href="https://x.com/LEOONEIK/status/2131486982325100922">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="blueskylh1-765156"></a>
 <a href="https://x.com/blueskylh1/status/2131648594050765156"><img src="https://pbs.twimg.com/amplify_video_thumb/2131640908055793664/img/B7C-RGVLxfAQ02Z8.jpg" width="240" alt="会自行演化的微缩小镇《雾冠镇》"></a><br>
@@ -880,8 +949,6 @@ Nightfall 是作者搭建的加油站场景，柜台上留了一张便条，使�
 <a href="https://x.com/blueskylh1">@blueskylh1</a>
 <br><a href="https://x.com/blueskylh1/status/2131648594050765156">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="themianoo-183012"></a>
 <a href="https://x.com/themianoo/status/2131567462026183012"><img src="https://pbs.twimg.com/amplify_video_thumb/2131552600206266368/img/gfmTzx0dYs7eyAWh.jpg" width="240" alt="《神谕降临》3D 动画"></a><br>
@@ -901,6 +968,8 @@ Nightfall 是作者搭建的加油站场景，柜台上留了一张便条，使�
 <a href="https://x.com/unclejoe_666">@unclejoe_666</a>
 <br><a href="https://x.com/unclejoe_666/status/2131705277879631915">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="goan999999-770047"></a>
 <a href="https://x.com/goan999999/status/2129598953750770047"><img src="https://pbs.twimg.com/amplify_video_thumb/2129598746925453312/img/L5aRAb48uerGjSVy.jpg" width="240" alt="Max 档位从零搭的 3D 场景"></a><br>
@@ -910,8 +979,6 @@ Nightfall 是作者搭建的加油站场景，柜台上留了一张便条，使�
 <a href="https://x.com/goan999999">@goan999999</a>
 <br><a href="https://x.com/goan999999/status/2129598953750770047">原帖</a> · 2026-12-06
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="sjparthi93-872391"></a>
 <a href="https://x.com/sjparthi93/status/2130992280911872391"><img src="https://pbs.twimg.com/amplify_video_thumb/2130992004859568128/img/m-m9aD88WlEb1H4a.jpg" width="240" alt="漂浮切面块里的夜间汽车工厂"></a><br>
@@ -931,6 +998,8 @@ Nightfall 是作者搭建的加油站场景，柜台上留了一张便条，使�
 <a href="https://x.com/DarthJML">@DarthJML</a>
 <br><a href="https://x.com/DarthJML/status/2131509774831530443">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lawery-rolin-080636"></a>
 <a href="https://x.com/lawery_rolin/status/2131482879612080636"><img src="https://pbs.twimg.com/amplify_video_thumb/2131482562446970880/img/bmfUndCrr0IYgZBh.jpg" width="240" alt="一次生成的 Three.js 场景"></a><br>
@@ -940,8 +1009,6 @@ Nightfall 是作者搭建的加油站场景，柜台上留了一张便条，使�
 <a href="https://x.com/lawery_rolin">@lawery_rolin</a>
 <br><a href="https://x.com/lawery_rolin/status/2131482879612080636">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="michaelzsguo-778138"></a>
 <a href="https://x.com/Michaelzsguo/status/2131515256811778138"><img src="https://pbs.twimg.com/amplify_video_thumb/2131514895212351488/img/cJDnG-B_2jgYwL6g.jpg" width="240" alt="3D 斯坦福校园模拟器"></a><br>
@@ -960,6 +1027,8 @@ Nightfall 是作者搭建的加油站场景，柜台上留了一张便条，使�
 <a href="https://x.com/Tim_LB">@Tim_LB</a>
 <br><a href="https://x.com/Tim_LB/status/2131521418646995225">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="toyotamasan-659198"></a>
 <a href="https://x.com/toyotamasan/status/2131513706995659198"><img src="https://pbs.twimg.com/amplify_video_thumb/2131513598019301376/img/C82eiG6Fo8sNupYc.jpg" width="240" alt="切尔诺贝利 3D 档案与学习网站"></a><br>
@@ -969,8 +1038,6 @@ Nightfall 是作者搭建的加油站场景，柜台上留了一张便条，使�
 <a href="https://x.com/toyotamasan">@toyotamasan</a>
 <br><a href="https://x.com/toyotamasan/status/2131513706995659198">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lencx-383358"></a>
 <a href="https://x.com/lencx_/status/2131550432686383358"><img src="https://pbs.twimg.com/amplify_video_thumb/2131549657587486720/img/ZvoEL8l5K33xDhKT.jpg" width="240" alt="两种方式复现的主题演讲片段"></a><br>
@@ -989,6 +1056,8 @@ Nightfall 是作者搭建的加油站场景，柜台上留了一张便条，使�
 <a href="https://x.com/Vochsel">@Vochsel</a>
 <br><a href="https://x.com/Vochsel/status/2131549150047326555">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="slotosch-338075"></a>
 <a href="https://x.com/slotosch/status/2133598454190338075"><img src="https://pbs.twimg.com/amplify_video_thumb/2133598288183992320/img/--HfsZy1LQL8UhSf.jpg" width="240" alt="Seealpsee：瑞士高山湖泊 3D 模型"></a><br>
@@ -998,8 +1067,6 @@ Nightfall 是作者搭建的加油站场景，柜台上留了一张便条，使�
 <a href="https://x.com/slotosch">@slotosch</a>
 <br><a href="https://x.com/slotosch/status/2133598454190338075">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="isabellasyan-978512"></a>
 <a href="https://x.com/isabellasyan/status/2133719303681978512"><img src="https://pbs.twimg.com/amplify_video_thumb/2133716723803303936/img/KGFefVDQpGZAxvgK.jpg" width="240" alt="阿房宫复原"></a><br>
@@ -1018,6 +1085,8 @@ Nightfall 是作者搭建的加油站场景，柜台上留了一张便条，使�
 <a href="https://x.com/jeremyknox">@jeremyknox</a>
 <br><a href="https://x.com/jeremyknox/status/2133800539389305210">原帖</a> · <a href="https://fleet.jeremyknox.ai">演示</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="excellent998-766952"></a>
 <a href="https://x.com/excellent998/status/2130020932521766952"><img src="https://pbs.twimg.com/amplify_video_thumb/2130020584645939200/img/qcGH1KenaBJ8NWdB.jpg" width="240" alt="Codex 里一句话做的 Blender 作品"></a><br>
@@ -1027,8 +1096,6 @@ Nightfall 是作者搭建的加油站场景，柜台上留了一张便条，使�
 <a href="https://x.com/excellent998">@excellent998</a>
 <br><a href="https://x.com/excellent998/status/2130020932521766952">原帖</a> · 2026-12-07
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kohaku-nft-435230"></a>
 <a href="https://x.com/Kohaku_NFT/status/2131539002893435230"><img src="https://pbs.twimg.com/amplify_video_thumb/2131534196397260801/img/bbauDaWGlx7YLEoN.jpg" width="240" alt="由一张 Nano Banana 3 图像展开的世界"></a><br>
@@ -1047,6 +1114,8 @@ Nightfall 是作者搭建的加油站场景，柜台上留了一张便条，使�
 <a href="https://x.com/lhahaw">@lhahaw</a>
 <br><a href="https://x.com/lhahaw/status/2131517779899826647">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="edourdoo-539781"></a>
 <a href="https://x.com/Edourdoo/status/2131802528656539781"><img src="https://pbs.twimg.com/amplify_video_thumb/2131530572811862016/img/ucs_BsJNXU8ECRDB.jpg" width="240" alt="在 Blender 里重建九龙寨城"></a><br>
@@ -1056,8 +1125,6 @@ Nightfall 是作者搭建的加油站场景，柜台上留了一张便条，使�
 <a href="https://x.com/Edourdoo">@Edourdoo</a>
 <br><a href="https://x.com/Edourdoo/status/2131802528656539781">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lexandreperez-049064"></a>
 <a href="https://x.com/lexandreperez/status/2133613545963049064"><img src="https://pbs.twimg.com/amplify_video_thumb/2133613241695674368/img/l0oLxsY-wKatWIws.jpg" width="240" alt="LA MAISON：自由漫游的 WebXR 体验"></a><br>
@@ -1076,6 +1143,8 @@ LA MAISON 是用 ChatGPT 6.3 Astra 制作的自由漫游 VR 体验，探索 WebX
 <a href="https://x.com/thinkszyg">@thinkszyg</a>
 <br><a href="https://x.com/thinkszyg/status/2129879919555662058">原帖</a> · 2026-12-07
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bubblebrain-409370"></a>
 <a href="https://x.com/BubbleBrain/status/2131507757178409370"><img src="https://pbs.twimg.com/amplify_video_thumb/2131507047590154240/img/1F35xELsLnEeKmtm.jpg" width="240" alt="一段 Three.js 作品"></a><br>
@@ -1085,8 +1154,6 @@ LA MAISON 是用 ChatGPT 6.3 Astra 制作的自由漫游 VR 体验，探索 WebX
 <a href="https://x.com/BubbleBrain">@BubbleBrain</a>
 <br><a href="https://x.com/BubbleBrain/status/2131507757178409370">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="yupengfei990919-467775"></a>
 <a href="https://x.com/yupengfei990919/status/2131551114403467775"><img src="https://pbs.twimg.com/amplify_video_thumb/2131551024577998848/img/CRKzu4oirwyoI7Fd.jpg" width="240" alt="由角色设定图做出的 3D 模型"></a><br>
@@ -1104,73 +1171,6 @@ GPT-6.3 Astra 搭建的辐射风格末世场景，包括 Red Rocket 加油站、
 <sub>A Fallout-style post-apocalyptic location built by GPT-6.3 Astra, including a Red Rocket station, a diner interior, and a trailer camp.</sub><br>
 <a href="https://x.com/abyssallD">@abyssallD</a>
 <br><a href="https://x.com/abyssallD/status/2133365287907164530">原帖</a> · 2026-12-17
-</td>
-<td width="33%" valign="top">
-<a id="miriorenst14220-925269"></a>
-<a href="https://x.com/MiriOrenst14220/status/2133691838636925269"><img src="https://pbs.twimg.com/amplify_video_thumb/2133691730843123712/img/EHYq_QmTvyNJc1xf.jpg" width="240" alt="一个小小的 Blender 世界"></a><br>
-<b><a href="https://x.com/MiriOrenst14220/status/2133691838636925269">一个小小的 Blender 世界</a></b><br>
-一个用 Astra 6.3 在 Blender 中花了近一周完成的小世界。<br>
-<sub>A small world brought to life in Blender with Astra 6.3 over almost a week.</sub><br>
-<a href="https://x.com/MiriOrenst14220">@MiriOrenst14220</a>
-<br><a href="https://x.com/MiriOrenst14220/status/2133691838636925269">原帖</a> · 2026-12-17
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="sexpertcoder-631547"></a>
-<a href="https://x.com/SexpertCoder/status/2133626579754631547"><img src="https://pbs.twimg.com/amplify_video_thumb/2133626353107050496/img/OX9y5WftAMkXshaE.jpg" width="240" alt="Underleaf：实时 3D 蛞蝓纪录片"></a><br>
-<b><a href="https://x.com/SexpertCoder/status/2133626579754631547">Underleaf：实时 3D 蛞蝓纪录片</a></b><br>
-Underleaf 是一部关于蛞蝓的实时 3D 纪录片，用 GPT Astra 6.3 Ultra 和作者自己的 AI skills 制作，通过手机远程完成。<br>
-<sub>Underleaf, a real-time 3D documentary about slugs made with GPT Astra 6.3 Ultra and the author's own AI skills, directed from a phone.</sub><br>
-<a href="https://x.com/SexpertCoder">@SexpertCoder</a>
-<br><a href="https://x.com/SexpertCoder/status/2133626579754631547">原帖</a> · 2026-12-17
-</td>
-<td width="33%" valign="top">
-<a id="hamani_mouhamed-364582"></a>
-<a href="https://x.com/hamani_mouhamed/status/2133978655076364582"><img src="https://pbs.twimg.com/amplify_video_thumb/2133978624621498369/img/HSZFZhLxAFid1A6E.jpg" width="240" alt="浏览器里的鬼灭无限城"></a><br>
-<b><a href="https://x.com/hamani_mouhamed/status/2133978655076364582">浏览器里的鬼灭无限城</a></b><br>
-一个鬼灭之刃无限城的互动 3D 网页体验，用 GPT-6.3 Astra 和 Blender 制作，源码在 GitHub。<br>
-<sub>An interactive 3D web experience of Demon Slayer's Infinity Castle, built with GPT-6.3 Astra and Blender, with source on GitHub.</sub><br>
-<a href="https://x.com/hamani_mouhamed">@hamani_mouhamed</a>
-<br><a href="https://x.com/hamani_mouhamed/status/2133978655076364582">原帖</a> · 2026-12-18
-</td>
-<td width="33%" valign="top">
-<a id="yazure-734370"></a>
-<a href="https://x.com/yazure/status/2133831113143734370"><img src="https://pbs.twimg.com/amplify_video_thumb/2133830923506589696/img/uYX5PYXZxyj2M1_V.jpg" width="240" alt="《星际穿越》米勒星球微缩场景"></a><br>
-<b><a href="https://x.com/yazure/status/2133831113143734370">《星际穿越》米勒星球微缩场景</a></b><br>
-《星际穿越》中米勒星球的互动 3D 微缩场景，包含着陆器起飞时的驾驶舱视角，用 GPT-6.3 Astra 和 Three.js 制作。<br>
-<sub>An interactive 3D miniature of Miller's planet from Interstellar, including a cockpit shot as the lander lifts off, made with GPT-6.3 Astra and Three.js.</sub><br>
-<a href="https://x.com/yazure">@yazure</a>
-<br><a href="https://x.com/yazure/status/2133831113143734370">原帖</a> · 2026-12-18
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="__orderandchaos-616757"></a>
-<a href="https://x.com/__orderandchaos/status/2133647295413616757"><img src="https://pbs.twimg.com/amplify_video_thumb/2133645302309539840/img/c_uxDbrm3OfymlKa.jpg" width="240" alt="Dead Current 角色转台展示"></a><br>
-<b><a href="https://x.com/__orderandchaos/status/2133647295413616757">Dead Current 角色转台展示</a></b><br>
-Dead Current 角色的模型转台展示和动画，用 Astra 6.3 制作。<br>
-<sub>Model turntables and animations for Dead Current characters, created with Astra 6.3.</sub><br>
-<a href="https://x.com/__orderandchaos">@__orderandchaos</a>
-<br><a href="https://x.com/__orderandchaos/status/2133647295413616757">原帖</a> · 2026-12-17
-</td>
-<td width="33%" valign="top">
-<a id="edycohen2o17-009856"></a>
-<a href="https://x.com/EdyCohen2o17/status/2133637433619009856"><img src="https://pbs.twimg.com/amplify_video_thumb/2133636081325109248/img/wjPnYeDzTQ7UUWie.jpg" width="240" alt="可游玩的塔里姆 3D 城市"></a><br>
-<b><a href="https://x.com/EdyCohen2o17/status/2133637433619009856">可游玩的塔里姆 3D 城市</a></b><br>
-一个可游玩的也门塔里姆城 3D 漫游体验，用 GPT-6.3 Astra 在不到 24 小时内完成。<br>
-<sub>A playable 3D walkthrough of the city of Tarim in Yemen, built with GPT-6.3 Astra in under 24 hours.</sub><br>
-<a href="https://x.com/EdyCohen2o17">@EdyCohen2o17</a>
-<br><a href="https://x.com/EdyCohen2o17/status/2133637433619009856">原帖</a> · 2026-12-17
-</td>
-<td width="33%" valign="top">
-<a id="kbo4sho-438565"></a>
-<a href="https://x.com/kbo4sho/status/2133679107854438565"><img src="https://pbs.twimg.com/amplify_video_thumb/2133679063042584576/img/-ycee7occ6CyYju9.jpg" width="240" alt="Hollywick：可漫步的雪中村庄"></a><br>
-<b><a href="https://x.com/kbo4sho/status/2133679107854438565">Hollywick：可漫步的雪中村庄</a></b><br>
-Hollywick 是一个设定在 1843 年圣诞前夜的雪中村庄，可以走进去漫步而不是只看，用 Three.js 和 Astra 6.3 制作。<br>
-<sub>Hollywick, a snowy village set on Christmas Eve 1843 that you walk through rather than watch, made with Three.js and Astra 6.3.</sub><br>
-<a href="https://x.com/kbo4sho">@kbo4sho</a>
-<br><a href="https://x.com/kbo4sho/status/2133679107854438565">原帖</a> · 2026-12-17
 </td>
 </tr>
 </table>

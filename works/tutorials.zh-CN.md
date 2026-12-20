@@ -4,10 +4,28 @@
 
 教程、迁移说明和做法笔记。
 
-共 7 条。本页 7 条。
+共 9 条。本页 9 条。
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="muratcan-488836"></a>
+<a href="https://x.com/muratcan/status/2134375806256488836"><img src="https://pbs.twimg.com/media/HZ7RfK8WgAAofVI.jpg" width="240" alt="为 Soundings 博物馆构建语音交互框架"></a><br>
+<b><a href="https://x.com/muratcan/status/2134375806256488836">为 Soundings 博物馆构建语音交互框架</a></b><br>
+一篇介绍如何用 GPT Live 1.2、WebRTC、Decisions API 和 GPT-6.3 Astra 委派构建语音交互框架的文章，并分享了空间感知、任务委派和响应延迟方面的实验。<br>
+<sub>An article on building a voice harness with GPT Live 1.2, WebRTC, the Decisions API and GPT-6.3 Astra delegation, with experiments on spatial awareness, delegation and latency.</sub><br>
+<a href="https://x.com/muratcan">@muratcan</a>
+<br><a href="https://x.com/muratcan/status/2134375806256488836">原帖</a> · <a href="https://muratcankoylan.com/writing/soundings/">演示</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="sammmaing-609801"></a>
+<a href="https://x.com/SammmAing/status/2134005648677609801"><img src="https://pbs.twimg.com/amplify_video_thumb/2133997952498601984/img/uiZ98RzBs8KRZxWp.jpg" width="240" alt="葡萄酒标签滚动进入 3D 葡萄园的制作过程"></a><br>
+<b><a href="https://x.com/SammmAing/status/2134005648677609801">葡萄酒标签滚动进入 3D 葡萄园的制作过程</a></b><br>
+一段 25 分钟的讲解，介绍如何用 GPT-6.3 Astra 制作落地页：滚动浏览葡萄酒标签后进入完整的 3D 葡萄园。<br>
+<sub>A 25-minute walkthrough of building a landing page with GPT-6.3 Astra where scrolling through a wine label leads into a full 3D vineyard.</sub><br>
+<a href="https://x.com/SammmAing">@SammmAing</a>
+<br><a href="https://x.com/SammmAing/status/2134005648677609801">原帖</a> · <a href="https://sam1983aing.github.io/clos-ardelle/">演示</a> · 2026-12-18
+</td>
 <td width="33%" valign="top">
 <a id="cpp-3d-styles"></a>
 <p><em>无静帧预览</em></p>
@@ -17,6 +35,8 @@
 @Peter Gostev
 <br><a href="https://github.com/petergpt/cpp-3d-styles">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="davidondrej-gpt-review-skill"></a>
 <p><em>无静帧预览</em></p>
@@ -35,8 +55,6 @@
 @Dominik Kundel
 <br><a href="https://x.com/dkundel/status/2131522632688291959">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="migrate-to-responses"></a>
 <p><em>无静帧预览</em></p>
@@ -46,6 +64,8 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://developers.openai.com/api/docs/guides/migrate-to-responses">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="migration-guide-audit-prompt"></a>
 <p><em>无静帧预览</em></p>
@@ -64,8 +84,6 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 @Michael Wall
 <br><a href="https://x.com/sound4movement/status/2131466762399162531">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="two-prompts-sutro-baths"></a>
 <p><em>无静帧预览</em></p>
@@ -75,7 +93,5 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 @Sharif Shameem
 <br><a href="https://x.com/sharifshameem/status/2131472455046930477">原帖</a>
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

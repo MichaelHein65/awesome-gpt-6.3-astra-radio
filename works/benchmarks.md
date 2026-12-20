@@ -4,10 +4,19 @@
 
 Evaluations and benchmarks. Scores belong to the publisher, not to this list.
 
-11 works. This page shows 11.
+12 works. This page shows 12.
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="andonlabs-992272"></a>
+<a href="https://x.com/andonlabs/status/2134336134989992272"><img src="https://pbs.twimg.com/media/HZ6vZ1tasAAhZ0V.jpg" width="240" alt="GPT-6.3 Astra on Make Me a Million-Bench"></a><br>
+<b><a href="https://x.com/andonlabs/status/2134336134989992272">GPT-6.3 Astra on Make Me a Million-Bench</a></b><br>
+Andon Labs gave GPT-6.3 Astra $5k to build 5 real-world companies; it made no sales and spent $790, placing it 2nd on Make Me a Million-Bench.<br>
+<sub>Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有卖出任何东西，花掉 790 美元，在 Make Me a Million-Bench 上排名第 2。</sub><br>
+<a href="https://x.com/andonlabs">@andonlabs</a>
+<br><a href="https://x.com/andonlabs/status/2134336134989992272">Post</a> · 2026-12-19
+</td>
 <td width="33%" valign="top">
 <a id="arena-webdev-6-3"></a>
 <p><em>No still preview</em></p>
@@ -26,6 +35,8 @@ Independent runs: 64 at max effort, one point behind Claude Fable 5.2, about $6.
 <a href="https://artificialanalysis.ai">@Artificial Analysis</a>
 <br><a href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bug-hunt-bench"></a>
 <p><em>No still preview</em></p>
@@ -35,8 +46,6 @@ Independent runs: 64 at max effort, one point behind Claude Fable 5.2, about $6.
 @phuryn
 <br><a href="https://github.com/phuryn/bug-hunt-bench">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="clocktower-eval"></a>
 <p><em>No still preview</em></p>
@@ -55,6 +64,8 @@ A review test on 69 known open-source bugs: it caught 65.2% and 72.5% in two run
 @CodeRabbit
 <br><a href="https://www.coderabbit.ai/blog/gpt-6-3-astra-code-review">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lechmazur-nyt-connections"></a>
 <p><em>No still preview</em></p>
@@ -64,8 +75,6 @@ A review test on 69 known open-source bugs: it caught 65.2% and 72.5% in two run
 @Lech Mazur
 <br><a href="https://github.com/lechmazur/nyt-connections">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lechmazur-writing"></a>
 <p><em>No still preview</em></p>
@@ -84,6 +93,8 @@ The same prompt across models and harnesses, with runnable outputs side by side,
 @NAGI STUDIO
 <br><a href="https://github.com/nagi-studio/nagi-bench">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="pelecanus"></a>
 <p><em>No still preview</em></p>
@@ -93,8 +104,6 @@ A gallery of three.js “pelican riding a bicycle” scenes from many models, wi
 @niaonao
 <br><a href="https://github.com/niaonao/pelecanus">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vals-ai-6-3"></a>
 <p><em>No still preview</em></p>
@@ -113,6 +122,5 @@ Code-migration benchmark cited in OpenAI's GPT-6.3 Astra launch post.<br>
 <a href="https://www.vals.ai">@ValsAI</a>
 <br><a href="https://www.vals.ai/benchmarks/code-migration-v1-1">Post</a>
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

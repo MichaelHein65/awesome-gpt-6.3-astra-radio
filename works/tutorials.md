@@ -4,10 +4,28 @@
 
 Tutorials, migration notes, and how-to writeups.
 
-7 works. This page shows 7.
+9 works. This page shows 9.
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="muratcan-488836"></a>
+<a href="https://x.com/muratcan/status/2134375806256488836"><img src="https://pbs.twimg.com/media/HZ7RfK8WgAAofVI.jpg" width="240" alt="Building a voice harness for the Soundings museum"></a><br>
+<b><a href="https://x.com/muratcan/status/2134375806256488836">Building a voice harness for the Soundings museum</a></b><br>
+An article on building a voice harness with GPT Live 1.2, WebRTC, the Decisions API and GPT-6.3 Astra delegation, with experiments on spatial awareness, delegation and latency.<br>
+<sub>一篇介绍如何用 GPT Live 1.2、WebRTC、Decisions API 和 GPT-6.3 Astra 委派构建语音交互框架的文章，并分享了空间感知、任务委派和响应延迟方面的实验。</sub><br>
+<a href="https://x.com/muratcan">@muratcan</a>
+<br><a href="https://x.com/muratcan/status/2134375806256488836">Post</a> · <a href="https://muratcankoylan.com/writing/soundings/">Demo</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="sammmaing-609801"></a>
+<a href="https://x.com/SammmAing/status/2134005648677609801"><img src="https://pbs.twimg.com/amplify_video_thumb/2133997952498601984/img/uiZ98RzBs8KRZxWp.jpg" width="240" alt="How a wine label scroll leads into a 3D vineyard"></a><br>
+<b><a href="https://x.com/SammmAing/status/2134005648677609801">How a wine label scroll leads into a 3D vineyard</a></b><br>
+A 25-minute walkthrough of building a landing page with GPT-6.3 Astra where scrolling through a wine label leads into a full 3D vineyard.<br>
+<sub>一段 25 分钟的讲解，介绍如何用 GPT-6.3 Astra 制作落地页：滚动浏览葡萄酒标签后进入完整的 3D 葡萄园。</sub><br>
+<a href="https://x.com/SammmAing">@SammmAing</a>
+<br><a href="https://x.com/SammmAing/status/2134005648677609801">Post</a> · <a href="https://sam1983aing.github.io/clos-ardelle/">Demo</a> · 2026-12-18
+</td>
 <td width="33%" valign="top">
 <a id="cpp-3d-styles"></a>
 <p><em>No still preview</em></p>
@@ -17,6 +35,8 @@ Tutorials, migration notes, and how-to writeups.
 @Peter Gostev
 <br><a href="https://github.com/petergpt/cpp-3d-styles">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="davidondrej-gpt-review-skill"></a>
 <p><em>No still preview</em></p>
@@ -35,8 +55,6 @@ An article by an OpenAI developer-experience engineer: the concept brief, a Hype
 @Dominik Kundel
 <br><a href="https://x.com/dkundel/status/2131522632688291959">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="migrate-to-responses"></a>
 <p><em>No still preview</em></p>
@@ -46,6 +64,8 @@ How Chat Completions maps onto Responses. The examples use gpt-6.3-astra.<br>
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://developers.openai.com/api/docs/guides/migrate-to-responses">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="migration-guide-audit-prompt"></a>
 <p><em>No still preview</em></p>
@@ -64,8 +84,6 @@ An article by a musician from the early test group: practice feedback, ear-train
 @Michael Wall
 <br><a href="https://x.com/sound4movement/status/2131466762399162531">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="two-prompts-sutro-baths"></a>
 <p><em>No still preview</em></p>
@@ -75,7 +93,5 @@ The author explains the method: one prompt to recreate the building, a second te
 @Sharif Shameem
 <br><a href="https://x.com/sharifshameem/status/2131472455046930477">Post</a>
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

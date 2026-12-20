@@ -4,10 +4,19 @@
 
 评测和基准。分数属于原作者或评测方，不是这份清单测的。
 
-共 11 条。本页 11 条。
+共 12 条。本页 12 条。
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="andonlabs-992272"></a>
+<a href="https://x.com/andonlabs/status/2134336134989992272"><img src="https://pbs.twimg.com/media/HZ6vZ1tasAAhZ0V.jpg" width="240" alt="GPT-6.3 Astra 的 Make Me a Million-Bench 结果"></a><br>
+<b><a href="https://x.com/andonlabs/status/2134336134989992272">GPT-6.3 Astra 的 Make Me a Million-Bench 结果</a></b><br>
+Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有卖出任何东西，花掉 790 美元，在 Make Me a Million-Bench 上排名第 2。<br>
+<sub>Andon Labs gave GPT-6.3 Astra $5k to build 5 real-world companies; it made no sales and spent $790, placing it 2nd on Make Me a Million-Bench.</sub><br>
+<a href="https://x.com/andonlabs">@andonlabs</a>
+<br><a href="https://x.com/andonlabs/status/2134336134989992272">原帖</a> · 2026-12-19
+</td>
 <td width="33%" valign="top">
 <a id="arena-webdev-6-3"></a>
 <p><em>无静帧预览</em></p>
@@ -26,6 +35,8 @@
 <a href="https://artificialanalysis.ai">@Artificial Analysis</a>
 <br><a href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bug-hunt-bench"></a>
 <p><em>无静帧预览</em></p>
@@ -35,8 +46,6 @@
 @phuryn
 <br><a href="https://github.com/phuryn/bug-hunt-bench">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="clocktower-eval"></a>
 <p><em>无静帧预览</em></p>
@@ -55,6 +64,8 @@
 @CodeRabbit
 <br><a href="https://www.coderabbit.ai/blog/gpt-6-3-astra-code-review">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lechmazur-nyt-connections"></a>
 <p><em>无静帧预览</em></p>
@@ -64,8 +75,6 @@
 @Lech Mazur
 <br><a href="https://github.com/lechmazur/nyt-connections">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lechmazur-writing"></a>
 <p><em>无静帧预览</em></p>
@@ -84,6 +93,8 @@
 @NAGI STUDIO
 <br><a href="https://github.com/nagi-studio/nagi-bench">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="pelecanus"></a>
 <p><em>无静帧预览</em></p>
@@ -93,8 +104,6 @@
 @niaonao
 <br><a href="https://github.com/niaonao/pelecanus">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vals-ai-6-3"></a>
 <p><em>无静帧预览</em></p>
@@ -113,6 +122,5 @@ OpenAI 的 GPT-6.3 Astra 发布说明里引用的代码迁移基准。<br>
 <a href="https://www.vals.ai">@ValsAI</a>
 <br><a href="https://www.vals.ai/benchmarks/code-migration-v1-1">原帖</a>
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

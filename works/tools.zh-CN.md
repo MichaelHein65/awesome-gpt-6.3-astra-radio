@@ -4,7 +4,7 @@
 
 客户端、SDK 和集成。
 
-共 20 条。本页 20 条。
+共 22 条。本页 22 条。
 
 <table>
 <tr>
@@ -27,6 +27,17 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <br><a href="https://x.com/andrewmason/status/2133964453444268396">原帖</a> · <a href="https://apps.apple.com/us/app/classical-piano-play-along/id6847455158">演示</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
+<a id="manaimovie-789336"></a>
+<a href="https://x.com/manaimovie/status/2134291929638789336"><img src="https://pbs.twimg.com/amplify_video_thumb/2134290912075485185/img/0Ct9JHZMklePk5U_.jpg" width="240" alt="Live2D 风格角色系统加入换装"></a><br>
+<b><a href="https://x.com/manaimovie/status/2134291929638789336">Live2D 风格角色系统加入换装</a></b><br>
+在用 GPT-6.3 Astra 制作的 Live2D 风格角色系统中加入的换装功能。<br>
+<sub>An outfit-change feature added to a Live2D-style character creation system built with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/manaimovie">@manaimovie</a>
+<br><a href="https://x.com/manaimovie/status/2134291929638789336">原帖</a> · 2026-12-19
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="beyondctx-368430"></a>
 <a href="https://x.com/BeyondCtx/status/2132664442106368430"><img src="https://pbs.twimg.com/amplify_video_thumb/2132578542668136448/img/YO_wQYEudnn1W70d.jpg" width="240" alt="live2D-creator：把插画变成 Live2D 模型的 Skill"></a><br>
 <b><a href="https://x.com/BeyondCtx/status/2132664442106368430">live2D-creator：把插画变成 Live2D 模型的 Skill</a></b><br>
@@ -35,8 +46,15 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <a href="https://x.com/BeyondCtx">@BeyondCtx</a>
 <br><a href="https://x.com/BeyondCtx/status/2132664442106368430">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="zynexsol-362305"></a>
+<a href="https://x.com/zynexsol/status/2133937231165362305"><img src="https://pbs.twimg.com/amplify_video_thumb/2133936873437347840/img/eWJnvQRaHelfenVl.jpg" width="240" alt="Unsaid：唇读审阅台"></a><br>
+<b><a href="https://x.com/zynexsol/status/2133937231165362305">Unsaid：唇读审阅台</a></b><br>
+Unsaid 是一个用于无声片段的唇读审阅台，包含放大的嘴部检查、口型条、唇部开合波形和同步字幕；视觉处理部分由 GPT-6.3 Astra 完成。<br>
+<sub>Unsaid, a lip-reading review desk for muted clips with a zoomed mouth inspector, viseme strip, lip-aperture waveform and synced captions; GPT-6.3 Astra handled the vision pipeline.</sub><br>
+<a href="https://x.com/zynexsol">@zynexsol</a>
+<br><a href="https://x.com/zynexsol/status/2133937231165362305">原帖</a> · 2026-12-18
+</td>
 <td width="33%" valign="top">
 <a id="cyphrgm-601676"></a>
 <a href="https://x.com/CyphrGM/status/2133899848172601676"><img src="https://pbs.twimg.com/media/HZ0imcWWAAALFC1.jpg" width="240" alt="本地运行的交易终端"></a><br>
@@ -46,6 +64,8 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <a href="https://x.com/CyphrGM">@CyphrGM</a>
 <br><a href="https://x.com/CyphrGM/status/2133899848172601676">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hakimieiqbal-457941"></a>
 <a href="https://x.com/hakimieiqbal/status/2133897369737457941"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133897339282542592/pu/img/AFZPVwUVtn50AGqt.jpg" width="240" alt="用文字提示编辑的音乐混音工作室"></a><br>
@@ -64,8 +84,6 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <a href="https://x.com/xinyao27">@xinyao27</a>
 <br><a href="https://x.com/xinyao27/status/2132840601259278435">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="codewithoreanu-026130"></a>
 <a href="https://x.com/codewithoreanu/status/2133941003489026130"><img src="https://pbs.twimg.com/amplify_video_thumb/2133940981804277761/img/eqnvhVf4-M76GlJi.jpg" width="240" alt="把任意网站变成 3D 游戏的工具"></a><br>
@@ -75,6 +93,8 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <a href="https://x.com/codewithoreanu">@codewithoreanu</a>
 <br><a href="https://x.com/codewithoreanu/status/2133941003489026130">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="a-fable-of-codexes"></a>
 <p><em>无静帧预览</em></p>
@@ -93,8 +113,6 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 @lbc9168
 <br><a href="https://github.com/lbc9168/antigravity-codex-worker">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chatgpt"></a>
 <p><em>无静帧预览</em></p>
@@ -104,6 +122,8 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="chatgpt-codex"></a>
 <p><em>无静帧预览</em></p>
@@ -122,8 +142,6 @@ ChatGPT 中的 Codex 产品页。<br>
 @HarleyCoops
 <br><a href="https://github.com/HarleyCoops/Math-To-Manim">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="openai-codex-cli"></a>
 <p><em>无静帧预览</em></p>
@@ -133,6 +151,8 @@ OpenAI 开源的编程 Agent；0.177.3 版起默认模型就是 GPT‑6.3 Astra�
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://github.com/openai/codex">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="openai-node"></a>
 <p><em>无静帧预览</em></p>
@@ -151,8 +171,6 @@ API 示例使用的官方 Python SDK。<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-python">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rezait00-agent-demos"></a>
 <p><em>无静帧预览</em></p>
@@ -162,6 +180,8 @@ API 示例使用的官方 Python SDK。<br>
 @RezAIT00
 <br><a href="https://github.com/RezAIT00/agent-demos">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="codex-cli-0-177-3"></a>
 <p><em>无静帧预览</em></p>
@@ -180,8 +200,6 @@ API 示例使用的官方 Python SDK。<br>
 <a href="https://x.com/HerozaZhang">@HerozaZhang</a>
 <br><a href="https://x.com/HerozaZhang/status/2133878849872265482">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="meowtastic77547-280272"></a>
 <a href="https://x.com/Meowtastic77547/status/2133879975820280272"><img src="https://pbs.twimg.com/amplify_video_thumb/2133395305257451520/img/-G-qjXlEri8434Sg.jpg" width="240" alt="Meow-O 桌面猫咪"></a><br>
@@ -191,6 +209,8 @@ Meow-O 是一只 Windows 桌面 3D 猫咪，模型用 GPT-6.3 Astra 在 Codex �
 <a href="https://x.com/Meowtastic77547">@Meowtastic77547</a>
 <br><a href="https://x.com/Meowtastic77547/status/2133879975820280272">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="otheomiranda-076409"></a>
 <a href="https://x.com/oTheomiranda/status/2133992400444076409"><img src="https://pbs.twimg.com/amplify_video_thumb/2133991934049865728/img/UshkiBG5Hgu5EsDN.jpg" width="240" alt="Motion Studio 二三维动效应用"></a><br>
@@ -200,6 +220,7 @@ Motion Studio 是用 GPT-6.3 Astra 制作的 2D/3D 动效设计应用，可以�
 <a href="https://x.com/oTheomiranda">@oTheomiranda</a>
 <br><a href="https://x.com/oTheomiranda/status/2133992400444076409">原帖</a> · 2026-12-18
 </td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

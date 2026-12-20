@@ -4,12 +4,79 @@
 
 三维场景、WebGL 和空间作品。
 
-共 610 条。本页 10 条。
+共 617 条。本页 17 条。
 
 [上一页](3d-webgl-5.zh-CN.md) · 6 / 6 · [English](3d-webgl-6.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="miriorenst14220-925269"></a>
+<a href="https://x.com/MiriOrenst14220/status/2133691838636925269"><img src="https://pbs.twimg.com/amplify_video_thumb/2133691730843123712/img/EHYq_QmTvyNJc1xf.jpg" width="240" alt="一个小小的 Blender 世界"></a><br>
+<b><a href="https://x.com/MiriOrenst14220/status/2133691838636925269">一个小小的 Blender 世界</a></b><br>
+一个用 Astra 6.3 在 Blender 中花了近一周完成的小世界。<br>
+<sub>A small world brought to life in Blender with Astra 6.3 over almost a week.</sub><br>
+<a href="https://x.com/MiriOrenst14220">@MiriOrenst14220</a>
+<br><a href="https://x.com/MiriOrenst14220/status/2133691838636925269">原帖</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
+<a id="sexpertcoder-631547"></a>
+<a href="https://x.com/SexpertCoder/status/2133626579754631547"><img src="https://pbs.twimg.com/amplify_video_thumb/2133626353107050496/img/OX9y5WftAMkXshaE.jpg" width="240" alt="Underleaf：实时 3D 蛞蝓纪录片"></a><br>
+<b><a href="https://x.com/SexpertCoder/status/2133626579754631547">Underleaf：实时 3D 蛞蝓纪录片</a></b><br>
+Underleaf 是一部关于蛞蝓的实时 3D 纪录片，用 GPT Astra 6.3 Ultra 和作者自己的 AI skills 制作，通过手机远程完成。<br>
+<sub>Underleaf, a real-time 3D documentary about slugs made with GPT Astra 6.3 Ultra and the author's own AI skills, directed from a phone.</sub><br>
+<a href="https://x.com/SexpertCoder">@SexpertCoder</a>
+<br><a href="https://x.com/SexpertCoder/status/2133626579754631547">原帖</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
+<a id="hamani_mouhamed-364582"></a>
+<a href="https://x.com/hamani_mouhamed/status/2133978655076364582"><img src="https://pbs.twimg.com/amplify_video_thumb/2133978624621498369/img/HSZFZhLxAFid1A6E.jpg" width="240" alt="浏览器里的鬼灭无限城"></a><br>
+<b><a href="https://x.com/hamani_mouhamed/status/2133978655076364582">浏览器里的鬼灭无限城</a></b><br>
+一个鬼灭之刃无限城的互动 3D 网页体验，用 GPT-6.3 Astra 和 Blender 制作，源码在 GitHub。<br>
+<sub>An interactive 3D web experience of Demon Slayer's Infinity Castle, built with GPT-6.3 Astra and Blender, with source on GitHub.</sub><br>
+<a href="https://x.com/hamani_mouhamed">@hamani_mouhamed</a>
+<br><a href="https://x.com/hamani_mouhamed/status/2133978655076364582">原帖</a> · 2026-12-18
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="yazure-734370"></a>
+<a href="https://x.com/yazure/status/2133831113143734370"><img src="https://pbs.twimg.com/amplify_video_thumb/2133830923506589696/img/uYX5PYXZxyj2M1_V.jpg" width="240" alt="《星际穿越》米勒星球微缩场景"></a><br>
+<b><a href="https://x.com/yazure/status/2133831113143734370">《星际穿越》米勒星球微缩场景</a></b><br>
+《星际穿越》中米勒星球的互动 3D 微缩场景，包含着陆器起飞时的驾驶舱视角，用 GPT-6.3 Astra 和 Three.js 制作。<br>
+<sub>An interactive 3D miniature of Miller's planet from Interstellar, including a cockpit shot as the lander lifts off, made with GPT-6.3 Astra and Three.js.</sub><br>
+<a href="https://x.com/yazure">@yazure</a>
+<br><a href="https://x.com/yazure/status/2133831113143734370">原帖</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="__orderandchaos-616757"></a>
+<a href="https://x.com/__orderandchaos/status/2133647295413616757"><img src="https://pbs.twimg.com/amplify_video_thumb/2133645302309539840/img/c_uxDbrm3OfymlKa.jpg" width="240" alt="Dead Current 角色转台展示"></a><br>
+<b><a href="https://x.com/__orderandchaos/status/2133647295413616757">Dead Current 角色转台展示</a></b><br>
+Dead Current 角色的模型转台展示和动画，用 Astra 6.3 制作。<br>
+<sub>Model turntables and animations for Dead Current characters, created with Astra 6.3.</sub><br>
+<a href="https://x.com/__orderandchaos">@__orderandchaos</a>
+<br><a href="https://x.com/__orderandchaos/status/2133647295413616757">原帖</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
+<a id="edycohen2o17-009856"></a>
+<a href="https://x.com/EdyCohen2o17/status/2133637433619009856"><img src="https://pbs.twimg.com/amplify_video_thumb/2133636081325109248/img/wjPnYeDzTQ7UUWie.jpg" width="240" alt="可游玩的塔里姆 3D 城市"></a><br>
+<b><a href="https://x.com/EdyCohen2o17/status/2133637433619009856">可游玩的塔里姆 3D 城市</a></b><br>
+一个可游玩的也门塔里姆城 3D 漫游体验，用 GPT-6.3 Astra 在不到 24 小时内完成。<br>
+<sub>A playable 3D walkthrough of the city of Tarim in Yemen, built with GPT-6.3 Astra in under 24 hours.</sub><br>
+<a href="https://x.com/EdyCohen2o17">@EdyCohen2o17</a>
+<br><a href="https://x.com/EdyCohen2o17/status/2133637433619009856">原帖</a> · 2026-12-17
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="kbo4sho-438565"></a>
+<a href="https://x.com/kbo4sho/status/2133679107854438565"><img src="https://pbs.twimg.com/amplify_video_thumb/2133679063042584576/img/-ycee7occ6CyYju9.jpg" width="240" alt="Hollywick：可漫步的雪中村庄"></a><br>
+<b><a href="https://x.com/kbo4sho/status/2133679107854438565">Hollywick：可漫步的雪中村庄</a></b><br>
+Hollywick 是一个设定在 1843 年圣诞前夜的雪中村庄，可以走进去漫步而不是只看，用 Three.js 和 Astra 6.3 制作。<br>
+<sub>Hollywick, a snowy village set on Christmas Eve 1843 that you walk through rather than watch, made with Three.js and Astra 6.3.</sub><br>
+<a href="https://x.com/kbo4sho">@kbo4sho</a>
+<br><a href="https://x.com/kbo4sho/status/2133679107854438565">原帖</a> · 2026-12-17
+</td>
 <td width="33%" valign="top">
 <a id="garett_wong-636445"></a>
 <a href="https://x.com/garett_wong/status/2133911902782636445"><img src="https://pbs.twimg.com/amplify_video_thumb/2133911215822835712/img/Bwu8ypz5txJRervg.jpg" width="240" alt="3D 双层巴士"></a><br>
@@ -28,6 +95,8 @@
 <a href="https://x.com/gomigomisute">@gomigomisute</a>
 <br><a href="https://x.com/gomigomisute/status/2134067192354467897">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="gucci0915-705694"></a>
 <a href="https://x.com/gucci0915/status/2133912673997705694"><img src="https://pbs.twimg.com/media/HZ0uRKZWcAA4kxj.jpg" width="240" alt="元宵夜的台北北门"></a><br>
@@ -37,8 +106,6 @@
 <a href="https://x.com/gucci0915">@gucci0915</a>
 <br><a href="https://x.com/gucci0915/status/2133912673997705694">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="joshmcqueen-781123"></a>
 <a href="https://x.com/joshmcqueen/status/2134054081446781123"><img src="https://pbs.twimg.com/media/HZ2ujEjbMAAvYj_.jpg" width="240" alt="2027 Panigale V4S 互动演示"></a><br>
@@ -57,6 +124,8 @@
 <a href="https://x.com/MCharles55230">@MCharles55230</a>
 <br><a href="https://x.com/MCharles55230/status/2133940955019640927">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mohammediyunus_-974501"></a>
 <a href="https://x.com/MohammediYunus_/status/2133926312997974501"><img src="https://pbs.twimg.com/amplify_video_thumb/2133917481609904128/img/veBsB0-niPXlCiyh.jpg" width="240" alt="可走进的水面涟漪世界"></a><br>
@@ -66,8 +135,6 @@
 <a href="https://x.com/MohammediYunus_">@MohammediYunus_</a>
 <br><a href="https://x.com/MohammediYunus_/status/2133926312997974501">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nicomuellerat-954594"></a>
 <a href="https://x.com/nicomuellerAT/status/2134046210482954594"><img src="https://pbs.twimg.com/amplify_video_thumb/2134046141922541568/img/1NDPKZDRgOtJRAPc.jpg" width="240" alt="1295 至 1695 年的格拉茨"></a><br>
@@ -86,6 +153,8 @@
 <a href="https://x.com/pixelrhythms">@pixelrhythms</a>
 <br><a href="https://x.com/pixelrhythms/status/2134005545178968166">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="swuk_1-250060"></a>
 <a href="https://x.com/swuk_1/status/2133921681664250060"><img src="https://pbs.twimg.com/media/HZ01r-1W4AAhEES.jpg" width="240" alt="lightCone：持续运行的模拟世界"></a><br>
@@ -95,8 +164,6 @@ lightCone 用 GPT-6.3 Astra 制作，生成全天持续运行的模拟世界，�
 <a href="https://x.com/swuk_1">@swuk_1</a>
 <br><a href="https://x.com/swuk_1/status/2133921681664250060">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="yw_ftc-993747"></a>
 <a href="https://x.com/yw_ftc/status/2133724427082993747"><img src="https://pbs.twimg.com/media/HZyDCmua0AAq7j1.jpg" width="240" alt="可摆姿势的 Q 版全身角色（Blender）"></a><br>
@@ -106,7 +173,6 @@ lightCone 用 GPT-6.3 Astra 制作，生成全天持续运行的模拟世界，�
 <a href="https://x.com/yw_ftc">@yw_ftc</a>
 <br><a href="https://x.com/yw_ftc/status/2133724427082993747">原帖</a> · 2026-12-18
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
