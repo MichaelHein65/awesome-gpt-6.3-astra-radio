@@ -4,10 +4,19 @@
 
 Evaluations and benchmarks. Scores belong to the publisher, not to this list.
 
-14 works. This page shows 14.
+15 works. This page shows 15.
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="andonlabs-992272"></a>
+<a href="https://x.com/andonlabs/status/2134336134989992272"><img src="https://pbs.twimg.com/media/HZ6vZ1tasAAhZ0V.jpg" width="240" alt="GPT-6.3 Astra on Make Me a Million-Bench"></a><br>
+<b><a href="https://x.com/andonlabs/status/2134336134989992272">GPT-6.3 Astra on Make Me a Million-Bench</a></b><br>
+Andon Labs gave GPT-6.3 Astra $5k to build 5 real-world companies; it made no sales and spent $790, placing it 2nd on Make Me a Million-Bench.<br>
+<sub>Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有卖出任何东西，花掉 790 美元，在 Make Me a Million-Bench 上排名第 2。</sub><br>
+<a href="https://x.com/andonlabs">@andonlabs</a>
+<br><a href="https://x.com/andonlabs/status/2134336134989992272">Post</a> · 2026-12-19
+</td>
 <td width="33%" valign="top">
 <a id="anxuanng-072185"></a>
 <a href="https://x.com/anxuanng/status/2134272546556072185"><img src="https://pbs.twimg.com/amplify_video_thumb/2134266136883806208/img/Qx95KsQAPnwJQTPY.jpg" width="240" alt="A brick-knockdown physics benchmark"></a><br>
@@ -26,6 +35,8 @@ From people voting between two models’ builds, GPT‑6.3 Astra (Max) ranked fi
 @Arena
 <br><a href="https://x.com/arena/status/2131473765905363080">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="artificial-analysis-6-3"></a>
 <p><em>No still preview</em></p>
@@ -35,8 +46,6 @@ Independent runs: 64 at max effort, one point behind Claude Fable 5.2, about $6.
 <a href="https://artificialanalysis.ai">@Artificial Analysis</a>
 <br><a href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="bug-hunt-bench"></a>
 <p><em>No still preview</em></p>
@@ -55,6 +64,8 @@ A social-deduction game eval; GPT‑6.3 Astra tops the table after 226 games pla
 @Dwarkesh Patel
 <br><a href="https://github.com/dwarkeshsp/clocktower">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="coderabbit-code-review-6-3"></a>
 <p><em>No still preview</em></p>
@@ -64,8 +75,6 @@ A review test on 69 known open-source bugs: it caught 65.2% and 72.5% in two run
 @CodeRabbit
 <br><a href="https://www.coderabbit.ai/blog/gpt-6-3-astra-code-review">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lechmazur-nyt-connections"></a>
 <p><em>No still preview</em></p>
@@ -84,6 +93,8 @@ Stories must use ten required elements; GPT‑6.3 Astra (high) ranks first.<br>
 @Lech Mazur
 <br><a href="https://github.com/lechmazur/writing">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nagi-bench"></a>
 <p><em>No still preview</em></p>
@@ -93,8 +104,6 @@ The same prompt across models and harnesses, with runnable outputs side by side,
 @NAGI STUDIO
 <br><a href="https://github.com/nagi-studio/nagi-bench">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="pelecanus"></a>
 <p><em>No still preview</em></p>
@@ -113,6 +122,8 @@ Vals AI’s own runs: first of 31 models on the Vals Index (71.74%), with weaker
 <a href="https://www.vals.ai">@Vals AI</a>
 <br><a href="https://www.vals.ai/models/openai_gpt-6.3-astra">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="vals-code-migration"></a>
 <p><em>No still preview</em></p>
@@ -122,8 +133,6 @@ Code-migration benchmark cited in OpenAI's GPT-6.3 Astra launch post.<br>
 <a href="https://www.vals.ai">@ValsAI</a>
 <br><a href="https://www.vals.ai/benchmarks/code-migration-v1-1">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="xuyang_liu16-347759"></a>
 <a href="https://x.com/xuyang_liu16/status/2134307053619347759"><img src="https://pbs.twimg.com/media/HZ6Uy52agAAEXcG.png" width="240" alt="Astra leads an omni-modal video benchmark"></a><br>
@@ -142,6 +151,5 @@ After OpenAI's chart put GPT-6.3 Astra 1.5 points ahead of Claude Opus 5.5 on Te
 <a href="https://x.com/hypeorhelp">@hypeorhelp</a>
 <br><a href="https://x.com/hypeorhelp/status/2134774793580990866">Post</a> · 2026-12-20
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

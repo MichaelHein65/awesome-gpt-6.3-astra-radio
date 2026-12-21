@@ -84,7 +84,7 @@ GPT-6.3 Astra 是 OpenAI 面向硬任务的旗舰模型。[模型页](https://de
 
 ### 网站与界面
 
-网页、界面和前端。 这里先列 9 条，共 109 条。
+网页、界面和前端。 这里先列 9 条，共 111 条。
 
 <table>
 <tr>
@@ -176,13 +176,13 @@ GPT-6.3 Astra 是 OpenAI 面向硬任务的旗舰模型。[模型页](https://de
 </tr>
 </table>
 
-[全部 109 条](works/websites-ui.zh-CN.md)
+[全部 111 条](works/websites-ui.zh-CN.md)
 
 <a id="games"></a>
 
 ### 游戏
 
-游戏和可玩的交互。 这里先列 9 条，共 580 条。
+游戏和可玩的交互。 这里先列 9 条，共 603 条。
 
 <table>
 <tr>
@@ -275,13 +275,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 580 条](works/games.zh-CN.md)
+[全部 603 条](works/games.zh-CN.md)
 
 <a id="3d-webgl"></a>
 
 ### 3D 与 WebGL
 
-三维场景、WebGL 和空间作品。 这里先列 9 条，共 683 条。
+三维场景、WebGL 和空间作品。 这里先列 9 条，共 690 条。
 
 <table>
 <tr>
@@ -373,13 +373,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 683 条](works/3d-webgl.zh-CN.md)
+[全部 690 条](works/3d-webgl.zh-CN.md)
 
 <a id="animation-video"></a>
 
 ### 动画与视频
 
-动画、影像和带声音的作品。 这里先列 9 条，共 1080 条。
+动画、影像和带声音的作品。 这里先列 9 条，共 1096 条。
 
 <table>
 <tr>
@@ -472,13 +472,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 1080 条](works/animation-video.zh-CN.md)
+[全部 1096 条](works/animation-video.zh-CN.md)
 
 <a id="dataviz"></a>
 
 ### 数据可视化
 
-数据可视化。 这里先列 9 条，共 12 条。
+数据可视化。 这里先列 9 条，共 13 条。
 
 <table>
 <tr>
@@ -570,13 +570,13 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 </tr>
 </table>
 
-[全部 12 条](works/dataviz.zh-CN.md)
+[全部 13 条](works/dataviz.zh-CN.md)
 
 <a id="agents-automation"></a>
 
 ### 智能体与自动化
 
-智能体和自动化流程。 这里先列 9 条，共 107 条。
+智能体和自动化流程。 这里先列 9 条，共 108 条。
 
 <table>
 <tr>
@@ -668,13 +668,13 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 </tr>
 </table>
 
-[全部 107 条](works/agents-automation.zh-CN.md)
+[全部 108 条](works/agents-automation.zh-CN.md)
 
 <a id="creative-coding"></a>
 
 ### 创意编程
 
-创意编程，以及没有更窄分类的代码作品。 这里先列 9 条，共 576 条。
+创意编程，以及没有更窄分类的代码作品。 这里先列 9 条，共 582 条。
 
 <table>
 <tr>
@@ -766,7 +766,7 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 576 条](works/creative-coding.zh-CN.md)
+[全部 582 条](works/creative-coding.zh-CN.md)
 
 <a id="use-cases"></a>
 
@@ -872,7 +872,7 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 
 ## 提示词
 
-带有公开提示词的条目。它们同时出现在各自的主题分类里。 这里先列 9 条，共 243 条。
+带有公开提示词的条目。它们同时出现在各自的主题分类里。 这里先列 9 条，共 245 条。
 
 <table>
 <tr>
@@ -973,16 +973,34 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 243 条](works/prompts.zh-CN.md)
+[全部 245 条](works/prompts.zh-CN.md)
 
 <a id="tutorials"></a>
 
 ## 教程与指南
 
-教程、迁移说明和做法笔记。 这里先列 9 条，共 10 条。
+教程、迁移说明和做法笔记。 这里先列 9 条，共 12 条。
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="muratcan-488836"></a>
+<a href="https://x.com/muratcan/status/2134375806256488836"><img src="https://pbs.twimg.com/media/HZ7RfK8WgAAofVI.jpg" width="240" alt="为 Soundings 博物馆构建语音交互框架"></a><br>
+<b><a href="https://x.com/muratcan/status/2134375806256488836">为 Soundings 博物馆构建语音交互框架</a></b><br>
+一篇介绍如何用 GPT Live 1.2、WebRTC、Decisions API 和 GPT-6.3 Astra 委派构建语音交互框架的文章，并分享了空间感知、任务委派和响应延迟方面的实验。<br>
+<sub>An article on building a voice harness with GPT Live 1.2, WebRTC, the Decisions API and GPT-6.3 Astra delegation, with experiments on spatial awareness, delegation and latency.</sub><br>
+<a href="https://x.com/muratcan">@muratcan</a>
+<br><a href="https://x.com/muratcan/status/2134375806256488836">原帖</a> · <a href="https://muratcankoylan.com/writing/soundings/">演示</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="sammmaing-609801"></a>
+<a href="https://x.com/SammmAing/status/2134005648677609801"><img src="assets/previews/sammmaing-609801.gif" width="240" alt="葡萄酒标签滚动进入 3D 葡萄园的制作过程"></a><br>
+<b><a href="https://x.com/SammmAing/status/2134005648677609801">葡萄酒标签滚动进入 3D 葡萄园的制作过程</a></b><br>
+一段 25 分钟的讲解，介绍如何用 GPT-6.3 Astra 制作落地页：滚动浏览葡萄酒标签后进入完整的 3D 葡萄园。<br>
+<sub>A 25-minute walkthrough of building a landing page with GPT-6.3 Astra where scrolling through a wine label leads into a full 3D vineyard.</sub><br>
+<a href="https://x.com/SammmAing">@SammmAing</a>
+<br><a href="https://x.com/SammmAing/status/2134005648677609801">原帖</a> · <a href="https://sam1983aing.github.io/clos-ardelle/">演示</a> · 2026-12-18
+</td>
 <td width="33%" valign="top">
 <a id="0xinsiderf5-438282"></a>
 <a href="https://x.com/0xInsiderf5/status/2134348618077438282"><img src="assets/previews/0xinsiderf5-438282.gif" width="240" alt="同一款巫师风格游戏，三个 AI"></a><br>
@@ -992,6 +1010,8 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 <a href="https://x.com/0xInsiderf5">@0xInsiderf5</a>
 <br><a href="https://x.com/0xInsiderf5/status/2134348618077438282">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kanta13jp1-477126"></a>
 <a href="https://x.com/kanta13jp1/status/2134289605650477126"><img src="https://pbs.twimg.com/media/HZ6Eq8NagAEUynk.jpg" width="240" alt="按 3D 工作室流程做出的海岸黄昏"></a><br>
@@ -1010,8 +1030,6 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 <a href="https://x.com/kanta13jp1">@kanta13jp1</a>
 <br><a href="https://x.com/kanta13jp1/status/2134368354005918165">原帖</a> · <a href="https://github.com/anthropics/rattle">演示</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cpp-3d-styles"></a>
 <p><em>无静帧预览</em></p>
@@ -1021,6 +1039,8 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 @Peter Gostev
 <br><a href="https://github.com/petergpt/cpp-3d-styles">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="davidondrej-gpt-review-skill"></a>
 <p><em>无静帧预览</em></p>
@@ -1039,8 +1059,6 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 @Dominik Kundel
 <br><a href="https://x.com/dkundel/status/2131522632688291959">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="migrate-to-responses"></a>
 <p><em>无静帧预览</em></p>
@@ -1050,37 +1068,28 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://developers.openai.com/api/docs/guides/migrate-to-responses">原帖</a>
 </td>
-<td width="33%" valign="top">
-<a id="migration-guide-audit-prompt"></a>
-<p><em>无静帧预览</em></p>
-<b><a href="https://x.com/Voxyz_ai/status/2131467351472365956">6.3 官方指南速读，附一段自查提示词</a></b><br>
-把官方迁移指南浓缩成要点（持续模式、音视频、去掉的 Pro 和 Ultrafast 模式），再给一段对照它检查你现有配置的提示词。<br>
-<sub>The migration guide boiled down (persistent mode, audio and video, the removed Pro and Ultrafast modes) and a prompt that checks your setup against it.</sub><br>
-@Vox
-<br><a href="https://x.com/Voxyz_ai/status/2131467351472365956">原帖</a>
-</td>
-<td width="33%" valign="top">
-<a id="music-practice-with-audio-video"></a>
-<p><em>无静帧预览</em></p>
-<b><a href="https://x.com/sound4movement/status/2131466762399162531">用 6.3 的听觉练琴</a></b><br>
-早期测试组里一位音乐人的长文：练琴反馈、他自己做的练耳工具，以及根据演奏视频做的手部和钢琴机械 Blender 动画。<br>
-<sub>An article by a musician from the early test group: practice feedback, ear-training tools he built, and Blender animations of hands and piano action made from performance video.</sub><br>
-@Michael Wall
-<br><a href="https://x.com/sound4movement/status/2131466762399162531">原帖</a>
-</td>
 </tr>
 </table>
 
-[全部 10 条](works/tutorials.zh-CN.md)
+[全部 12 条](works/tutorials.zh-CN.md)
 
 <a id="benchmarks"></a>
 
 ## 基准与评测
 
-评测和基准。分数属于原作者或评测方，不是这份清单测的。 这里先列 9 条，共 14 条。
+评测和基准。分数属于原作者或评测方，不是这份清单测的。 这里先列 9 条，共 15 条。
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="andonlabs-992272"></a>
+<a href="https://x.com/andonlabs/status/2134336134989992272"><img src="https://pbs.twimg.com/media/HZ6vZ1tasAAhZ0V.jpg" width="240" alt="GPT-6.3 Astra 的 Make Me a Million-Bench 结果"></a><br>
+<b><a href="https://x.com/andonlabs/status/2134336134989992272">GPT-6.3 Astra 的 Make Me a Million-Bench 结果</a></b><br>
+Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有卖出任何东西，花掉 790 美元，在 Make Me a Million-Bench 上排名第 2。<br>
+<sub>Andon Labs gave GPT-6.3 Astra $5k to build 5 real-world companies; it made no sales and spent $790, placing it 2nd on Make Me a Million-Bench.</sub><br>
+<a href="https://x.com/andonlabs">@andonlabs</a>
+<br><a href="https://x.com/andonlabs/status/2134336134989992272">原帖</a> · 2026-12-19
+</td>
 <td width="33%" valign="top">
 <a id="anxuanng-072185"></a>
 <a href="https://x.com/anxuanng/status/2134272546556072185"><img src="assets/previews/anxuanng-072185.gif" width="240" alt="抽砖倒塌的物理基准"></a><br>
@@ -1099,6 +1108,8 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 <a href="https://x.com/xuyang_liu16">@xuyang_liu16</a>
 <br><a href="https://x.com/xuyang_liu16/status/2134307053619347759">原帖</a> · <a href="https://omnicompass.netlify.app">演示</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hypeorhelp-990866"></a>
 <a href="https://x.com/hypeorhelp/status/2134774793580990866"><img src="assets/previews/hypeorhelp-990866.gif" width="240" alt="用 Secret Santa 复查 Terminal-Bench 差距"></a><br>
@@ -1108,8 +1119,6 @@ OpenAI 的图把 GPT-6.3 Astra 在 Terminal-Bench 上排在 Claude Opus 5.5 前�
 <a href="https://x.com/hypeorhelp">@hypeorhelp</a>
 <br><a href="https://x.com/hypeorhelp/status/2134774793580990866">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="arena-webdev-6-3"></a>
 <p><em>无静帧预览</em></p>
@@ -1128,6 +1137,8 @@ OpenAI 的图把 GPT-6.3 Astra 在 Terminal-Bench 上排在 Claude Opus 5.5 前�
 <a href="https://artificialanalysis.ai">@Artificial Analysis</a>
 <br><a href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bug-hunt-bench"></a>
 <p><em>无静帧预览</em></p>
@@ -1137,8 +1148,6 @@ OpenAI 的图把 GPT-6.3 Astra 在 Terminal-Bench 上排在 Claude Opus 5.5 前�
 @phuryn
 <br><a href="https://github.com/phuryn/bug-hunt-bench">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="clocktower-eval"></a>
 <p><em>无静帧预览</em></p>
@@ -1157,28 +1166,28 @@ OpenAI 的图把 GPT-6.3 Astra 在 Terminal-Bench 上排在 Claude Opus 5.5 前�
 @CodeRabbit
 <br><a href="https://www.coderabbit.ai/blog/gpt-6-3-astra-code-review">原帖</a>
 </td>
-<td width="33%" valign="top">
-<a id="lechmazur-nyt-connections"></a>
-<p><em>无静帧预览</em></p>
-<b><a href="https://github.com/lechmazur/nyt-connections">NYT Connections 评测</a></b><br>
-940 道加了干扰词的 NYT Connections 谜题；GPT‑6.3 Astra（high）得分 98.58%。<br>
-<sub>940 NYT Connections puzzles with extra trick words; GPT‑6.3 Astra (high) scores 98.58%.</sub><br>
-@Lech Mazur
-<br><a href="https://github.com/lechmazur/nyt-connections">原帖</a>
-</td>
 </tr>
 </table>
 
-[全部 14 条](works/benchmarks.zh-CN.md)
+[全部 15 条](works/benchmarks.zh-CN.md)
 
 <a id="comparisons"></a>
 
 ## 对比
 
-同一任务、多个模型的对照。 这里先列 9 条，共 412 条。
+同一任务、多个模型的对照。 这里先列 9 条，共 418 条。
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="michaelskywal-733643"></a>
+<a href="https://x.com/Michaelskywal/status/2134063500330733643"><img src="assets/previews/michaelskywal-733643.gif" width="240" alt="同一 USB-C 扩展坞：KiCad 五档 effort 对比"></a><br>
+<b><a href="https://x.com/Michaelskywal/status/2134063500330733643">同一 USB-C 扩展坞：KiCad 五档 effort 对比</a></b><br>
+GPT-6.3 Astra 在 KiCad 中按从 low 到 max 的每一档 effort 各设计一次同一个 USB-C 扩展坞，作者比较了额外耗时和费用换来的效果。<br>
+<sub>GPT-6.3 Astra designs the same USB-C hub in KiCad once at each effort setting from low to max, with the author comparing what the extra time and cost bought.</sub><br>
+<a href="https://x.com/Michaelskywal">@Michaelskywal</a>
+<br><a href="https://x.com/Michaelskywal/status/2134063500330733643">原帖</a> · 2026-12-18
+</td>
 <td width="33%" valign="top">
 <a id="motion-so-025830"></a>
 <a href="https://x.com/motion_so/status/2131491238235025830"><img src="assets/previews/motion-so-025830.gif" width="240" alt="视频剪辑对比：Astra、GPT-6.2、Opus 5.5"></a><br>
@@ -1197,6 +1206,8 @@ OpenAI 的图把 GPT-6.3 Astra 在 Terminal-Bench 上排在 Claude Opus 5.5 前�
 <a href="https://x.com/BackplaneWorks">@BackplaneWorks</a>
 <br><a href="https://x.com/BackplaneWorks/status/2131511128861888772">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="liu8in-397812"></a>
 <a href="https://x.com/liu8in/status/2131468278065397812"><img src="assets/previews/liu8in-397812.gif" width="240" alt="参考视频对比：Astra 对 Opus 5.5"></a><br>
@@ -1206,8 +1217,6 @@ OpenAI 的图把 GPT-6.3 Astra 在 Terminal-Bench 上排在 Claude Opus 5.5 前�
 <a href="https://x.com/liu8in">@liu8in</a>
 <br><a href="https://x.com/liu8in/status/2131468278065397812">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kunchenguid-783486"></a>
 <a href="https://x.com/kunchenguid/status/2131960149325783486"><img src="assets/previews/kunchenguid-783486.gif" width="240" alt="两小时编程实战：Astra 对 Fable 5.2"></a><br>
@@ -1226,6 +1235,8 @@ OpenAI 的图把 GPT-6.3 Astra 在 Terminal-Bench 上排在 Claude Opus 5.5 前�
 <a href="https://x.com/emollick">@emollick</a>
 <br><a href="https://x.com/emollick/status/2131471744556802165">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0chob-712981"></a>
 <a href="https://x.com/0chob/status/2130723847787712981"><img src="assets/previews/0chob-712981.gif" width="240" alt="圣诞夜红色跑车：Astra 对 Opus 5.6"></a><br>
@@ -1236,8 +1247,6 @@ OpenAI 的图把 GPT-6.3 Astra 在 Terminal-Bench 上排在 Claude Opus 5.5 前�
 <br><a href="https://x.com/0chob/status/2130723847787712981">原帖</a> · 2026-12-09
 <details><summary>提示词</summary><p>a red supercar driving home on christmas night. three.js, 20 seconds</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hhajiminb-039480"></a>
 <a href="https://x.com/HHAJIMINB/status/2129348166936039480"><img src="assets/previews/hhajiminb-039480.gif" width="240" alt="GPT-6.3 Astra 与 Opus 5.6 的实测对比"></a><br>
@@ -1256,25 +1265,16 @@ OpenAI 的图把 GPT-6.3 Astra 在 Terminal-Bench 上排在 Claude Opus 5.5 前�
 <a href="https://x.com/Remake___">@Remake___</a>
 <br><a href="https://x.com/Remake___/status/2132737027045282207">原帖</a> · 2026-12-15
 </td>
-<td width="33%" valign="top">
-<a id="bilalgreyrat-711576"></a>
-<a href="https://x.com/BilalGreyrat/status/2131612662324711576"><img src="assets/previews/bilalgreyrat-711576.gif" width="240" alt="同提示词对比 Fable 5.2 与 Astra"></a><br>
-<b><a href="https://x.com/BilalGreyrat/status/2131612662324711576">同提示词对比 Fable 5.2 与 Astra</a></b><br>
-一段 65 秒的并排对比，两个模型用同一提示词，帖子没说提示词；作者说 OpenAI 回来了。<br>
-<sub>A 65-second side-by-side of both models on the same prompt, which the post doesn't state; the author says OpenAI is back.</sub><br>
-<a href="https://x.com/BilalGreyrat">@BilalGreyrat</a>
-<br><a href="https://x.com/BilalGreyrat/status/2131612662324711576">原帖</a> · 2026-12-12
-</td>
 </tr>
 </table>
 
-[全部 412 条](works/comparisons.zh-CN.md)
+[全部 418 条](works/comparisons.zh-CN.md)
 
 <a id="tools"></a>
 
 ## 工具与集成
 
-客户端、SDK 和集成。 这里先列 9 条，共 21 条。
+客户端、SDK 和集成。 这里先列 9 条，共 23 条。
 
 <table>
 <tr>
@@ -1297,6 +1297,17 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <br><a href="https://x.com/andrewmason/status/2133964453444268396">原帖</a> · <a href="https://apps.apple.com/us/app/classical-piano-play-along/id6847455158">演示</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
+<a id="manaimovie-789336"></a>
+<a href="https://x.com/manaimovie/status/2134291929638789336"><img src="assets/previews/manaimovie-789336.gif" width="240" alt="Live2D 风格角色系统加入换装"></a><br>
+<b><a href="https://x.com/manaimovie/status/2134291929638789336">Live2D 风格角色系统加入换装</a></b><br>
+在用 GPT-6.3 Astra 制作的 Live2D 风格角色系统中加入的换装功能。<br>
+<sub>An outfit-change feature added to a Live2D-style character creation system built with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/manaimovie">@manaimovie</a>
+<br><a href="https://x.com/manaimovie/status/2134291929638789336">原帖</a> · 2026-12-19
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="beyondctx-368430"></a>
 <a href="https://x.com/BeyondCtx/status/2132664442106368430"><img src="assets/previews/beyondctx-368430.gif" width="240" alt="live2D-creator：把插画变成 Live2D 模型的 Skill"></a><br>
 <b><a href="https://x.com/BeyondCtx/status/2132664442106368430">live2D-creator：把插画变成 Live2D 模型的 Skill</a></b><br>
@@ -1305,8 +1316,15 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <a href="https://x.com/BeyondCtx">@BeyondCtx</a>
 <br><a href="https://x.com/BeyondCtx/status/2132664442106368430">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="zynexsol-362305"></a>
+<a href="https://x.com/zynexsol/status/2133937231165362305"><img src="assets/previews/zynexsol-362305.gif" width="240" alt="Unsaid：唇读审阅台"></a><br>
+<b><a href="https://x.com/zynexsol/status/2133937231165362305">Unsaid：唇读审阅台</a></b><br>
+Unsaid 是一个用于无声片段的唇读审阅台，包含放大的嘴部检查、口型条、唇部开合波形和同步字幕；视觉处理部分由 GPT-6.3 Astra 完成。<br>
+<sub>Unsaid, a lip-reading review desk for muted clips with a zoomed mouth inspector, viseme strip, lip-aperture waveform and synced captions; GPT-6.3 Astra handled the vision pipeline.</sub><br>
+<a href="https://x.com/zynexsol">@zynexsol</a>
+<br><a href="https://x.com/zynexsol/status/2133937231165362305">原帖</a> · 2026-12-18
+</td>
 <td width="33%" valign="top">
 <a id="cyphrgm-601676"></a>
 <a href="https://x.com/CyphrGM/status/2133899848172601676"><img src="https://pbs.twimg.com/media/HZ0imcWWAAALFC1.jpg" width="240" alt="本地运行的交易终端"></a><br>
@@ -1316,6 +1334,8 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <a href="https://x.com/CyphrGM">@CyphrGM</a>
 <br><a href="https://x.com/CyphrGM/status/2133899848172601676">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hakimieiqbal-457941"></a>
 <a href="https://x.com/hakimieiqbal/status/2133897369737457941"><img src="assets/previews/hakimieiqbal-457941.gif" width="240" alt="用文字提示编辑的音乐混音工作室"></a><br>
@@ -1334,8 +1354,6 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <a href="https://x.com/xinyao27">@xinyao27</a>
 <br><a href="https://x.com/xinyao27/status/2132840601259278435">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kof97ai-012383"></a>
 <a href="https://x.com/KOF97AI/status/2134664334400012383"><img src="https://pbs.twimg.com/media/HZ_Zt2TboAAOMar.jpg" width="240" alt="给 Astra 打包的十六套 Codex 技能"></a><br>
@@ -1345,28 +1363,10 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <a href="https://x.com/KOF97AI">@KOF97AI</a>
 <br><a href="https://x.com/KOF97AI/status/2134664334400012383">原帖</a> · 2026-12-20
 </td>
-<td width="33%" valign="top">
-<a id="codewithoreanu-026130"></a>
-<a href="https://x.com/codewithoreanu/status/2133941003489026130"><img src="assets/previews/codewithoreanu-026130.gif" width="240" alt="把任意网站变成 3D 游戏的工具"></a><br>
-<b><a href="https://x.com/codewithoreanu/status/2133941003489026130">把任意网站变成 3D 游戏的工具</a></b><br>
-一个用 GPT-6.3 Astra 制作的网站，可以把任意网站变成可玩的 3D 游戏。<br>
-<sub>A website built with GPT-6.3 Astra that turns any website into a playable 3D game.</sub><br>
-<a href="https://x.com/codewithoreanu">@codewithoreanu</a>
-<br><a href="https://x.com/codewithoreanu/status/2133941003489026130">原帖</a> · 2026-12-18
-</td>
-<td width="33%" valign="top">
-<a id="herozazhang-265482"></a>
-<a href="https://x.com/HerozaZhang/status/2133878849872265482"><img src="assets/previews/herozazhang-265482.gif" width="240" alt="用代码演奏乐器的 AI 智能体"></a><br>
-<b><a href="https://x.com/HerozaZhang/status/2133878849872265482">用代码演奏乐器的 AI 智能体</a></b><br>
-一个用一条 Astra 6.3 提示词做出的 AI 智能体，通过代码演奏虚拟乐器，有 479 个音色预设，并能实时可视化每个音符。<br>
-<sub>An AI agent built with one Astra 6.3 prompt that plays virtual instruments through code, with 479 sound presets and a real-time visualization of every note.</sub><br>
-<a href="https://x.com/HerozaZhang">@HerozaZhang</a>
-<br><a href="https://x.com/HerozaZhang/status/2133878849872265482">原帖</a> · 2026-12-18
-</td>
 </tr>
 </table>
 
-[全部 21 条](works/tools.zh-CN.md)
+[全部 23 条](works/tools.zh-CN.md)
 
 <a id="official"></a>
 

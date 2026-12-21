@@ -4,7 +4,7 @@
 
 创意编程，以及没有更窄分类的代码作品。
 
-共 576 条。本页 120 条。
+共 582 条。本页 120 条。
 
 1 / 5 · [下一页](creative-coding-2.zh-CN.md) · [English](creative-coding.md)
 
@@ -621,6 +621,15 @@ Arena 账号发布的 2 分钟合集，包含 16 个生成结果，从 3D 世界
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="ethanplusai-088788"></a>
+<a href="https://x.com/ethanplusai/status/2134336206033088788"><img src="https://pbs.twimg.com/amplify_video_thumb/2133777584034807808/img/x1r9OSOCJYdB3i4_.jpg" width="240" alt="用几何图形做音乐"></a><br>
+<b><a href="https://x.com/ethanplusai/status/2134336206033088788">用几何图形做音乐</a></b><br>
+让 GPT-6.3 Astra 只用几何图形制作的一段音乐。<br>
+<sub>A music piece GPT-6.3 Astra was asked to make using nothing but geometry.</sub><br>
+<a href="https://x.com/ethanplusai">@ethanplusai</a>
+<br><a href="https://x.com/ethanplusai/status/2134336206033088788">原帖</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
 <a id="angaisb-425635"></a>
 <a href="https://x.com/Angaisb_/status/2131679842412425635"><img src="https://pbs.twimg.com/amplify_video_thumb/2131679790511869952/img/Y22LOYSX8s_-SPWw.jpg" width="240" alt="一段像素画作品"></a><br>
 <b><a href="https://x.com/Angaisb_/status/2131679842412425635">一段像素画作品</a></b><br>
@@ -638,6 +647,8 @@ Arena 账号发布的 2 分钟合集，包含 16 个生成结果，从 3D 世界
 <a href="https://x.com/martin_casado">@martin_casado</a>
 <br><a href="https://x.com/martin_casado/status/2131493341770772977">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="panewscn-882825"></a>
 <a href="https://x.com/PANewsCN/status/2131935091844882825"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131276550880260096/pu/img/SJN1D8qBqF3yeGUg.jpg" width="240" alt="关于 xQc 用 AI 做 Roblox 游戏的报道"></a><br>
@@ -647,8 +658,6 @@ Arena 账号发布的 2 分钟合集，包含 16 个生成结果，从 3D 世界
 <a href="https://x.com/PANewsCN">@PANewsCN</a>
 <br><a href="https://x.com/PANewsCN/status/2131935091844882825">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="davewangmia-447064"></a>
 <a href="https://x.com/DaveWangMIA/status/2131706340586447064"><img src="https://pbs.twimg.com/amplify_video_thumb/2131706319703031809/img/zx2eF5nXffqoie1x.jpg" width="240" alt="用 Codex 做的尽职调查新方法"></a><br>
@@ -667,6 +676,8 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/arena">@arena</a>
 <br><a href="https://x.com/arena/status/2131471547592557003">原帖</a> · <a href="https://github.com/petergpt/3d-prompt-collection">演示</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="haydenbleasel-967754"></a>
 <a href="https://x.com/haydenbleasel/status/2131798038519967754"><img src="https://pbs.twimg.com/amplify_video_thumb/2131797318957699072/img/gBO4TVZRdiyKFcbs.jpg" width="240" alt="《巫师》中的阿蕾图萨"></a><br>
@@ -676,8 +687,6 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/haydenbleasel">@haydenbleasel</a>
 <br><a href="https://x.com/haydenbleasel/status/2131798038519967754">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="odinlovis-987052"></a>
 <a href="https://x.com/OdinLovis/status/2131836190273987052"><img src="https://pbs.twimg.com/amplify_video_thumb/2131835635862478848/img/oIZCp4iealyquTC0.jpg" width="240" alt="一段 7 秒的 Astra 作品"></a><br>
@@ -696,6 +705,8 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/leo114119">@leo114119</a>
 <br><a href="https://x.com/leo114119/status/2131652776677589242">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="dimillian-464015"></a>
 <a href="https://x.com/Dimillian/status/2132078156685464015"><img src="https://pbs.twimg.com/amplify_video_thumb/2132077522766487553/img/doBFg9c0MiZkSVnb.jpg" width="240" alt="作者夸赞的一个演示"></a><br>
@@ -705,8 +716,6 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/Dimillian">@Dimillian</a>
 <br><a href="https://x.com/Dimillian/status/2132078156685464015">原帖</a> · <a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/">演示</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="yulikay-996550"></a>
 <a href="https://x.com/yulikay/status/2131502738722996550"><img src="https://pbs.twimg.com/amplify_video_thumb/2131502454067904512/img/qAwFNKMZwBqduldP.jpg" width="240" alt="让模型自由发挥的惊喜之作"></a><br>
@@ -725,6 +734,8 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/Angaisb_">@Angaisb_</a>
 <br><a href="https://x.com/Angaisb_/status/2131502745811394788">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mr-salio-247347"></a>
 <a href="https://x.com/Mr_Salio/status/2131485035006247347"><img src="https://pbs.twimg.com/amplify_video_thumb/2131483970348924928/img/eoprHp730zOTGxVO.jpg" width="240" alt="称赞 Astra 速度与价格的 16 秒视频"></a><br>
@@ -734,8 +745,6 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/Mr_Salio">@Mr_Salio</a>
 <br><a href="https://x.com/Mr_Salio/status/2131485035006247347">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="gabrielbuzziv-797821"></a>
 <a href="https://x.com/gabrielbuzziv/status/2131559255035797821"><img src="https://pbs.twimg.com/amplify_video_thumb/2131559216066277376/img/5G3U5PDaC_XwbE1Z.jpg" width="240" alt="一个本人形象的数字人视频"></a><br>
@@ -754,6 +763,8 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/dogeofficialceo">@dogeofficialceo</a>
 <br><a href="https://x.com/dogeofficialceo/status/2131575377051160601">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hayushuu1ft-527335"></a>
 <a href="https://x.com/hayushuu1ft/status/2131714470850527335"><img src="https://pbs.twimg.com/amplify_video_thumb/2131714438189477888/img/1X0oEYW5EgkBRPdO.jpg" width="240" alt="复刻王者荣耀夏洛特浮生妄皮肤"></a><br>
@@ -763,8 +774,6 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/hayushuu1ft">@hayushuu1ft</a>
 <br><a href="https://x.com/hayushuu1ft/status/2131714470850527335">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="octoberry-282784"></a>
 <a href="https://x.com/Octoberry/status/2131694845106282784"><img src="https://pbs.twimg.com/amplify_video_thumb/2131692507029254144/img/ZXgUeQV0Cz-8Wjan.jpg" width="240" alt="30 分钟做成的 35 秒作品"></a><br>
@@ -783,6 +792,8 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/icreatelife">@icreatelife</a>
 <br><a href="https://x.com/icreatelife/status/2131786153502138770">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="shaka-cx-959770"></a>
 <a href="https://x.com/shaka_cx/status/2131669200837959770"><img src="https://pbs.twimg.com/amplify_video_thumb/2131669003189800960/img/c5pKYDe1iRXLr8b3.jpg" width="240" alt="声称只用 6.9 秒的短片"></a><br>
@@ -792,8 +803,6 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/shaka_cx">@shaka_cx</a>
 <br><a href="https://x.com/shaka_cx/status/2131669200837959770">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="syu-ya23-302929"></a>
 <a href="https://x.com/syu_ya23/status/2132107059030302929"><img src="https://pbs.twimg.com/amplify_video_thumb/2132106323198394368/img/Q0MIvRyA-8qYiks7.jpg" width="240" alt="重测旧场景，30 分钟完成"></a><br>
@@ -812,6 +821,8 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/0interestrates">@0interestrates</a>
 <br><a href="https://x.com/0interestrates/status/2131960796792099179">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="intelligence-ai-220860"></a>
 <a href="https://x.com/Intelligence_ai/status/2131484300965220860"><img src="https://pbs.twimg.com/amplify_video_thumb/2131484143565602816/img/Nlax1S-Qz8zjpVpv.jpg" width="240" alt="Intelligence 平台接入新模型"></a><br>
@@ -821,8 +832,6 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/Intelligence_ai">@Intelligence_ai</a>
 <br><a href="https://x.com/Intelligence_ai/status/2131484300965220860">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nickbaumann-894131"></a>
 <a href="https://x.com/nickbaumann_/status/2131796222448894131"><img src="https://pbs.twimg.com/amplify_video_thumb/2131482463734030336/img/TQ9K33Ak_Jmnky9W.jpg" width="240" alt="从零训练 3 对 3 足球模型"></a><br>
@@ -841,6 +850,17 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/nicky_sap">@nicky_sap</a>
 <br><a href="https://x.com/nicky_sap/status/2131615026851225741">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="29meat_ai-226697"></a>
+<a href="https://x.com/29meat_ai/status/2134310217299226697"><img src="https://pbs.twimg.com/amplify_video_thumb/2134308970945040384/img/qNv6XzqzcYie0R8x.jpg" width="240" alt="自制渲染引擎：夕阳、云和海浪"></a><br>
+<b><a href="https://x.com/29meat_ai/status/2134310217299226697">自制渲染引擎：夕阳、云和海浪</a></b><br>
+用 GPT-6.3 Astra 制作的自定义视频渲染引擎，夕阳、云、海浪和水面反光全部由代码生成，一段 12 秒、3840×1620 的影片用 36.7 秒导出。<br>
+<sub>A custom video rendering engine made with GPT-6.3 Astra, rendering sunset, clouds, waves and reflections on water entirely in code, with a 12-second 3840×1620 clip exported in 36.…</sub><br>
+<a href="https://x.com/29meat_ai">@29meat_ai</a>
+<br><a href="https://x.com/29meat_ai/status/2134310217299226697">原帖</a> · 2026-12-19
+</td>
 <td width="33%" valign="top">
 <a id="amit-mandelbaum-399889"></a>
 <a href="https://x.com/Amit_Mandelbaum/status/2132086545276399889"><img src="https://pbs.twimg.com/amplify_video_thumb/2132086467824439296/img/eTzoTmpiPJifgUYh.jpg" width="240" alt="夸赞新模型的 30 秒片段"></a><br>
@@ -850,8 +870,6 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/Amit_Mandelbaum">@Amit_Mandelbaum</a>
 <br><a href="https://x.com/Amit_Mandelbaum/status/2132086545276399889">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ehuanglu-959035"></a>
 <a href="https://x.com/EHuanglu/status/2132090341276959035"><img src="https://pbs.twimg.com/amplify_video_thumb/2132090326085165056/img/UH9wtNgfde0oXCnz.jpg" width="240" alt="没看见也能猜出手写内容"></a><br>
@@ -861,6 +879,8 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/EHuanglu">@EHuanglu</a>
 <br><a href="https://x.com/EHuanglu/status/2132090341276959035">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="gorden-sun-683091"></a>
 <a href="https://x.com/Gorden_Sun/status/2131745087348683091"><img src="https://pbs.twimg.com/amplify_video_thumb/2131744768871006208/img/kDtps8NRfchAER8j.jpg" width="240" alt="2D 绘画视频是怎么做出来的"></a><br>
@@ -879,8 +899,6 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a>
 <br><a href="https://x.com/JaydenDavisNC/status/2129434386785517898">原帖</a> · 2026-12-06
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ryosukeujita-021772"></a>
 <a href="https://x.com/RyosukeUjita/status/2131555399749021772"><img src="https://pbs.twimg.com/amplify_video_thumb/2131555288746778624/img/GAlDIog4-7EVN9Xa.jpg" width="240" alt="几行提示、算了 20 分钟的结果"></a><br>
@@ -890,6 +908,8 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/RyosukeUjita">@RyosukeUjita</a>
 <br><a href="https://x.com/RyosukeUjita/status/2131555399749021772">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="super-bonochin-578134"></a>
 <a href="https://x.com/super_bonochin/status/2131637757596578134"><img src="https://pbs.twimg.com/amplify_video_thumb/2131637632820183041/img/ikoarxdQq6iGABXH.jpg" width="240" alt="一段 43 秒的 Astra 作品"></a><br>
@@ -908,8 +928,6 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/nexta_tv">@nexta_tv</a>
 <br><a href="https://x.com/nexta_tv/status/2131487097337070062">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nikolay-dp-308921"></a>
 <a href="https://x.com/nikolay_dp/status/2131668615720308921"><img src="https://pbs.twimg.com/amplify_video_thumb/2131667921122291712/img/GoFkyb2QCfleRi99.jpg" width="240" alt="Monocode v2 的小挂件"></a><br>
@@ -919,6 +937,8 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/nikolay_dp">@nikolay_dp</a>
 <br><a href="https://x.com/nikolay_dp/status/2131668615720308921">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ada-lovelace49-005434"></a>
 <a href="https://x.com/Ada_Lovelace49/status/2132086832901005434"><img src="https://pbs.twimg.com/amplify_video_thumb/2132086079159476224/img/5GbZbw37qMDmSgo_.jpg" width="240" alt="让模型清稿的数字插画"></a><br>
@@ -937,8 +957,6 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/chrisjdimarco">@chrisjdimarco</a>
 <br><a href="https://x.com/chrisjdimarco/status/2131837745244876877">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="iiamjeph-069737"></a>
 <a href="https://x.com/iiamjeph/status/2131655015723069737"><img src="https://pbs.twimg.com/amplify_video_thumb/2131540608409878529/img/uoVY7wx9gxdJPOf_.jpg" width="240" alt="12 分钟做成的 20 秒作品"></a><br>
@@ -948,6 +966,8 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/iiamjeph">@iiamjeph</a>
 <br><a href="https://x.com/iiamjeph/status/2131655015723069737">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ufo2002616-509299"></a>
 <a href="https://x.com/UFO2002616/status/2131486336083509299"><img src="https://pbs.twimg.com/amplify_video_thumb/2131486295264579584/img/N4QvhlpsYF-Ek6Au.jpg" width="240" alt="操控鼠标在 Windows 画图里作画"></a><br>
@@ -966,8 +986,6 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/aiwithadb">@aiwithadb</a>
 <br><a href="https://x.com/aiwithadb/status/2131502353660477756">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="iansilber-545002"></a>
 <a href="https://x.com/iansilber/status/2131492085056545002"><img src="https://pbs.twimg.com/amplify_video_thumb/2131491900171632640/img/-JikiwVh2A9sN9GP.jpg" width="240" alt="Big League Chew 基准测试结果"></a><br>
@@ -977,6 +995,8 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/iansilber">@iansilber</a>
 <br><a href="https://x.com/iansilber/status/2131492085056545002">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="adamholtererer-929142"></a>
 <a href="https://x.com/AdamHoltererer/status/2131484453385929142"><img src="https://pbs.twimg.com/amplify_video_thumb/2131484439192494081/img/A_HWOV7vEdJnNIxq.jpg" width="240" alt="香蕉测试，连鱼都有动画"></a><br>
@@ -995,8 +1015,6 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/tcballard">@tcballard</a>
 <br><a href="https://x.com/tcballard/status/2131482615064793279">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="oxtochi-156118"></a>
 <a href="https://x.com/oxtochi/status/2131548839438156118"><img src="https://pbs.twimg.com/amplify_video_thumb/2131548642892718080/img/jT5jZrDQP9zwVtnW.jpg" width="240" alt="在手机上一次做成的作品"></a><br>
@@ -1006,6 +1024,8 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/oxtochi">@oxtochi</a>
 <br><a href="https://x.com/oxtochi/status/2131548839438156118">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="microdurian-164074"></a>
 <a href="https://x.com/microdurian/status/2131678000555164074"><img src="https://pbs.twimg.com/amplify_video_thumb/2131677969961947136/img/zvb2CTRE-RyKa3R7.jpg" width="240" alt="让模型在画布上自由作画"></a><br>
@@ -1024,8 +1044,6 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/Mr_Salio">@Mr_Salio</a>
 <br><a href="https://x.com/Mr_Salio/status/2131522345877569634">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cryptojoborg-610146"></a>
 <a href="https://x.com/CryptoJobOrg/status/2131468297409610146"><img src="https://pbs.twimg.com/amplify_video_thumb/2131468257076903936/img/4m3lqeC9p607faCE.jpg" width="240" alt="一段表达使用感受的短片"></a><br>
@@ -1035,6 +1053,8 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <a href="https://x.com/CryptoJobOrg">@CryptoJobOrg</a>
 <br><a href="https://x.com/CryptoJobOrg/status/2131468297409610146">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="iskunzhenbai-166111"></a>
 <a href="https://x.com/iskunzhenbai/status/2131424840146166111"><img src="https://pbs.twimg.com/amplify_video_thumb/2131424778653413376/img/r5M7b9ZGkdv2fWiD.jpg" width="240" alt="一段 10 秒的片段，提示词在回复里"></a><br>
@@ -1052,6 +1072,15 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <sub>The author switched the decision model to Astra in an open-source tool using GAPS and Basic Pitch, which matched 74 of 76 string and fret positions; code and demo linked.</sub><br>
 <a href="https://x.com/swaglord__420">@swaglord__420</a>
 <br><a href="https://x.com/swaglord__420/status/2131934513991495809">原帖</a> · <a href="https://github.com/robinnnnn/yt-guitar-tabs">演示</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="yibaili530-028008"></a>
+<a href="https://x.com/yibaili530/status/2134339502110028008"><img src="https://pbs.twimg.com/amplify_video_thumb/2134339016975941632/img/wMZUipjilQE1-QiU.jpg" width="240" alt="WebGPU 培养皿中的微生物"></a><br>
+<b><a href="https://x.com/yibaili530/status/2134339502110028008">WebGPU 培养皿中的微生物</a></b><br>
+用 GPT-6.3 Astra 制作的培养皿模拟，呈现显微镜下微生物的运动，通过 WebGPU 和 WGSL 着色器在本地实时运行。<br>
+<sub>A petri dish simulation built with GPT-6.3 Astra that captures microbes moving under a microscope, running locally in real time with WebGPU and WGSL shaders.</sub><br>
+<a href="https://x.com/yibaili530">@yibaili530</a>
+<br><a href="https://x.com/yibaili530/status/2134339502110028008">原帖</a> · 2026-12-19
 </td>
 </tr>
 <tr>
@@ -1139,35 +1168,6 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 <sub>A 30-second cyberpunk scene; the author says it still feels like it is missing something.</sub><br>
 <a href="https://x.com/Arvin010717">@Arvin010717</a>
 <br><a href="https://x.com/Arvin010717/status/2132086884981456925">原帖</a> · 2026-12-13
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="shinshin86-038346"></a>
-<a href="https://x.com/shinshin86/status/2131737080695038346"><img src="https://pbs.twimg.com/amplify_video_thumb/2131664041760456704/img/HR-498Gn1dM8U7mc.jpg" width="240" alt="AITuber OnAir 接入 GPT-6.3 Astra"></a><br>
-<b><a href="https://x.com/shinshin86/status/2131737080695038346">AITuber OnAir 接入 GPT-6.3 Astra</a></b><br>
-作者把模型加进 AITuber OnAir：填入 OpenAI API 密钥、从列表选择，Live2D 角色就会带声音回复，并按情绪切换特效和动作。<br>
-<sub>The author added the model to AITuber OnAir: enter an OpenAI API key, pick it from the list, and a Live2D character replies with voice and emotion-matched effects.</sub><br>
-<a href="https://x.com/shinshin86">@shinshin86</a>
-<br><a href="https://x.com/shinshin86/status/2131737080695038346">原帖</a> · <a href="https://github.com/shinshin86/aituber-onair/tree/main/packages/core/examples/react-live2d-app">演示</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="bpassivepower-317580"></a>
-<a href="https://x.com/bpassivepower/status/2131999175982317580"><img src="https://pbs.twimg.com/amplify_video_thumb/2131998997493743616/img/lcbMLHH1pH2KlmzD.jpg" width="240" alt="一次生成的五分钟作品"></a><br>
-<b><a href="https://x.com/bpassivepower/status/2131999175982317580">一次生成的五分钟作品</a></b><br>
-一段 5 分钟的作品，作者说一次生成；帖子没说内容。<br>
-<sub>A 5-minute piece the author says was made in one shot; the post does not say what it shows.</sub><br>
-<a href="https://x.com/bpassivepower">@bpassivepower</a>
-<br><a href="https://x.com/bpassivepower/status/2131999175982317580">原帖</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="yamachan-ai-log-592919"></a>
-<a href="https://x.com/yamachan_ai_log/status/2131921918324592919"><img src="https://pbs.twimg.com/amplify_video_thumb/2131920822751432704/img/bzSPakzMZ8eRsYEC.jpg" width="240" alt="用 PowerPoint 形状搭成的商业模式幻灯片"></a><br>
-<b><a href="https://x.com/yamachan_ai_log/status/2131921918324592919">用 PowerPoint 形状搭成的商业模式幻灯片</a></b><br>
-模型用 PowerPoint 原生形状做出商业模式幻灯片，图标和图解都不是图片，放大不糊，配色可交给 Copilot 继续调整。<br>
-<sub>The model made a business-model deck with icons and diagrams from native PowerPoint shapes, not images, so they stay sharp and Copilot can adjust colors.</sub><br>
-<a href="https://x.com/yamachan_ai_log">@yamachan_ai_log</a>
-<br><a href="https://x.com/yamachan_ai_log/status/2131921918324592919">原帖</a> · 2026-12-13
 </td>
 </tr>
 </table>

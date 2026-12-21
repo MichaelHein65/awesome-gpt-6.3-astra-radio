@@ -4,7 +4,7 @@
 
 Agents and automation.
 
-107 works. This page shows 107.
+108 works. This page shows 108.
 
 <table>
 <tr>
@@ -716,6 +716,15 @@ A 11-second clip. The author gave Astra their YouTube production harness and ask
 <details><summary>Prompt</summary><p>アバターの動きをブラッシュアップして</p></details>
 </td>
 <td width="33%" valign="top">
+<a id="muratcan-218298"></a>
+<a href="https://x.com/muratcan/status/2134236757147218298"><img src="https://pbs.twimg.com/amplify_video_thumb/2134232563602366465/img/q1eyL4uLcJG_dHh-.jpg" width="240" alt="Soundings, an Apollo 11 museum with a voice guide"></a><br>
+<b><a href="https://x.com/muratcan/status/2134236757147218298">Soundings, an Apollo 11 museum with a voice guide</a></b><br>
+Soundings, an Apollo 11 museum built from 1,361 photographs, with a voice guide added using GPT-Live-1.2, the Decisions API and GPT-6.3 Astra that walks visitors through galleries…<br>
+<sub>Soundings 是用 1,361 张照片建成的阿波罗 11 号博物馆，加入了基于 GPT-Live-1.2、Decisions API 和 GPT-6.3 Astra 的语音导览，带领参观者浏览展厅并播放任务控制中心录音。</sub><br>
+<a href="https://x.com/muratcan">@muratcan</a>
+<br><a href="https://x.com/muratcan/status/2134236757147218298">Post</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
 <a id="buildyusuf-778530"></a>
 <a href="https://x.com/BuildYusuf/status/2131819428572778530"><img src="https://pbs.twimg.com/amplify_video_thumb/2131819211517222913/img/YxP0plC1dTSCV3CX.jpg" width="240" alt="Reading lips behind a spoiler bar in a Dune 3 interview"></a><br>
 <b><a href="https://x.com/BuildYusuf/status/2131819428572778530">Reading lips behind a spoiler bar in a Dune 3 interview</a></b><br>
@@ -724,6 +733,8 @@ A 14-second clip in which the model is asked what Robert Pattinson said behind a
 <a href="https://x.com/BuildYusuf">@BuildYusuf</a>
 <br><a href="https://x.com/BuildYusuf/status/2131819428572778530">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="majidmanzarpour-452278"></a>
 <a href="https://x.com/majidmanzarpour/status/2131928116293452278"><img src="https://pbs.twimg.com/amplify_video_thumb/2131927861602697217/img/-BopZrXCTfNkGo0z.jpg" width="240" alt="A steampunk beekeeper in a solarpunk world"></a><br>
@@ -733,8 +744,6 @@ A 96-second scene of a steampunk beekeeper in a solarpunk world, built with Astr
 <a href="https://x.com/majidmanzarpour">@majidmanzarpour</a>
 <br><a href="https://x.com/majidmanzarpour/status/2131928116293452278">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="abdullah-ops1-171149"></a>
 <a href="https://x.com/Abdullah_Ops1/status/2131684276404171149"><img src="https://pbs.twimg.com/amplify_video_thumb/2131684021914451968/img/bI8eQrDGkI_WX0XB.jpg" width="240" alt="A Saudi-dialect voice sales agent"></a><br>
@@ -753,6 +762,8 @@ A music video shot inside a 3D map. The author says Nano Banana 3 supplied depth
 <a href="https://x.com/egebese">@egebese</a>
 <br><a href="https://x.com/egebese/status/2131807874665877734">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hypergdkf-827453"></a>
 <a href="https://x.com/hypergdkf/status/2131716081970827453"><img src="https://pbs.twimg.com/amplify_video_thumb/2131715888743407616/img/j6aZiaIGyuqyPS9X.jpg" width="240" alt="A 42-second 3D motion film coded and rendered autonomously"></a><br>
@@ -762,8 +773,6 @@ A 42-second 3D motion film with a split-flap leaderboard, ferrofluid spikes, par
 <a href="https://x.com/hypergdkf">@hypergdkf</a>
 <br><a href="https://x.com/hypergdkf/status/2131716081970827453">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="old-pgmrs-will-069262"></a>
 <a href="https://x.com/old_pgmrs_will/status/2131764580431069262"><img src="https://pbs.twimg.com/amplify_video_thumb/2131761007051894784/img/w0jAVszGLLmmhJYg.jpg" width="240" alt="A video made with the plan left entirely to Astra"></a><br>
@@ -782,6 +791,8 @@ A 5-second look at a Log Horizon MMO about 20 minutes into the build in Unreal E
 <a href="https://x.com/Arm4x">@Arm4x</a>
 <br><a href="https://x.com/Arm4x/status/2131532273795408077">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mirochill-804229"></a>
 <a href="https://x.com/mirochill/status/2132087433797804229"><img src="https://pbs.twimg.com/amplify_video_thumb/2132087317590351872/img/IBsxxKc8dbM7kI0u.jpg" width="240" alt="Blender animals, each in one shot, in Persistent mode"></a><br>
@@ -791,8 +802,6 @@ A 38-second set of animals in Blender; the author says each was one shot and mad
 <a href="https://x.com/mirochill">@mirochill</a>
 <br><a href="https://x.com/mirochill/status/2132087433797804229">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nima2qisi2-874695"></a>
 <a href="https://x.com/nima2qisi2/status/2131922048452874695"><img src="https://pbs.twimg.com/amplify_video_thumb/2131716126954651648/img/TkB8sBQkiJgY5ONq.jpg" width="240" alt="A short film made end to end in 15 minutes"></a><br>
@@ -811,6 +820,8 @@ A 20-second clip where the author uploaded a writing video that shows only the p
 <a href="https://x.com/RJasonHA">@RJasonHA</a>
 <br><a href="https://x.com/RJasonHA/status/2132020202032521404">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="teddyaisi-759940"></a>
 <a href="https://x.com/teddyaisi/status/2131965753234759940"><img src="https://pbs.twimg.com/amplify_video_thumb/2131955292867072000/img/8IYfkwTVu1SLEtdn.jpg" width="240" alt="A seven-hour Three.js and Blender run"></a><br>
@@ -820,8 +831,6 @@ A 2-minute piece built in one HTML file; the author says the model ran for 7 hou
 <a href="https://x.com/teddyaisi">@teddyaisi</a>
 <br><a href="https://x.com/teddyaisi/status/2131965753234759940">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tlakomy-208489"></a>
 <a href="https://x.com/tlakomy/status/2131551614444208489"><img src="https://pbs.twimg.com/amplify_video_thumb/2131551532378103808/img/9XvR9EZIVaKy4sYm.jpg" width="240" alt="A 2-minute video made through Runway MCP"></a><br>
@@ -840,6 +849,8 @@ A widget that adds cross-chain token swaps to a neobank using Delora Protocol; t
 <a href="https://x.com/fiyalkin">@fiyalkin</a>
 <br><a href="https://x.com/fiyalkin/status/2131739649181663569">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="recastaixyz-038409"></a>
 <a href="https://x.com/recastaixyz/status/2131734387226038409"><img src="https://pbs.twimg.com/amplify_video_thumb/2131733954940067840/img/QeCODdHYIp8pjMBu.jpg" width="240" alt="An Astra connected to Recast AI MCP makes a clip"></a><br>
@@ -849,8 +860,6 @@ A 32-second clip; the authors say Astra was connected to Recast AI MCP with thei
 <a href="https://x.com/recastaixyz">@recastaixyz</a>
 <br><a href="https://x.com/recastaixyz/status/2131734387226038409">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="p-rabtsevich-305092"></a>
 <a href="https://x.com/p_rabtsevich/status/2131502822831305092"><img src="https://pbs.twimg.com/amplify_video_thumb/2131488666606268416/img/p9lXHAZnXyvmvyZF.jpg" width="240" alt="Comparing two gameplay clips in Codex"></a><br>
@@ -869,6 +878,8 @@ A 36-second film that the account says was edited from 12 shuut clips using only
 <a href="https://x.com/shuut_ai">@shuut_ai</a>
 <br><a href="https://x.com/shuut_ai/status/2131652356962197785">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kmushegi-784422"></a>
 <a href="https://x.com/kmushegi/status/2131472645778784422"><img src="https://pbs.twimg.com/amplify_video_thumb/2131472109763485696/img/W_l7xsWnKM-sgo2z.jpg" width="240" alt="A MuJoCo sim of an apartment for a home robot"></a><br>
@@ -878,8 +889,6 @@ Astra built a MuJoCo simulation of the author's apartment and a control harness 
 <a href="https://x.com/kmushegi">@kmushegi</a>
 <br><a href="https://x.com/kmushegi/status/2131472645778784422">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="irinatoxi-060301"></a>
 <a href="https://x.com/irinatoxi/status/2132050622929060301"><img src="https://pbs.twimg.com/amplify_video_thumb/2132048315906756609/img/d9hbKvtmWzYoGNZ1.jpg" width="240" alt="Three Astra agents reconstructing what happened before an event"></a><br>
@@ -898,6 +907,8 @@ A 38-second clip from a thread in which the author reports Astra succeeding at n
 <a href="https://x.com/Madhav_goyal_">@Madhav_goyal_</a>
 <br><a href="https://x.com/Madhav_goyal_/status/2131958446065098783">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="infernoxbt-933203"></a>
 <a href="https://x.com/infernoxbt/status/2132019686409933203"><img src="https://pbs.twimg.com/amplify_video_thumb/2131846017381191680/img/Zh-Vw0H9aK7Eh8Nz.jpg" width="240" alt="A motion design piece made inside ChatGPT"></a><br>
@@ -907,8 +918,6 @@ A one-minute motion design piece; the author says it was made inside ChatGPT wit
 <a href="https://x.com/infernoxbt">@infernoxbt</a>
 <br><a href="https://x.com/infernoxbt/status/2132019686409933203">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="intimacylabx-812371"></a>
 <a href="https://x.com/IntimacyLabX/status/2131766119123812371"><img src="https://pbs.twimg.com/amplify_video_thumb/2131765881214803970/img/EOAy59Y1cgTZsXBh.jpg" width="240" alt="Six parallel Astra agents make a 27-second animation"></a><br>
@@ -927,6 +936,8 @@ A 24-second clip of the model looking into competitors' Meta ads through the Sca
 <a href="https://x.com/mikefutia">@mikefutia</a>
 <br><a href="https://x.com/mikefutia/status/2131548458892812633">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bamitav-624741"></a>
 <a href="https://x.com/bamitav/status/2131914076498624741"><img src="https://pbs.twimg.com/amplify_video_thumb/2131914051634728960/img/f2AygDDJEZEmDUvl.jpg" width="240" alt="Astra with video, audio and physics sims"></a><br>
@@ -936,8 +947,6 @@ A 96-second demo that combines video, audio, object recognition and NVIDIA physi
 <a href="https://x.com/bamitav">@bamitav</a>
 <br><a href="https://x.com/bamitav/status/2131914076498624741">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="celinemadethis-845015"></a>
 <a href="https://x.com/celinemadethis/status/2134358437886845015"><img src="https://pbs.twimg.com/amplify_video_thumb/2134358338280570880/img/LULzRmyHJEZKLzTG.jpg" width="240" alt="A business card worn on a Galaxy Watch"></a><br>
@@ -956,6 +965,8 @@ A Tokyo subway simulator with all 13 lines running, built by someone else with a
 <a href="https://x.com/huagechen">@huagechen</a>
 <br><a href="https://x.com/huagechen/status/2132055910596198805">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mika-systems-515655"></a>
 <a href="https://x.com/mika_systems/status/2131505029903515655"><img src="https://pbs.twimg.com/amplify_video_thumb/2131502438431559680/img/15YGhwlZOTIxNfyl.jpg" width="240" alt="An iOS app built by a four-model team"></a><br>
@@ -966,8 +977,6 @@ The author says one idea went to App Store review in 2 h 12 min: Astra planned a
 <br><a href="https://x.com/mika_systems/status/2131505029903515655">Post</a> · 2026-12-11
 <details><summary>Prompt</summary><p>you're the boss of a 4-model team. read my one-page idea and build it as an iOS app with Expo.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tlakomy-925922"></a>
 <a href="https://x.com/tlakomy/status/2131544982393925922"><img src="https://pbs.twimg.com/amplify_video_thumb/2131544923526586368/img/z0zZR5x3bONNMhYo.jpg" width="240" alt="Runway MCP experiments"></a><br>
@@ -986,6 +995,8 @@ An autonomous trading demo the author built with GPT-6.3 Astra. They say six age
 <a href="https://x.com/Virginia01x">@Virginia01x</a>
 <br><a href="https://x.com/Virginia01x/status/2134690948579828193">Post</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="box-133772"></a>
 <a href="https://x.com/Box/status/2131518144586133772"><img src="https://pbs.twimg.com/amplify_video_thumb/2131506079104385024/img/A2P1w0X9mKSCVgAj.jpg" width="240" alt="Valuing a business from a Box deal room"></a><br>
@@ -995,8 +1006,6 @@ Box had the model work through a company's deal room stored in Box and produce a
 <a href="https://x.com/Box">@Box</a>
 <br><a href="https://x.com/Box/status/2131518144586133772">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="imikerussell-551483"></a>
 <a href="https://x.com/imikerussell/status/2131510278424551483"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510101483585536/img/8mUMXdKvOYMbJbpn.jpg" width="240" alt="A 90-second film from its own 3D renderer"></a><br>
@@ -1015,6 +1024,8 @@ A Mirage demo made with GPT-6.3 Astra where the author walks up to a Codex threa
 <a href="https://x.com/diptohq">@diptohq</a>
 <br><a href="https://x.com/diptohq/status/2133241571004858493">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="brandonwie-122853"></a>
 <a href="https://x.com/BrandonWie/status/2134423433501122853"><img src="https://pbs.twimg.com/media/HZ7-yGbbMAApOUA.jpg" width="240" alt="Relay, one chat for several agents"></a><br>
@@ -1024,8 +1035,6 @@ A Relay app the author built after seeing another person's post. They say it put
 <a href="https://x.com/BrandonWie">@BrandonWie</a>
 <br><a href="https://x.com/BrandonWie/status/2134423433501122853">Post</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cd_10001-125953"></a>
 <a href="https://x.com/Cd_10001/status/2134336458832125953"><img src="https://pbs.twimg.com/amplify_video_thumb/2134334698348564481/img/EUkHy7ypZjiKmLT6.jpg" width="240" alt="Lie Studio, a code-to-music workstation"></a><br>
@@ -1044,6 +1053,5 @@ AREA WARS is a browser fighting game built with GPT-6.3 Astra. The author shows 
 <a href="https://x.com/TefloNNas">@TefloNNas</a>
 <br><a href="https://x.com/TefloNNas/status/2134805648567075190">Post</a> · <a href="https://areawars.vercel.app">Demo</a> · 2026-12-21
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

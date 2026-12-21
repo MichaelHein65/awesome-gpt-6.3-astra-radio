@@ -4,7 +4,7 @@
 
 Data visualization.
 
-12 works. This page shows 12.
+13 works. This page shows 13.
 
 <table>
 <tr>
@@ -114,6 +114,17 @@ Stock price lines scroll in from the right and sound a note when they hit the pi
 <br><a href="https://x.com/us_stock_invest/status/2131662299190698395">Post</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="elleelledu-863256"></a>
+<a href="https://x.com/Elleelledu/status/2134230655248863256"><img src="https://pbs.twimg.com/media/HZ5PccPboAENh9L.jpg" width="240" alt="Editable infographic source files on Chinese architecture"></a><br>
+<b><a href="https://x.com/Elleelledu/status/2134230655248863256">Editable infographic source files on Chinese architecture</a></b><br>
+A set of infographic source files on Chinese traditional architecture made with GPT-6.3 Astra, with layered SVGs, separate vector assets and editable text for Illustrator.<br>
+<sub>用 GPT-6.3 Astra 制作的一组中国古建筑信息可视化源文件，包含分层 SVG、独立矢量素材和可编辑文字，可直接导入 Illustrator。</sub><br>
+<a href="https://x.com/Elleelledu">@Elleelledu</a>
+<br><a href="https://x.com/Elleelledu/status/2134230655248863256">Post</a> · 2026-12-19
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="muratcan-815676"></a>
 <a href="https://x.com/muratcan/status/2131772135160815676"><img src="https://pbs.twimg.com/amplify_video_thumb/2131770229000736768/img/qqvJ_lMsWDDPRTCu.jpg" width="240" alt="The Apollo 11 archive as a 3D information space"></a><br>
 <b><a href="https://x.com/muratcan/status/2131772135160815676">The Apollo 11 archive as a 3D information space</a></b><br>
@@ -122,5 +133,7 @@ A browser piece that links 141,972 Apollo 11 archive records through embeddings 
 <a href="https://x.com/muratcan">@muratcan</a>
 <br><a href="https://x.com/muratcan/status/2131772135160815676">Post</a> · 2026-12-12
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

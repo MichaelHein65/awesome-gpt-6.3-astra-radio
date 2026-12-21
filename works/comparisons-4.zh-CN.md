@@ -4,11 +4,69 @@
 
 同一任务、多个模型的对照。
 
-共 412 条。本页 52 条。
+共 418 条。本页 58 条。
 
 [上一页](comparisons-3.zh-CN.md) · 4 / 4 · [English](comparisons-4.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="venmilxbt-916723"></a>
+<a href="https://x.com/venmilxbt/status/2129944059472916723"><img src="https://pbs.twimg.com/amplify_video_thumb/2129943914761383936/img/BcTQ1ft-d7JzOemu.jpg" width="240" alt="做一个多纳泰罗：2.40 美元对 26.10 美元"></a><br>
+<b><a href="https://x.com/venmilxbt/status/2129944059472916723">做一个多纳泰罗：2.40 美元对 26.10 美元</a></b><br>
+11 秒对比：帖子称 Astra 花 2.40 美元，Opus 5.6 同样 13 分钟却花 26.10 美元；Astra 的龟壳变成了一块粉色矩形。<br>
+<sub>A 11-second comparison where, per the post, Astra cost $2.40 and Opus 5.6 $26.10 for the same 13 minutes; Astra's shell came out as a pink rectangle.</sub><br>
+<a href="https://x.com/venmilxbt">@venmilxbt</a>
+<br><a href="https://x.com/venmilxbt/status/2129944059472916723">原帖</a> · 2026-12-07
+</td>
+<td width="33%" valign="top">
+<a id="low-perplexity-165443"></a>
+<a href="https://x.com/low_perplexity/status/2130616712303165443"><img src="https://pbs.twimg.com/amplify_video_thumb/2130616661887561728/img/UufcHdVHmoYcs8Xh.jpg" width="240" alt="Astra 用 Opus 5.6 的代码赛跑"></a><br>
+<b><a href="https://x.com/low_perplexity/status/2130616712303165443">Astra 用 Opus 5.6 的代码赛跑</a></b><br>
+一段 18 秒的对比视频；作者说 Opus 5.6 用了 34 分钟、1 个提示词、715 行代码，Astra 同一提示词用 15 分钟，并赢了比赛。<br>
+<sub>A 18-second comparison; the author says Opus 5.6 took 34 minutes, one prompt and 715 lines, while Astra took 15 minutes using the same prompt and won.</sub><br>
+<a href="https://x.com/low_perplexity">@low_perplexity</a>
+<br><a href="https://x.com/low_perplexity/status/2130616712303165443">原帖</a> · 2026-12-09
+</td>
+<td width="33%" valign="top">
+<a id="low-perplexity-570968"></a>
+<a href="https://x.com/low_perplexity/status/2130721729953570968"><img src="https://pbs.twimg.com/amplify_video_thumb/2130721651062939649/img/SrV2ARC90pMlW93H.jpg" width="240" alt="电锯雕冰块：Astra 对比 Opus 5.6"></a><br>
+<b><a href="https://x.com/low_perplexity/status/2130721729953570968">电锯雕冰块：Astra 对比 Opus 5.6</a></b><br>
+两个模型拿到同样的照片、两个 3D 模型和任务，用电锯雕冰块；作者说 Astra 用了 42 分钟，Opus 用了 61 分钟。<br>
+<sub>Both models got the same photo, two 3D models and brief to carve ice with a chainsaw; the author says Astra took 42 minutes and Opus 61.</sub><br>
+<a href="https://x.com/low_perplexity">@low_perplexity</a>
+<br><a href="https://x.com/low_perplexity/status/2130721729953570968">原帖</a> · 2026-12-09
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="akira-papa-it-642739"></a>
+<a href="https://x.com/akira_papa_IT/status/2131508518771642739"><img src="https://pbs.twimg.com/amplify_video_thumb/2131508419190480896/img/VmAZAQf9d7U9o9e1.jpg" width="240" alt="30 秒的自我介绍视频"></a><br>
+<b><a href="https://x.com/akira_papa_IT/status/2131508518771642739">30 秒的自我介绍视频</a></b><br>
+一支 30 秒的自我介绍视频，由 GPT-6.3 Astra 制作；作者请大家对比 Claude Fable 5.2 的版本。<br>
+<sub>A 30-second self-introduction video made by GPT-6.3 Astra; the author invites viewers to compare it with the one from Claude Fable 5.2.</sub><br>
+<a href="https://x.com/akira_papa_IT">@akira_papa_IT</a>
+<br><a href="https://x.com/akira_papa_IT/status/2131508518771642739">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="every-320674"></a>
+<a href="https://x.com/every/status/2131498531668320674"><img src="https://pbs.twimg.com/amplify_video_thumb/2131498509568483328/img/pxojLqxmTTBev1zT.jpg" width="240" alt="幼儿游戏室照片做成的游戏对比"></a><br>
+<b><a href="https://x.com/every/status/2131498531668320674">幼儿游戏室照片做成的游戏对比</a></b><br>
+两个模型把一张幼儿游戏室的照片做成游戏，有可玩的演示；33 秒视频让人比较哪个更好玩。<br>
+<sub>Both models turned a photo of a toddler's playroom into a game, with a playable demo; the 33-second clip asks which one is more fun.</sub><br>
+<a href="https://x.com/every">@every</a>
+<br><a href="https://x.com/every/status/2131498531668320674">原帖</a> · <a href="https://every.to/vibe-check/vibe-check-gpt-6-3-astra-is-good-that-s-still-not-enough">演示</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="lumesssss-799446"></a>
+<a href="https://x.com/Lumesssss/status/2131509225251799446"><img src="https://pbs.twimg.com/amplify_video_thumb/2131509192028565504/img/Kr17e0NVVC_5LfJp.jpg" width="240" alt="三个模型做同一任务"></a><br>
+<b><a href="https://x.com/Lumesssss/status/2131509225251799446">三个模型做同一任务</a></b><br>
+一段 21 秒的对比视频：GPT-6.3 Astra、Claude Opus 5.5 与 Gemini 4 Neon 做同一任务；作者说 Astra 用了 8 分钟、没花钱。<br>
+<sub>A 21-second comparison of GPT-6.3 Astra, Claude Opus 5.5 and Gemini 4 Neon on one task; the author says Astra took 8 minutes at no cost.</sub><br>
+<a href="https://x.com/Lumesssss">@Lumesssss</a>
+<br><a href="https://x.com/Lumesssss/status/2131509225251799446">原帖</a> · 2026-12-11
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="make-claude-899409"></a>

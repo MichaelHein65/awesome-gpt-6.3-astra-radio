@@ -4,12 +4,30 @@
 
 带有公开提示词的条目。它们同时出现在各自的主题分类里。
 
-共 243 条。本页 3 条。
+共 245 条。本页 5 条。
 
 [上一页](prompts-2.zh-CN.md) · 3 / 3 · [English](prompts-3.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="master-prompt-cut-complexity"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/owengretzinger/status/2131496499033022704">「主提示词」：把项目砍回你真正想要的样子</a></b><br>
+Owen Gretzinger 推荐的一段 gabriel1 写的提示词：让 Agent 重读之前所有提示，找出真正的意图，再把项目砍到该有的样子。<br>
+<sub>Owen Gretzinger’s pick: a prompt by gabriel1 that has the agent reread every earlier prompt, find the real intent and cut the project down.</sub><br>
+@Owen Gretzinger
+<br><a href="https://x.com/owengretzinger/status/2131496499033022704">原帖</a>
+</td>
+<td width="33%" valign="top">
+<a id="bigasscelary-117914"></a>
+<a href="https://x.com/bigasscelary/status/2134659423931117914"><img src="https://pbs.twimg.com/amplify_video_thumb/2134656503487590400/img/IN0_QVO_0bhMMrA5.jpg" width="240" alt="同一段 15 秒 ASTRA 提示，两个模型"></a><br>
+<b><a href="https://x.com/bigasscelary/status/2134659423931117914">同一段 15 秒 ASTRA 提示，两个模型</a></b><br>
+同一段 15 秒提示，要求纯代码画面和纯代码音频、不用素材。作者把 Gemini 4 Neon 放在左边，2246 行 WebGL2；GPT-6.3 Astra 放在右边，526 行 OpenGL 4.3。<br>
+<sub>The same 15-second prompt asks for code-drawn visuals and code-made audio with no assets. The author puts Gemini 4 Neon on the left, 2,246 lines of WebGL2, and GPT-6.3 Astra on th…</sub><br>
+<a href="https://x.com/bigasscelary">@bigasscelary</a>
+<br><a href="https://x.com/bigasscelary/status/2134659423931117914">原帖</a> · 2026-12-20
+</td>
 <td width="33%" valign="top">
 <a id="laoyantongxue-526396"></a>
 <a href="https://x.com/laoyantongxue/status/2134472502034526396"><img src="https://pbs.twimg.com/media/HZ8rSCIaAAA-4RH.jpg" width="240" alt="会变成二维码的点阵圣诞树"></a><br>
@@ -20,6 +38,8 @@
 <br><a href="https://x.com/laoyantongxue/status/2134472502034526396">原帖</a> · 2026-12-20
 <details><summary>提示词</summary><p>做一棵可旋转的点阵圣诞树，点击后让光点排成指向我指定网址的二维码。保留四周空白，提供静态下载。用两种屏幕尺寸扫码核对目标地址。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mylifenthestack-172371"></a>
 <a href="https://x.com/mylifenthestack/status/2134511613248172371"><img src="https://pbs.twimg.com/media/HZ9O_-rWoAAt4fB.png" width="240" alt="黄铜太阳系是哪个模型做的？"></a><br>
@@ -38,6 +58,7 @@
 <a href="https://x.com/Simone_dev_com">@Simone_dev_com</a>
 <br><a href="https://x.com/Simone_dev_com/status/2134696234866610672">原帖</a> · 2026-12-20
 </td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 

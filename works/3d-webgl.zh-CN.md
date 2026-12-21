@@ -4,7 +4,7 @@
 
 三维场景、WebGL 和空间作品。
 
-共 683 条。本页 120 条。
+共 690 条。本页 120 条。
 
 1 / 6 · [下一页](3d-webgl-2.zh-CN.md) · [English](3d-webgl.md)
 
@@ -495,6 +495,17 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <br><a href="https://x.com/thtbee_/status/2131487743868051797">原帖</a> · 2026-12-11
 </td>
 <td width="33%" valign="top">
+<a id="romainhuet-526898"></a>
+<a href="https://x.com/romainhuet/status/2134115830837526898"><img src="https://pbs.twimg.com/amplify_video_thumb/2134102527067246592/img/wRYEVuNp5i_VONRD.jpg" width="240" alt="可以走进去的圣米歇尔山互动影片"></a><br>
+<b><a href="https://x.com/romainhuet/status/2134115830837526898">可以走进去的圣米歇尔山互动影片</a></b><br>
+GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以在飞行途中接管镜头，从 Blender 渲染画面滑入 WebGL 场景，探索圣米歇尔山。<br>
+<sub>An interactive film of Mont-Saint-Michel built by GPT-6.3 Astra in Codex, where the viewer can grab the camera mid-flight and glide from a Blender render into a WebGL exploration…</sub><br>
+<a href="https://x.com/romainhuet">@romainhuet</a>
+<br><a href="https://x.com/romainhuet/status/2134115830837526898">原帖</a> · <a href="https://mont-saint-michel.openai.chatgpt.site/">演示</a> · 2026-12-19
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="bosunatiklama-283053"></a>
 <a href="https://x.com/bosunatiklama/status/2132074195299283053"><img src="https://pbs.twimg.com/amplify_video_thumb/2132033344552738816/img/v1Bk6BczElapjSyv.jpg" width="240" alt="耗时 7 小时搭建的火影村庄"></a><br>
 <b><a href="https://x.com/bosunatiklama/status/2132074195299283053">耗时 7 小时搭建的火影村庄</a></b><br>
@@ -503,8 +514,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/bosunatiklama">@bosunatiklama</a>
 <br><a href="https://x.com/bosunatiklama/status/2132074195299283053">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chandraiyengar9-454296"></a>
 <a href="https://x.com/chandraiyengar9/status/2131732308453454296"><img src="https://pbs.twimg.com/amplify_video_thumb/2131732277348474880/img/zD9ZZCmjey711p3U.jpg" width="240" alt="在 Blender 里重建的老尤斯顿车站"></a><br>
@@ -523,6 +532,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/tewy">@tewy</a>
 <br><a href="https://x.com/tewy/status/2131845379331153961">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bei351009016-586004"></a>
 <a href="https://x.com/bei351009016/status/2131739507854586004"><img src="https://pbs.twimg.com/amplify_video_thumb/2131739307178168320/img/VWEB2KJTSlVAn8cM.jpg" width="240" alt="由一张图在 Blender 里做出的绑定模型"></a><br>
@@ -532,8 +543,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/bei351009016">@bei351009016</a>
 <br><a href="https://x.com/bei351009016/status/2131739507854586004">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="higgsfield-ai-537058"></a>
 <a href="https://x.com/higgsfield_ai/status/2131666142129537058"><img src="https://pbs.twimg.com/amplify_video_thumb/2131665957491974144/img/RAoenOACVLaSy_-6.jpg" width="240" alt="逐滴雨水物理的 3D 天气模拟"></a><br>
@@ -552,6 +561,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a>
 <br><a href="https://x.com/Stefan_3D_AI/status/2132044261692698654">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="dereknee-175783"></a>
 <a href="https://x.com/DerekNee/status/2131346725185175783"><img src="https://pbs.twimg.com/amplify_video_thumb/2131334357331972096/img/yQlHhgNUkP7xpqKK.jpg" width="240" alt="Nano Banana 3 绘山的 Blender 飞行镜头"></a><br>
@@ -561,8 +572,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/DerekNee">@DerekNee</a>
 <br><a href="https://x.com/DerekNee/status/2131346725185175783">原帖</a> · <a href="https://github.com/flowith-ai/OpenShanshui">演示</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jayyjung-162986"></a>
 <a href="https://x.com/JayyJung/status/2133678836269162986"><img src="https://pbs.twimg.com/amplify_video_thumb/2133667187604762624/img/PJOhY_c7aU3XHWIQ.jpg" width="240" alt="可游玩的旧金山"></a><br>
@@ -581,6 +590,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/notjazii">@notjazii</a>
 <br><a href="https://x.com/notjazii/status/2131508389771460956">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="onemu-lab-204864"></a>
 <a href="https://x.com/onemu_lab/status/2131877729394204864"><img src="https://pbs.twimg.com/amplify_video_thumb/2131877459796934656/img/TI7emwcXxWAALms6.jpg" width="240" alt="15 分钟做出的星球大战风格世界"></a><br>
@@ -591,8 +602,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <br><a href="https://x.com/onemu_lab/status/2131877729394204864">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>スターウォーズの世界観つくって</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="danielzambrini-221781"></a>
 <a href="https://x.com/DanielZambrini/status/2131530085098221781"><img src="https://pbs.twimg.com/amplify_video_thumb/2131518344226304001/img/KMcDcqA2k6QLopKL.jpg" width="240" alt="100% 代码、19 分钟做成的 3D 场景"></a><br>
@@ -611,6 +620,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/RobinDenmark">@RobinDenmark</a>
 <br><a href="https://x.com/RobinDenmark/status/2131846968884306429">原帖</a> · <a href="https://vivarium-12.vercel.app/">演示</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="senyorfont-415921"></a>
 <a href="https://x.com/senyorfont/status/2132025965081415921"><img src="https://pbs.twimg.com/amplify_video_thumb/2132025860735557632/img/jln9uBoKXUPfB40S.jpg" width="240" alt="加泰罗尼亚议会大厦 3D 与预告片"></a><br>
@@ -620,8 +631,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/senyorfont">@senyorfont</a>
 <br><a href="https://x.com/senyorfont/status/2132025965081415921">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lucian-03-832693"></a>
 <a href="https://x.com/lucian__03/status/2131791889229832693"><img src="https://pbs.twimg.com/amplify_video_thumb/2131791710997073920/img/vbJ3PzsI5ORP0VvV.jpg" width="240" alt="纯代码建模并合成声音的 3D 场景"></a><br>
@@ -640,6 +649,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/Lumitri_x">@Lumitri_x</a>
 <br><a href="https://x.com/Lumitri_x/status/2131794910550352199">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="delroy715-625329"></a>
 <a href="https://x.com/Delroy715/status/2131678339857625329"><img src="https://pbs.twimg.com/amplify_video_thumb/2131671063134400512/img/iSPtjBE3LZOgp97t.jpg" width="240" alt="复原的圆明园，Blender 建模加 Three.js 动画"></a><br>
@@ -650,8 +661,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <br><a href="https://x.com/Delroy715/status/2131678339857625329">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>我是一名历史系的学生，对圆明园被毁之前的样子很热衷，你能使用astra 6.3的能力生成一段视频</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="dummerspast39-563053"></a>
 <a href="https://x.com/dummerspast39/status/2131609756762563053"><img src="https://pbs.twimg.com/amplify_video_thumb/2131608477134942208/img/b44xysrjCbgTYvEd.jpg" width="240" alt="体素版霍格沃茨"></a><br>
@@ -670,6 +679,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/Hemi3AI">@Hemi3AI</a>
 <br><a href="https://x.com/Hemi3AI/status/2131939333238370462">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mulight-537478"></a>
 <a href="https://x.com/Mulight/status/2131963506815537478"><img src="https://pbs.twimg.com/amplify_video_thumb/2131962308918497280/img/nXmzb_kDTBFjYjTb.jpg" width="240" alt="锁定 Cycles 渲染的电影感 Blender 作品"></a><br>
@@ -679,8 +690,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/Mulight">@Mulight</a>
 <br><a href="https://x.com/Mulight/status/2131963506815537478">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hiyouwhatsapp-679082"></a>
 <a href="https://x.com/hiyouwhatsapp/status/2131515514157679082"><img src="https://pbs.twimg.com/amplify_video_thumb/2131515006663434241/img/ofKXTHz2sB9YGapQ.jpg" width="240" alt="模型自行补充细节的 Blender 作品"></a><br>
@@ -699,6 +708,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/pragyamisra">@pragyamisra</a>
 <br><a href="https://x.com/pragyamisra/status/2131619787025592683">原帖</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra">演示</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="prasenx-498354"></a>
 <a href="https://x.com/prasenx/status/2131745326801498354"><img src="https://pbs.twimg.com/amplify_video_thumb/2131742245074432000/img/eNFvlTGCa0-vHVIG.jpg" width="240" alt="Three.js 可驾驶的雪山山路"></a><br>
@@ -708,8 +719,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/prasenx">@prasenx</a>
 <br><a href="https://x.com/prasenx/status/2131745326801498354">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="fuckscales-840745"></a>
 <a href="https://x.com/fuckscales/status/2131810880660840745"><img src="https://pbs.twimg.com/amplify_video_thumb/2131810802050977792/img/CaJfdEWvO4hN4UHw.jpg" width="240" alt="两小时做成的 77 秒 Blender 动画"></a><br>
@@ -728,6 +737,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a>
 <br><a href="https://x.com/higgsfield_ai/status/2131537082774700214">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="higgsfield-ai-879553"></a>
 <a href="https://x.com/higgsfield_ai/status/2131659460141879553"><img src="https://pbs.twimg.com/amplify_video_thumb/2131659383394463744/img/eWlgjQkPNJXuYVjG.jpg" width="240" alt="展示材质效果的代码场景"></a><br>
@@ -737,8 +748,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a>
 <br><a href="https://x.com/higgsfield_ai/status/2131659460141879553">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="az1992albert-557471"></a>
 <a href="https://x.com/Az1992Albert/status/2131728529230557471"><img src="https://pbs.twimg.com/amplify_video_thumb/2131728375677145088/img/f9ZJxZI7zAeqpZeB.jpg" width="240" alt="为缺失地标自建的 3D 模型"></a><br>
@@ -757,6 +766,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/teddyaisi">@teddyaisi</a>
 <br><a href="https://x.com/teddyaisi/status/2134634286557044773">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kumo0x-020451"></a>
 <a href="https://x.com/kumo0x/status/2134445649949020451"><img src="https://pbs.twimg.com/amplify_video_thumb/2134441844641587200/img/nHqwnCNVKbh6aE8d.jpg" width="240" alt="对着汤姆·霍兰德和赞达亚的视线追踪"></a><br>
@@ -766,8 +777,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/kumo0x">@kumo0x</a>
 <br><a href="https://x.com/kumo0x/status/2134445649949020451">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ronrauwerda-354869"></a>
 <a href="https://x.com/RonRauwerda/status/2131739618819354869"><img src="https://pbs.twimg.com/amplify_video_thumb/2131739601605955584/img/SeWQ6aaxsAUV6tyt.jpg" width="240" alt="把静态商品页变成可交互 3D"></a><br>
@@ -786,6 +795,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/pourteaux">@pourteaux</a>
 <br><a href="https://x.com/pourteaux/status/2131530787300180040">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="zane-os-416823"></a>
 <a href="https://x.com/zane_os/status/2131970307892416823"><img src="https://pbs.twimg.com/amplify_video_thumb/2131970259351650304/img/eD1fKF3g75Sidk11.jpg" width="240" alt="纯代码做的可交互 3D 大鱼"></a><br>
@@ -795,8 +806,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/zane_os">@zane_os</a>
 <br><a href="https://x.com/zane_os/status/2131970307892416823">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="startvoyager-637638"></a>
 <a href="https://x.com/startvoyager/status/2131518901649637638"><img src="https://pbs.twimg.com/amplify_video_thumb/2131517949068668928/img/gGDztR0eaFDvGRXG.jpg" width="240" alt="12 块 GPU、3 分钟渲完的 Blender 动画"></a><br>
@@ -815,6 +824,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/sankakuten91256">@sankakuten91256</a>
 <br><a href="https://x.com/sankakuten91256/status/2131972715242455063">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="vib3coded-533466"></a>
 <a href="https://x.com/vib3coded/status/2134601915220533466"><img src="https://pbs.twimg.com/amplify_video_thumb/2134601813059932160/img/pxsFdI1aDC1_UfoA.jpg" width="240" alt="浏览器里的疯狂麦克斯，八辆 Tripo 车"></a><br>
@@ -824,8 +835,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/vib3coded">@vib3coded</a>
 <br><a href="https://x.com/vib3coded/status/2134601915220533466">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="dr-singularity-716048"></a>
 <a href="https://x.com/Dr_Singularity/status/2132124571159716048"><img src="https://pbs.twimg.com/amplify_video_thumb/2132123857116889089/img/CvtutSpEbzwOnJgl.jpg" width="240" alt="完全用代码写成的 3D 场景"></a><br>
@@ -845,6 +854,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <br><a href="https://x.com/Kaushalapexa/status/2131626694653911166">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Turn it into a cinematic walkthrough with smooth camera movements.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="higgsfield-ai-610236"></a>
 <a href="https://x.com/higgsfield_ai/status/2131546833864610236"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546464535150592/img/2R9Sx8U08oIFQH5A.jpg" width="240" alt="模型制作的 3D 角色动画"></a><br>
@@ -854,8 +865,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a>
 <br><a href="https://x.com/higgsfield_ai/status/2131546833864610236">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="zuhayeer-448635"></a>
 <a href="https://x.com/zuhayeer/status/2131969782937448635"><img src="https://pbs.twimg.com/amplify_video_thumb/2131969749328478208/img/7Eg_Hc1KVnHVE3hp.jpg" width="240" alt="用房源照片生成的塔霍 Airbnb 漫游"></a><br>
@@ -874,6 +883,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/akionionio">@akionionio</a>
 <br><a href="https://x.com/akionionio/status/2131694775640392026">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="diegocabezas01-401166"></a>
 <a href="https://x.com/diegocabezas01/status/2134635931940401166"><img src="https://pbs.twimg.com/amplify_video_thumb/2134521031423410176/img/TiGFDrqIo3C-gW-E.jpg" width="240" alt="湾区上空的飞行，随后变成迫降"></a><br>
@@ -883,8 +894,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/diegocabezas01">@diegocabezas01</a>
 <br><a href="https://x.com/diegocabezas01/status/2134635931940401166">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="spac89-330979"></a>
 <a href="https://x.com/SPAC89/status/2131464290754330979"><img src="https://pbs.twimg.com/amplify_video_thumb/2131436428605198336/img/kYxlD5ST4DNXvo7y.jpg" width="240" alt="一句话生成的写实 Blender 场景"></a><br>
@@ -903,6 +912,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a>
 <br><a href="https://x.com/higgsfield_ai/status/2131500862757560344">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ivanfioravanti-591154"></a>
 <a href="https://x.com/ivanfioravanti/status/2131777346210591154"><img src="https://pbs.twimg.com/amplify_video_thumb/2131584420427505664/img/yDFWIPFqUoeYnQtq.jpg" width="240" alt="WebGPU 中带漂浮镜头的写实水面"></a><br>
@@ -913,8 +924,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <br><a href="https://x.com/ivanfioravanti/status/2131777346210591154">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>make the most realistic water scene it could, in WebGPU, with a floating camera.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="studio-yebisu-522832"></a>
 <a href="https://x.com/studio_yebisu/status/2131918171502522832"><img src="https://pbs.twimg.com/amplify_video_thumb/2131917901338935296/img/LvaLblmyWE6kw_9q.jpg" width="240" alt="Nano Banana 3 与 Tripo 做的 3D 角色"></a><br>
@@ -933,6 +942,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/argofowl">@argofowl</a>
 <br><a href="https://x.com/argofowl/status/2131518117188919803">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="doublenickk-193652"></a>
 <a href="https://x.com/doublenickk/status/2131898463017193652"><img src="https://pbs.twimg.com/amplify_video_thumb/2131898443442360320/img/9z67xrIzJIT3ToEp.jpg" width="240" alt="Roblox Studio 里的火龙特效"></a><br>
@@ -942,8 +953,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/doublenickk">@doublenickk</a>
 <br><a href="https://x.com/doublenickk/status/2131898463017193652">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="higgsfield-ai-919880"></a>
 <a href="https://x.com/higgsfield_ai/status/2131668931282919880"><img src="https://pbs.twimg.com/amplify_video_thumb/2131668208381984768/img/vjOFb3WIbLrEWiFZ.jpg" width="240" alt="代码写成、Cycles 打光的夜景"></a><br>
@@ -962,6 +971,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/paukraft">@paukraft</a>
 <br><a href="https://x.com/paukraft/status/2131903354020262241">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="envoldev-032735"></a>
 <a href="https://x.com/EnvolDev/status/2131491100104032735"><img src="https://pbs.twimg.com/amplify_video_thumb/2131491057892462592/img/uRvTdr0srK4pD3Pu.jpg" width="240" alt="Emerald Wave 提示词下的冲浪者"></a><br>
@@ -971,8 +982,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/EnvolDev">@EnvolDev</a>
 <br><a href="https://x.com/EnvolDev/status/2131491100104032735">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aimevzulari-188855"></a>
 <a href="https://x.com/AIMevzulari/status/2131660325070188855"><img src="https://pbs.twimg.com/amplify_video_thumb/2131567577696501760/img/QuT6Sr_4o0vPPj1v.jpg" width="240" alt="带代码合成音乐的实时 Three.js 场景"></a><br>
@@ -991,6 +1000,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a>
 <br><a href="https://x.com/KanaWorks_AI/status/2131642861619917060">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="thtbee-949632"></a>
 <a href="https://x.com/thtbee_/status/2131501928890949632"><img src="https://pbs.twimg.com/amplify_video_thumb/2131499704160800768/img/Gco0mifLI2PBCMMz.jpg" width="240" alt="70 分钟做成的 Three.js 3D 场景"></a><br>
@@ -1000,8 +1011,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/thtbee_">@thtbee_</a>
 <br><a href="https://x.com/thtbee_/status/2131501928890949632">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="dimillian-797093"></a>
 <a href="https://x.com/Dimillian/status/2133604243168797093"><img src="https://pbs.twimg.com/amplify_video_thumb/2133602013384499200/img/fw2LcBc7SA3WsosN.jpg" width="240" alt="Afterlight 新场景：下一个维度"></a><br>
@@ -1020,6 +1029,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/alin_zone">@alin_zone</a>
 <br><a href="https://x.com/alin_zone/status/2131582405899419696">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="dwhitedesign-700018"></a>
 <a href="https://x.com/dwhitedesign/status/2131530777359700018"><img src="https://pbs.twimg.com/amplify_video_thumb/2131530638335295488/img/RTsHmj_Kk6rrZ8Mz.jpg" width="240" alt="附代码链接的 3D 场景"></a><br>
@@ -1029,8 +1040,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/dwhitedesign">@dwhitedesign</a>
 <br><a href="https://x.com/dwhitedesign/status/2131530777359700018">原帖</a> · <a href="https://github.com/danielwh2/sprite-stacking">演示</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="thegreatest-sv-404408"></a>
 <a href="https://x.com/thegreatest_sv/status/2132093428347404408"><img src="https://pbs.twimg.com/amplify_video_thumb/2132067171647819776/img/LCbBrWBLZV8dziVo.jpg" width="240" alt="根据参考视频做的手部骨骼动画"></a><br>
@@ -1049,6 +1058,8 @@ Afterlight 中经过细化的商场场景，用 GPT-6.3 Astra 在作者自研的
 <a href="https://x.com/Dimillian">@Dimillian</a>
 <br><a href="https://x.com/Dimillian/status/2133449711801516190">原帖</a> · <a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/?start=deluge">演示</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="dev1yer-802203"></a>
 <a href="https://x.com/dev1yer/status/2132692041993802203"><img src="https://pbs.twimg.com/media/HZjWlBWWoAABGhn.jpg" width="240" alt="伯纳姆设想中的「太平洋巴黎」旧金山"></a><br>
@@ -1058,8 +1069,6 @@ Afterlight 中经过细化的商场场景，用 GPT-6.3 Astra 在作者自研的
 <a href="https://x.com/dev1yer">@dev1yer</a>
 <br><a href="https://x.com/dev1yer/status/2132692041993802203">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="av1theking-068566"></a>
 <a href="https://x.com/Av1theking/status/2134673033638068566"><img src="https://pbs.twimg.com/amplify_video_thumb/2134672728166969344/img/pjSpp98ZPjIQOQJE.jpg" width="240" alt="浏览器里的铁拳，可玩仁和保罗"></a><br>
@@ -1079,6 +1088,8 @@ Afterlight 中经过细化的商场场景，用 GPT-6.3 Astra 在作者自研的
 <br><a href="https://x.com/martin_casado/status/2131870214698778818">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Just using public search reconstruct Serenity from Firefly</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="krishnerkar-382888"></a>
 <a href="https://x.com/krishnerkar/status/2132613289121382888"><img src="https://pbs.twimg.com/amplify_video_thumb/2132612996367306753/img/rLlsFh4ECqURWKzB.jpg" width="240" alt="重建《寻梦环游记》的亡灵之地"></a><br>
@@ -1088,8 +1099,6 @@ Afterlight 中经过细化的商场场景，用 GPT-6.3 Astra 在作者自研的
 <a href="https://x.com/krishnerkar">@krishnerkar</a>
 <br><a href="https://x.com/krishnerkar/status/2132613289121382888">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aigeboku-611876"></a>
 <a href="https://x.com/aigeboku/status/2131544224730611876"><img src="https://pbs.twimg.com/amplify_video_thumb/2131543390492000256/img/wHDnpVybFNWT7NuO.jpg" width="240" alt="约 30 分钟做成的 Blender 镜头"></a><br>
@@ -1108,6 +1117,8 @@ Afterlight 中经过细化的商场场景，用 GPT-6.3 Astra 在作者自研的
 <a href="https://x.com/VeniceAI">@VeniceAI</a>
 <br><a href="https://x.com/VeniceAI/status/2131504339529384133">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="xrxlukepark-784640"></a>
 <a href="https://x.com/XRXLukePark/status/2131824549230784640"><img src="https://pbs.twimg.com/amplify_video_thumb/2131821039994994689/img/7wvmzBTJDSpOPATK.jpg" width="240" alt="搭出来的诺亚方舟 3D 场景"></a><br>
@@ -1117,8 +1128,6 @@ Afterlight 中经过细化的商场场景，用 GPT-6.3 Astra 在作者自研的
 <a href="https://x.com/XRXLukePark">@XRXLukePark</a>
 <br><a href="https://x.com/XRXLukePark/status/2131824549230784640">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="xbh-artist-332345"></a>
 <a href="https://x.com/xbh_artist/status/2132090935253332345"><img src="https://pbs.twimg.com/amplify_video_thumb/2132086562548502528/img/HLFYEKvkGY7sgrg3.jpg" width="240" alt="用 Tripo 和 PICO Space Pro 做的作品"></a><br>
@@ -1137,6 +1146,8 @@ Afterlight 中经过细化的商场场景，用 GPT-6.3 Astra 在作者自研的
 <a href="https://x.com/hectorVFX">@hectorVFX</a>
 <br><a href="https://x.com/hectorVFX/status/2131715816248807451">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="alxdos-412811"></a>
 <a href="https://x.com/alxdos_/status/2131484345588412811"><img src="https://pbs.twimg.com/amplify_video_thumb/2131483971745619969/img/mZikelrnqujIvAOl.jpg" width="240" alt="漫步生成出来的街区"></a><br>
@@ -1146,8 +1157,6 @@ Afterlight 中经过细化的商场场景，用 GPT-6.3 Astra 在作者自研的
 <a href="https://x.com/alxdos_">@alxdos_</a>
 <br><a href="https://x.com/alxdos_/status/2131484345588412811">原帖</a> · <a href="https://play.vibeland.org/mosaic/6j8of9la">演示</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chrisgpt-964531"></a>
 <a href="https://x.com/ChrisGPT/status/2131915757906964531"><img src="https://pbs.twimg.com/amplify_video_thumb/2131915710175563776/img/S7GINkF6J8y5tYrw.jpg" width="240" alt="6 小时做成的 Blender 作品"></a><br>
@@ -1165,15 +1174,6 @@ Afterlight 中经过细化的商场场景，用 GPT-6.3 Astra 在作者自研的
 <sub>A Blender reconstruction of the YC building in San Francisco around 1900, based on an 1899 Sanborn map and floor plan and rendered on four RTX 4090s.</sub><br>
 <a href="https://x.com/mernit">@mernit</a>
 <br><a href="https://x.com/mernit/status/2131518653451669635">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="tedspare-050444"></a>
-<a href="https://x.com/TedSpare/status/2131498788670050444"><img src="https://pbs.twimg.com/amplify_video_thumb/2131498408695431168/img/_JzfmzB87dJd_qC4.jpg" width="240" alt="渲染世界的中心"></a><br>
-<b><a href="https://x.com/TedSpare/status/2131498788670050444">渲染世界的中心</a></b><br>
-作者让模型渲染世界的中心，得到一段 11 秒的 3D 画面。<br>
-<sub>An 11-second 3D render that the model produced when asked to render the centre of the world.</sub><br>
-<a href="https://x.com/TedSpare">@TedSpare</a>
-<br><a href="https://x.com/TedSpare/status/2131498788670050444">原帖</a> · 2026-12-11
 </td>
 </tr>
 </table>

@@ -4,10 +4,19 @@
 
 评测和基准。分数属于原作者或评测方，不是这份清单测的。
 
-共 14 条。本页 14 条。
+共 15 条。本页 15 条。
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="andonlabs-992272"></a>
+<a href="https://x.com/andonlabs/status/2134336134989992272"><img src="https://pbs.twimg.com/media/HZ6vZ1tasAAhZ0V.jpg" width="240" alt="GPT-6.3 Astra 的 Make Me a Million-Bench 结果"></a><br>
+<b><a href="https://x.com/andonlabs/status/2134336134989992272">GPT-6.3 Astra 的 Make Me a Million-Bench 结果</a></b><br>
+Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有卖出任何东西，花掉 790 美元，在 Make Me a Million-Bench 上排名第 2。<br>
+<sub>Andon Labs gave GPT-6.3 Astra $5k to build 5 real-world companies; it made no sales and spent $790, placing it 2nd on Make Me a Million-Bench.</sub><br>
+<a href="https://x.com/andonlabs">@andonlabs</a>
+<br><a href="https://x.com/andonlabs/status/2134336134989992272">原帖</a> · 2026-12-19
+</td>
 <td width="33%" valign="top">
 <a id="anxuanng-072185"></a>
 <a href="https://x.com/anxuanng/status/2134272546556072185"><img src="https://pbs.twimg.com/amplify_video_thumb/2134266136883806208/img/Qx95KsQAPnwJQTPY.jpg" width="240" alt="抽砖倒塌的物理基准"></a><br>
@@ -26,6 +35,8 @@
 @Arena
 <br><a href="https://x.com/arena/status/2131473765905363080">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="artificial-analysis-6-3"></a>
 <p><em>无静帧预览</em></p>
@@ -35,8 +46,6 @@
 <a href="https://artificialanalysis.ai">@Artificial Analysis</a>
 <br><a href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="bug-hunt-bench"></a>
 <p><em>无静帧预览</em></p>
@@ -55,6 +64,8 @@
 @Dwarkesh Patel
 <br><a href="https://github.com/dwarkeshsp/clocktower">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="coderabbit-code-review-6-3"></a>
 <p><em>无静帧预览</em></p>
@@ -64,8 +75,6 @@
 @CodeRabbit
 <br><a href="https://www.coderabbit.ai/blog/gpt-6-3-astra-code-review">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lechmazur-nyt-connections"></a>
 <p><em>无静帧预览</em></p>
@@ -84,6 +93,8 @@
 @Lech Mazur
 <br><a href="https://github.com/lechmazur/writing">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nagi-bench"></a>
 <p><em>无静帧预览</em></p>
@@ -93,8 +104,6 @@
 @NAGI STUDIO
 <br><a href="https://github.com/nagi-studio/nagi-bench">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="pelecanus"></a>
 <p><em>无静帧预览</em></p>
@@ -113,6 +122,8 @@ Vals AI 自己跑的结果：Vals 指数 31 个模型里排第一（71.74%），
 <a href="https://www.vals.ai">@Vals AI</a>
 <br><a href="https://www.vals.ai/models/openai_gpt-6.3-astra">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="vals-code-migration"></a>
 <p><em>无静帧预览</em></p>
@@ -122,8 +133,6 @@ OpenAI 的 GPT-6.3 Astra 发布说明里引用的代码迁移基准。<br>
 <a href="https://www.vals.ai">@ValsAI</a>
 <br><a href="https://www.vals.ai/benchmarks/code-migration-v1-1">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="xuyang_liu16-347759"></a>
 <a href="https://x.com/xuyang_liu16/status/2134307053619347759"><img src="https://pbs.twimg.com/media/HZ6Uy52agAAEXcG.png" width="240" alt="Astra 在全模态视频基准上领先"></a><br>
@@ -142,6 +151,5 @@ OpenAI 的图把 GPT-6.3 Astra 在 Terminal-Bench 上排在 Claude Opus 5.5 前�
 <a href="https://x.com/hypeorhelp">@hypeorhelp</a>
 <br><a href="https://x.com/hypeorhelp/status/2134774793580990866">原帖</a> · 2026-12-20
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

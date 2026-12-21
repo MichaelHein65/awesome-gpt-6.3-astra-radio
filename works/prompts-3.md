@@ -4,12 +4,30 @@
 
 Entries that include a public prompt. They also stay in their topic category.
 
-243 works. This page shows 3.
+245 works. This page shows 5.
 
 [Previous](prompts-2.md) · 3 / 3 · [简体中文](prompts-3.zh-CN.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="master-prompt-cut-complexity"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/owengretzinger/status/2131496499033022704">The “master prompt” that cuts a project back to what you meant</a></b><br>
+Owen Gretzinger’s pick: a prompt by gabriel1 that has the agent reread every earlier prompt, find the real intent and cut the project down.<br>
+<sub>Owen Gretzinger 推荐的一段 gabriel1 写的提示词：让 Agent 重读之前所有提示，找出真正的意图，再把项目砍到该有的样子。</sub><br>
+@Owen Gretzinger
+<br><a href="https://x.com/owengretzinger/status/2131496499033022704">Post</a>
+</td>
+<td width="33%" valign="top">
+<a id="bigasscelary-117914"></a>
+<a href="https://x.com/bigasscelary/status/2134659423931117914"><img src="https://pbs.twimg.com/amplify_video_thumb/2134656503487590400/img/IN0_QVO_0bhMMrA5.jpg" width="240" alt="Same 15-second ASTRA prompt, two models"></a><br>
+<b><a href="https://x.com/bigasscelary/status/2134659423931117914">Same 15-second ASTRA prompt, two models</a></b><br>
+The same 15-second prompt asks for code-drawn visuals and code-made audio with no assets. The author puts Gemini 4 Neon on the left, 2,246 lines of WebGL2, and GPT-6.3 Astra on th…<br>
+<sub>同一段 15 秒提示，要求纯代码画面和纯代码音频、不用素材。作者把 Gemini 4 Neon 放在左边，2246 行 WebGL2；GPT-6.3 Astra 放在右边，526 行 OpenGL 4.3。</sub><br>
+<a href="https://x.com/bigasscelary">@bigasscelary</a>
+<br><a href="https://x.com/bigasscelary/status/2134659423931117914">Post</a> · 2026-12-20
+</td>
 <td width="33%" valign="top">
 <a id="laoyantongxue-526396"></a>
 <a href="https://x.com/laoyantongxue/status/2134472502034526396"><img src="https://pbs.twimg.com/media/HZ8rSCIaAAA-4RH.jpg" width="240" alt="A dotted Christmas tree that becomes a QR code"></a><br>
@@ -20,6 +38,8 @@ The author asked GPT-6.3 Astra to remake a viral Christmas tree that turns into 
 <br><a href="https://x.com/laoyantongxue/status/2134472502034526396">Post</a> · 2026-12-20
 <details><summary>Prompt</summary><p>做一棵可旋转的点阵圣诞树，点击后让光点排成指向我指定网址的二维码。保留四周空白，提供静态下载。用两种屏幕尺寸扫码核对目标地址。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mylifenthestack-172371"></a>
 <a href="https://x.com/mylifenthestack/status/2134511613248172371"><img src="https://pbs.twimg.com/media/HZ9O_-rWoAAt4fB.png" width="240" alt="Which model made the brass solar system?"></a><br>
@@ -38,6 +58,7 @@ Same reference and same prompt, two browser 3D results. In one run the author li
 <a href="https://x.com/Simone_dev_com">@Simone_dev_com</a>
 <br><a href="https://x.com/Simone_dev_com/status/2134696234866610672">Post</a> · 2026-12-20
 </td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 

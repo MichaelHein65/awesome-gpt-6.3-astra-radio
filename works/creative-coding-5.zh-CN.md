@@ -4,11 +4,69 @@
 
 创意编程，以及没有更窄分类的代码作品。
 
-共 576 条。本页 96 条。
+共 582 条。本页 102 条。
 
 [上一页](creative-coding-4.zh-CN.md) · 5 / 5 · [English](creative-coding-5.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="staley-leo-082400"></a>
+<a href="https://x.com/staley_leo/status/2131522675982082400"><img src="https://pbs.twimg.com/amplify_video_thumb/2131522493659914240/img/uQbamPuOjKS9r0mY.jpg" width="240" alt="一段没有说明的 2.5 分钟视频"></a><br>
+<b><a href="https://x.com/staley_leo/status/2131522675982082400">一段没有说明的 2.5 分钟视频</a></b><br>
+一段 153 秒的视频，帖子只是感叹，没说内容。<br>
+<sub>A 153-second video made with GPT-6.3 Astra; the post is a reaction and doesn't say what it shows.</sub><br>
+<a href="https://x.com/staley_leo">@staley_leo</a>
+<br><a href="https://x.com/staley_leo/status/2131522675982082400">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="shangdu2005-377781"></a>
+<a href="https://x.com/shangdu2005/status/2131577279650377781"><img src="https://pbs.twimg.com/amplify_video_thumb/2131575645239123968/img/b-Swz2ZWjFSeFf7C.jpg" width="240" alt="几分钟生成的短片"></a><br>
+<b><a href="https://x.com/shangdu2005/status/2131577279650377781">几分钟生成的短片</a></b><br>
+一段 32 秒的视频，作者说几分钟就生成了；帖子没说内容。<br>
+<sub>A 32-second video that the author says was generated in a few minutes; the post doesn't say what it shows.</sub><br>
+<a href="https://x.com/shangdu2005">@shangdu2005</a>
+<br><a href="https://x.com/shangdu2005/status/2131577279650377781">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="dilemma017-578880"></a>
+<a href="https://x.com/dilemma017/status/2133239845623578880"><img src="https://pbs.twimg.com/amplify_video_thumb/2132080010051592193/img/L7yInD0ODkgjsuWe.jpg" width="240" alt="会呼吸的圣诞音乐盒，第 4 天"></a><br>
+<b><a href="https://x.com/dilemma017/status/2133239845623578880">会呼吸的圣诞音乐盒，第 4 天</a></b><br>
+圣诞音乐盒系列第 4 天：用 GPT 6.3 Astra 做的小簧管风琴，带风箱，四只鸟轮流鸣叫。<br>
+<sub>Day 4 of a Christmas music box: a tiny pipe organ built with GPT-6.3 Astra, with bellows and four calling birds that take turns.</sub><br>
+<a href="https://x.com/dilemma017">@dilemma017</a>
+<br><a href="https://x.com/dilemma017/status/2133239845623578880">原帖</a> · 2026-12-17
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="ivinay-982108"></a>
+<a href="https://x.com/iVinay/status/2134416037449982108"><img src="https://pbs.twimg.com/amplify_video_thumb/2134412647911346176/img/4j2DKboyNov1N3xO.jpg" width="240" alt="Paperfold Worlds：在纸做的旧金山比赛"></a><br>
+<b><a href="https://x.com/iVinay/status/2134416037449982108">Paperfold Worlds：在纸做的旧金山比赛</a></b><br>
+用 GPT-6.3 Astra 做的 Paperfold Worlds。作者说可以选蜗牛、狐狸或水豚，在纸做的旧金山比赛，再把赛车打印出来在家折好。<br>
+<sub>Paperfold Worlds, built with GPT-6.3 Astra. The author says you race a snail, a fox or a capybara through a paper San Francisco, then print the racer and fold it at home.</sub><br>
+<a href="https://x.com/iVinay">@iVinay</a>
+<br><a href="https://x.com/iVinay/status/2134416037449982108">原帖</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="aj_dev_smith-771054"></a>
+<a href="https://x.com/aj_dev_smith/status/2134732651810771054"><img src="https://pbs.twimg.com/amplify_video_thumb/2134727589323472896/img/1Ior_vQnhF4GvCIL.jpg" width="240" alt="Eclipse：把谐波列做成复合节奏"></a><br>
+<b><a href="https://x.com/aj_dev_smith/status/2134732651810771054">Eclipse：把谐波列做成复合节奏</a></b><br>
+系列的第 1 部分，题为 Eclipse，讨论把节奏和音高连在一起的数学，用 GPT-6.3 Astra 做成。作者说谐波列被当成复合节奏来演奏。<br>
+<sub>Part 1 of 3, called Eclipse, from a series on the mathematics that bind rhythm and pitch, made with GPT-6.3 Astra. The author says the harmonic series is played as a polyrhythm.</sub><br>
+<a href="https://x.com/aj_dev_smith">@aj_dev_smith</a>
+<br><a href="https://x.com/aj_dev_smith/status/2134732651810771054">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="panta0427007-848366"></a>
+<a href="https://x.com/panta0427007/status/2134546344341848366"><img src="https://pbs.twimg.com/amplify_video_thumb/2134546258543116288/img/483SasWTvuMyySIW.jpg" width="240" alt="用剩余额度做的类 VTuber 形象"></a><br>
+<b><a href="https://x.com/panta0427007/status/2134546344341848366">用剩余额度做的类 VTuber 形象</a></b><br>
+作者说 GPT-6.3 Astra 用剩余额度做出来的类 VTuber 形象。除此之外，帖子没有描述这个形象。<br>
+<sub>A VTuber-like figure the author says GPT-6.3 Astra made with leftover credit. The post does not describe the figure beyond that.</sub><br>
+<a href="https://x.com/panta0427007">@panta0427007</a>
+<br><a href="https://x.com/panta0427007/status/2134546344341848366">原帖</a> · 2026-12-20
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="xie-dl-860880"></a>
