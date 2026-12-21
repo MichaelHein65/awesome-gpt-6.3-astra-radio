@@ -4,7 +4,7 @@
 
 Sites, interfaces, and front-end work.
 
-103 works. This page shows 103.
+109 works. This page shows 109.
 
 <table>
 <tr>
@@ -886,6 +886,24 @@ A 26-second demo of an interactive wallpaper app that the author says came out i
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="marconoiz-478230"></a>
+<a href="https://x.com/marconoiz/status/2134590884809478230"><img src="https://pbs.twimg.com/amplify_video_thumb/2134490425167953920/img/T7UAfjcRlOQ56mYN.jpg" width="240" alt="A 3D website from one prompt"></a><br>
+<b><a href="https://x.com/marconoiz/status/2134590884809478230">A 3D website from one prompt</a></b><br>
+The author shows a 3D website they say GPT-6.3 Astra made from one prompt, and links the prompts. The post does not describe the site beyond calling it a 3D website.<br>
+<sub>作者展示一个他们说由 GPT-6.3 Astra 用一段提示做成的三维网站，并附上提示。除了称它为三维网站，帖子没有再描述这个站点。</sub><br>
+<a href="https://x.com/marconoiz">@marconoiz</a>
+<br><a href="https://x.com/marconoiz/status/2134590884809478230">Post</a> · <a href="https://sceneai.art">Demo</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="gladikoss-587526"></a>
+<a href="https://x.com/Gladikoss/status/2134671328552587526"><img src="https://pbs.twimg.com/amplify_video_thumb/2134670307155644418/img/CVOeNMXLoNT9Zw4Z.jpg" width="240" alt="A website the author says took 52 seconds"></a><br>
+<b><a href="https://x.com/Gladikoss/status/2134671328552587526">A website the author says took 52 seconds</a></b><br>
+A website the author says GPT-6.3 Astra built in 52 seconds from one prompt, with layout, animation and interaction. The post does not name the site or describe its subject.<br>
+<sub>作者说 GPT-6.3 Astra 用一段提示、52 秒做成的网站，带布局、动画和交互。帖子没有写出网站名，也没有说明主题。</sub><br>
+<a href="https://x.com/Gladikoss">@Gladikoss</a>
+<br><a href="https://x.com/Gladikoss/status/2134671328552587526">Post</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
 <a id="ayushkumar82274-570631"></a>
 <a href="https://x.com/AYUSHKUMAR82274/status/2131510756663570631"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510446377295872/img/cCDQRDEQvo4UM9Do.jpg" width="240" alt="An interactive furniture store"></a><br>
 <b><a href="https://x.com/AYUSHKUMAR82274/status/2131510756663570631">An interactive furniture store</a></b><br>
@@ -894,6 +912,8 @@ An 87-second clip of a furniture store that the author says is fully interactive
 <a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a>
 <br><a href="https://x.com/AYUSHKUMAR82274/status/2131510756663570631">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="phatlines_-922749"></a>
 <a href="https://x.com/Phatlines_/status/2133269197517922749"><img src="https://pbs.twimg.com/amplify_video_thumb/2133267134008459264/img/G_xuUzxqgHgEzlKm.jpg" width="240" alt="A 3D scroll-driven website"></a><br>
@@ -912,8 +932,6 @@ A 15-second demo with a link, the author's first test of Astra, aimed at settlin
 <a href="https://x.com/JuanjoSC">@JuanjoSC</a>
 <br><a href="https://x.com/JuanjoSC/status/2131496757951676667">Post</a> · <a href="https://que-pareja-padel.juanjosc.chatgpt.site/">Demo</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xkaiai-808130"></a>
 <a href="https://x.com/0xkaiai/status/2133354571774808130"><img src="https://pbs.twimg.com/amplify_video_thumb/2133354374327898112/img/HWfi4R2puMU0G1Wl.jpg" width="240" alt="A 3D Supra MK4 site from one prompt"></a><br>
@@ -923,6 +941,8 @@ A 3D site for an orange Supra MK4 in a garage with a spinning stand and 6 camera
 <a href="https://x.com/0xkaiai">@0xkaiai</a>
 <br><a href="https://x.com/0xkaiai/status/2133354571774808130">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="engrmejbaahmed-121985"></a>
 <a href="https://x.com/engrmejbaahmed/status/2133367290121121985"><img src="https://pbs.twimg.com/amplify_video_thumb/2133366104911413248/img/zxIM-LpEfjSLdHKP.jpg" width="240" alt="Wavely Plumbing Co., an interactive 3D plumbing site"></a><br>
@@ -941,8 +961,6 @@ A real-life Pokédex built with Astra 6.3, with the demo video also made by Code
 <a href="https://x.com/aljndrmrc">@aljndrmrc</a>
 <br><a href="https://x.com/aljndrmrc/status/2134004798756454565">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="riottersdesign-118798"></a>
 <a href="https://x.com/riottersdesign/status/2134010786859118798"><img src="https://pbs.twimg.com/amplify_video_thumb/2134010460970135552/img/oXCAQ47KZ1aCA_RK.jpg" width="240" alt="riotthand, a webcam hand-controlled site"></a><br>
@@ -951,6 +969,26 @@ riotthand, built with GPT-6.3 Astra, is controlled with your hands and a webcam 
 <sub>riotthand 用 GPT-6.3 Astra 制作，不用鼠标键盘，只用手和摄像头控制，捏手指的手势会把整个网站切换成意大利语。</sub><br>
 <a href="https://x.com/riottersdesign">@riottersdesign</a>
 <br><a href="https://x.com/riottersdesign/status/2134010786859118798">Post</a> · 2026-12-18
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="ceolympics-078992"></a>
+<a href="https://x.com/ceolympics/status/2134671300237078992"><img src="https://pbs.twimg.com/media/HZ_gHC6WsAAAU47.jpg" width="240" alt="A site that finds your looks match"></a><br>
+<b><a href="https://x.com/ceolympics/status/2134671300237078992">A site that finds your looks match</a></b><br>
+A website the author made where GPT 6.3 Astra connects you with a looks match. The post does not describe how the match is chosen.<br>
+<sub>作者做的网站，由 GPT 6.3 Astra 帮你找到长相相近的人。帖子没有说明如何选定匹配。</sub><br>
+<a href="https://x.com/ceolympics">@ceolympics</a>
+<br><a href="https://x.com/ceolympics/status/2134671300237078992">Post</a> · <a href="https://looksmatch.you">Demo</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="tricko3d-007262"></a>
+<a href="https://x.com/tricko3D/status/2134638774395007262"><img src="https://pbs.twimg.com/amplify_video_thumb/2134637764251361280/img/dT5fq--wuo1S7pJz.jpg" width="240" alt="A toy OS inside a personal website"></a><br>
+<b><a href="https://x.com/tricko3D/status/2134638774395007262">A toy OS inside a personal website</a></b><br>
+A toy operating system inside the author's personal website, built over one week with GPT 6.3 Astra, Blender, Python, Qwen Image 2.1 and local ComfyUI.<br>
+<sub>作者个人网站里的玩具操作系统，用一周时间，借助 GPT 6.3 Astra、Blender、Python、Qwen Image 2.1 和本地 ComfyUI 做成。</sub><br>
+<a href="https://x.com/tricko3D">@tricko3D</a>
+<br><a href="https://x.com/tricko3D/status/2134638774395007262">Post</a> · <a href="https://space.rodriguespatrick.com">Demo</a> · 2026-12-20
 </td>
 <td width="33%" valign="top">
 <a id="petlew1-359647"></a>
@@ -961,6 +999,8 @@ An interactive story built with GPT-6.3 Astra that shows how much time phones an
 <a href="https://x.com/petlew1">@petlew1</a>
 <br><a href="https://x.com/petlew1/status/2133626054338359647">Post</a> · <a href="https://getwhoa.app/scrolling">Demo</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="poliklot-140272"></a>
 <a href="https://x.com/poliklot/status/2133607289257140272"><img src="https://pbs.twimg.com/amplify_video_thumb/2133607141541834753/img/r232VVUGi93WqJHK.jpg" width="240" alt="A portfolio site with a giant watching eye"></a><br>
@@ -970,8 +1010,6 @@ A portfolio site built with GPT-6.3 Astra that features a large eye; pressing an
 <a href="https://x.com/poliklot">@poliklot</a>
 <br><a href="https://x.com/poliklot/status/2133607289257140272">Post</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tripaw_eth-454827"></a>
 <a href="https://x.com/tripaw_eth/status/2133363422016454827"><img src="https://pbs.twimg.com/amplify_video_thumb/2133362921497583616/img/V_iDHulBaaYmRAib.jpg" width="240" alt="鹤汀·琉璃宫, a walkable Chinese scroll"></a><br>
@@ -990,6 +1028,8 @@ An interactive music video for an album and a music box, made with Astra 6.3.<br
 <a href="https://x.com/clarapetramusic">@clarapetramusic</a>
 <br><a href="https://x.com/clarapetramusic/status/2133759219606454378">Post</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jhon_maurilio-837822"></a>
 <a href="https://x.com/Jhon_Maurilio/status/2133908262667837822"><img src="https://pbs.twimg.com/amplify_video_thumb/2133677100280242176/img/GMS8e72fR0p63nqH.jpg" width="240" alt="A Narnia fan site that plays like a trailer"></a><br>
@@ -999,8 +1039,6 @@ A Narnia fan website built with GPT-6.3 Astra where each scroll starts a scene w
 <a href="https://x.com/Jhon_Maurilio">@Jhon_Maurilio</a>
 <br><a href="https://x.com/Jhon_Maurilio/status/2133908262667837822">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="yingchixia-394403"></a>
 <a href="https://x.com/yingchixia/status/2133831279892394403"><img src="https://pbs.twimg.com/media/HZzjzoda4AAgKfQ.jpg" width="240" alt="A Christmas tree greeting card site"></a><br>
@@ -1009,6 +1047,26 @@ A Christmas tree website made with GPT Astra 6.3 where visitors can write a gree
 <sub>一个用 GPT Astra 6.3 制作的圣诞树网站，访客可以一起写贺卡。</sub><br>
 <a href="https://x.com/yingchixia">@yingchixia</a>
 <br><a href="https://x.com/yingchixia/status/2133831279892394403">Post</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="anovaceo-590417"></a>
+<a href="https://x.com/AnovaCEO/status/2134351231317590417"><img src="https://pbs.twimg.com/amplify_video_thumb/2134351188103405568/img/SDLCGkHjqEGvD1l2.jpg" width="240" alt="A website animation scripted by Astra"></a><br>
+<b><a href="https://x.com/AnovaCEO/status/2134351231317590417">A website animation scripted by Astra</a></b><br>
+A video the author says GPT 6.3 Astra scripted and created from one prompt, taken from their own website. They say the only other tool was Fish Audio through OpenRouter, for narra…<br>
+<sub>作者说这支视频由 GPT 6.3 Astra 根据一段提示写脚本并做成，画面来自自己的网站。作者说另外只用了经 OpenRouter 调用的 Fish Audio 做旁白。</sub><br>
+<a href="https://x.com/AnovaCEO">@AnovaCEO</a>
+<br><a href="https://x.com/AnovaCEO/status/2134351231317590417">Post</a> · 2026-12-19
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="smardio-306919"></a>
+<a href="https://x.com/smardio/status/2134668519795306919"><img src="https://pbs.twimg.com/amplify_video_thumb/2134667199331934208/img/NX5l-lruSntmCETI.jpg" width="240" alt="A voice-app site of about 300 KB"></a><br>
+<b><a href="https://x.com/smardio/status/2134668519795306919">A voice-app site of about 300 KB</a></b><br>
+A redesigned site for the author's voice app, made with GPT-6.3 Astra at Max reasoning. The author says the whole site, with effects and interaction, is a little over 300 KB, buil…<br>
+<sub>作者用 GPT-6.3 Astra、Max 推理重做的语音应用官网。作者说整个站点连同特效和交互只有 300 多 KB，并且只用 JavaScript、WebGL 和 SVG 这类代码来做。</sub><br>
+<a href="https://x.com/smardio">@smardio</a>
+<br><a href="https://x.com/smardio/status/2134668519795306919">Post</a> · <a href="https://aecoo.co/">Demo</a> · 2026-12-20
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>

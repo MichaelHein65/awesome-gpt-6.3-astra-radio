@@ -4,7 +4,7 @@
 
 Animation, video, and pieces with sound.
 
-1016 works. This page shows 120.
+1080 works. This page shows 120.
 
 1 / 9 · [Next](animation-video-2.md) · [简体中文](animation-video.zh-CN.md)
 
@@ -1059,6 +1059,17 @@ A 64-second Vocaloid song made for Sonic and featuring Hatsune Miku, composed by
 <br><a href="https://x.com/thataintmicroo/status/2131851489144623509">Post</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="linus_k_ai-520204"></a>
+<a href="https://x.com/Linus_K_AI/status/2134659825686520204"><img src="https://pbs.twimg.com/amplify_video_thumb/2134659412350345217/img/jsRysZ3D71dgKlC0.jpg" width="240" alt="How Rage Room was built in Three.js"></a><br>
+<b><a href="https://x.com/Linus_K_AI/status/2134659825686520204">How Rage Room was built in Three.js</a></b><br>
+A breakdown of how the author built Rage Room in Three.js with GPT-6.3 Astra, from generating 133 videos of things breaking to simulating how different materials react to each hit.<br>
+<sub>作者拆解如何用 GPT-6.3 Astra 在 Three.js 里做 Rage Room：从生成 133 段物体破碎视频，到模拟不同材料每次被击中的反应。</sub><br>
+<a href="https://x.com/Linus_K_AI">@Linus_K_AI</a>
+<br><a href="https://x.com/Linus_K_AI/status/2134659825686520204">Post</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="aug5thmusic-946922"></a>
 <a href="https://x.com/aug5thmusic/status/2131504597432946922"><img src="https://pbs.twimg.com/amplify_video_thumb/2131503781724737536/img/cjVpI0Yv3Fpd7Xh8.jpg" width="240" alt="Transcribing a Faure piece from a recording"></a><br>
 <b><a href="https://x.com/aug5thmusic/status/2131504597432946922">Transcribing a Faure piece from a recording</a></b><br>
@@ -1067,8 +1078,6 @@ In a 146-second video, GPT-6.3 Astra turns an audio recording of a Faure piece i
 <a href="https://x.com/aug5thmusic">@aug5thmusic</a>
 <br><a href="https://x.com/aug5thmusic/status/2131504597432946922">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="amritwt-613532"></a>
 <a href="https://x.com/amritwt/status/2131607820596613532"><img src="https://pbs.twimg.com/amplify_video_thumb/2131607359760080896/img/3iya1yvrpYHMqg1x.jpg" width="240" alt="How the model says it sees the world, made without Blender"></a><br>
@@ -1087,6 +1096,8 @@ A 30-second promo for the author's upcoming keyboard and dictation app; the auth
 <a href="https://x.com/viticci">@viticci</a>
 <br><a href="https://x.com/viticci/status/2131481874816278683">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="daniel-mac8-548266"></a>
 <a href="https://x.com/daniel_mac8/status/2131466932339548266"><img src="https://pbs.twimg.com/amplify_video_thumb/2131466642785771520/img/8ARiNECqNgnE_45R.jpg" width="240" alt="A video where the model made all the picture and sound"></a><br>
@@ -1096,8 +1107,6 @@ A 129-second video the author says the model made in full, image and sound; the 
 <a href="https://x.com/daniel_mac8">@daniel_mac8</a>
 <br><a href="https://x.com/daniel_mac8/status/2131466932339548266">Post</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra">Demo</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chetaslua-710069"></a>
 <a href="https://x.com/chetaslua/status/2131480885203710069"><img src="https://pbs.twimg.com/amplify_video_thumb/2131480694484594689/img/cRD7n_MFYKVDUr7j.jpg" width="240" alt="A pelican riding a bike that vanishes when you pause"></a><br>
@@ -1116,6 +1125,8 @@ A 69-second edit of AI-made xQc clips that the author pushed to go even further 
 <a href="https://x.com/justalexoki">@justalexoki</a>
 <br><a href="https://x.com/justalexoki/status/2132104260523557052">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="averyrunsai-695689"></a>
 <a href="https://x.com/AveryRunsAI/status/2132042866725695689"><img src="https://pbs.twimg.com/amplify_video_thumb/2132041732866928641/img/3MAFQrBkSpGPee0L.jpg" width="240" alt="Videos made entirely with code"></a><br>
@@ -1125,8 +1136,6 @@ A 40-second sample of videos made entirely with code and no paid API, with a cod
 <a href="https://x.com/AveryRunsAI">@AveryRunsAI</a>
 <br><a href="https://x.com/AveryRunsAI/status/2132042866725695689">Post</a> · <a href="https://github.com/kaomei/explainer-video">Demo</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aug5thmusic-358397"></a>
 <a href="https://x.com/aug5thmusic/status/2131526219766358397"><img src="https://pbs.twimg.com/amplify_video_thumb/2131522253011705856/img/WXP1e4zrMQseqh7X.jpg" width="240" alt="Mazurka in F sharp minor with rubato"></a><br>
@@ -1147,6 +1156,8 @@ A 20-second 3D animation from the prompt asking for something shocking in 3D and
 <br><a href="https://x.com/kdnbmb/status/2131493724316213388">Post</a> · 2026-12-11
 <details><summary>Prompt</summary><p>Shock me in 3D and Animation without imagegen</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="midori-tatsuta-446262"></a>
 <a href="https://x.com/midori_tatsuta/status/2132086464129446262"><img src="https://pbs.twimg.com/amplify_video_thumb/2132086152744288256/img/PDeaWXTIgCBbvcFz.jpg" width="240" alt="A music video edited entirely in code"></a><br>
@@ -1156,8 +1167,6 @@ A 32-second music video edited only with code and no After Effects, using a skil
 <a href="https://x.com/midori_tatsuta">@midori_tatsuta</a>
 <br><a href="https://x.com/midori_tatsuta/status/2132086464129446262">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xbenniee-509107"></a>
 <a href="https://x.com/0xBenniee/status/2131980677218509107"><img src="https://pbs.twimg.com/amplify_video_thumb/2131980503150690304/img/YXIB9Z5j9p8RGuDZ.jpg" width="240" alt="An Apple launch video in 15 minutes"></a><br>
@@ -1176,15 +1185,6 @@ To test how well the model understands audio, the author gave it a song Bobo mad
 <sub>为测试模型理解音频的能力，作者把啵啵用 Suno 做的歌交给它，让它做一支风格相符的 MV，作者说一次就成。</sub><br>
 <a href="https://x.com/turingou">@turingou</a>
 <br><a href="https://x.com/turingou/status/2131568180229456097">Post</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="adamholtererer-991309"></a>
-<a href="https://x.com/AdamHoltererer/status/2131486448477991309"><img src="https://pbs.twimg.com/amplify_video_thumb/2131486356547293184/img/mzSPdh_9Cu1y0I9a.jpg" width="240" alt="A periodic table song"></a><br>
-<b><a href="https://x.com/AdamHoltererer/status/2131486448477991309">A periodic table song</a></b><br>
-A test in which the model makes a periodic table song, shown in a 164-second video; the author says it still needs improvement.<br>
-<sub>让模型做一首元素周期表之歌的测试，视频长 164 秒；作者说还有改进空间。</sub><br>
-<a href="https://x.com/AdamHoltererer">@AdamHoltererer</a>
-<br><a href="https://x.com/AdamHoltererer/status/2131486448477991309">Post</a> · 2026-12-11
 </td>
 </tr>
 </table>

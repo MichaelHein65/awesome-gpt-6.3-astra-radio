@@ -4,10 +4,19 @@
 
 Evaluations and benchmarks. Scores belong to the publisher, not to this list.
 
-11 works. This page shows 11.
+14 works. This page shows 14.
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="anxuanng-072185"></a>
+<a href="https://x.com/anxuanng/status/2134272546556072185"><img src="https://pbs.twimg.com/amplify_video_thumb/2134266136883806208/img/Qx95KsQAPnwJQTPY.jpg" width="240" alt="A brick-knockdown physics benchmark"></a><br>
+<b><a href="https://x.com/anxuanng/status/2134272546556072185">A brick-knockdown physics benchmark</a></b><br>
+A physics benchmark for GPT-6.3 Astra, Claude Opus 5.5 and Gemini 4 Neon: pull one brick and knock down as many others as you can. The author says a random number generator won th…<br>
+<sub>给 GPT-6.3 Astra、Claude Opus 5.5 和 Gemini 4 Neon 做的物理基准：抽掉一块砖，尽量撞倒更多砖。作者说第一轮是随机数生成器赢了。</sub><br>
+<a href="https://x.com/anxuanng">@anxuanng</a>
+<br><a href="https://x.com/anxuanng/status/2134272546556072185">Post</a> · 2026-12-19
+</td>
 <td width="33%" valign="top">
 <a id="arena-webdev-6-3"></a>
 <p><em>No still preview</em></p>
@@ -26,6 +35,8 @@ Independent runs: 64 at max effort, one point behind Claude Fable 5.2, about $6.
 <a href="https://artificialanalysis.ai">@Artificial Analysis</a>
 <br><a href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bug-hunt-bench"></a>
 <p><em>No still preview</em></p>
@@ -35,8 +46,6 @@ Independent runs: 64 at max effort, one point behind Claude Fable 5.2, about $6.
 @phuryn
 <br><a href="https://github.com/phuryn/bug-hunt-bench">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="clocktower-eval"></a>
 <p><em>No still preview</em></p>
@@ -55,6 +64,8 @@ A review test on 69 known open-source bugs: it caught 65.2% and 72.5% in two run
 @CodeRabbit
 <br><a href="https://www.coderabbit.ai/blog/gpt-6-3-astra-code-review">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lechmazur-nyt-connections"></a>
 <p><em>No still preview</em></p>
@@ -64,8 +75,6 @@ A review test on 69 known open-source bugs: it caught 65.2% and 72.5% in two run
 @Lech Mazur
 <br><a href="https://github.com/lechmazur/nyt-connections">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lechmazur-writing"></a>
 <p><em>No still preview</em></p>
@@ -84,6 +93,8 @@ The same prompt across models and harnesses, with runnable outputs side by side,
 @NAGI STUDIO
 <br><a href="https://github.com/nagi-studio/nagi-bench">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="pelecanus"></a>
 <p><em>No still preview</em></p>
@@ -93,8 +104,6 @@ A gallery of three.js “pelican riding a bicycle” scenes from many models, wi
 @niaonao
 <br><a href="https://github.com/niaonao/pelecanus">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vals-ai-6-3"></a>
 <p><em>No still preview</em></p>
@@ -112,6 +121,26 @@ Code-migration benchmark cited in OpenAI's GPT-6.3 Astra launch post.<br>
 <sub>OpenAI 的 GPT-6.3 Astra 发布说明里引用的代码迁移基准。</sub><br>
 <a href="https://www.vals.ai">@ValsAI</a>
 <br><a href="https://www.vals.ai/benchmarks/code-migration-v1-1">Post</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="xuyang_liu16-347759"></a>
+<a href="https://x.com/xuyang_liu16/status/2134307053619347759"><img src="https://pbs.twimg.com/media/HZ6Uy52agAAEXcG.png" width="240" alt="Astra leads an omni-modal video benchmark"></a><br>
+<b><a href="https://x.com/xuyang_liu16/status/2134307053619347759">Astra leads an omni-modal video benchmark</a></b><br>
+On the authors' omni-modal video grounding and understanding benchmark, they say GPT-6.3 Astra is first on both tracks and leads the Gemini 4 series, Seed-2.1-Pro, Kimi-K3.1-Pro a…<br>
+<sub>作者说，在他们提出的全模态视频定位与理解基准上，GPT-6.3 Astra 两条赛道都是第一，并领先 Gemini 4 系列、Seed-2.1-Pro、Kimi-K3.1-Pro 和 Qwen4-Max。</sub><br>
+<a href="https://x.com/xuyang_liu16">@xuyang_liu16</a>
+<br><a href="https://x.com/xuyang_liu16/status/2134307053619347759">Post</a> · <a href="https://omnicompass.netlify.app">Demo</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="hypeorhelp-990866"></a>
+<a href="https://x.com/hypeorhelp/status/2134774793580990866"><img src="https://pbs.twimg.com/amplify_video_thumb/2134774742062153729/img/GV-h4RyEGlV8cd4d.jpg" width="240" alt="Secret Santa as a Terminal-Bench follow-up"></a><br>
+<b><a href="https://x.com/hypeorhelp/status/2134774793580990866">Secret Santa as a Terminal-Bench follow-up</a></b><br>
+After OpenAI's chart put GPT-6.3 Astra 1.5 points ahead of Claude Opus 5.5 on Terminal-Bench, the author gave both a Secret Santa app. They report 0 wrong draws each across 4.6 mi…<br>
+<sub>OpenAI 的图把 GPT-6.3 Astra 在 Terminal-Bench 上排在 Claude Opus 5.5 前面 1.5 分之后，作者让两边各做了一个 Secret Santa 应用。他们报告 460 万次测试里两边都没有抽错，并指出 Opus 抽取样本时有一个平时看不见的缺口。</sub><br>
+<a href="https://x.com/hypeorhelp">@hypeorhelp</a>
+<br><a href="https://x.com/hypeorhelp/status/2134774793580990866">Post</a> · 2026-12-20
 </td>
 <td width="33%" valign="top"></td>
 </tr>

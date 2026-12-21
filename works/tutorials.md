@@ -4,9 +4,38 @@
 
 Tutorials, migration notes, and how-to writeups.
 
-7 works. This page shows 7.
+10 works. This page shows 10.
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="0xinsiderf5-438282"></a>
+<a href="https://x.com/0xInsiderf5/status/2134348618077438282"><img src="https://pbs.twimg.com/amplify_video_thumb/2134348362732240898/img/o9VwpzX6U6Zod5rH.jpg" width="240" alt="Same Witcher-style game, three AIs"></a><br>
+<b><a href="https://x.com/0xInsiderf5/status/2134348618077438282">Same Witcher-style game, three AIs</a></b><br>
+The same story and 3D models, given to three AIs. The author says GPT-6.3 Astra built its version of their Witcher-style game in 8 minutes for $1.46, and Claude Fable 5.2 took an…<br>
+<sub>同一段故事、同一套三维模型，交给三个 AI。作者说 GPT-6.3 Astra 用 8 分钟、1.46 美元做出自己那版巫师风格游戏，Claude Fable 5.2 用了一个晚上。</sub><br>
+<a href="https://x.com/0xInsiderf5">@0xInsiderf5</a>
+<br><a href="https://x.com/0xInsiderf5/status/2134348618077438282">Post</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="kanta13jp1-477126"></a>
+<a href="https://x.com/kanta13jp1/status/2134289605650477126"><img src="https://pbs.twimg.com/media/HZ6Eq8NagAEUynk.jpg" width="240" alt="A coast-at-dusk scene from a 3D studio brief"></a><br>
+<b><a href="https://x.com/kanta13jp1/status/2134289605650477126">A coast-at-dusk scene from a 3D studio brief</a></b><br>
+The author ran a published list of 20 GitHub repos for a GPT-6.3 Astra 3D studio, then briefed Codex to build a coast-at-dusk scene. They report 5 minutes 31 seconds, no external…<br>
+<sub>作者实跑了一份 GPT-6.3 Astra 三维工作室的 20 个 GitHub 仓库，再让 Codex 按简报做「海岸的夕景」。作者记录构建 5 分 31 秒、不用外部素材，并在复查后修正了崖影和过平的海面。</sub><br>
+<a href="https://x.com/kanta13jp1">@kanta13jp1</a>
+<br><a href="https://x.com/kanta13jp1/status/2134289605650477126">Post</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="kanta13jp1-918165"></a>
+<a href="https://x.com/kanta13jp1/status/2134368354005918165"><img src="https://pbs.twimg.com/amplify_video_thumb/2134368101844267008/img/2JahsZ3CMJCVjss6.jpg" width="240" alt="A Rattle rendering claim, checked on one PC"></a><br>
+<b><a href="https://x.com/kanta13jp1/status/2134368354005918165">A Rattle rendering claim, checked on one PC</a></b><br>
+The author checked a claim that GPT-6.3 Astra and Anthropic's Rattle made a GPU renderer. They found the public Rattle repo, but no GPU or shader modules, and reproduced a similar…<br>
+<sub>作者核对「GPT-6.3 Astra 加 Anthropic 的 Rattle 做出 GPU 渲染器」的说法。他们确认仓库公开存在，但没找到 GPU 或着色器模块，并用 GLSL 和 Python 复现了相近的 4K、12 秒场景。</sub><br>
+<a href="https://x.com/kanta13jp1">@kanta13jp1</a>
+<br><a href="https://x.com/kanta13jp1/status/2134368354005918165">Post</a> · <a href="https://github.com/anthropics/rattle">Demo</a> · 2026-12-19
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="cpp-3d-styles"></a>

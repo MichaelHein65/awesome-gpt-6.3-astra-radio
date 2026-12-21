@@ -4,9 +4,9 @@
 
 Entries that include a public prompt. They also stay in their topic category.
 
-226 works. This page shows 120.
+243 works. This page shows 120.
 
-1 / 2 · [Next](prompts-2.md) · [简体中文](prompts.zh-CN.md)
+1 / 3 · [Next](prompts-2.md) · [简体中文](prompts.zh-CN.md)
 
 <table>
 <tr>
@@ -1006,6 +1006,20 @@ The prompt many people were testing: 30 seconds with background music, made proc
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="voxyz_ai-202004"></a>
+<a href="https://x.com/Voxyz_ai/status/2134280086455202004"><img src="https://pbs.twimg.com/media/HZ48KemXUAApV6a.jpg" width="240" alt="Codex rules that cut missed blockers"></a><br>
+<b><a href="https://x.com/Voxyz_ai/status/2134280086455202004">Codex rules that cut missed blockers</a></b><br>
+The author cites an OpenAI chart: on realistic coding tasks, GPT-6.3 Astra left out or misstated blockers 21.57% of the time without Codex's full prompt, and 7.46% with it. The po…<br>
+<sub>作者引用 OpenAI 图表：在真实编码任务上，GPT-6.3 Astra 在没有 Codex 完整提示时，有 21.57% 漏报或说错阻塞；加上之后是 7.46%。帖子贴了 OpenAI Codex 仓库里的三条系统提示规则。</sub><br>
+<a href="https://x.com/Voxyz_ai">@Voxyz_ai</a>
+<br><a href="https://x.com/Voxyz_ai/status/2134280086455202004">Post</a> · 2026-12-19
+<details><summary>Prompt</summary><p>In your final answer back to the user, mention any relevant flaws in your work or any decisions you made without explicit guidance from the user, so that the user can verify your approach and work. Disclosure in commentary alone is not enough. You MUST repeat any such disclosures in the final answer.
+
+Before ending a turn or calling your work complete, check that your work fully satisfies what the user asked for. If any steps remain or any part of the result still needs verification, follow through on this work before finishing.
+
+End the turn due to the blocker only if no authorized step can advance the task or if the user asks. In that case, clearly state the specific blocker that caused you to end the turn and what work remains.</p></details>
+</td>
+<td width="33%" valign="top">
 <a id="mixededits1-247013"></a>
 <a href="https://x.com/mixededits1/status/2131770319195247013"><img src="https://pbs.twimg.com/amplify_video_thumb/2131769036467826688/img/Q0tEDDn2RBhFhfLC.jpg" width="240" alt="An analysis video of Verstappen's Abu Dhabi pass"></a><br>
 <b><a href="https://x.com/mixededits1/status/2131770319195247013">An analysis video of Verstappen's Abu Dhabi pass</a></b><br>
@@ -1025,6 +1039,8 @@ A 3:53 music video, Only the Right Shoulder; the author says lyrics, Suno music,
 <br><a href="https://x.com/kuga_rage/status/2131864402873966995">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>人が涙するようなMVを作ってください</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="robinebers-726327"></a>
 <a href="https://x.com/robinebers/status/2131542467845726327"><img src="https://pbs.twimg.com/amplify_video_thumb/2131542380931395584/img/_jlgziqBY2ndYmuM.jpg" width="240" alt="A walkable, realistic Dubai"></a><br>
@@ -1035,8 +1051,6 @@ A 40-second walkthrough from a request for a true-to-life, walkable Dubai with u
 <br><a href="https://x.com/robinebers/status/2131542467845726327">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>i want you to build a true-to-life Dubai walkthrough, quite realistic. with the most up-to-date information stores. i want to be able to walk around</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="trentct-420682"></a>
 <a href="https://x.com/trentct/status/2131689800948420682"><img src="https://pbs.twimg.com/amplify_video_thumb/2131688884493012992/img/yJjECDeyuqy7uxos.jpg" width="240" alt="Yuanmingyuan's Fanghu Shengjing rebuilt in Blender"></a><br>
@@ -1057,6 +1071,8 @@ A 20-second ink-wash short, Shanhe Ru Zhan, in which a drop of ink becomes a lan
 <br><a href="https://x.com/FiniYang/status/2131974820321706037">Post</a> · 2026-12-13
 <details><summary>Prompt</summary><p>请用纯代码创作一支 20 秒的中国水墨艺术短片《山河入盏》</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="red8358-497205"></a>
 <a href="https://x.com/REd8358/status/2131902168026497205"><img src="https://pbs.twimg.com/amplify_video_thumb/2131717071797198848/img/oo1W78OYzcZlEL-V.jpg" width="240" alt="A music video for an earlier Suno song"></a><br>
@@ -1067,8 +1083,6 @@ A 4:21 music video for a song made earlier with Suno; the author says the model 
 <br><a href="https://x.com/REd8358/status/2131902168026497205">Post</a> · 2026-12-13
 <details><summary>Prompt</summary><p>添付した曲ファイルを解析して、この曲に合ったMVを作成してください。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="founder-kai-772943"></a>
 <a href="https://x.com/founder_kai/status/2131700621841772943"><img src="https://pbs.twimg.com/amplify_video_thumb/2131700491428012032/img/Ey_LCohejCNWERv1.jpg" width="240" alt="A video about something never seen before"></a><br>
@@ -1089,6 +1103,8 @@ A 3:48 1080p music video with lyric subtitles; the author says it took 25 minute
 <br><a href="https://x.com/LanzhiAI/status/2132009158559904142">Post</a> · 2026-12-13
 <details><summary>Prompt</summary><p>给我生成一个许飞父亲写的散文诗，音频你自行下载，要有歌词字幕</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="reach-vb-933283"></a>
 <a href="https://x.com/reach_vb/status/2131796916425933283"><img src="https://pbs.twimg.com/amplify_video_thumb/2131796516809363456/img/WdYkuAaloRwa1LqN.jpg" width="240" alt="An AI-slop video about the pelican-on-a-bike benchmark"></a><br>
@@ -1099,8 +1115,6 @@ The author asked the model to look at a pelican-on-a-bike benchmark and make the
 <br><a href="https://x.com/reach_vb/status/2131796916425933283">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>look at @simonw pelican on the bike benchmark and make the most AI slop video you possibly can</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="juanjosc-077358"></a>
 <a href="https://x.com/JuanjoSC/status/2131678778355077358"><img src="https://pbs.twimg.com/amplify_video_thumb/2131677325741694976/img/b6uZMH-cOizs6oig.jpg" width="240" alt="A realistic FPS and its trailer from one prompt"></a><br>
@@ -1121,6 +1135,17 @@ A Warframe-style game with Unreal Engine, Blender and GPT images. The author say
 <br><a href="https://x.com/Av1dlive/status/2132106300284878972">Post</a> · <a href="https://vesperborn.vercel.app/">Demo</a> · 2026-12-13
 <details><summary>Prompt</summary><p>Want you to make a Warframe-style game using Unreal Engine, Blender, your image capabilities, and GPT images.</p></details>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="lunarresearcher-453954"></a>
+<a href="https://x.com/LunarResearcher/status/2134635582999453954"><img src="https://pbs.twimg.com/amplify_video_thumb/2134635270825705472/img/ymOlqh8NtyRc__Nt.jpg" width="240" alt="Eight prompts for a Three.js film"></a><br>
+<b><a href="https://x.com/LunarResearcher/status/2134635582999453954">Eight prompts for a Three.js film</a></b><br>
+An eight-prompt system for cinematic 3D films with GPT-6.3 Astra. The author says every frame is Three.js and GLSL, including the sound, and walks from a wireframe valley through…<br>
+<sub>用 GPT-6.3 Astra 做电影感三维短片的八段提示。作者说每一帧都是 Three.js 和 GLSL，连声音也是代码，并从线框山谷讲到灯光、材质、镜头和成片。</sub><br>
+<a href="https://x.com/LunarResearcher">@LunarResearcher</a>
+<br><a href="https://x.com/LunarResearcher/status/2134635582999453954">Post</a> · 2026-12-20
+</td>
 <td width="33%" valign="top">
 <a id="abhinavflac-394753"></a>
 <a href="https://x.com/abhinavflac/status/2131933857918394753"><img src="https://pbs.twimg.com/amplify_video_thumb/2131933323958308864/img/s21K85a1exSSeUky.jpg" width="240" alt="Animated pelican SVG: GPT-6.3 Astra vs Fable 5.2"></a><br>
@@ -1131,8 +1156,6 @@ GPT-6.3 Astra and Claude Fable 5.2, both at Max, each draw a detailed animated S
 <br><a href="https://x.com/abhinavflac/status/2131933857918394753">Post</a> · 2026-12-13
 <details><summary>Prompt</summary><p>generate an animated svg of pelican riding a bicycle realistic an detailed as much as you can</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0chob-774155"></a>
 <a href="https://x.com/0chob/status/2131510805732774155"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510481441484800/img/mkTdGBazhXGKAPFg.jpg" width="240" alt="Snowy viaduct and steam train: Astra vs Fable 5.2"></a><br>
@@ -1143,6 +1166,8 @@ Both models got a 16-second Three.js prompt for a red steam train on a snowy via
 <br><a href="https://x.com/0chob/status/2131510805732774155">Post</a> · 2026-12-11
 <details><summary>Prompt</summary><p>a red steam train crossing a snowy viaduct to a castle in the mountains. three.js. 16 seconds</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nayuengin-166902"></a>
 <a href="https://x.com/nayuengin/status/2131482349670166902"><img src="https://pbs.twimg.com/amplify_video_thumb/2131482160016293888/img/btFduFZNmQEyeuBb.jpg" width="240" alt="A cinematic code animation in one HTML file"></a><br>
@@ -1163,8 +1188,6 @@ A 20-second simulated drone flyover with camera moves of snow falling on the For
 <br><a href="https://x.com/sofadaoxyz/status/2131650535879291335">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>雪落故宫，北京变北平</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tsyn18-793053"></a>
 <a href="https://x.com/tsyn18/status/2131690534204793053"><img src="https://pbs.twimg.com/amplify_video_thumb/2131522195646259200/img/_DwfWbESNKjpszxt.jpg" width="240" alt="A physics explainer from a video of the author's son"></a><br>
@@ -1177,6 +1200,8 @@ From a video of the author's son at a river, the model made a short explainer an
 ・力学をベクトルで分析して解説
 ・息子にはモザイクかけて</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="primee32-413202"></a>
 <a href="https://x.com/Primee32/status/2132094743731413202"><img src="https://pbs.twimg.com/amplify_video_thumb/2132094723254837248/img/QqH_E2TcnDrRYJWc.jpg" width="240" alt="A 20-second relationship comedy from Seedance 2.5"></a><br>
@@ -1197,8 +1222,6 @@ A 10-second clip; the author asked Astra to recommend one video work and receive
 <br><a href="https://x.com/akiweb8528/status/2131559428508025228">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>あなたのおすすめの映像作品をひとつ。お願いします。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="oigami-777-773721"></a>
 <a href="https://x.com/oigami_777/status/2131700294593773721"><img src="https://pbs.twimg.com/amplify_video_thumb/2131700077312020480/img/onqMpfzyJL1WfEEV.jpg" width="240" alt="A music video from one image, a song and lyrics"></a><br>
@@ -1209,6 +1232,8 @@ A 3:28 music video; the author attached one image, the song and lyrics and asked
 <br><a href="https://x.com/oigami_777/status/2131700294593773721">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>これを元にMV作って。演出は歌詞と楽曲の雰囲気に合わせて。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="teddyaisi-662339"></a>
 <a href="https://x.com/teddyaisi/status/2131618478054662339"><img src="https://pbs.twimg.com/amplify_video_thumb/2131616754703212544/img/ZZYAencpvDEHlsfY.jpg" width="240" alt="A WebGPU drawbridge at dusk, 6.2 against 6.3"></a><br>
@@ -1229,8 +1254,6 @@ A 3:52 music video made in ChatGPT Work on the medium setting from a character s
 <br><a href="https://x.com/parasite_man/status/2132037824945991920">Post</a> · 2026-12-13
 <details><summary>Prompt</summary><p>添付の音源ファイル『The Subscription Drugger Family』のMVを作って！</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rohoqinai-590311"></a>
 <a href="https://x.com/RohoQinAI/status/2131908207232590311"><img src="https://pbs.twimg.com/amplify_video_thumb/2131822101715939328/img/x4_sGiLJQ5db3Kn5.jpg" width="240" alt="A Shenzhen promo film in a viral arc style"></a><br>
@@ -1241,6 +1264,8 @@ A 20-second Shenzhen promotional film, from a prompt to copy a popular circular-
 <br><a href="https://x.com/RohoQinAI/status/2131908207232590311">Post</a> · 2026-12-13
 <details><summary>Prompt</summary><p>帮我复刻最近很火的圆弧中国宣传片视频，做一个同款，极具美感的深圳宣传片视频。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="vincent-ddup-987698"></a>
 <a href="https://x.com/vincent_ddup/status/2131626576554987698"><img src="https://pbs.twimg.com/amplify_video_thumb/2131626083053113345/img/Sl5hh1Wcflhrq9iw.jpg" width="240" alt="A 15-second 3D showpiece from an open prompt"></a><br>
@@ -1250,6 +1275,15 @@ The author asked the model to show its best 3D ability in 15 seconds, then asked
 <a href="https://x.com/vincent_ddup">@vincent_ddup</a>
 <br><a href="https://x.com/vincent_ddup/status/2131626576554987698">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>给我展现一下你最强的 3D 能力，做一个 15 秒钟的东西，所有的你自己定。</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="antisleepmode-937590"></a>
+<a href="https://x.com/antisleepmode/status/2134695337935937590"><img src="https://pbs.twimg.com/amplify_video_thumb/2134610084286103552/img/TBAR9VGg9VTgv16k.jpg" width="240" alt="Twelve lighting lines for the same 3D scene"></a><br>
+<b><a href="https://x.com/antisleepmode/status/2134695337935937590">Twelve lighting lines for the same 3D scene</a></b><br>
+Twelve one-line lighting prompts for GPT-6.3 Astra. The author relights the same snowman, trees and camera, and asks the model to change only light, sky and fog.<br>
+<sub>给 GPT-6.3 Astra 的十二句灯光提示。作者用同一座雪人、同一排树和同一机位，只改光、天空和雾。</sub><br>
+<a href="https://x.com/antisleepmode">@antisleepmode</a>
+<br><a href="https://x.com/antisleepmode/status/2134695337935937590">Post</a> · 2026-12-20
 </td>
 <td width="33%" valign="top">
 <a id="cagkankantarci-670977"></a>
@@ -1262,38 +1296,6 @@ A Bosphorus ferry scene with Maiden's Tower, the bridge and gulls snatching simi
 <details><summary>Prompt</summary><p>Boğaz'da vapur kaptanıyım, martılar peşimde, yolcular simit atıyor.</p></details>
 </td>
 </tr>
-<tr>
-<td width="33%" valign="top">
-<a id="kunal-twts-711037"></a>
-<a href="https://x.com/kunal_twts/status/2131724956014711037"><img src="https://pbs.twimg.com/amplify_video_thumb/2131724541898674176/img/ulE8N4V6C3JFTe48.jpg" width="240" alt="Cinematic flight over a 1909 mining headframe site"></a><br>
-<b><a href="https://x.com/kunal_twts/status/2131724956014711037">Cinematic flight over a 1909 mining headframe site</a></b><br>
-An 18-second cinematic shot of the twin headframes at Loos-en-Gohelle, intact as built in 1909, then flown through wartime destruction to the restored site.<br>
-<sub>一段 18 秒的电影式镜头：卢斯昂戈埃勒的双塔架，先是 1909 年建成时的样子，再低飞穿过战时毁损，最后推近修复后的现场。</sub><br>
-<a href="https://x.com/kunal_twts">@kunal_twts</a>
-<br><a href="https://x.com/kunal_twts/status/2131724956014711037">Post</a> · 2026-12-12
-<details><summary>Prompt</summary><p>The twin 75 m lattice headframes of Fosse no 15-15 bis at Loos-en-Gohelle, first intact as built in 1909</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="xsuchanti-065794"></a>
-<a href="https://x.com/xsuchanti/status/2131733291804065794"><img src="https://pbs.twimg.com/amplify_video_thumb/2131732849938337793/img/hhR03HdUF-Erld8x.jpg" width="240" alt="An AI slop video, the first prompt tried"></a><br>
-<b><a href="https://x.com/xsuchanti/status/2131733291804065794">An AI slop video, the first prompt tried</a></b><br>
-A 10-second video from the author's first prompt after subscribing, which simply asked for an AI slop video.<br>
-<sub>一段 10 秒的视频，是作者订阅后的第一个提示词，只要求做一段 AI slop 视频。</sub><br>
-<a href="https://x.com/xsuchanti">@xsuchanti</a>
-<br><a href="https://x.com/xsuchanti/status/2131733291804065794">Post</a> · 2026-12-12
-<details><summary>Prompt</summary><p>Create an AI Slop Video</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="zhu185178-584455"></a>
-<a href="https://x.com/zhu185178/status/2131674578925584455"><img src="https://pbs.twimg.com/amplify_video_thumb/2131673666178215936/img/-FixTUAf9O87rmmQ.jpg" width="240" alt="A 30-second sci-fi short from a long prompt"></a><br>
-<b><a href="https://x.com/zhu185178/status/2131674578925584455">A 30-second sci-fi short from a long prompt</a></b><br>
-A 30-second sci-fi short set in the Nantianmen Project, where a drone flies through clouds to meet a space carrier, offered by the author as a test case.<br>
-<sub>一支 30 秒的科幻短片，背景是“南天门计划”，无人机穿过云海与空天母舰会合，作者作为测试案例发布。</sub><br>
-<a href="https://x.com/zhu185178">@zhu185178</a>
-<br><a href="https://x.com/zhu185178/status/2131674578925584455">Post</a> · 2026-12-12
-<details><summary>Prompt</summary><p>请以“南天门计划”为背景，制作一部30秒左右的科幻动画短片</p></details>
-</td>
-</tr>
 </table>
 
-1 / 2 · [Next](prompts-2.md) · [简体中文](prompts.zh-CN.md)
+1 / 3 · [Next](prompts-2.md) · [简体中文](prompts.zh-CN.md)
