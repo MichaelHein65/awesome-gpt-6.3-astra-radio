@@ -4,7 +4,7 @@
 
 同一任务、多个模型的对照。
 
-共 400 条。本页 120 条。
+共 412 条。本页 120 条。
 
 1 / 4 · [下一页](comparisons-2.zh-CN.md) · [English](comparisons.md)
 
@@ -1007,6 +1007,15 @@ Astra、Fable 5.2、Gemini 4 Neon、DeepSeek、Qwen4 在作者自制应用里用
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="kurodatech-764708"></a>
+<a href="https://x.com/KurodaTech/status/2134593827352764708"><img src="https://pbs.twimg.com/amplify_video_thumb/2134592995723038720/img/huto_tU6OI46urIx.jpg" width="240" alt="体素星球：Astra High 对 Muse Glimmer"></a><br>
+<b><a href="https://x.com/KurodaTech/status/2134593827352764708">体素星球：Astra High 对 Muse Glimmer</a></b><br>
+同一道编程题，让 GPT-6.3 Astra（High）和 Meta Muse Glimmer 1.5 30B 做一颗带生态系统的微型三维体素星球。<br>
+<sub>The same coding challenge asks GPT-6.3 Astra (High) and Meta Muse Glimmer 1.5 30B to build a miniature 3D voxel planet with its own ecosystem.</sub><br>
+<a href="https://x.com/KurodaTech">@KurodaTech</a>
+<br><a href="https://x.com/KurodaTech/status/2134593827352764708">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
 <a id="vib3coded-826036"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://x.com/vib3coded/status/2130349898570826036">果冻双髻鲨 · GPT-6.3 Astra 对比 GPT-6.2 Astra</a></b><br>
@@ -1024,6 +1033,8 @@ Astra、Fable 5.2、Gemini 4 Neon、DeepSeek、Qwen4 在作者自制应用里用
 <a href="https://x.com/0xRhinoX">@0xRhinoX</a>
 <br><a href="https://x.com/0xRhinoX/status/2129305583815729182">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="pr0mptcat-806111"></a>
 <p><em>无静帧预览</em></p>
@@ -1033,8 +1044,15 @@ Astra、Fable 5.2、Gemini 4 Neon、DeepSeek、Qwen4 在作者自制应用里用
 <a href="https://x.com/pr0mptcat">@pr0mptcat</a>
 <br><a href="https://x.com/pr0mptcat/status/2130421837179806111">原帖</a> · 2026-12-08
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="envoldev-877938"></a>
+<a href="https://x.com/EnvolDev/status/2134410330956877938"><img src="https://pbs.twimg.com/amplify_video_thumb/2134410268889509888/img/4QesCWX_ELHtqOjb.jpg" width="240" alt="空中花园：Astra、Fable 与 Opus"></a><br>
+<b><a href="https://x.com/EnvolDev/status/2134410330956877938">空中花园：Astra、Fable 与 Opus</a></b><br>
+同一段空中花园提示，一次出图，只用代码。作者列出 GPT-6.3 Astra 花费 10.22 美元、54 分钟，Fable 5.2 花费 171.79 美元，Opus 5.5 花费 103.19 美元，并说 Fable 和 Opus 还拿到了三张参考图。<br>
+<sub>Same Hanging Gardens prompt, one shot, code only. The author lists GPT-6.3 Astra at $10.22 and 54 minutes, Fable 5.2 at $171.79, and Opus 5.5 at $103.19, and says Fable and Opus a…</sub><br>
+<a href="https://x.com/EnvolDev">@EnvolDev</a>
+<br><a href="https://x.com/EnvolDev/status/2134410330956877938">原帖</a> · 2026-12-19
+</td>
 <td width="33%" valign="top">
 <a id="positronx-650923"></a>
 <a href="https://x.com/positronx_/status/2129726155628650923"><img src="https://pbs.twimg.com/amplify_video_thumb/2129725841605378048/img/O6rYonVSBEn6ivLc.jpg" width="240" alt="与 Claude Fable 对照的工作区成果"></a><br>
@@ -1044,6 +1062,8 @@ Astra、Fable 5.2、Gemini 4 Neon、DeepSeek、Qwen4 在作者自制应用里用
 <a href="https://x.com/positronx_">@positronx_</a>
 <br><a href="https://x.com/positronx_/status/2129726155628650923">原帖</a> · 2026-12-06
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xmurasame-130051"></a>
 <a href="https://x.com/0xmurasame/status/2131919148603130051"><img src="https://pbs.twimg.com/amplify_video_thumb/2131898665807556608/img/t7MW9JVqo4IlCNrH.jpg" width="240" alt="Grok、Astra 与 Gemini 同题对比"></a><br>
@@ -1062,8 +1082,6 @@ Astra、Fable 5.2、Gemini 4 Neon、DeepSeek、Qwen4 在作者自制应用里用
 <a href="https://x.com/sergeybunas">@sergeybunas</a>
 <br><a href="https://x.com/sergeybunas/status/2131525423385464877">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jan-volad-564158"></a>
 <a href="https://x.com/jan_volad/status/2131540127071564158"><img src="https://pbs.twimg.com/amplify_video_thumb/2131539849555456000/img/WE2qZwYUnn6ulD4t.jpg" width="240" alt="Minecraft 吸血鬼教堂：Astra 对 Neon"></a><br>
@@ -1074,6 +1092,8 @@ Astra、Fable 5.2、Gemini 4 Neon、DeepSeek、Qwen4 在作者自制应用里用
 <br><a href="https://x.com/jan_volad/status/2131540127071564158">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Build a huge haunted vampire cathedral</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="369serena-180169"></a>
 <a href="https://x.com/369Serena/status/2131626759481180169"><img src="https://pbs.twimg.com/amplify_video_thumb/2131625669700313088/img/VbUQEmHD8mwrqTxW.jpg" width="240" alt="给口播视频匹配动态图形"></a><br>
@@ -1093,8 +1113,6 @@ Astra、Fable 5.2、Gemini 4 Neon、DeepSeek、Qwen4 在作者自制应用里用
 <a href="https://x.com/Super_Nius">@Super_Nius</a>
 <br><a href="https://x.com/Super_Nius/status/2131625297623789752">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-2129233484325720386"></a>
 <p><em>无静帧预览</em></p>
@@ -1104,6 +1122,8 @@ Astra、Fable 5.2、Gemini 4 Neon、DeepSeek、Qwen4 在作者自制应用里用
 <a href="https://x.com/mylesBaiM">@mylesBaiM</a>
 <br><a href="https://x.com/mylesBaiM/status/2129233484325720386">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aurora0x3f-648076"></a>
 <a href="https://x.com/Aurora0x3f/status/2129268725140648076"><img src="https://pbs.twimg.com/amplify_video_thumb/2129268084657758208/img/7V9nQhyLCF9gNTSB.jpg" width="240" alt="前端风格：6.3 对比 6.2"></a><br>
@@ -1122,8 +1142,6 @@ Astra、Fable 5.2、Gemini 4 Neon、DeepSeek、Qwen4 在作者自制应用里用
 <a href="https://x.com/LDT0545">@LDT0545</a>
 <br><a href="https://x.com/LDT0545/status/2131484542577856665">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="remoteugur-772335"></a>
 <a href="https://x.com/remoteugur/status/2131513264068772335"><img src="https://pbs.twimg.com/amplify_video_thumb/2131513155482169344/img/0B5KFkTQjCUeizuv.jpg" width="240" alt="船只提示词：对照 Gemini 4 Carbon"></a><br>
@@ -1133,6 +1151,8 @@ Astra、Fable 5.2、Gemini 4 Neon、DeepSeek、Qwen4 在作者自制应用里用
 <a href="https://x.com/remoteugur">@remoteugur</a>
 <br><a href="https://x.com/remoteugur/status/2131513264068772335">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="halukik-0520-148615"></a>
 <a href="https://x.com/halukik_0520/status/2131628132365148615"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131628071568707584/pu/img/88kjOorVMEg2HPzs.jpg" width="240" alt="花店落地页：Astra 对比 Fable 5.2"></a><br>
@@ -1151,8 +1171,6 @@ Astra 与 Claude Fable 5.2 拿到同一条提示，各做一个花店落地页�
 <a href="https://x.com/codezilla_">@codezilla_</a>
 <br><a href="https://x.com/codezilla_/status/2131573945518207399">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-2129398917817381027"></a>
 <p><em>无静帧预览</em></p>
@@ -1161,25 +1179,6 @@ Astra 与 Claude Fable 5.2 拿到同一条提示，各做一个花店落地页�
 <sub>A demanding prompt to simulate in pure code a satellite being torn apart by a planet's gravity and its debris forming a ring, with music and sound effects also generated in code;…</sub><br>
 <a href="https://x.com/VeknQAQ">@VeknQAQ</a>
 <br><a href="https://x.com/VeknQAQ/status/2129398917817381027">原帖</a>
-</td>
-<td width="33%" valign="top">
-<a id="0xrhinox-920130"></a>
-<a href="https://x.com/0xRhinoX/status/2131109805443920130"><img src="https://pbs.twimg.com/amplify_video_thumb/2131109650460258304/img/6kyy2fqa9vJoxa--.jpg" width="240" alt="圣诞蒸汽火车：Astra 对比 Seedance 2.5"></a><br>
-<b><a href="https://x.com/0xRhinoX/status/2131109805443920130">圣诞蒸汽火车：Astra 对比 Seedance 2.5</a></b><br>
-两者拿到同一条提示：圣诞夜蒸汽火车穿过雪村，最后停在大圣诞树前；作者指出 Seedance 是视频模型。<br>
-<sub>Both got one prompt: a steam train crossing a snowy village on Christmas night, ending at the big tree; the author notes Seedance is a video model.</sub><br>
-<a href="https://x.com/0xRhinoX">@0xRhinoX</a>
-<br><a href="https://x.com/0xRhinoX/status/2131109805443920130">原帖</a> · 2026-12-10
-<details><summary>提示词</summary><p>a steam train through a snowy village on christmas night, ending on the big tree</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="n1njacodex-114372"></a>
-<a href="https://x.com/N1njaCodex/status/2130791988652114372"><img src="https://pbs.twimg.com/amplify_video_thumb/2130791885094494209/img/3loEG3lXeMNuZJK-.jpg" width="240" alt="铸造青铜骑士：Astra 对比 Opus 5.6"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2130791988652114372">铸造青铜骑士：Astra 对比 Opus 5.6</a></b><br>
-两个模型拿到同一张参考图，要求铸造一座青铜骑士；作者列出 Astra 6.44 美元、18 分钟，Opus 8.22 美元、24 分钟。<br>
-<sub>Both models got the same reference and were asked to cast a bronze knight; the author lists Astra at $6.44 and 18 minutes, Opus at $8.22 and 24 minutes.</sub><br>
-<a href="https://x.com/N1njaCodex">@N1njaCodex</a>
-<br><a href="https://x.com/N1njaCodex/status/2130791988652114372">原帖</a> · 2026-12-09
 </td>
 </tr>
 </table>

@@ -4,7 +4,7 @@
 
 Clients, SDKs, and integrations.
 
-20 works. This page shows 20.
+21 works. This page shows 21.
 
 <table>
 <tr>
@@ -67,6 +67,15 @@ AtAt 2.7, built with GPT-6.3 Astra and rebuilt natively on AppKit, brings Claude
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="kof97ai-012383"></a>
+<a href="https://x.com/KOF97AI/status/2134664334400012383"><img src="https://pbs.twimg.com/media/HZ_Zt2TboAAOMar.jpg" width="240" alt="Sixteen Codex skills packed for Astra"></a><br>
+<b><a href="https://x.com/KOF97AI/status/2134664334400012383">Sixteen Codex skills packed for Astra</a></b><br>
+An MIT-licensed kit of 16 Codex skills, a short AGENTS.md and an astra profile for GPT-6.3 Astra. The author says small tasks load no skill, and nine advanced skills load only whe…<br>
+<sub>一套 MIT 开源包，包含 16 个 Codex 技能、一段精简 AGENTS.md 和名为 astra 的配置，面向 GPT-6.3 Astra。作者说小任务不加载技能，九个高级技能只在用 $astra- 指令点名时加载。</sub><br>
+<a href="https://x.com/KOF97AI">@KOF97AI</a>
+<br><a href="https://x.com/KOF97AI/status/2134664334400012383">Post</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
 <a id="codewithoreanu-026130"></a>
 <a href="https://x.com/codewithoreanu/status/2133941003489026130"><img src="https://pbs.twimg.com/amplify_video_thumb/2133940981804277761/img/eqnvhVf4-M76GlJi.jpg" width="240" alt="A site that turns any website into a 3D game"></a><br>
 <b><a href="https://x.com/codewithoreanu/status/2133941003489026130">A site that turns any website into a 3D game</a></b><br>
@@ -84,6 +93,8 @@ Claude Code skills in which Claude Fable 5.2 plans the work and hands it to para
 @jvogan
 <br><a href="https://github.com/jvogan/a-fable-of-codexes">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="antigravity-codex-worker"></a>
 <p><em>No still preview</em></p>
@@ -93,8 +104,6 @@ An Antigravity skill that runs the local Codex CLI as a sandboxed worker, using 
 @lbc9168
 <br><a href="https://github.com/lbc9168/antigravity-codex-worker">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chatgpt"></a>
 <p><em>No still preview</em></p>
@@ -113,6 +122,8 @@ Codex product page in ChatGPT.<br>
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/codex">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="math-to-manim"></a>
 <p><em>No still preview</em></p>
@@ -122,8 +133,6 @@ A text-to-Manim pipeline for math and physics animations; its GPT‑6.3 Astra pa
 @HarleyCoops
 <br><a href="https://github.com/HarleyCoops/Math-To-Manim">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="openai-codex-cli"></a>
 <p><em>No still preview</em></p>
@@ -142,6 +151,8 @@ Official Node.js SDK used in the API examples.<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-node">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="openai-python"></a>
 <p><em>No still preview</em></p>
@@ -151,8 +162,6 @@ Official Python SDK used in the API examples.<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-python">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rezait00-agent-demos"></a>
 <p><em>No still preview</em></p>
@@ -171,6 +180,8 @@ Release notes: GPT-6.3 Astra becomes the default model in the bundled catalog, a
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/codex/releases/tag/rust-v0.177.3">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="herozazhang-265482"></a>
 <a href="https://x.com/HerozaZhang/status/2133878849872265482"><img src="https://pbs.twimg.com/amplify_video_thumb/2133878657773096960/img/Qbm2t4uBGmKhu2v7.jpg" width="240" alt="An AI agent that plays instruments in code"></a><br>
@@ -180,8 +191,6 @@ An AI agent built with one Astra 6.3 prompt that plays virtual instruments throu
 <a href="https://x.com/HerozaZhang">@HerozaZhang</a>
 <br><a href="https://x.com/HerozaZhang/status/2133878849872265482">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="meowtastic77547-280272"></a>
 <a href="https://x.com/Meowtastic77547/status/2133879975820280272"><img src="https://pbs.twimg.com/amplify_video_thumb/2133395305257451520/img/-G-qjXlEri8434Sg.jpg" width="240" alt="Meow-O, a desktop cat"></a><br>
@@ -200,6 +209,5 @@ Motion Studio, a 2D/3D motion design app built with GPT-6.3 Astra, for animating
 <a href="https://x.com/oTheomiranda">@oTheomiranda</a>
 <br><a href="https://x.com/oTheomiranda/status/2133992400444076409">Post</a> · 2026-12-18
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

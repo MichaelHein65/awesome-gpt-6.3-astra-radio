@@ -4,7 +4,7 @@
 
 动画、影像和带声音的作品。
 
-共 1016 条。本页 120 条。
+共 1080 条。本页 120 条。
 
 1 / 9 · [下一页](animation-video-2.zh-CN.md) · [English](animation-video.md)
 
@@ -1059,6 +1059,17 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <br><a href="https://x.com/thataintmicroo/status/2131851489144623509">原帖</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="linus_k_ai-520204"></a>
+<a href="https://x.com/Linus_K_AI/status/2134659825686520204"><img src="https://pbs.twimg.com/amplify_video_thumb/2134659412350345217/img/jsRysZ3D71dgKlC0.jpg" width="240" alt="Rage Room 是怎样在 Three.js 里做成的"></a><br>
+<b><a href="https://x.com/Linus_K_AI/status/2134659825686520204">Rage Room 是怎样在 Three.js 里做成的</a></b><br>
+作者拆解如何用 GPT-6.3 Astra 在 Three.js 里做 Rage Room：从生成 133 段物体破碎视频，到模拟不同材料每次被击中的反应。<br>
+<sub>A breakdown of how the author built Rage Room in Three.js with GPT-6.3 Astra, from generating 133 videos of things breaking to simulating how different materials react to each hit.</sub><br>
+<a href="https://x.com/Linus_K_AI">@Linus_K_AI</a>
+<br><a href="https://x.com/Linus_K_AI/status/2134659825686520204">原帖</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="aug5thmusic-946922"></a>
 <a href="https://x.com/aug5thmusic/status/2131504597432946922"><img src="https://pbs.twimg.com/amplify_video_thumb/2131503781724737536/img/cjVpI0Yv3Fpd7Xh8.jpg" width="240" alt="把福雷作品的演奏录音转成乐谱"></a><br>
 <b><a href="https://x.com/aug5thmusic/status/2131504597432946922">把福雷作品的演奏录音转成乐谱</a></b><br>
@@ -1067,8 +1078,6 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/aug5thmusic">@aug5thmusic</a>
 <br><a href="https://x.com/aug5thmusic/status/2131504597432946922">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="amritwt-613532"></a>
 <a href="https://x.com/amritwt/status/2131607820596613532"><img src="https://pbs.twimg.com/amplify_video_thumb/2131607359760080896/img/3iya1yvrpYHMqg1x.jpg" width="240" alt="模型呈现的“自己眼中的世界”"></a><br>
@@ -1087,6 +1096,8 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/viticci">@viticci</a>
 <br><a href="https://x.com/viticci/status/2131481874816278683">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="daniel-mac8-548266"></a>
 <a href="https://x.com/daniel_mac8/status/2131466932339548266"><img src="https://pbs.twimg.com/amplify_video_thumb/2131466642785771520/img/8ARiNECqNgnE_45R.jpg" width="240" alt="画面和声音全由模型生成的视频"></a><br>
@@ -1096,8 +1107,6 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/daniel_mac8">@daniel_mac8</a>
 <br><a href="https://x.com/daniel_mac8/status/2131466932339548266">原帖</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra">演示</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chetaslua-710069"></a>
 <a href="https://x.com/chetaslua/status/2131480885203710069"><img src="https://pbs.twimg.com/amplify_video_thumb/2131480694484594689/img/cRD7n_MFYKVDUr7j.jpg" width="240" alt="暂停就会消失的骑车鹈鹕"></a><br>
@@ -1116,6 +1125,8 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/justalexoki">@justalexoki</a>
 <br><a href="https://x.com/justalexoki/status/2132104260523557052">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="averyrunsai-695689"></a>
 <a href="https://x.com/AveryRunsAI/status/2132042866725695689"><img src="https://pbs.twimg.com/amplify_video_thumb/2132041732866928641/img/3MAFQrBkSpGPee0L.jpg" width="240" alt="完全用代码做的视频"></a><br>
@@ -1125,8 +1136,6 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/AveryRunsAI">@AveryRunsAI</a>
 <br><a href="https://x.com/AveryRunsAI/status/2132042866725695689">原帖</a> · <a href="https://github.com/kaomei/explainer-video">演示</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aug5thmusic-358397"></a>
 <a href="https://x.com/aug5thmusic/status/2131526219766358397"><img src="https://pbs.twimg.com/amplify_video_thumb/2131522253011705856/img/WXP1e4zrMQseqh7X.jpg" width="240" alt="升 F 小调玛祖卡，带弹性速度"></a><br>
@@ -1147,6 +1156,8 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <br><a href="https://x.com/kdnbmb/status/2131493724316213388">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>Shock me in 3D and Animation without imagegen</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="midori-tatsuta-446262"></a>
 <a href="https://x.com/midori_tatsuta/status/2132086464129446262"><img src="https://pbs.twimg.com/amplify_video_thumb/2132086152744288256/img/PDeaWXTIgCBbvcFz.jpg" width="240" alt="纯代码剪辑的 MV"></a><br>
@@ -1156,8 +1167,6 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/midori_tatsuta">@midori_tatsuta</a>
 <br><a href="https://x.com/midori_tatsuta/status/2132086464129446262">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xbenniee-509107"></a>
 <a href="https://x.com/0xBenniee/status/2131980677218509107"><img src="https://pbs.twimg.com/amplify_video_thumb/2131980503150690304/img/YXIB9Z5j9p8RGuDZ.jpg" width="240" alt="15 分钟做出的苹果发布会视频"></a><br>
@@ -1176,15 +1185,6 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <sub>To test how well the model understands audio, the author gave it a song Bobo made with Suno and asked for a music video in its style; the author says it was one shot.</sub><br>
 <a href="https://x.com/turingou">@turingou</a>
 <br><a href="https://x.com/turingou/status/2131568180229456097">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="adamholtererer-991309"></a>
-<a href="https://x.com/AdamHoltererer/status/2131486448477991309"><img src="https://pbs.twimg.com/amplify_video_thumb/2131486356547293184/img/mzSPdh_9Cu1y0I9a.jpg" width="240" alt="元素周期表之歌"></a><br>
-<b><a href="https://x.com/AdamHoltererer/status/2131486448477991309">元素周期表之歌</a></b><br>
-让模型做一首元素周期表之歌的测试，视频长 164 秒；作者说还有改进空间。<br>
-<sub>A test in which the model makes a periodic table song, shown in a 164-second video; the author says it still needs improvement.</sub><br>
-<a href="https://x.com/AdamHoltererer">@AdamHoltererer</a>
-<br><a href="https://x.com/AdamHoltererer/status/2131486448477991309">原帖</a> · 2026-12-11
 </td>
 </tr>
 </table>

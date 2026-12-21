@@ -4,7 +4,7 @@
 
 The same task across more than one model.
 
-400 works. This page shows 120.
+412 works. This page shows 120.
 
 1 / 4 · [Next](comparisons-2.md) · [简体中文](comparisons.zh-CN.md)
 
@@ -1007,6 +1007,15 @@ An 80-second side-by-side of Astra and Claude Fable 5.2 on one task with a 30-mi
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="kurodatech-764708"></a>
+<a href="https://x.com/KurodaTech/status/2134593827352764708"><img src="https://pbs.twimg.com/amplify_video_thumb/2134592995723038720/img/huto_tU6OI46urIx.jpg" width="240" alt="A voxel planet: Astra High vs Muse Glimmer"></a><br>
+<b><a href="https://x.com/KurodaTech/status/2134593827352764708">A voxel planet: Astra High vs Muse Glimmer</a></b><br>
+The same coding challenge asks GPT-6.3 Astra (High) and Meta Muse Glimmer 1.5 30B to build a miniature 3D voxel planet with its own ecosystem.<br>
+<sub>同一道编程题，让 GPT-6.3 Astra（High）和 Meta Muse Glimmer 1.5 30B 做一颗带生态系统的微型三维体素星球。</sub><br>
+<a href="https://x.com/KurodaTech">@KurodaTech</a>
+<br><a href="https://x.com/KurodaTech/status/2134593827352764708">Post</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
 <a id="vib3coded-826036"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://x.com/vib3coded/status/2130349898570826036">Jelly hammerhead shark — GPT-6.3 Astra vs GPT-6.2 Astra</a></b><br>
@@ -1024,6 +1033,8 @@ From the same reference, GPT-6.3 Astra animates the whole process: boiling the s
 <a href="https://x.com/0xRhinoX">@0xRhinoX</a>
 <br><a href="https://x.com/0xRhinoX/status/2129305583815729182">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="pr0mptcat-806111"></a>
 <p><em>No still preview</em></p>
@@ -1033,8 +1044,15 @@ Same task, a supercar driving through a lit tunnel; Opus 5.6 (routed) cost $17.3
 <a href="https://x.com/pr0mptcat">@pr0mptcat</a>
 <br><a href="https://x.com/pr0mptcat/status/2130421837179806111">Post</a> · 2026-12-08
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="envoldev-877938"></a>
+<a href="https://x.com/EnvolDev/status/2134410330956877938"><img src="https://pbs.twimg.com/amplify_video_thumb/2134410268889509888/img/4QesCWX_ELHtqOjb.jpg" width="240" alt="Hanging Gardens: Astra, Fable and Opus"></a><br>
+<b><a href="https://x.com/EnvolDev/status/2134410330956877938">Hanging Gardens: Astra, Fable and Opus</a></b><br>
+Same Hanging Gardens prompt, one shot, code only. The author lists GPT-6.3 Astra at $10.22 and 54 minutes, Fable 5.2 at $171.79, and Opus 5.5 at $103.19, and says Fable and Opus a…<br>
+<sub>同一段空中花园提示，一次出图，只用代码。作者列出 GPT-6.3 Astra 花费 10.22 美元、54 分钟，Fable 5.2 花费 171.79 美元，Opus 5.5 花费 103.19 美元，并说 Fable 和 Opus 还拿到了三张参考图。</sub><br>
+<a href="https://x.com/EnvolDev">@EnvolDev</a>
+<br><a href="https://x.com/EnvolDev/status/2134410330956877938">Post</a> · 2026-12-19
+</td>
 <td width="33%" valign="top">
 <a id="positronx-650923"></a>
 <a href="https://x.com/positronx_/status/2129726155628650923"><img src="https://pbs.twimg.com/amplify_video_thumb/2129725841605378048/img/O6rYonVSBEn6ivLc.jpg" width="240" alt="A workspace result set against Claude Fable"></a><br>
@@ -1044,6 +1062,8 @@ A 15-second clip the author says shows the model doing a lot with their workspac
 <a href="https://x.com/positronx_">@positronx_</a>
 <br><a href="https://x.com/positronx_/status/2129726155628650923">Post</a> · 2026-12-06
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xmurasame-130051"></a>
 <a href="https://x.com/0xmurasame/status/2131919148603130051"><img src="https://pbs.twimg.com/amplify_video_thumb/2131898665807556608/img/t7MW9JVqo4IlCNrH.jpg" width="240" alt="One prompt across Grok, Astra and Gemini"></a><br>
@@ -1062,8 +1082,6 @@ An 8-second side-by-side with Claude Opus 5.5; the post doesn't say what the tas
 <a href="https://x.com/sergeybunas">@sergeybunas</a>
 <br><a href="https://x.com/sergeybunas/status/2131525423385464877">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jan-volad-564158"></a>
 <a href="https://x.com/jan_volad/status/2131540127071564158"><img src="https://pbs.twimg.com/amplify_video_thumb/2131539849555456000/img/WE2qZwYUnn6ulD4t.jpg" width="240" alt="A haunted vampire cathedral in Minecraft: Astra vs Gemini 4 Neon"></a><br>
@@ -1074,6 +1092,8 @@ Both models built a huge haunted vampire cathedral in Minecraft from the same pr
 <br><a href="https://x.com/jan_volad/status/2131540127071564158">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>Build a huge haunted vampire cathedral</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="369serena-180169"></a>
 <a href="https://x.com/369Serena/status/2131626759481180169"><img src="https://pbs.twimg.com/amplify_video_thumb/2131625669700313088/img/VbUQEmHD8mwrqTxW.jpg" width="240" alt="Matching motion graphics to a voiceover video"></a><br>
@@ -1093,8 +1113,6 @@ A 3D comparison where the author says 6.3 on Ultra effort ran longer than 6.2 on
 <a href="https://x.com/Super_Nius">@Super_Nius</a>
 <br><a href="https://x.com/Super_Nius/status/2131625297623789752">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-2129233484325720386"></a>
 <p><em>No still preview</em></p>
@@ -1104,6 +1122,8 @@ The same prompt the author earlier ran on GPT-6.2 Astra and Fable 5.2, a sailing
 <a href="https://x.com/mylesBaiM">@mylesBaiM</a>
 <br><a href="https://x.com/mylesBaiM/status/2129233484325720386">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aurora0x3f-648076"></a>
 <a href="https://x.com/Aurora0x3f/status/2129268725140648076"><img src="https://pbs.twimg.com/amplify_video_thumb/2129268084657758208/img/7V9nQhyLCF9gNTSB.jpg" width="240" alt="Frontend style, 6.3 against 6.2"></a><br>
@@ -1122,8 +1142,6 @@ A 15-second side-by-side of GPT-6.3 Astra and GPT-6.2 Astra; the post doesn't sa
 <a href="https://x.com/LDT0545">@LDT0545</a>
 <br><a href="https://x.com/LDT0545/status/2131484542577856665">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="remoteugur-772335"></a>
 <a href="https://x.com/remoteugur/status/2131513264068772335"><img src="https://pbs.twimg.com/amplify_video_thumb/2131513155482169344/img/0B5KFkTQjCUeizuv.jpg" width="240" alt="A ship scene from a prompt first given to Gemini 4 Carbon"></a><br>
@@ -1133,6 +1151,8 @@ The author reran a ship prompt they had earlier given Gemini 4 Carbon; the autho
 <a href="https://x.com/remoteugur">@remoteugur</a>
 <br><a href="https://x.com/remoteugur/status/2131513264068772335">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="halukik-0520-148615"></a>
 <a href="https://x.com/halukik_0520/status/2131628132365148615"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131628071568707584/pu/img/88kjOorVMEg2HPzs.jpg" width="240" alt="A florist landing page: Astra against Fable 5.2"></a><br>
@@ -1151,8 +1171,6 @@ The author remade a video explaining to their son how planes fly, earlier made w
 <a href="https://x.com/codezilla_">@codezilla_</a>
 <br><a href="https://x.com/codezilla_/status/2131573945518207399">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-2129398917817381027"></a>
 <p><em>No still preview</em></p>
@@ -1161,25 +1179,6 @@ A demanding prompt to simulate in pure code a satellite being torn apart by a pl
 <sub>一道高难提示词：纯代码模拟卫星被行星引力撕碎、碎片逐渐形成星环的全过程，配乐和音效也要代码生成；分别用 MiniMax M4、GPT-6.2 Astra、GPT-6.3 Astra 和谷歌 Neon 跑了一遍</sub><br>
 <a href="https://x.com/VeknQAQ">@VeknQAQ</a>
 <br><a href="https://x.com/VeknQAQ/status/2129398917817381027">Post</a>
-</td>
-<td width="33%" valign="top">
-<a id="0xrhinox-920130"></a>
-<a href="https://x.com/0xRhinoX/status/2131109805443920130"><img src="https://pbs.twimg.com/amplify_video_thumb/2131109650460258304/img/6kyy2fqa9vJoxa--.jpg" width="240" alt="A Christmas steam train: Astra against Seedance 2.5"></a><br>
-<b><a href="https://x.com/0xRhinoX/status/2131109805443920130">A Christmas steam train: Astra against Seedance 2.5</a></b><br>
-Both got one prompt: a steam train crossing a snowy village on Christmas night, ending at the big tree; the author notes Seedance is a video model.<br>
-<sub>两者拿到同一条提示：圣诞夜蒸汽火车穿过雪村，最后停在大圣诞树前；作者指出 Seedance 是视频模型。</sub><br>
-<a href="https://x.com/0xRhinoX">@0xRhinoX</a>
-<br><a href="https://x.com/0xRhinoX/status/2131109805443920130">Post</a> · 2026-12-10
-<details><summary>Prompt</summary><p>a steam train through a snowy village on christmas night, ending on the big tree</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="n1njacodex-114372"></a>
-<a href="https://x.com/N1njaCodex/status/2130791988652114372"><img src="https://pbs.twimg.com/amplify_video_thumb/2130791885094494209/img/3loEG3lXeMNuZJK-.jpg" width="240" alt="Casting a bronze knight: Astra against Opus 5.6"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2130791988652114372">Casting a bronze knight: Astra against Opus 5.6</a></b><br>
-Both models got the same reference and were asked to cast a bronze knight; the author lists Astra at $6.44 and 18 minutes, Opus at $8.22 and 24 minutes.<br>
-<sub>两个模型拿到同一张参考图，要求铸造一座青铜骑士；作者列出 Astra 6.44 美元、18 分钟，Opus 8.22 美元、24 分钟。</sub><br>
-<a href="https://x.com/N1njaCodex">@N1njaCodex</a>
-<br><a href="https://x.com/N1njaCodex/status/2130791988652114372">Post</a> · 2026-12-09
 </td>
 </tr>
 </table>

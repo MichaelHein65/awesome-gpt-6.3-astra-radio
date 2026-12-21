@@ -4,10 +4,19 @@
 
 评测和基准。分数属于原作者或评测方，不是这份清单测的。
 
-共 11 条。本页 11 条。
+共 14 条。本页 14 条。
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="anxuanng-072185"></a>
+<a href="https://x.com/anxuanng/status/2134272546556072185"><img src="https://pbs.twimg.com/amplify_video_thumb/2134266136883806208/img/Qx95KsQAPnwJQTPY.jpg" width="240" alt="抽砖倒塌的物理基准"></a><br>
+<b><a href="https://x.com/anxuanng/status/2134272546556072185">抽砖倒塌的物理基准</a></b><br>
+给 GPT-6.3 Astra、Claude Opus 5.5 和 Gemini 4 Neon 做的物理基准：抽掉一块砖，尽量撞倒更多砖。作者说第一轮是随机数生成器赢了。<br>
+<sub>A physics benchmark for GPT-6.3 Astra, Claude Opus 5.5 and Gemini 4 Neon: pull one brick and knock down as many others as you can. The author says a random number generator won th…</sub><br>
+<a href="https://x.com/anxuanng">@anxuanng</a>
+<br><a href="https://x.com/anxuanng/status/2134272546556072185">原帖</a> · 2026-12-19
+</td>
 <td width="33%" valign="top">
 <a id="arena-webdev-6-3"></a>
 <p><em>无静帧预览</em></p>
@@ -26,6 +35,8 @@
 <a href="https://artificialanalysis.ai">@Artificial Analysis</a>
 <br><a href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bug-hunt-bench"></a>
 <p><em>无静帧预览</em></p>
@@ -35,8 +46,6 @@
 @phuryn
 <br><a href="https://github.com/phuryn/bug-hunt-bench">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="clocktower-eval"></a>
 <p><em>无静帧预览</em></p>
@@ -55,6 +64,8 @@
 @CodeRabbit
 <br><a href="https://www.coderabbit.ai/blog/gpt-6-3-astra-code-review">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lechmazur-nyt-connections"></a>
 <p><em>无静帧预览</em></p>
@@ -64,8 +75,6 @@
 @Lech Mazur
 <br><a href="https://github.com/lechmazur/nyt-connections">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lechmazur-writing"></a>
 <p><em>无静帧预览</em></p>
@@ -84,6 +93,8 @@
 @NAGI STUDIO
 <br><a href="https://github.com/nagi-studio/nagi-bench">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="pelecanus"></a>
 <p><em>无静帧预览</em></p>
@@ -93,8 +104,6 @@
 @niaonao
 <br><a href="https://github.com/niaonao/pelecanus">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vals-ai-6-3"></a>
 <p><em>无静帧预览</em></p>
@@ -112,6 +121,26 @@ OpenAI 的 GPT-6.3 Astra 发布说明里引用的代码迁移基准。<br>
 <sub>Code-migration benchmark cited in OpenAI's GPT-6.3 Astra launch post.</sub><br>
 <a href="https://www.vals.ai">@ValsAI</a>
 <br><a href="https://www.vals.ai/benchmarks/code-migration-v1-1">原帖</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="xuyang_liu16-347759"></a>
+<a href="https://x.com/xuyang_liu16/status/2134307053619347759"><img src="https://pbs.twimg.com/media/HZ6Uy52agAAEXcG.png" width="240" alt="Astra 在全模态视频基准上领先"></a><br>
+<b><a href="https://x.com/xuyang_liu16/status/2134307053619347759">Astra 在全模态视频基准上领先</a></b><br>
+作者说，在他们提出的全模态视频定位与理解基准上，GPT-6.3 Astra 两条赛道都是第一，并领先 Gemini 4 系列、Seed-2.1-Pro、Kimi-K3.1-Pro 和 Qwen4-Max。<br>
+<sub>On the authors' omni-modal video grounding and understanding benchmark, they say GPT-6.3 Astra is first on both tracks and leads the Gemini 4 series, Seed-2.1-Pro, Kimi-K3.1-Pro a…</sub><br>
+<a href="https://x.com/xuyang_liu16">@xuyang_liu16</a>
+<br><a href="https://x.com/xuyang_liu16/status/2134307053619347759">原帖</a> · <a href="https://omnicompass.netlify.app">演示</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="hypeorhelp-990866"></a>
+<a href="https://x.com/hypeorhelp/status/2134774793580990866"><img src="https://pbs.twimg.com/amplify_video_thumb/2134774742062153729/img/GV-h4RyEGlV8cd4d.jpg" width="240" alt="用 Secret Santa 复查 Terminal-Bench 差距"></a><br>
+<b><a href="https://x.com/hypeorhelp/status/2134774793580990866">用 Secret Santa 复查 Terminal-Bench 差距</a></b><br>
+OpenAI 的图把 GPT-6.3 Astra 在 Terminal-Bench 上排在 Claude Opus 5.5 前面 1.5 分之后，作者让两边各做了一个 Secret Santa 应用。他们报告 460 万次测试里两边都没有抽错，并指出 Opus 抽取样本时有一个平时看不见的缺口。<br>
+<sub>After OpenAI's chart put GPT-6.3 Astra 1.5 points ahead of Claude Opus 5.5 on Terminal-Bench, the author gave both a Secret Santa app. They report 0 wrong draws each across 4.6 mi…</sub><br>
+<a href="https://x.com/hypeorhelp">@hypeorhelp</a>
+<br><a href="https://x.com/hypeorhelp/status/2134774793580990866">原帖</a> · 2026-12-20
 </td>
 <td width="33%" valign="top"></td>
 </tr>
