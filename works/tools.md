@@ -4,7 +4,7 @@
 
 Clients, SDKs, and integrations.
 
-20 works. This page shows 20.
+23 works. This page shows 23.
 
 <table>
 <tr>
@@ -27,6 +27,17 @@ An iPad app for pianists to practice chamber music and sight reading, made with 
 <br><a href="https://x.com/andrewmason/status/2133964453444268396">Post</a> · <a href="https://apps.apple.com/us/app/classical-piano-play-along/id6847455158">Demo</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
+<a id="manaimovie-789336"></a>
+<a href="https://x.com/manaimovie/status/2134291929638789336"><img src="https://pbs.twimg.com/amplify_video_thumb/2134290912075485185/img/0Ct9JHZMklePk5U_.jpg" width="240" alt="Outfit changes for a Live2D-style character system"></a><br>
+<b><a href="https://x.com/manaimovie/status/2134291929638789336">Outfit changes for a Live2D-style character system</a></b><br>
+An outfit-change feature added to a Live2D-style character creation system built with GPT-6.3 Astra.<br>
+<sub>在用 GPT-6.3 Astra 制作的 Live2D 风格角色系统中加入的换装功能。</sub><br>
+<a href="https://x.com/manaimovie">@manaimovie</a>
+<br><a href="https://x.com/manaimovie/status/2134291929638789336">Post</a> · 2026-12-19
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="beyondctx-368430"></a>
 <a href="https://x.com/BeyondCtx/status/2132664442106368430"><img src="https://pbs.twimg.com/amplify_video_thumb/2132578542668136448/img/YO_wQYEudnn1W70d.jpg" width="240" alt="live2D-creator, a skill that turns an illustration into a Live2D model"></a><br>
 <b><a href="https://x.com/BeyondCtx/status/2132664442106368430">live2D-creator, a skill that turns an illustration into a Live2D model</a></b><br>
@@ -35,8 +46,15 @@ An open-source Agent Skill, live2D-creator, that helps GPT-6.3 Astra plan layers
 <a href="https://x.com/BeyondCtx">@BeyondCtx</a>
 <br><a href="https://x.com/BeyondCtx/status/2132664442106368430">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="zynexsol-362305"></a>
+<a href="https://x.com/zynexsol/status/2133937231165362305"><img src="https://pbs.twimg.com/amplify_video_thumb/2133936873437347840/img/eWJnvQRaHelfenVl.jpg" width="240" alt="Unsaid, a lip-reading review desk"></a><br>
+<b><a href="https://x.com/zynexsol/status/2133937231165362305">Unsaid, a lip-reading review desk</a></b><br>
+Unsaid, a lip-reading review desk for muted clips with a zoomed mouth inspector, viseme strip, lip-aperture waveform and synced captions; GPT-6.3 Astra handled the vision pipeline.<br>
+<sub>Unsaid 是一个用于无声片段的唇读审阅台，包含放大的嘴部检查、口型条、唇部开合波形和同步字幕；视觉处理部分由 GPT-6.3 Astra 完成。</sub><br>
+<a href="https://x.com/zynexsol">@zynexsol</a>
+<br><a href="https://x.com/zynexsol/status/2133937231165362305">Post</a> · 2026-12-18
+</td>
 <td width="33%" valign="top">
 <a id="cyphrgm-601676"></a>
 <a href="https://x.com/CyphrGM/status/2133899848172601676"><img src="https://pbs.twimg.com/media/HZ0imcWWAAALFC1.jpg" width="240" alt="A local trading terminal"></a><br>
@@ -46,6 +64,8 @@ A trading terminal built with Astra 6.3 that runs locally, with Astra in the bac
 <a href="https://x.com/CyphrGM">@CyphrGM</a>
 <br><a href="https://x.com/CyphrGM/status/2133899848172601676">Post</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hakimieiqbal-457941"></a>
 <a href="https://x.com/hakimieiqbal/status/2133897369737457941"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133897339282542592/pu/img/AFZPVwUVtn50AGqt.jpg" width="240" alt="A prompt-driven music mashup studio"></a><br>
@@ -63,6 +83,15 @@ AtAt 2.7, built with GPT-6.3 Astra and rebuilt natively on AppKit, brings Claude
 <sub>用 GPT-6.3 Astra 做的 AtAt 2.7，基于 AppKit 原生重写，可在任意 Mac 应用里调用 Claude Code、Codex 或 Ollama，用 @ 找人、@@ 找 AI。</sub><br>
 <a href="https://x.com/xinyao27">@xinyao27</a>
 <br><a href="https://x.com/xinyao27/status/2132840601259278435">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="kof97ai-012383"></a>
+<a href="https://x.com/KOF97AI/status/2134664334400012383"><img src="https://pbs.twimg.com/media/HZ_Zt2TboAAOMar.jpg" width="240" alt="Sixteen Codex skills packed for Astra"></a><br>
+<b><a href="https://x.com/KOF97AI/status/2134664334400012383">Sixteen Codex skills packed for Astra</a></b><br>
+An MIT-licensed kit of 16 Codex skills, a short AGENTS.md and an astra profile for GPT-6.3 Astra. The author says small tasks load no skill, and nine advanced skills load only whe…<br>
+<sub>一套 MIT 开源包，包含 16 个 Codex 技能、一段精简 AGENTS.md 和名为 astra 的配置，面向 GPT-6.3 Astra。作者说小任务不加载技能，九个高级技能只在用 $astra- 指令点名时加载。</sub><br>
+<a href="https://x.com/KOF97AI">@KOF97AI</a>
+<br><a href="https://x.com/KOF97AI/status/2134664334400012383">Post</a> · 2026-12-20
 </td>
 </tr>
 <tr>

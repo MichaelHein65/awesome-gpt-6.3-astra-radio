@@ -4,11 +4,301 @@
 
 创意编程，以及没有更窄分类的代码作品。
 
-共 472 条。本页 112 条。
+共 582 条。本页 120 条。
 
-[上一页](creative-coding-3.zh-CN.md) · 4 / 4 · [English](creative-coding-4.md)
+[上一页](creative-coding-3.zh-CN.md) · 4 / 5 · [下一页](creative-coding-5.zh-CN.md) · [English](creative-coding-4.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="us-stock-invest-596376"></a>
+<a href="https://x.com/us_stock_invest/status/2132103575719596376"><img src="https://pbs.twimg.com/amplify_video_thumb/2132102679438774272/img/7MiFizFc9A1Q7f0H.jpg" width="240" alt="吉他效果器模拟器"></a><br>
+<b><a href="https://x.com/us_stock_invest/status/2132103575719596376">吉他效果器模拟器</a></b><br>
+可以添加效果器、调整连接顺序来听音色变化的模拟器；作者说也让它做了知名吉他手的预设，质量一般。<br>
+<sub>A simulator where you add pedals and reorder the chain to hear the sound change; the author says famous guitarists' presets were also made, with middling quality.</sub><br>
+<a href="https://x.com/us_stock_invest">@us_stock_invest</a>
+<br><a href="https://x.com/us_stock_invest/status/2132103575719596376">原帖</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="momo_peggy-893170"></a>
+<a href="https://x.com/momo_peggy/status/2134495254329893170"><img src="https://pbs.twimg.com/amplify_video_thumb/2134262061064667136/img/R5AGkIwcpzam6qHw.jpg" width="240" alt="FeedLog 的马卡龙风宣传片"></a><br>
+<b><a href="https://x.com/momo_peggy/status/2134495254329893170">FeedLog 的马卡龙风宣传片</a></b><br>
+作者用 GPT 6.3 Astra 给自己的 FeedLog 做的马卡龙风宣传片。<br>
+<sub>A macaron-style promo the author made for their FeedLog with GPT 6.3 Astra.</sub><br>
+<a href="https://x.com/momo_peggy">@momo_peggy</a>
+<br><a href="https://x.com/momo_peggy/status/2134495254329893170">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="quietquant_x-399526"></a>
+<a href="https://x.com/Quietquant_x/status/2134635273753399526"><img src="https://pbs.twimg.com/amplify_video_thumb/2134635222939439104/img/7eaKatekjB4MAv1o.jpg" width="240" alt="小便池模拟，448 种形状"></a><br>
+<b><a href="https://x.com/Quietquant_x/status/2134635273753399526">小便池模拟，448 种形状</a></b><br>
+作者用 GPT-6.3 Astra 做的玩具模拟，题目是在小便池前别弄湿裤子。作者报告流速 1.8 米每秒、试了 448 种形状，加上凹槽和前唇后，裤子沾到的水滴从 12.3% 降到 0.0%。帖子标明结果未经核实。<br>
+<sub>A toy simulation the author ran with GPT-6.3 Astra on keeping trousers dry at a urinal. They report a stream at 1.8 m/s, 448 shapes, and trousers going from 12.3% of the drops to…</sub><br>
+<a href="https://x.com/Quietquant_x">@Quietquant_x</a>
+<br><a href="https://x.com/Quietquant_x/status/2134635273753399526">原帖</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="servasyy-ai-316646"></a>
+<a href="https://x.com/servasyy_ai/status/2131534134640316646"><img src="https://pbs.twimg.com/amplify_video_thumb/2131533954352361472/img/jXmD1XVAX7vmh96K.jpg" width="240" alt="用代码画出的金属手表"></a><br>
+<b><a href="https://x.com/servasyy_ai/status/2131534134640316646">用代码画出的金属手表</a></b><br>
+一段 60 秒的视频，展示一块手表，作者说表身的金属质感和反光全是用代码画出来的。<br>
+<sub>A 60-second video of a watch whose metal surfaces and reflections the author says were drawn entirely in code.</sub><br>
+<a href="https://x.com/servasyy_ai">@servasyy_ai</a>
+<br><a href="https://x.com/servasyy_ai/status/2131534134640316646">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="sujay-raj-614276"></a>
+<a href="https://x.com/Sujay__Raj/status/2131469016342614276"><img src="https://pbs.twimg.com/amplify_video_thumb/2131468900546269184/img/ywU5umZtTpkyaZzG.jpg" width="240" alt="用 Astra 造出 Claude 的玩笑"></a><br>
+<b><a href="https://x.com/Sujay__Raj/status/2131469016342614276">用 Astra 造出 Claude 的玩笑</a></b><br>
+一段 15 秒视频，配文问现在能不能用 Astra 造出 Claude；帖子没说内容。<br>
+<sub>A 15-second clip with the question of whether Claude can now be built with Astra; the post doesn't say what it shows.</sub><br>
+<a href="https://x.com/Sujay__Raj">@Sujay__Raj</a>
+<br><a href="https://x.com/Sujay__Raj/status/2131469016342614276">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="genzoh1-071204"></a>
+<a href="https://x.com/Genzoh1/status/2131542419326071204"><img src="https://pbs.twimg.com/amplify_video_thumb/2131541546881454080/img/_xWQVaiDuh5wy5js.jpg" width="240" alt="结构与导演都交给 Astra 的三分钟测试"></a><br>
+<b><a href="https://x.com/Genzoh1/status/2131542419326071204">结构与导演都交给 Astra 的三分钟测试</a></b><br>
+一段 3 分钟的测试，作者说结构和导演全由 Astra 完成；帖子没说主题。<br>
+<sub>A 3-minute test in which the author says Astra handled all the structure and direction; the post doesn't say the topic.</sub><br>
+<a href="https://x.com/Genzoh1">@Genzoh1</a>
+<br><a href="https://x.com/Genzoh1/status/2131542419326071204">原帖</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="hadometa-477536"></a>
+<a href="https://x.com/Hadometa/status/2131651513554477536"><img src="https://pbs.twimg.com/amplify_video_thumb/2131644825287938049/img/1elKp8vUMSxr2x1F.jpg" width="240" alt="用完 Claude 额度后的玩笑短片"></a><br>
+<b><a href="https://x.com/Hadometa/status/2131651513554477536">用完 Claude 额度后的玩笑短片</a></b><br>
+一段 17 秒的玩笑短片，说的是 Claude 额度用完时改用 Astra；帖子没说画面。<br>
+<sub>A 17-second joke clip made with GPT-6.3 Astra for when you run out of Claude tokens; the post doesn't say what it shows.</sub><br>
+<a href="https://x.com/Hadometa">@Hadometa</a>
+<br><a href="https://x.com/Hadometa/status/2131651513554477536">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="imagineart-x-528989"></a>
+<a href="https://x.com/ImagineArt_X/status/2131805880035528989"><img src="https://pbs.twimg.com/amplify_video_thumb/2131805441944682496/img/Z2gfz48KfWdJ181y.jpg" width="240" alt="一座城堡、411 位陌生人和一位吉他手"></a><br>
+<b><a href="https://x.com/ImagineArt_X/status/2131805880035528989">一座城堡、411 位陌生人和一位吉他手</a></b><br>
+Astra 围绕一座城堡、411 位陌生人和一位被关在里面的吉他手做的 30 秒作品，帖子没说更多做法。<br>
+<sub>A 30-second piece Astra built around a castle, 411 strangers and a guitarist locked inside; the post doesn't say more about how.</sub><br>
+<a href="https://x.com/ImagineArt_X">@ImagineArt_X</a>
+<br><a href="https://x.com/ImagineArt_X/status/2131805880035528989">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="jbroma-822790"></a>
+<a href="https://x.com/_jbroma/status/2131555093996822790"><img src="https://pbs.twimg.com/amplify_video_thumb/2131554479640018944/img/o0hg_wrSv4lawLEy.jpg" width="240" alt="在 Rork 里用模型做东西"></a><br>
+<b><a href="https://x.com/_jbroma/status/2131555093996822790">在 Rork 里用模型做东西</a></b><br>
+作者在 Rork 里用 GPT-6.3 Astra 动手搭建的 20 秒片段，帖子没说做的是什么。<br>
+<sub>A 20-second clip of the author building with GPT-6.3 Astra inside Rork; the post doesn't say what was made.</sub><br>
+<a href="https://x.com/_jbroma">@_jbroma</a>
+<br><a href="https://x.com/_jbroma/status/2131555093996822790">原帖</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="kitune-fire45-139033"></a>
+<a href="https://x.com/kitune_fire45/status/2131540004900139033"><img src="https://pbs.twimg.com/amplify_video_thumb/2131539942644019200/img/xYjgoEIhfYONgq8O.jpg" width="240" alt="Plus 套餐上的一次快速试做"></a><br>
+<b><a href="https://x.com/kitune_fire45/status/2131540004900139033">Plus 套餐上的一次快速试做</a></b><br>
+一段 26 秒的试做视频，帖子没说内容；作者说用了 3 分 39 秒，占 20 美元 Plus 套餐 5 小时额度的 5%。<br>
+<sub>A 26-second test video; the post doesn't say what it shows. The author says it took 3 min 39 s and 5% of the $20 Plus plan's 5-hour limit.</sub><br>
+<a href="https://x.com/kitune_fire45">@kitune_fire45</a>
+<br><a href="https://x.com/kitune_fire45/status/2131540004900139033">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="mileson07-650046"></a>
+<a href="https://x.com/Mileson07/status/2131621136991650046"><img src="https://pbs.twimg.com/amplify_video_thumb/2131619719321108480/img/AOUNc4QbEZNUS_QD.jpg" width="240" alt="骑自行车的鹈鹕"></a><br>
+<b><a href="https://x.com/Mileson07/status/2131621136991650046">骑自行车的鹈鹕</a></b><br>
+一段一分钟的鹈鹕骑自行车片段，作者说一条提示词、用了 30 分钟。<br>
+<sub>A one-minute pelican-on-a-bicycle clip; the author says it came from one prompt and took 30 minutes.</sub><br>
+<a href="https://x.com/Mileson07">@Mileson07</a>
+<br><a href="https://x.com/Mileson07/status/2131621136991650046">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="nehulbuilds-826251"></a>
+<a href="https://x.com/nehulbuilds/status/2131678144721826251"><img src="https://pbs.twimg.com/amplify_video_thumb/2131678105605648384/img/nPtkuiGd6j0_0X6l.jpg" width="240" alt="只有 25 KB 的单个 HTML 作品"></a><br>
+<b><a href="https://x.com/nehulbuilds/status/2131678144721826251">只有 25 KB 的单个 HTML 作品</a></b><br>
+一段 20 秒作品，作者说是一个 25 KB 的 HTML 文件，帖子没说内容。<br>
+<sub>A 20-second piece the author says is a single 25 KB HTML file; the post doesn't say what it shows.</sub><br>
+<a href="https://x.com/nehulbuilds">@nehulbuilds</a>
+<br><a href="https://x.com/nehulbuilds/status/2131678144721826251">原帖</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="oiioii-ai-173049"></a>
+<a href="https://x.com/OiiOii_AI/status/2131727632937173049"><img src="https://pbs.twimg.com/amplify_video_thumb/2131727469975834624/img/ie8g-mmXLOv9iucq.jpg" width="240" alt="纯代码构建的 15 秒作品"></a><br>
+<b><a href="https://x.com/OiiOii_AI/status/2131727632937173049">纯代码构建的 15 秒作品</a></b><br>
+一段 15 秒的作品，作者说完全用代码构建，帖子没说内容。<br>
+<sub>A 15-second piece the author says was built entirely in code; the post doesn't say what it shows.</sub><br>
+<a href="https://x.com/OiiOii_AI">@OiiOii_AI</a>
+<br><a href="https://x.com/OiiOii_AI/status/2131727632937173049">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="q1n9h-531172"></a>
+<a href="https://x.com/Q1n9H/status/2131671179551531172"><img src="https://pbs.twimg.com/amplify_video_thumb/2131666284660334592/img/GDMu-gHRNsewEnzD.jpg" width="240" alt="纯代码直出梵高《星空》"></a><br>
+<b><a href="https://x.com/Q1n9H/status/2131671179551531172">纯代码直出梵高《星空》</a></b><br>
+用代码重现梵高《星空》的 48 秒作品，作者说是纯代码、一次生成。<br>
+<sub>A 48-second piece recreating Van Gogh's The Starry Night; the author says it is pure code, made in one shot.</sub><br>
+<a href="https://x.com/Q1n9H">@Q1n9H</a>
+<br><a href="https://x.com/Q1n9H/status/2131671179551531172">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="saurra3h-525000"></a>
+<a href="https://x.com/saurra3h/status/2131606330125525000"><img src="https://pbs.twimg.com/amplify_video_thumb/2131606280360099840/img/TTnCPKJrW90EasqK.jpg" width="240" alt="作者称一次生成的 16 秒作品"></a><br>
+<b><a href="https://x.com/saurra3h/status/2131606330125525000">作者称一次生成的 16 秒作品</a></b><br>
+一段 16 秒作品，作者说 Astra 一次生成，帖子没说内容。<br>
+<sub>A 16-second piece that the author says Astra made in one shot; the post doesn't say what it shows.</sub><br>
+<a href="https://x.com/saurra3h">@saurra3h</a>
+<br><a href="https://x.com/saurra3h/status/2131606330125525000">原帖</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tseday-564395"></a>
+<a href="https://x.com/Tseday/status/2131552195799564395"><img src="https://pbs.twimg.com/amplify_video_thumb/2131551140982493184/img/VhPs0PrQjWcLVxBI.jpg" width="240" alt="一段没有说明的 20 秒视频"></a><br>
+<b><a href="https://x.com/Tseday/status/2131552195799564395">一段没有说明的 20 秒视频</a></b><br>
+一段用 GPT-6.3 Astra 做的 20 秒视频，帖子没说内容。<br>
+<sub>A 20-second video made with GPT-6.3 Astra; the post doesn't say what it shows.</sub><br>
+<a href="https://x.com/Tseday">@Tseday</a>
+<br><a href="https://x.com/Tseday/status/2131552195799564395">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="beaver_0x-396100"></a>
+<a href="https://x.com/Beaver_0x/status/2134302750523396100"><img src="https://pbs.twimg.com/amplify_video_thumb/2134261785360285696/img/MkM65tgqMqrR23nB.jpg" width="240" alt="一段静音的特朗普采访面部追踪"></a><br>
+<b><a href="https://x.com/Beaver_0x/status/2134302750523396100">一段静音的特朗普采访面部追踪</a></b><br>
+用 GPT-6.3 Astra 做的面部追踪，叠在一段去掉声音的特朗普采访上。作者说网格跟着眼睛、嘴和转头走，18 秒片子下面有嘴部动作时间线。<br>
+<sub>A face-tracking concept built with GPT-6.3 Astra and laid over a Donald Trump interview with the sound removed. The author says the mesh follows the eyes, mouth and head turn, wit…</sub><br>
+<a href="https://x.com/Beaver_0x">@Beaver_0x</a>
+<br><a href="https://x.com/Beaver_0x/status/2134302750523396100">原帖</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="lukas_jud-497714"></a>
+<a href="https://x.com/Lukas_Jud/status/2134608625163497714"><img src="https://pbs.twimg.com/amplify_video_thumb/2134608519689072640/img/oK65DdLJGTRZyK4V.jpg" width="240" alt="Pling：五到九年级的媒介素养"></a><br>
+<b><a href="https://x.com/Lukas_Jud/status/2134608625163497714">Pling：五到九年级的媒介素养</a></b><br>
+Pling 是用 GPT-6.3 Astra 做的免费游戏，有英语和德语，给五到九年级学生练媒介素养。作者列出核对来源、发照片前先问，以及关掉自动播放。<br>
+<sub>Pling is a free game in English and German, made with GPT-6.3 Astra, where students in grades 5 to 9 practise media literacy. The author lists checking the source, asking before p…</sub><br>
+<a href="https://x.com/Lukas_Jud">@Lukas_Jud</a>
+<br><a href="https://x.com/Lukas_Jud/status/2134608625163497714">原帖</a> · <a href="https://social.lerntrail.ch/en/play/">演示</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="beyondwudan-968078"></a>
+<a href="https://x.com/beyondwudan/status/2131523975322968078"><img src="https://pbs.twimg.com/amplify_video_thumb/2131523832091709440/img/WfFeePhAZOxK25Nw.jpg" width="240" alt="一次耗时 39 分钟、1,210 万 token 的评测"></a><br>
+<b><a href="https://x.com/beyondwudan/status/2131523975322968078">一次耗时 39 分钟、1,210 万 token 的评测</a></b><br>
+作者评测中的 48 秒结果；作者说耗时 39 分钟，用了 1,210 万 token，约 8.32 美元。<br>
+<sub>A 48-second result from the author's eval, which the author says took 39 minutes and 12.1M tokens, about $8.32.</sub><br>
+<a href="https://x.com/beyondwudan">@beyondwudan</a>
+<br><a href="https://x.com/beyondwudan/status/2131523975322968078">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="hajime2ai-439531"></a>
+<a href="https://x.com/hajime2ai/status/2131538186153439531"><img src="https://pbs.twimg.com/amplify_video_thumb/2131537647831236608/img/u1o-hL_SFOsddfPh.jpg" width="240" alt="一次生成的中途岛海战测试"></a><br>
+<b><a href="https://x.com/hajime2ai/status/2131538186153439531">一次生成的中途岛海战测试</a></b><br>
+中途岛海战测试，作者说一次生成、耗时约 25 分钟；视频约 1 分 48 秒。<br>
+<sub>A Battle of Midway benchmark run that the author says came out in one shot in about 25 minutes; the clip is about 1:48.</sub><br>
+<a href="https://x.com/hajime2ai">@hajime2ai</a>
+<br><a href="https://x.com/hajime2ai/status/2131538186153439531">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="san2003k01-333243"></a>
+<a href="https://x.com/San2003k01/status/2131474245616333243"><img src="https://pbs.twimg.com/amplify_video_thumb/2131474174111842304/img/JleD1B5QP1lDv71o.jpg" width="240" alt="全由模型做成的一分钟视频"></a><br>
+<b><a href="https://x.com/San2003k01/status/2131474245616333243">全由模型做成的一分钟视频</a></b><br>
+一段 58 秒的视频，作者说里面一切都由 GPT-6.3 Astra 做成，帖子没说内容。<br>
+<sub>A 58-second video the author says was made entirely by GPT-6.3 Astra; the post doesn't say what it shows.</sub><br>
+<a href="https://x.com/San2003k01">@San2003k01</a>
+<br><a href="https://x.com/San2003k01/status/2131474245616333243">原帖</a> · 2026-12-11
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="suraj-sharma14-655113"></a>
+<a href="https://x.com/suraj_sharma14/status/2131482642369655113"><img src="https://pbs.twimg.com/amplify_video_thumb/2131482617820463104/img/oMq1IKibfksjwYZc.jpg" width="240" alt="一段 13 秒的玩笑短片"></a><br>
+<b><a href="https://x.com/suraj_sharma14/status/2131482642369655113">一段 13 秒的玩笑短片</a></b><br>
+一段 13 秒短片，配文大意是「我和 GPT 6.3 Astra」；帖子没说内容。<br>
+<sub>A 13-second clip with the caption 'me with gpt 6.3 astra'; the post doesn't say what it shows.</sub><br>
+<a href="https://x.com/suraj_sharma14">@suraj_sharma14</a>
+<br><a href="https://x.com/suraj_sharma14/status/2131482642369655113">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="fujin-metaverse-310960"></a>
+<a href="https://x.com/Fujin_Metaverse/status/2131557899642310960"><img src="https://pbs.twimg.com/amplify_video_thumb/2131557855115542528/img/se_Igc-81SYNBMY_.jpg" width="240" alt="一次全部生成的 38 秒作品"></a><br>
+<b><a href="https://x.com/Fujin_Metaverse/status/2131557899642310960">一次全部生成的 38 秒作品</a></b><br>
+一段 38 秒的作品，作者说模型一次全部生成；帖子没说内容。<br>
+<sub>A 38-second piece that the author says the model produced all at once; the post doesn't say what it shows.</sub><br>
+<a href="https://x.com/Fujin_Metaverse">@Fujin_Metaverse</a>
+<br><a href="https://x.com/Fujin_Metaverse/status/2131557899642310960">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="linlin454136-734974"></a>
+<a href="https://x.com/linlin454136/status/2131626251475734974"><img src="https://pbs.twimg.com/amplify_video_thumb/2131560308162383873/img/2lxWtyg69QfuW1SP.jpg" width="240" alt="Astra 的一个意外用法"></a><br>
+<b><a href="https://x.com/linlin454136/status/2131626251475734974">Astra 的一个意外用法</a></b><br>
+转发的一段 82 秒视频，展示 Astra 的一个意外用法；帖子开玩笑说别让女朋友发现，没说具体是什么。<br>
+<sub>An 82-second clip of a surprising use of Astra shared by someone else; the post jokes about hiding it from a girlfriend and doesn't say what it is.</sub><br>
+<a href="https://x.com/linlin454136">@linlin454136</a>
+<br><a href="https://x.com/linlin454136/status/2131626251475734974">原帖</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="snowset-302981"></a>
+<a href="https://x.com/snowset/status/2131556090760302981"><img src="https://pbs.twimg.com/amplify_video_thumb/2131556068551487489/img/t5-PgN76pAeTcoCK.jpg" width="240" alt="一段没有说明的 10 秒短片"></a><br>
+<b><a href="https://x.com/snowset/status/2131556090760302981">一段没有说明的 10 秒短片</a></b><br>
+一段用 GPT-6.3 Astra 做的 10 秒视频，帖子没说内容。<br>
+<sub>A 10-second video made with GPT-6.3 Astra; the post doesn't say what it shows.</sub><br>
+<a href="https://x.com/snowset">@snowset</a>
+<br><a href="https://x.com/snowset/status/2131556090760302981">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="timjayas-464101"></a>
+<a href="https://x.com/TimJayas/status/2131711714366464101"><img src="https://pbs.twimg.com/amplify_video_thumb/2131711154871533568/img/Phdf3PKeoToi4wHC.jpg" width="240" alt="能在手机浏览器运行的 3 小时作品"></a><br>
+<b><a href="https://x.com/TimJayas/status/2131711714366464101">能在手机浏览器运行的 3 小时作品</a></b><br>
+作者说在持久模式下花了 3 小时做成，能在手机浏览器运行；3 分钟的视频没说明是什么作品。<br>
+<sub>A project that the author says took three hours on persistent effort and runs in a phone browser; the three-minute clip doesn't say what it is.</sub><br>
+<a href="https://x.com/TimJayas">@TimJayas</a>
+<br><a href="https://x.com/TimJayas/status/2131711714366464101">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="vincentcqjt-677664"></a>
+<a href="https://x.com/Vincentcqjt/status/2131735971368677664"><img src="https://pbs.twimg.com/amplify_video_thumb/2131734787148886016/img/a-qqx3NkGYr9f2_q.jpg" width="240" alt="用 Astra 做的 12 秒片段"></a><br>
+<b><a href="https://x.com/Vincentcqjt/status/2131735971368677664">用 Astra 做的 12 秒片段</a></b><br>
+一段用 GPT-6.3 Astra 做的 12 秒片段，帖子没说内容。<br>
+<sub>A 12-second clip made with GPT-6.3 Astra; the post doesn't say what it shows.</sub><br>
+<a href="https://x.com/Vincentcqjt">@Vincentcqjt</a>
+<br><a href="https://x.com/Vincentcqjt/status/2131735971368677664">原帖</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="iamshankhadeep-137735"></a>
+<a href="https://x.com/Iamshankhadeep/status/2131925208714137735"><img src="https://pbs.twimg.com/amplify_video_thumb/2131895141510356992/img/W88xi2wYCykCQuyD.jpg" width="240" alt="由 GLSL 数学生成的 393 万个三角形"></a><br>
+<b><a href="https://x.com/Iamshankhadeep/status/2131925208714137735">由 GLSL 数学生成的 393 万个三角形</a></b><br>
+一段 16 秒的 WebGL 作品，393 万个三角形由 GLSL 数学生成，Web Audio 合成竹笛配乐，代码约 665 KB。<br>
+<sub>A 16-second WebGL piece whose 3.93M triangles come from GLSL math, with a bansuri soundtrack through Web Audio, in about 665 KB of code.</sub><br>
+<a href="https://x.com/Iamshankhadeep">@Iamshankhadeep</a>
+<br><a href="https://x.com/Iamshankhadeep/status/2131925208714137735">原帖</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="buildwithomkarr-237350"></a>
+<a href="https://x.com/BuildwithOmkarr/status/2131485854401237350"><img src="https://pbs.twimg.com/amplify_video_thumb/2131485214476283904/img/UQU8ARygAWPd9FM3.jpg" width="240" alt="把 Astra 设为创意工作默认模型"></a><br>
+<b><a href="https://x.com/BuildwithOmkarr/status/2131485854401237350">把 Astra 设为创意工作默认模型</a></b><br>
+一段 7 秒的视频；帖子说作者在 Mausbot 里把 Astra 设为创意工作的默认模型，没描述作品本身。<br>
+<sub>A 7-second clip; the post says the author is making Astra the default model for creative work in Mausbot and doesn't describe the work itself.</sub><br>
+<a href="https://x.com/BuildwithOmkarr">@BuildwithOmkarr</a>
+<br><a href="https://x.com/BuildwithOmkarr/status/2131485854401237350">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="hayashimon1-010162"></a>
+<a href="https://x.com/hayashimon1/status/2131495300129010162"><img src="https://pbs.twimg.com/amplify_video_thumb/2131494888063791104/img/kJdQEHqoPIpI5fkq.jpg" width="240" alt="一次匆忙的初试"></a><br>
+<b><a href="https://x.com/hayashimon1/status/2131495300129010162">一次匆忙的初试</a></b><br>
+作者匆匆试玩留下的 5 秒片段，帖子没说内容。<br>
+<sub>A 5-second clip from the author's quick first try; the post doesn't say what it shows.</sub><br>
+<a href="https://x.com/hayashimon1">@hayashimon1</a>
+<br><a href="https://x.com/hayashimon1/status/2131495300129010162">原帖</a> · 2026-12-11
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="tassosmorfis-206211"></a>
@@ -232,6 +522,17 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <br><a href="https://x.com/RJasonHA/status/2132069245123285446">原帖</a> · 2026-12-13
 </td>
 <td width="33%" valign="top">
+<a id="summertimeog-256123"></a>
+<a href="https://x.com/summertimeog/status/2134704707474256123"><img src="https://pbs.twimg.com/amplify_video_thumb/2134704571851431936/img/2mwzS-u2E5G_2muU.jpg" width="240" alt="十六场动画打斗里的四场"></a><br>
+<b><a href="https://x.com/summertimeog/status/2134704707474256123">十六场动画打斗里的四场</a></b><br>
+作者说用 GPT-6.3 Astra 和 Kling 4.5 Preview 在 Picsart 里做了 16 场打斗，这里是完成的四场：Thunder Orchard、Low Tide、Moth Warriors 和 The Stolen Hour。作者说只用了提示，没有外部素材。<br>
+<sub>Four finished fights from 16 the author says they made with GPT-6.3 Astra and Kling 4.5 Preview in Picsart: Thunder Orchard, Low Tide, Moth Warriors and The Stolen Hour. They say…</sub><br>
+<a href="https://x.com/summertimeog">@summertimeog</a>
+<br><a href="https://x.com/summertimeog/status/2134704707474256123">原帖</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="ayushkumar82274-791407"></a>
 <a href="https://x.com/AYUSHKUMAR82274/status/2131505523178791407"><img src="https://pbs.twimg.com/amplify_video_thumb/2131505330962268160/img/4jvK_QEIqmi0u9SS.jpg" width="240" alt="处理器与 LPDDR4 的八层 PCB 布局"></a><br>
 <b><a href="https://x.com/AYUSHKUMAR82274/status/2131505523178791407">处理器与 LPDDR4 的八层 PCB 布局</a></b><br>
@@ -240,8 +541,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a>
 <br><a href="https://x.com/AYUSHKUMAR82274/status/2131505523178791407">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="evan-1002-914179"></a>
 <a href="https://x.com/Evan_1002/status/2131531262321914179"><img src="https://pbs.twimg.com/amplify_video_thumb/2131531097053736960/img/xJ5VLZnVfU41VXQQ.jpg" width="240" alt="一句提示做出的作品，无说明"></a><br>
@@ -260,6 +559,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/mylifcc">@mylifcc</a>
 <br><a href="https://x.com/mylifcc/status/2131489542188499366">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aurora0x3f-910272"></a>
 <a href="https://x.com/Aurora0x3f/status/2131662351195910272"><img src="https://pbs.twimg.com/amplify_video_thumb/2131633469466046464/img/wQUdWL-n_Vxy2jmh.jpg" width="240" alt="《掌纹》：一次生成的作品"></a><br>
@@ -269,8 +570,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/Aurora0x3f">@Aurora0x3f</a>
 <br><a href="https://x.com/Aurora0x3f/status/2131662351195910272">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="salle7de-364600"></a>
 <a href="https://x.com/Salle7De/status/2131638723129364600"><img src="https://pbs.twimg.com/amplify_video_thumb/2131638672306941952/img/KC9lH3x5GGk5HwJl.jpg" width="240" alt="重现一个可怕的历史时刻"></a><br>
@@ -289,6 +588,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/WholeYe22302">@WholeYe22302</a>
 <br><a href="https://x.com/WholeYe22302/status/2131826264579379529">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="shimengkitchen-350097"></a>
 <a href="https://x.com/ShiMengKitchen/status/2132088482273350097"><img src="https://pbs.twimg.com/amplify_video_thumb/2132088450115645441/img/Zqcp7J2zQELIYqJ9.jpg" width="240" alt="看不出是 Seedance 2.5 还是 Astra 的片段"></a><br>
@@ -297,6 +598,24 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <sub>A 30-second clip; the poster asks viewers whether it was made with Seedance 2.5 or Astra and gives no further detail.</sub><br>
 <a href="https://x.com/ShiMengKitchen">@ShiMengKitchen</a>
 <br><a href="https://x.com/ShiMengKitchen/status/2132088482273350097">原帖</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="meishengsimon-366195"></a>
+<a href="https://x.com/meishengsimon/status/2134197049868366195"><img src="https://pbs.twimg.com/amplify_video_thumb/2133995315506388992/img/f6xcBSOgmQsU6r6E.jpg" width="240" alt="光学焦散测试"></a><br>
+<b><a href="https://x.com/meishengsimon/status/2134197049868366195">光学焦散测试</a></b><br>
+用 GPT-6.3 Astra 做的光学焦散测试，作者认为它可以作为检验模型对色散理解的提示词。<br>
+<sub>A caustics test made with GPT-6.3 Astra, which the author proposes as a prompt for testing a model's grasp of dispersion.</sub><br>
+<a href="https://x.com/meishengsimon">@meishengsimon</a>
+<br><a href="https://x.com/meishengsimon/status/2134197049868366195">原帖</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="justin1219666-379200"></a>
+<a href="https://x.com/Justin1219666/status/2134546574873379200"><img src="https://pbs.twimg.com/media/HZ9ugVQbgAAWwJh.png" width="240" alt="还在做的泳池梦核视频"></a><br>
+<b><a href="https://x.com/Justin1219666/status/2134546574873379200">还在做的泳池梦核视频</a></b><br>
+作者说正在用 GPT-6.3 Astra 做一支泳池梦核视频，并问有没有人想看。帖子没有描述成片。<br>
+<sub>The author says they are making a pool dreamcore video with GPT-6.3 Astra and asks whether anyone wants to see it. The post does not describe the finished piece.</sub><br>
+<a href="https://x.com/Justin1219666">@Justin1219666</a>
+<br><a href="https://x.com/Justin1219666/status/2134546574873379200">原帖</a> · 2026-12-20
 </td>
 </tr>
 <tr>
@@ -366,6 +685,35 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <sub>Sideways Gravity is a 90-second 2.35:1 one-shot piece in Three.js and WebGL2 with no external models or audio, made with GPT 6.3 Astra for day 9 of a 30-day prompt contest.</sub><br>
 <a href="https://x.com/Densitylucky">@Densitylucky</a>
 <br><a href="https://x.com/Densitylucky/status/2133573191788282332">原帖</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
+<a id="ikkou-901210"></a>
+<a href="https://x.com/ikkou/status/2134274263716901210"><img src="https://pbs.twimg.com/amplify_video_thumb/2134273981427687424/img/5KfPljiw5qVSe_At.jpg" width="240" alt="Deep Window：潜到 10920 米"></a><br>
+<b><a href="https://x.com/ikkou/status/2134274263716901210">Deep Window：潜到 10920 米</a></b><br>
+用 GPT-6.3 Astra 做的 Deep Window，在潜到 10920 米的过程中展示 23 种生物，并能按真实大小放进房间。作者列出 iPhone、AR、Sony ELF-MN1 和 Apple Vision Pro，并说还在开发。<br>
+<sub>Deep Window, built with GPT-6.3 Astra, shows 23 species on a dive to 10,920 meters and can bring them into a room at life size. The author lists iPhone, AR, Sony ELF-MN1 and Apple…</sub><br>
+<a href="https://x.com/ikkou">@ikkou</a>
+<br><a href="https://x.com/ikkou/status/2134274263716901210">原帖</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="geklopyx-995590"></a>
+<a href="https://x.com/geklopyx/status/2134789160711995590"><img src="https://pbs.twimg.com/amplify_video_thumb/2134787198876557312/img/37iPvYR9gcS-72YT.jpg" width="240" alt="为什么洗一把勺子会湿掉整件衣服"></a><br>
+<b><a href="https://x.com/geklopyx/status/2134789160711995590">为什么洗一把勺子会湿掉整件衣服</a></b><br>
+作者用 GPT-6.3 Astra 做的洗勺子模拟：6 个角度、3 种水速、9 组配对测试。作者说在模拟里，倾斜 30 度让溅到身上的次数少了 85%。<br>
+<sub>A simulation the author ran with GPT-6.3 Astra on spoon washing: 6 angles, 3 water speeds and 9 paired tests. They say a 30-degree tilt cut splash hits by 85% in the simulation.</sub><br>
+<a href="https://x.com/geklopyx">@geklopyx</a>
+<br><a href="https://x.com/geklopyx/status/2134789160711995590">原帖</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="mrsawyerr-671351"></a>
+<a href="https://x.com/MrSawyerr/status/2134554504741671351"><img src="https://pbs.twimg.com/media/HZ91-MuWYAAHbnx.jpg" width="240" alt="Spina：用封面照片整理黑胶"></a><br>
+<b><a href="https://x.com/MrSawyerr/status/2134554504741671351">Spina：用封面照片整理黑胶</a></b><br>
+Spina 是作者用 GPT-6.3 Astra 和 Google Cloud Vision 做的黑胶编目应用。作者说相机一次最多扫 12 张专辑封面，并取回曲目和制作名单。<br>
+<sub>Spina is an app the author built with GPT-6.3 Astra and Google Cloud Vision to catalog vinyl. They say the camera can scan up to 12 album covers at once and fetch tracklists and c…</sub><br>
+<a href="https://x.com/MrSawyerr">@MrSawyerr</a>
+<br><a href="https://x.com/MrSawyerr/status/2134554504741671351">原帖</a> · 2026-12-20
 </td>
 <td width="33%" valign="top">
 <a id="xiaozhang0218-169191"></a>
@@ -455,6 +803,44 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <br><a href="https://x.com/zhouluobo/status/2131550013394153699">原帖</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="aidreamman-739515"></a>
+<a href="https://x.com/AIDREAMMAN/status/2134458686852739515"><img src="https://pbs.twimg.com/amplify_video_thumb/2134458305494016000/img/Ec-NiOIj3TVv9A09.jpg" width="240" alt="南阳城市宣传片"></a><br>
+<b><a href="https://x.com/AIDREAMMAN/status/2134458686852739515">南阳城市宣传片</a></b><br>
+河南南阳的城市宣传片，作者说用 GPT 6.3 Astra 做成，并说前一天用 Gemini Neon 试的效果差很多。<br>
+<sub>A city promo for Nanyang in Henan, which the author says they made with GPT 6.3 Astra. They add that a Gemini Neon try the day before looked much weaker.</sub><br>
+<a href="https://x.com/AIDREAMMAN">@AIDREAMMAN</a>
+<br><a href="https://x.com/AIDREAMMAN/status/2134458686852739515">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="kofour_gt5-285262"></a>
+<a href="https://x.com/KoFour_GT5/status/2134665601155285262"><img src="https://pbs.twimg.com/media/HZ_bDOHaoAAtj9Z.jpg" width="240" alt="Assetto Corsa 模组的第一步：从一张图开始"></a><br>
+<b><a href="https://x.com/KoFour_GT5/status/2134665601155285262">Assetto Corsa 模组的第一步：从一张图开始</a></b><br>
+用 GPT-6.3 Astra 做 Assetto Corsa 模组的第一步。作者说先让模型根据图片生成，对象是新款 Avancier，并说明现在还不是像样的模型。<br>
+<sub>The first step of an Assetto Corsa mod project made with GPT-6.3 Astra. The author says they asked the model to generate from an image, that the subject is a new Avancier, and tha…</sub><br>
+<a href="https://x.com/KoFour_GT5">@KoFour_GT5</a>
+<br><a href="https://x.com/KoFour_GT5/status/2134665601155285262">原帖</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="low_perplexity-153091"></a>
+<a href="https://x.com/low_perplexity/status/2134693185079153091"><img src="https://pbs.twimg.com/amplify_video_thumb/2134693130863583232/img/zAmttJYLtX9zbT4B.jpg" width="240" alt="六部电梯、三个 AI，回家更快"></a><br>
+<b><a href="https://x.com/low_perplexity/status/2134693185079153091">六部电梯、三个 AI，回家更快</a></b><br>
+一座 40 层楼的模拟：6 部电梯，总有一部坏着，下午 6 点有 500 多人回家。作者说默认规则平均 5 分 08 秒到家，GPT 6.3 Astra 的规则平均 2 分 53 秒，快了 44%，硬件没有改。<br>
+<sub>A simulation of a 40-floor tower with 6 elevators, one always broken, and more than 500 people coming home at 6 pm. The author says default rules averaged 5:08 to get home and GPT…</sub><br>
+<a href="https://x.com/low_perplexity">@low_perplexity</a>
+<br><a href="https://x.com/low_perplexity/status/2134693185079153091">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="s1ta10-701087"></a>
+<a href="https://x.com/S1TA10/status/2134646790179701087"><img src="https://pbs.twimg.com/amplify_video_thumb/2134646687532482560/img/48uo7U4YEB-QWoeI.jpg" width="240" alt="用 Astra 和 Kling 做的面包店打斗"></a><br>
+<b><a href="https://x.com/S1TA10/status/2134646790179701087">用 Astra 和 Kling 做的面包店打斗</a></b><br>
+作者说自己一个人用 GPT-6.3 Astra 和 Kling 4.5 做的打斗。作者写了一个扎辫子的面包师冲过面粉、店里的人在看，以及结尾一个没人料到的吻。<br>
+<sub>A fight scene the author says they made alone with GPT-6.3 Astra and Kling 4.5. They describe a baker with braids charging through flour, the bakery crew watching, and a kiss at t…</sub><br>
+<a href="https://x.com/S1TA10">@S1TA10</a>
+<br><a href="https://x.com/S1TA10/status/2134646790179701087">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
 <a id="kvaidus-845838"></a>
 <a href="https://x.com/Kvaidus/status/2130626124505845838"><img src="https://pbs.twimg.com/amplify_video_thumb/2130625803117346818/img/Mw0cTBQOiCrN3HEB.jpg" width="240" alt="果冻测试：9 分钟、4.56 美元"></a><br>
 <b><a href="https://x.com/Kvaidus/status/2130626124505845838">果冻测试：9 分钟、4.56 美元</a></b><br>
@@ -463,6 +849,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/Kvaidus">@Kvaidus</a>
 <br><a href="https://x.com/Kvaidus/status/2130626124505845838">原帖</a> · 2026-12-09
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="danveloper-151880"></a>
 <a href="https://x.com/danveloper/status/2131486812103151880"><img src="https://pbs.twimg.com/amplify_video_thumb/2131486779395993601/img/Bxh-Keldw0X8H4Vz.jpg" width="240" alt="Ultra 档位的 16 秒片段"></a><br>
@@ -472,8 +860,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/danveloper">@danveloper</a>
 <br><a href="https://x.com/danveloper/status/2131486812103151880">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="henrik-gombos-490233"></a>
 <a href="https://x.com/henrik_gombos/status/2131496721624490233"><img src="https://pbs.twimg.com/amplify_video_thumb/2131496691803045888/img/KGUXMwQDAkgNLrcY.jpg" width="240" alt="测试旧有限制是否仍然存在"></a><br>
@@ -492,6 +878,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/itssotsot">@itssotsot</a>
 <br><a href="https://x.com/itssotsot/status/2131522632243679437">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="offxaii-816491"></a>
 <a href="https://x.com/offxaii/status/2131523238924816491"><img src="https://pbs.twimg.com/amplify_video_thumb/2131522465348399105/img/0pAmsOG8FF4ehoQN.jpg" width="240" alt="18 分钟一次生成的作品"></a><br>
@@ -501,8 +889,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/offxaii">@offxaii</a>
 <br><a href="https://x.com/offxaii/status/2131523238924816491">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ernest-goe-879981"></a>
 <a href="https://x.com/ernest_goe/status/2131670180069879981"><img src="https://pbs.twimg.com/amplify_video_thumb/2131670092337606656/img/EMql5HgWmh2OpxO1.jpg" width="240" alt="署名 Astra 制作的 90 秒视频"></a><br>
@@ -521,6 +907,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/JohnKlerAI">@JohnKlerAI</a>
 <br><a href="https://x.com/JohnKlerAI/status/2131560099370221710">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kevskgs-073897"></a>
 <a href="https://x.com/kevskgs/status/2131558512107073897"><img src="https://pbs.twimg.com/amplify_video_thumb/2131558281927852032/img/BVn2OVkgaHBkxoh0.jpg" width="240" alt="重做 Claude of Tanks"></a><br>
@@ -530,8 +918,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/kevskgs">@kevskgs</a>
 <br><a href="https://x.com/kevskgs/status/2131558512107073897">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="stargridcompass-935953"></a>
 <a href="https://x.com/Stargridcompass/status/2131722600971935953"><img src="https://pbs.twimg.com/amplify_video_thumb/2131721050555658240/img/h-FU4fQOa12tA6O2.jpg" width="240" alt="95 分钟做成的《时之鹈鹕》"></a><br>
@@ -550,6 +936,17 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/touhaowanpi">@touhaowanpi</a>
 <br><a href="https://x.com/touhaowanpi/status/2131665908372525245">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="mudboat394-890630"></a>
+<a href="https://x.com/mudboat394/status/2134662966561890630"><img src="https://pbs.twimg.com/amplify_video_thumb/2134662839294164992/img/DOotUd4uk846STM7.jpg" width="240" alt="ありえな市：扔出去的球会从背后回来"></a><br>
+<b><a href="https://x.com/mudboat394/status/2134662966561890630">ありえな市：扔出去的球会从背后回来</a></b><br>
+用 GPT-6.3 Astra 在 Codex 里做的ありえな市 / The Impossible Neighborhood。作者写了夏末走在海边的汐见町，以及笔直扔出去、却从背后回来的红球。<br>
+<sub>Ariena City, The Impossible Neighborhood, built with GPT-6.3 Astra in Codex. The author describes walking the seaside town of Shiomi at the end of summer, and a red ball thrown st…</sub><br>
+<a href="https://x.com/mudboat394">@mudboat394</a>
+<br><a href="https://x.com/mudboat394/status/2134662966561890630">原帖</a> · 2026-12-20
+</td>
 <td width="33%" valign="top">
 <a id="ayushkumar82274-487116"></a>
 <a href="https://x.com/AYUSHKUMAR82274/status/2131506682895487116"><img src="https://pbs.twimg.com/amplify_video_thumb/2131506357757157376/img/fKKRwnhDiyRnW2fr.jpg" width="240" alt="机械到电气的 CAD 交接"></a><br>
@@ -559,8 +956,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a>
 <br><a href="https://x.com/AYUSHKUMAR82274/status/2131506682895487116">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rakshit-yadav19-101053"></a>
 <a href="https://x.com/rakshit_yadav19/status/2131495731857101053"><img src="https://pbs.twimg.com/amplify_video_thumb/2131495659228557312/img/v_sJteqo9hZvxYVt.jpg" width="240" alt="一段没有说明的 60 秒视频"></a><br>
@@ -570,6 +965,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/rakshit_yadav19">@rakshit_yadav19</a>
 <br><a href="https://x.com/rakshit_yadav19/status/2131495731857101053">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="wes-walke-151387"></a>
 <a href="https://x.com/wes_walke/status/2131494198415151387"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493547295576064/img/_OIBV0YkqlYZm0B5.jpg" width="240" alt="没有素材做成的 41 秒作品"></a><br>
@@ -588,8 +985,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/defimeron">@defimeron</a>
 <br><a href="https://x.com/defimeron/status/2131890252306391347">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="foxnet2000-880858"></a>
 <a href="https://x.com/foxnet2000/status/2131613138105880858"><img src="https://pbs.twimg.com/amplify_video_thumb/2131613118514257920/img/bB8Iz4jkVEySxW6t.jpg" width="240" alt="手绘过程的延时摄影"></a><br>
@@ -600,6 +995,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <br><a href="https://x.com/foxnet2000/status/2131613138105880858">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>请制作一段视频，完整、正确地按顺序展示手绘这张图片的过程，做成延时摄影视频。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="pradeepxkapoor-312165"></a>
 <a href="https://x.com/pradeepXkapoor/status/2132843474068312165"><img src="https://pbs.twimg.com/amplify_video_thumb/2132842325693054977/img/4b2v04wyg6lA_ozA.jpg" width="240" alt="《The Pixel Explosion》：一组像素设计"></a><br>
@@ -618,8 +1015,26 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/Buildwahab">@Buildwahab</a>
 <br><a href="https://x.com/Buildwahab/status/2133571742325195017">原帖</a> · 2026-12-17
 </td>
+<td width="33%" valign="top">
+<a id="10xrecords-135695"></a>
+<a href="https://x.com/10xrecords/status/2134321413532135695"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134320540768702464/pu/img/WHdX1xmILJ9J9yN6.jpg" width="240" alt="Slow Signal：循环的 3DCG 音乐视频"></a><br>
+<b><a href="https://x.com/10xrecords/status/2134321413532135695">Slow Signal：循环的 3DCG 音乐视频</a></b><br>
+Slow Signal 是作者说用 GPT-6.3 Astra 和 C++ 做的循环 3DCG 音乐视频。<br>
+<sub>Slow Signal is a looping 3DCG music video the author says was made with GPT-6.3 Astra and C++.</sub><br>
+<a href="https://x.com/10xrecords">@10xrecords</a>
+<br><a href="https://x.com/10xrecords/status/2134321413532135695">原帖</a> · 2026-12-19
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a id="swayzmode-161089"></a>
+<a href="https://x.com/swayzmode/status/2134644580243161089"><img src="https://pbs.twimg.com/amplify_video_thumb/2134644223185948672/img/Gcm25DqgvyFPAEXy.jpg" width="240" alt="对着迈克尔·塞勒的激光眼检测"></a><br>
+<b><a href="https://x.com/swayzmode/status/2134644580243161089">对着迈克尔·塞勒的激光眼检测</a></b><br>
+用 GPT-6.3 Astra 做的激光眼检测，对着迈克尔·塞勒。作者说他撑了 12 秒，表就到顶了。<br>
+<sub>A laser-eye detector built in GPT-6.3 Astra and pointed at Michael Saylor. The author says he lasted 12 seconds before the meter maxed out.</sub><br>
+<a href="https://x.com/swayzmode">@swayzmode</a>
+<br><a href="https://x.com/swayzmode/status/2134644580243161089">原帖</a> · 2026-12-20
+</td>
 <td width="33%" valign="top">
 <a id="noda-tech-193760"></a>
 <a href="https://x.com/Noda_Tech/status/2131508799643193760"><img src="https://pbs.twimg.com/amplify_video_thumb/2131508555555745793/img/0HJYIMVkq7wmYIs5.jpg" width="240" alt="一段没有说明的 10 秒测试"></a><br>
@@ -638,6 +1053,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/orbitcat12">@orbitcat12</a>
 <br><a href="https://x.com/orbitcat12/status/2131473249104248907">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rufuszone-643107"></a>
 <a href="https://x.com/Rufuszone/status/2131537833487643107"><img src="https://pbs.twimg.com/amplify_video_thumb/2131537729569628160/img/cHkpA9aDUEJRrbo1.jpg" width="240" alt="有限元分析测试"></a><br>
@@ -647,8 +1064,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/Rufuszone">@Rufuszone</a>
 <br><a href="https://x.com/Rufuszone/status/2131537833487643107">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="web3kyami-434322"></a>
 <a href="https://x.com/Web3Kyami/status/2131500320014434322"><img src="https://pbs.twimg.com/amplify_video_thumb/2131500190381019136/img/Im-4UHhrEIJHjjuE.jpg" width="240" alt="转发的早期 Astra 用法短片"></a><br>
@@ -667,6 +1082,8 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <a href="https://x.com/dabusst">@dabusst</a>
 <br><a href="https://x.com/dabusst/status/2131596475188609338">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lixf888-953614"></a>
 <a href="https://x.com/lixf888/status/2131727568734953614"><img src="https://pbs.twimg.com/amplify_video_thumb/2131727535910346752/img/MYkjYjixle4JPMDS.jpg" width="240" alt="动起来的骑车鹈鹕测试"></a><br>
@@ -677,8 +1094,6 @@ Astra 用 18 分钟做成的可用剪辑软件，耗掉约 20% 的 Plus 5 小时
 <br><a href="https://x.com/lixf888/status/2131727568734953614">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Generate an SVG of a pelican riding a bicycle</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="techikansh-613284"></a>
 <a href="https://x.com/techikansh/status/2131558259089613284"><img src="https://pbs.twimg.com/amplify_video_thumb/2131558085206441984/img/kinOB-zXgS1KIcFj.jpg" width="240" alt="一段没有说明的 48 秒视频"></a><br>
@@ -697,6 +1112,8 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/masamunecode">@masamunecode</a>
 <br><a href="https://x.com/masamunecode/status/2133361277972230436">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="_carletex_-440417"></a>
 <a href="https://x.com/_carletex_/status/2134033079186440417"><img src="https://pbs.twimg.com/media/HZ2bD9kWAAIN5qY.jpg" width="240" alt="和孩子一起编的绘本"></a><br>
@@ -706,8 +1123,6 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/_carletex_">@_carletex_</a>
 <br><a href="https://x.com/_carletex_/status/2134033079186440417">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="allin1828-299469"></a>
 <a href="https://x.com/Allin1828/status/2133899851377299469"><img src="https://pbs.twimg.com/amplify_video_thumb/2133898817607176192/img/FdSufP1gIFHj-7-w.jpg" width="240" alt="HTML 绘制的麒麟"></a><br>
@@ -718,6 +1133,35 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <br><a href="https://x.com/Allin1828/status/2133899851377299469">原帖</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
+<a id="starkhodl-930201"></a>
+<a href="https://x.com/StarkHODL/status/2134373509333930201"><img src="https://pbs.twimg.com/amplify_video_thumb/2134373478979833856/img/E15aQr1VZYKVfQUw.jpg" width="240" alt="Foldimals：纸艺冒险"></a><br>
+<b><a href="https://x.com/StarkHODL/status/2134373509333930201">Foldimals：纸艺冒险</a></b><br>
+在 Remix 里用 GPT-6.3 Astra 做的 Foldimals。作者写了立体书世界、40 关纸艺谜题、折叠操作和动物动作。<br>
+<sub>Foldimals, built in Remix with GPT-6.3 Astra. The author describes a pop-up world, 40 levels of papercraft puzzles, a folding mechanic and animal movement.</sub><br>
+<a href="https://x.com/StarkHODL">@StarkHODL</a>
+<br><a href="https://x.com/StarkHODL/status/2134373509333930201">原帖</a> · 2026-12-19
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="ssss_cryptoman-887771"></a>
+<a href="https://x.com/SSSS_CRYPTOMAN/status/2134447439163887771"><img src="https://pbs.twimg.com/amplify_video_thumb/2134432424042147840/img/GMzia9C4cRp_WZ1L.jpg" width="240" alt="用 Astra 和 Anime Studio 做的动画弹唱"></a><br>
+<b><a href="https://x.com/SSSS_CRYPTOMAN/status/2134447439163887771">用 Astra 和 Anime Studio 做的动画弹唱</a></b><br>
+一段动画弹唱。作者说用 GPT-6.3 Astra 和 Higgsfield Anime Studio 做成。<br>
+<sub>An anime clip of someone singing and playing, which the author says was made with GPT-6.3 Astra and Higgsfield Anime Studio.</sub><br>
+<a href="https://x.com/SSSS_CRYPTOMAN">@SSSS_CRYPTOMAN</a>
+<br><a href="https://x.com/SSSS_CRYPTOMAN/status/2134447439163887771">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="starkhodl-545143"></a>
+<a href="https://x.com/StarkHODL/status/2134645649123545143"><img src="https://pbs.twimg.com/amplify_video_thumb/2134645612935258112/img/NUXyL4tuUXVmwqrx.jpg" width="240" alt="Ice Road Trucker：在冻湖上拉货"></a><br>
+<b><a href="https://x.com/StarkHODL/status/2134645649123545143">Ice Road Trucker：在冻湖上拉货</a></b><br>
+在 Remix 里用 GPT-6.3 Astra 做的 Ice Road Trucker。作者写了在无尽冻湖上拉货、卡车操控和打滑、冰面压力表，以及黄昏时开裂的冰。<br>
+<sub>Ice Road Trucker, built in Remix with GPT-6.3 Astra. The author describes hauling cargo across an endless frozen lake, truck handling and sliding, an ice stress meter, and crackin…</sub><br>
+<a href="https://x.com/StarkHODL">@StarkHODL</a>
+<br><a href="https://x.com/StarkHODL/status/2134645649123545143">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
 <a id="ayushkumar82274-916087"></a>
 <a href="https://x.com/AYUSHKUMAR82274/status/2131505031228916087"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504136176992256/img/bQKxkvX0hdu4yYRr.jpg" width="240" alt="一段没有说明的 73 秒视频"></a><br>
 <b><a href="https://x.com/AYUSHKUMAR82274/status/2131505031228916087">一段没有说明的 73 秒视频</a></b><br>
@@ -726,377 +1170,7 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a>
 <br><a href="https://x.com/AYUSHKUMAR82274/status/2131505031228916087">原帖</a> · 2026-12-11
 </td>
-<td width="33%" valign="top">
-<a id="staley-leo-082400"></a>
-<a href="https://x.com/staley_leo/status/2131522675982082400"><img src="https://pbs.twimg.com/amplify_video_thumb/2131522493659914240/img/uQbamPuOjKS9r0mY.jpg" width="240" alt="一段没有说明的 2.5 分钟视频"></a><br>
-<b><a href="https://x.com/staley_leo/status/2131522675982082400">一段没有说明的 2.5 分钟视频</a></b><br>
-一段 153 秒的视频，帖子只是感叹，没说内容。<br>
-<sub>A 153-second video made with GPT-6.3 Astra; the post is a reaction and doesn't say what it shows.</sub><br>
-<a href="https://x.com/staley_leo">@staley_leo</a>
-<br><a href="https://x.com/staley_leo/status/2131522675982082400">原帖</a> · 2026-12-11
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="shangdu2005-377781"></a>
-<a href="https://x.com/shangdu2005/status/2131577279650377781"><img src="https://pbs.twimg.com/amplify_video_thumb/2131575645239123968/img/b-Swz2ZWjFSeFf7C.jpg" width="240" alt="几分钟生成的短片"></a><br>
-<b><a href="https://x.com/shangdu2005/status/2131577279650377781">几分钟生成的短片</a></b><br>
-一段 32 秒的视频，作者说几分钟就生成了；帖子没说内容。<br>
-<sub>A 32-second video that the author says was generated in a few minutes; the post doesn't say what it shows.</sub><br>
-<a href="https://x.com/shangdu2005">@shangdu2005</a>
-<br><a href="https://x.com/shangdu2005/status/2131577279650377781">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="dilemma017-578880"></a>
-<a href="https://x.com/dilemma017/status/2133239845623578880"><img src="https://pbs.twimg.com/amplify_video_thumb/2132080010051592193/img/L7yInD0ODkgjsuWe.jpg" width="240" alt="会呼吸的圣诞音乐盒，第 4 天"></a><br>
-<b><a href="https://x.com/dilemma017/status/2133239845623578880">会呼吸的圣诞音乐盒，第 4 天</a></b><br>
-圣诞音乐盒系列第 4 天：用 GPT 6.3 Astra 做的小簧管风琴，带风箱，四只鸟轮流鸣叫。<br>
-<sub>Day 4 of a Christmas music box: a tiny pipe organ built with GPT-6.3 Astra, with bellows and four calling birds that take turns.</sub><br>
-<a href="https://x.com/dilemma017">@dilemma017</a>
-<br><a href="https://x.com/dilemma017/status/2133239845623578880">原帖</a> · 2026-12-17
-</td>
-<td width="33%" valign="top">
-<a id="xie-dl-860880"></a>
-<a href="https://x.com/xie_Dl/status/2130215202381860880"><img src="https://pbs.twimg.com/amplify_video_thumb/2130196563733663744/img/ZeCTEPfW-2gKOg33.jpg" width="240" alt="一段没有说明的 49 秒视频"></a><br>
-<b><a href="https://x.com/xie_Dl/status/2130215202381860880">一段没有说明的 49 秒视频</a></b><br>
-一段 49 秒的视频，作者只说效果不错，没说明内容。<br>
-<sub>A 49-second video made with GPT-6.3 Astra; the author only says it looks strong and doesn't say what it shows.</sub><br>
-<a href="https://x.com/xie_Dl">@xie_Dl</a>
-<br><a href="https://x.com/xie_Dl/status/2130215202381860880">原帖</a> · 2026-12-08
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="arianitg99-289298"></a>
-<a href="https://x.com/arianitg99/status/2131526702979289298"><img src="https://pbs.twimg.com/amplify_video_thumb/2131524476298743809/img/AYe1403bUTtCwGsv.jpg" width="240" alt="结构工程应用"></a><br>
-<b><a href="https://x.com/arianitg99/status/2131526702979289298">结构工程应用</a></b><br>
-一段 63 秒的视频，把模型用于结构工程；帖子没有更多说明。<br>
-<sub>A 63-second clip applying the model to structural engineering; the post gives no more detail.</sub><br>
-<a href="https://x.com/arianitg99">@arianitg99</a>
-<br><a href="https://x.com/arianitg99/status/2131526702979289298">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="ayushkumar82274-879099"></a>
-<a href="https://x.com/AYUSHKUMAR82274/status/2131513207470879099"><img src="https://pbs.twimg.com/amplify_video_thumb/2131512994203066368/img/mfeTImJnI78roH22.jpg" width="240" alt="一段没有说明的 88 秒视频"></a><br>
-<b><a href="https://x.com/AYUSHKUMAR82274/status/2131513207470879099">一段没有说明的 88 秒视频</a></b><br>
-一段 88 秒的视频，帖子只是感叹，没说内容。<br>
-<sub>An 88-second video made with GPT-6.3 Astra; the post is a reaction and doesn't say what it shows.</sub><br>
-<a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a>
-<br><a href="https://x.com/AYUSHKUMAR82274/status/2131513207470879099">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="chrishardman-901881"></a>
-<a href="https://x.com/chrishardman/status/2131500644678901881"><img src="https://pbs.twimg.com/amplify_video_thumb/2131500584167780352/img/kbHTj_nMQzTRb3uo.jpg" width="240" alt="一段没有说明的 35 秒视频"></a><br>
-<b><a href="https://x.com/chrishardman/status/2131500644678901881">一段没有说明的 35 秒视频</a></b><br>
-一段 35 秒的视频，作者用 Astra 试做；帖子没说内容。<br>
-<sub>A 35-second video the author tried with Astra; the post doesn't say what it shows.</sub><br>
-<a href="https://x.com/chrishardman">@chrishardman</a>
-<br><a href="https://x.com/chrishardman/status/2131500644678901881">原帖</a> · 2026-12-11
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="emptiset-297738"></a>
-<a href="https://x.com/emptiset/status/2131478946982297738"><img src="https://pbs.twimg.com/amplify_video_thumb/2131477918060871680/img/pC9XZ1gCUSvfuiGK.jpg" width="240" alt="在 Max 档跑鹈鹕测试"></a><br>
-<b><a href="https://x.com/emptiset/status/2131478946982297738">在 Max 档跑鹈鹕测试</a></b><br>
-作者照例跑了一次鹈鹕测试，Max 档用时 13 分 31 秒；作者认为风格比之前的版本好很多，视频 13 秒。<br>
-<sub>The author's usual pelican test, run on Max in 13 min 31 s; they say the style is much better than earlier versions. A 13-second clip.</sub><br>
-<a href="https://x.com/emptiset">@emptiset</a>
-<br><a href="https://x.com/emptiset/status/2131478946982297738">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="geongeorgek-252006"></a>
-<a href="https://x.com/geongeorgek/status/2131497029671252006"><img src="https://pbs.twimg.com/amplify_video_thumb/2131496882392506368/img/KKTP3YHBq4a3l6Pe.jpg" width="240" alt="几分钟做成的 20 秒片段"></a><br>
-<b><a href="https://x.com/geongeorgek/status/2131497029671252006">几分钟做成的 20 秒片段</a></b><br>
-一段 20 秒的视频，作者说只用了几分钟；帖子没说内容。<br>
-<sub>A 20-second video that the author says took a couple of minutes; the post doesn't say what it shows.</sub><br>
-<a href="https://x.com/geongeorgek">@geongeorgek</a>
-<br><a href="https://x.com/geongeorgek/status/2131497029671252006">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="ikura-no-oyaji-996038"></a>
-<a href="https://x.com/ikura_no_oyaji/status/2131530014520996038"><img src="https://pbs.twimg.com/amplify_video_thumb/2131529993863958529/img/410D5j81maiOP482.jpg" width="240" alt="皮塔哥拉装置式的连锁机关"></a><br>
-<b><a href="https://x.com/ikura_no_oyaji/status/2131530014520996038">皮塔哥拉装置式的连锁机关</a></b><br>
-一段 36 秒的视频，展示一套皮塔哥拉装置式的连锁机关，作者做得很开心；帖子没说制作方式。<br>
-<sub>A 36-second clip of a Rube Goldberg-style chain machine that the author enjoyed making; the post doesn't say how it was built.</sub><br>
-<a href="https://x.com/ikura_no_oyaji">@ikura_no_oyaji</a>
-<br><a href="https://x.com/ikura_no_oyaji/status/2131530014520996038">原帖</a> · 2026-12-11
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="michaelzsguo-926866"></a>
-<a href="https://x.com/Michaelzsguo/status/2131511342242926866"><img src="https://pbs.twimg.com/amplify_video_thumb/2131499797244682240/img/3p1iv7GnRj_1HxgM.jpg" width="240" alt="用沙画讲述美国 250 年历史"></a><br>
-<b><a href="https://x.com/Michaelzsguo/status/2131511342242926866">用沙画讲述美国 250 年历史</a></b><br>
-一段 2 分钟的沙画作品，讲述美国 250 年历史，完全由代码生成，没用 Blender、Three.js 或图像模型。<br>
-<sub>A 2-minute sand-art piece on 250 years of American history, made entirely in code, with no Blender, Three.js or image model.</sub><br>
-<a href="https://x.com/Michaelzsguo">@Michaelzsguo</a>
-<br><a href="https://x.com/Michaelzsguo/status/2131511342242926866">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="mottyshanu-331884"></a>
-<a href="https://x.com/MottyShanu/status/2131494697273331884"><img src="https://pbs.twimg.com/amplify_video_thumb/2131494654051049472/img/vsiLixLFPPRht7os.jpg" width="240" alt="发布当天有人做的 60 秒片段"></a><br>
-<b><a href="https://x.com/MottyShanu/status/2131494697273331884">发布当天有人做的 60 秒片段</a></b><br>
-一段 60 秒的视频，由他人用模型制作；分享者没说内容。<br>
-<sub>A 60-second video that someone else made with the model; the sharer doesn't say what it shows.</sub><br>
-<a href="https://x.com/MottyShanu">@MottyShanu</a>
-<br><a href="https://x.com/MottyShanu/status/2131494697273331884">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="kale243222-515770"></a>
-<a href="https://x.com/kale243222/status/2131559546753515770"><img src="https://pbs.twimg.com/amplify_video_thumb/2131559455930396672/img/0RP81IEvhC7cnNEr.jpg" width="240" alt="纯代码的鹈鹕测试"></a><br>
-<b><a href="https://x.com/kale243222/status/2131559546753515770">纯代码的鹈鹕测试</a></b><br>
-一段 16 秒的鹈鹕测试，作者说是纯代码生成。<br>
-<sub>A 16-second pelican test the author says was made in pure code.</sub><br>
-<a href="https://x.com/kale243222">@kale243222</a>
-<br><a href="https://x.com/kale243222/status/2131559546753515770">原帖</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="ssss-cryptoman-524721"></a>
-<a href="https://x.com/SSSS_CRYPTOMAN/status/2131550151957524721"><img src="https://pbs.twimg.com/amplify_video_thumb/2131549208415223808/img/v4q2uM7h5pcVyw4m.jpg" width="240" alt="用代码画出的达芬奇风格素描延时"></a><br>
-<b><a href="https://x.com/SSSS_CRYPTOMAN/status/2131550151957524721">用代码画出的达芬奇风格素描延时</a></b><br>
-一段 90 秒的达芬奇风格素描延时；模型让笔尖同步 9523 笔轨迹并加上纸面摩擦声，整个绘制过程由代码还原，不是实拍。<br>
-<sub>A 90-second timelapse of a Leonardo da Vinci-style sketch; the model synced the pen to 9,523 strokes and added paper sound, recreating the drawing in code rather than filming it.</sub><br>
-<a href="https://x.com/SSSS_CRYPTOMAN">@SSSS_CRYPTOMAN</a>
-<br><a href="https://x.com/SSSS_CRYPTOMAN/status/2131550151957524721">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="1nhkjltx-679121"></a>
-<a href="https://x.com/1nhkjltx/status/2129545484318679121"><img src="https://pbs.twimg.com/amplify_video_thumb/2129484018211233792/img/ovKkZkqV0xe6Gw-B.jpg" width="240" alt="据称出自 Astra 的测试片段"></a><br>
-<b><a href="https://x.com/1nhkjltx/status/2129545484318679121">据称出自 Astra 的测试片段</a></b><br>
-一段由他人制作的 10 秒片段；分享者只说这两天 X 上出现了疑似 GPT-6.3 Astra 的测试作品。<br>
-<sub>A 10-second clip someone else made; the sharer only says suspected GPT-6.3 Astra test works have been appearing on X.</sub><br>
-<a href="https://x.com/1nhkjltx">@1nhkjltx</a>
-<br><a href="https://x.com/1nhkjltx/status/2129545484318679121">原帖</a> · 2026-12-06
-</td>
-<td width="33%" valign="top">
-<a id="hoshimori-dev-295812"></a>
-<a href="https://x.com/hoshimori_dev/status/2130392685190295812"><img src="https://pbs.twimg.com/amplify_video_thumb/2130391315183800320/img/RCGirPiVmFmNxrsK.jpg" width="240" alt="一次生成的片段和发布预测"></a><br>
-<b><a href="https://x.com/hoshimori_dev/status/2130392685190295812">一次生成的片段和发布预测</a></b><br>
-一段 10 秒的一次生成片段；帖子主要在预测 Astra 周四发布，没描述片段内容。<br>
-<sub>A 10-second one-shot clip; the post is mainly a prediction that Astra launches on Thursday and doesn't describe the clip.</sub><br>
-<a href="https://x.com/hoshimori_dev">@hoshimori_dev</a>
-<br><a href="https://x.com/hoshimori_dev/status/2130392685190295812">原帖</a> · 2026-12-08
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="abhay-768672"></a>
-<a href="https://x.com/abhay/status/2131510367121768672"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510076901126144/img/6g84MFwK9xH5FJjz.jpg" width="240" alt="两个新手提示词做的 90 秒作品"></a><br>
-<b><a href="https://x.com/abhay/status/2131510367121768672">两个新手提示词做的 90 秒作品</a></b><br>
-一段 90 秒的作品，作者说来自两个新手提示词；帖子没说内容。<br>
-<sub>A 90-second piece the author says came from two novice prompts; the post doesn't say what it shows.</sub><br>
-<a href="https://x.com/abhay">@abhay</a>
-<br><a href="https://x.com/abhay/status/2131510367121768672">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="jpn-eagle-590437"></a>
-<a href="https://x.com/jpn_eagle/status/2131527924138590437"><img src="https://pbs.twimg.com/amplify_video_thumb/2131527856434110464/img/lXenhnEOA3t4GfIk.jpg" width="240" alt="INMU KING 舞蹈解说"></a><br>
-<b><a href="https://x.com/jpn_eagle/status/2131527924138590437">INMU KING 舞蹈解说</a></b><br>
-一段 24 秒的视频，模型讲解 INMU KING 的舞蹈；帖子没有更多说明。<br>
-<sub>A 24-second clip in which the model explains the dance of INMU KING; the post gives no more detail.</sub><br>
-<a href="https://x.com/jpn_eagle">@jpn_eagle</a>
-<br><a href="https://x.com/jpn_eagle/status/2131527924138590437">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="lhahaw-978163"></a>
-<a href="https://x.com/lhahaw/status/2131504509641978163"><img src="https://pbs.twimg.com/amplify_video_thumb/2131503757364166656/img/3GGLivqGrLjHKeFm.jpg" width="240" alt="Max 档位 10 分钟的 20 秒作品"></a><br>
-<b><a href="https://x.com/lhahaw/status/2131504509641978163">Max 档位 10 分钟的 20 秒作品</a></b><br>
-一段 20 秒的作品，作者说 Max 档位不加速跑了 10 分 34 秒，用了 Plus 五小时额度的不到 20%；帖子没说内容。<br>
-<sub>A 20-second piece the author says ran on Max without speed-up for 10 min 34 s and used under 20% of the Plus 5-hour quota; the post doesn't say what it shows.</sub><br>
-<a href="https://x.com/lhahaw">@lhahaw</a>
-<br><a href="https://x.com/lhahaw/status/2131504509641978163">原帖</a> · 2026-12-11
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="ogkaim-511946"></a>
-<a href="https://x.com/OGKAIM/status/2131492772729511946"><img src="https://pbs.twimg.com/amplify_video_thumb/2131490175687766016/img/BApnajhJ1gOPknwt.jpg" width="240" alt="Plus 上 Extra High 跑 28 分钟"></a><br>
-<b><a href="https://x.com/OGKAIM/status/2131492772729511946">Plus 上 Extra High 跑 28 分钟</a></b><br>
-一段 10 秒的视频；作者说 Extra High 推理在 Plus 套餐上跑了 28 分钟，约用掉五小时额度的 20%。<br>
-<sub>A 10-second clip; the author says Extra High reasoning ran 28 minutes on the Plus plan and used about 20% of the 5-hour quota.</sub><br>
-<a href="https://x.com/OGKAIM">@OGKAIM</a>
-<br><a href="https://x.com/OGKAIM/status/2131492772729511946">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="rufuszone-123545"></a>
-<a href="https://x.com/Rufuszone/status/2131527035206123545"><img src="https://pbs.twimg.com/amplify_video_thumb/2131526735145385984/img/V_32WR02YE7nWq4r.jpg" width="240" alt="Medium 档位的纯代码测试"></a><br>
-<b><a href="https://x.com/Rufuszone/status/2131527035206123545">Medium 档位的纯代码测试</a></b><br>
-一段两分钟的成果，Medium 档位下纯代码生成；作者说模型速度很快。<br>
-<sub>A two-minute result generated purely from code at Medium effort; the author says the model was very fast.</sub><br>
-<a href="https://x.com/Rufuszone">@Rufuszone</a>
-<br><a href="https://x.com/Rufuszone/status/2131527035206123545">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="soyukke-game-734874"></a>
-<a href="https://x.com/soyukke_game/status/2131505854419734874"><img src="https://pbs.twimg.com/amplify_video_thumb/2131505725017133056/img/CwpjRjumA-RdIHl4.jpg" width="240" alt="作者觉得被提示词限制的 xhigh 作品"></a><br>
-<b><a href="https://x.com/soyukke_game/status/2131505854419734874">作者觉得被提示词限制的 xhigh 作品</a></b><br>
-一段 24 秒的作品，用 xhigh 档位；作者觉得被提示词限制，本可以更有表现力。<br>
-<sub>A 24-second piece on xhigh; the author feels it is held back by the prompt and could be more expressive.</sub><br>
-<a href="https://x.com/soyukke_game">@soyukke_game</a>
-<br><a href="https://x.com/soyukke_game/status/2131505854419734874">原帖</a> · 2026-12-11
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="holytrinity-595354"></a>
-<a href="https://x.com/holytrinity/status/2131564161683595354"><img src="https://pbs.twimg.com/amplify_video_thumb/2131564033211772928/img/R8mxeeScVRTqZixl.jpg" width="240" alt="肯尼迪遇刺的脑舞重现"></a><br>
-<b><a href="https://x.com/holytrinity/status/2131564161683595354">肯尼迪遇刺的脑舞重现</a></b><br>
-一段 119 秒的作品，以脑舞形式重现肯尼迪遇刺，略去致命伤；帖子没说制作方式。<br>
-<sub>A 119-second braindance-style piece on the JFK assassination, with the fatal injury left out; the post says nothing about how it was made.</sub><br>
-<a href="https://x.com/holytrinity">@holytrinity</a>
-<br><a href="https://x.com/holytrinity/status/2131564161683595354">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="michaelzsguo-906293"></a>
-<a href="https://x.com/Michaelzsguo/status/2131553749780906293"><img src="https://pbs.twimg.com/amplify_video_thumb/2131553657560715264/img/FprStGzwhTG3e0Dt.jpg" width="240" alt="用沙画讲述美国 250 年历史"></a><br>
-<b><a href="https://x.com/Michaelzsguo/status/2131553749780906293">用沙画讲述美国 250 年历史</a></b><br>
-一段 2 分钟的沙画作品，讲述美国 250 年历史，由一小段提示词完全用代码生成，没用 Blender、Three.js 或图像模型。<br>
-<sub>A 2-minute sand-art piece on 250 years of American history, made fully in code from a short prompt, without Blender, Three.js or image models.</sub><br>
-<a href="https://x.com/Michaelzsguo">@Michaelzsguo</a>
-<br><a href="https://x.com/Michaelzsguo/status/2131553749780906293">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="zhaorj99-197570"></a>
-<a href="https://x.com/zhaorj99/status/2133662069929197570"><img src="https://pbs.twimg.com/amplify_video_thumb/2133661221488570368/img/z0LWElU7upiEcOwY.jpg" width="240" alt="risograph 风格的圣诞作品"></a><br>
-<b><a href="https://x.com/zhaorj99/status/2133662069929197570">risograph 风格的圣诞作品</a></b><br>
-一件圣诞主题的创意编程作品，探索 risograph 印刷、半调网点和油墨错位效果，用 Codex 中的 GPT-6.3 Astra 创作。<br>
-<sub>A Christmas creative-coding piece exploring risograph printing, halftone dots and ink misregistration, created with GPT-6.3 Astra in Codex.</sub><br>
-<a href="https://x.com/zhaorj99">@zhaorj99</a>
-<br><a href="https://x.com/zhaorj99/status/2133662069929197570">原帖</a> · 2026-12-17
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="wzzzynk-203163"></a>
-<a href="https://x.com/wzzzynk/status/2129269136480203163"><img src="https://pbs.twimg.com/amplify_video_thumb/2129268494009237504/img/9K8FRr_3kEs3DLFR.jpg" width="240" alt="灰度测试的 5 秒片段"></a><br>
-<b><a href="https://x.com/wzzzynk/status/2129269136480203163">灰度测试的 5 秒片段</a></b><br>
-一段 5 秒的视频，来自作者灰度测试到的 Astra；帖子没说内容。<br>
-<sub>A 5-second clip from the author's gray-test access to Astra; the post doesn't say what it shows.</sub><br>
-<a href="https://x.com/wzzzynk">@wzzzynk</a>
-<br><a href="https://x.com/wzzzynk/status/2129269136480203163">原帖</a> · 2026-12-05
-</td>
-<td width="33%" valign="top">
-<a id="ddgx28-544121"></a>
-<a href="https://x.com/DDGX28/status/2131519452709544121"><img src="https://pbs.twimg.com/amplify_video_thumb/2131517784672661504/img/SyR4n864UKhioGRl.jpg" width="240" alt="14 分钟做成的 61 秒作品"></a><br>
-<b><a href="https://x.com/DDGX28/status/2131519452709544121">14 分钟做成的 61 秒作品</a></b><br>
-一段 61 秒的作品，作者说用高强度思考做了 14 分钟；帖子没说内容。<br>
-<sub>A 61-second piece made at high effort in 14 minutes, the author says; the post doesn't say what it shows.</sub><br>
-<a href="https://x.com/DDGX28">@DDGX28</a>
-<br><a href="https://x.com/DDGX28/status/2131519452709544121">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="eichiyorozu-106533"></a>
-<a href="https://x.com/eichiyorozu/status/2133224311012106533"><img src="https://pbs.twimg.com/amplify_video_thumb/2133223884870799360/img/K_nOFkuHaYZCXJT6.jpg" width="240" alt="从 1 到 2,048 个声波合成的《铃儿响叮当》"></a><br>
-<b><a href="https://x.com/eichiyorozu/status/2133224311012106533">从 1 到 2,048 个声波合成的《铃儿响叮当》</a></b><br>
-一件圣诞作品，声波从一声蜂鸣逐步叠加，直到人声唱出《铃儿响叮当》，用 GPT-6.3 Astra 创作。<br>
-<sub>A Christmas piece in which sound waves gradually combine, from a single beep to a voice singing Jingle Bells, created with GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/eichiyorozu">@eichiyorozu</a>
-<br><a href="https://x.com/eichiyorozu/status/2133224311012106533">原帖</a> · 2026-12-16
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="hudashuaige1-610987"></a>
-<a href="https://x.com/hudashuaige1/status/2133348031743610987"><img src="https://pbs.twimg.com/amplify_video_thumb/2133347917390135296/img/hx7GFInruhJ2G1K2.jpg" width="240" alt="在浏览器里实时渲染的直播重构"></a><br>
-<b><a href="https://x.com/hudashuaige1/status/2133348031743610987">在浏览器里实时渲染的直播重构</a></b><br>
-一段用 GPT-6.3 Astra 重构的短片，内容是 poteto 和 trq212 教 xQc 用 AI 做游戏的直播，在浏览器里实时渲染。作者说观看时可以接管摄像机。<br>
-<sub>A short that rebuilds a livestream where poteto and trq212 taught xQc to make a game with AI, rendered in the browser with GPT-6.3 Astra. The author says viewers can take over the…</sub><br>
-<a href="https://x.com/hudashuaige1">@hudashuaige1</a>
-<br><a href="https://x.com/hudashuaige1/status/2133348031743610987">原帖</a> · 2026-12-17
-</td>
-<td width="33%" valign="top">
-<a id="aiislove666-315953"></a>
-<a href="https://x.com/aiislove666/status/2131488610218315953"><img src="https://pbs.twimg.com/amplify_video_thumb/2131488518681866240/img/vCHyPFDnH9iAIytr.jpg" width="240" alt="只用 5% 额度的鹈鹕"></a><br>
-<b><a href="https://x.com/aiislove666/status/2131488610218315953">只用 5% 额度的鹈鹕</a></b><br>
-一段 6 秒的鹈鹕视频；作者说只用了 Plus 套餐五小时额度的 5%。<br>
-<sub>A 6-second pelican clip; the author says it used 5% of the Plus plan's 5-hour limit.</sub><br>
-<a href="https://x.com/aiislove666">@aiislove666</a>
-<br><a href="https://x.com/aiislove666/status/2131488610218315953">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="jasonmichalas-738328"></a>
-<a href="https://x.com/JasonMichalas/status/2131546462626738328"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546395916021760/img/0Eay3D0uG4U5s-a0.jpg" width="240" alt="一段没有说明的 30 秒视频"></a><br>
-<b><a href="https://x.com/JasonMichalas/status/2131546462626738328">一段没有说明的 30 秒视频</a></b><br>
-一段 30 秒的视频，回复他人时分享，称是 GPT 6.3 Astra 做的；帖子没说内容。<br>
-<sub>A 30-second video shared as made by GPT 6.3 Astra, in reply to another account; the post doesn't say what it shows.</sub><br>
-<a href="https://x.com/JasonMichalas">@JasonMichalas</a>
-<br><a href="https://x.com/JasonMichalas/status/2131546462626738328">原帖</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="evmlord-159928"></a>
-<a href="https://x.com/EVMlord/status/2133163837696159928"><img src="https://pbs.twimg.com/amplify_video_thumb/2133163700110450689/img/6mb0f65y7jMPfAH-.jpg" width="240" alt="用 Three.js 和 TSL 在 WebGPU 上渲染的浏览器场景"></a><br>
-<b><a href="https://x.com/EVMlord/status/2133163837696159928">用 Three.js 和 TSL 在 WebGPU 上渲染的浏览器场景</a></b><br>
-用 GPT-6.3 Astra 结合 Three.js 和 TSL 做的场景，作者说在浏览器里用 WebGPU 渲染，没有使用 3D 引擎。<br>
-<sub>A scene made with GPT-6.3 Astra using Three.js and TSL, which the author says was rendered in the browser with WebGPU and no 3D engine.</sub><br>
-<a href="https://x.com/EVMlord">@EVMlord</a>
-<br><a href="https://x.com/EVMlord/status/2133163837696159928">原帖</a> · 2026-12-16
-</td>
-<td width="33%" valign="top">
-<a id="heynnnancylab-556327"></a>
-<a href="https://x.com/Heynnnancylab/status/2132972218334556327"><img src="https://pbs.twimg.com/amplify_video_thumb/2132715529861529600/img/KoVTivm_IKxRVHWD.jpg" width="240" alt="《牡丹亭》2/3：旋转舞台上的三道门"></a><br>
-<b><a href="https://x.com/Heynnnancylab/status/2132972218334556327">《牡丹亭》2/3：旋转舞台上的三道门</a></b><br>
-《牡丹亭》系列第 2/3 段：一个旋转舞台上的三道门，用 GPT-6.3 Astra 生成。<br>
-<sub>Part 2 of 3 of The Peony Pavilion: three gates on one rotating stage, generated with GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/Heynnnancylab">@Heynnnancylab</a>
-<br><a href="https://x.com/Heynnnancylab/status/2132972218334556327">原帖</a> · 2026-12-16
-</td>
-<td width="33%" valign="top">
-<a id="blisskgh1om-358720"></a>
-<a href="https://x.com/Blisskgh1om/status/2133414257291358720"><img src="https://pbs.twimg.com/amplify_video_thumb/2133405731747745792/img/LhuycF25rU7WI6O1.jpg" width="240" alt="用代码讲述珠穆朗玛峰的故事"></a><br>
-<b><a href="https://x.com/Blisskgh1om/status/2133414257291358720">用代码讲述珠穆朗玛峰的故事</a></b><br>
-一段 71.5 秒的影片，讲述珠穆朗玛峰 4.6 亿年的历史，从远古海洋到最高峰，用 GPT-6.3 Astra 完全通过代码制作。<br>
-<sub>A 71.5-second film telling 460 million years of Mount Everest, from an ancient ocean to the summit, built entirely through code with GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/Blisskgh1om">@Blisskgh1om</a>
-<br><a href="https://x.com/Blisskgh1om/status/2133414257291358720">原帖</a> · 2026-12-17
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="oliviermichon-909287"></a>
-<a href="https://x.com/oliviermichon/status/2133666786226909287"><img src="https://pbs.twimg.com/amplify_video_thumb/2133665711566303232/img/StnqzLqC0Xl7wm0h.jpg" width="240" alt="一万多个开源堆叠像素素材"></a><br>
-<b><a href="https://x.com/oliviermichon/status/2133666786226909287">一万多个开源堆叠像素素材</a></b><br>
-一套开源的一万多个堆叠像素素材，并附带制作更多素材的 skills，用 Nano Banana 3 和 Astra 6.3 制作。<br>
-<sub>An open-source set of more than 10,000 stacked pixel assets plus skills to make more, made with Nano Banana 3 and Astra 6.3.</sub><br>
-<a href="https://x.com/oliviermichon">@oliviermichon</a>
-<br><a href="https://x.com/oliviermichon/status/2133666786226909287">原帖</a> · 2026-12-17
-</td>
-<td width="33%" valign="top">
-<a id="wentaopeng1-397947"></a>
-<a href="https://x.com/WenTaoPeng1/status/2133669447487397947"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133669435881738241/pu/img/J_i694IJ_iYlaofm.jpg" width="240" alt="画一条鱼让它游起来"></a><br>
-<b><a href="https://x.com/WenTaoPeng1/status/2133669447487397947">画一条鱼让它游起来</a></b><br>
-一个用 GPT-6.3 Astra 做的小玩具：在小显示器上画一条鱼，放进键盘旁的玻璃鱼缸，它就会游动，蝴蝶也可以。<br>
-<sub>A GPT-6.3 Astra toy where you sketch a fish on a small monitor, place it in a glass tank beside the keyboard, and it swims; butterflies work too.</sub><br>
-<a href="https://x.com/WenTaoPeng1">@WenTaoPeng1</a>
-<br><a href="https://x.com/WenTaoPeng1/status/2133669447487397947">原帖</a> · 2026-12-17
-</td>
-<td width="33%" valign="top">
-<a id="xichoyng1-252508"></a>
-<a href="https://x.com/xichoyng1/status/2133348751683252508"><img src="https://pbs.twimg.com/amplify_video_thumb/2133348704698748928/img/0YxRoxJbizd8EDbu.jpg" width="240" alt="On Rotation 001：黑胶可视化"></a><br>
-<b><a href="https://x.com/xichoyng1/status/2133348751683252508">On Rotation 001：黑胶可视化</a></b><br>
-为 Don Toliver 做的实验性黑胶可视化，用 GPT-6.3 Astra 制作。视觉作者署名为 Mournb1ade。<br>
-<sub>An experimental vinyl visualizer for Don Toliver, made with GPT-6.3 Astra. Visuals by Mournb1ade.</sub><br>
-<a href="https://x.com/xichoyng1">@xichoyng1</a>
-<br><a href="https://x.com/xichoyng1/status/2133348751683252508">原帖</a> · 2026-12-17
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="wentaopeng1-635659"></a>
-<a href="https://x.com/WenTaoPeng1/status/2133789570986635659"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133789556126191616/pu/img/w0lxxUWLYkNQMX30.jpg" width="240" alt="互动元素周期表"></a><br>
-<b><a href="https://x.com/WenTaoPeng1/status/2133789570986635659">互动元素周期表</a></b><br>
-一个用 GPT-6.3 Astra 制作并发布在 Kiwoo 上的互动元素周期表，可以取出元素、查看原子内部、加热样品直到熔化和沸腾。<br>
-<sub>An interactive periodic table built with GPT-6.3 Astra and published on Kiwoo, where you pull out an element, look inside its atom, and heat a sample until it melts and boils.</sub><br>
-<a href="https://x.com/WenTaoPeng1">@WenTaoPeng1</a>
-<br><a href="https://x.com/WenTaoPeng1/status/2133789570986635659">原帖</a> · <a href="https://kiwoo.ai/play">演示</a> · 2026-12-18
-</td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>
 
-[上一页](creative-coding-3.zh-CN.md) · 4 / 4 · [English](creative-coding-4.md)
+[上一页](creative-coding-3.zh-CN.md) · 4 / 5 · [下一页](creative-coding-5.zh-CN.md) · [English](creative-coding-4.md)

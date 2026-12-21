@@ -4,12 +4,60 @@
 
 The same task across more than one model.
 
-400 works. This page shows 120.
+418 works. This page shows 120.
 
 [Previous](comparisons.md) · 2 / 4 · [Next](comparisons-3.md) · [简体中文](comparisons-2.zh-CN.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="codezilla-207399"></a>
+<a href="https://x.com/codezilla_/status/2131573945518207399"><img src="https://pbs.twimg.com/amplify_video_thumb/2131573236261351424/img/6iASCM7g8sf2Rle-.jpg" width="240" alt="A how-planes-fly video, redone with Astra"></a><br>
+<b><a href="https://x.com/codezilla_/status/2131573945518207399">A how-planes-fly video, redone with Astra</a></b><br>
+The author remade a video explaining to their son how planes fly, earlier made with Opus 5.5, using Astra; a 178-second clip, and they saw no big difference.<br>
+<sub>作者用 Astra 重做了此前用 Opus 5.5 为儿子讲解飞机原理的视频，视频 178 秒；他觉得差别不大。</sub><br>
+<a href="https://x.com/codezilla_">@codezilla_</a>
+<br><a href="https://x.com/codezilla_/status/2131573945518207399">Post</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="x-2129398917817381027"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/VeknQAQ/status/2129398917817381027">Satellite torn into a planetary ring — GPT-6.3 Astra vs GPT-6.2 Astra, MiniMax M4 and Neon</a></b><br>
+A demanding prompt to simulate in pure code a satellite being torn apart by a planet's gravity and its debris forming a ring, with music and sound effects also generated in code;…<br>
+<sub>一道高难提示词：纯代码模拟卫星被行星引力撕碎、碎片逐渐形成星环的全过程，配乐和音效也要代码生成；分别用 MiniMax M4、GPT-6.2 Astra、GPT-6.3 Astra 和谷歌 Neon 跑了一遍</sub><br>
+<a href="https://x.com/VeknQAQ">@VeknQAQ</a>
+<br><a href="https://x.com/VeknQAQ/status/2129398917817381027">Post</a>
+</td>
+<td width="33%" valign="top">
+<a id="0xmfox-504075"></a>
+<a href="https://x.com/0xMfox/status/2133994651065504075"><img src="https://pbs.twimg.com/amplify_video_thumb/2133994575790321664/img/tdoUdPgruEA3p9uq.jpg" width="240" alt="Four AIs run a lemonade stand"></a><br>
+<b><a href="https://x.com/0xMfox/status/2133994651065504075">Four AIs run a lemonade stand</a></b><br>
+A simulated street where GPT-6.3 Astra, Claude Fable 5.2, Grok 4.7 and Gemini 4 Neon each get $20 and one hot day to run a lemonade stand, with Astra earning by renting folding ch…<br>
+<sub>一个模拟街道，GPT-6.3 Astra、Claude Fable 5.2、Grok 4.7 和 Gemini 4 Neon 各拿 20 美元，在一个炎热的日子经营柠檬水摊；Astra 没有卖出一杯，而是靠出租折叠椅赚钱。</sub><br>
+<a href="https://x.com/0xMfox">@0xMfox</a>
+<br><a href="https://x.com/0xMfox/status/2133994651065504075">Post</a> · 2026-12-18
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="0xrhinox-920130"></a>
+<a href="https://x.com/0xRhinoX/status/2131109805443920130"><img src="https://pbs.twimg.com/amplify_video_thumb/2131109650460258304/img/6kyy2fqa9vJoxa--.jpg" width="240" alt="A Christmas steam train: Astra against Seedance 2.5"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2131109805443920130">A Christmas steam train: Astra against Seedance 2.5</a></b><br>
+Both got one prompt: a steam train crossing a snowy village on Christmas night, ending at the big tree; the author notes Seedance is a video model.<br>
+<sub>两者拿到同一条提示：圣诞夜蒸汽火车穿过雪村，最后停在大圣诞树前；作者指出 Seedance 是视频模型。</sub><br>
+<a href="https://x.com/0xRhinoX">@0xRhinoX</a>
+<br><a href="https://x.com/0xRhinoX/status/2131109805443920130">Post</a> · 2026-12-10
+<details><summary>Prompt</summary><p>a steam train through a snowy village on christmas night, ending on the big tree</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="n1njacodex-114372"></a>
+<a href="https://x.com/N1njaCodex/status/2130791988652114372"><img src="https://pbs.twimg.com/amplify_video_thumb/2130791885094494209/img/3loEG3lXeMNuZJK-.jpg" width="240" alt="Casting a bronze knight: Astra against Opus 5.6"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2130791988652114372">Casting a bronze knight: Astra against Opus 5.6</a></b><br>
+Both models got the same reference and were asked to cast a bronze knight; the author lists Astra at $6.44 and 18 minutes, Opus at $8.22 and 24 minutes.<br>
+<sub>两个模型拿到同一张参考图，要求铸造一座青铜骑士；作者列出 Astra 6.44 美元、18 分钟，Opus 8.22 美元、24 分钟。</sub><br>
+<a href="https://x.com/N1njaCodex">@N1njaCodex</a>
+<br><a href="https://x.com/N1njaCodex/status/2130791988652114372">Post</a> · 2026-12-09
+</td>
 <td width="33%" valign="top">
 <a id="n1njacodex-984621"></a>
 <a href="https://x.com/N1njaCodex/status/2131469609093984621"><img src="https://pbs.twimg.com/amplify_video_thumb/2131469573023027200/img/M2UpL6Op2vWkUUDU.jpg" width="240" alt="A Christmas cake: Astra against Opus 5.6"></a><br>
@@ -18,6 +66,17 @@ Both models were asked to make the same Christmas cake; the author lists Astra a
 <sub>两个模型被要求做同一个圣诞蛋糕；作者列出 Astra 5.33 美元、16 分钟，Opus 5.6 7.22 美元、22 分钟。</sub><br>
 <a href="https://x.com/N1njaCodex">@N1njaCodex</a>
 <br><a href="https://x.com/N1njaCodex/status/2131469609093984621">Post</a> · 2026-12-11
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="haruk9an-302830"></a>
+<a href="https://x.com/Haruk9an/status/2134072108829302830"><img src="https://pbs.twimg.com/amplify_video_thumb/2134070958990192640/img/ibJzFMGv5zLk2GKS.jpg" width="240" alt="Planet creation simulator: GPT-6.3 Astra vs Claude Opus 5.5"></a><br>
+<b><a href="https://x.com/Haruk9an/status/2134072108829302830">Planet creation simulator: GPT-6.3 Astra vs Claude Opus 5.5</a></b><br>
+GPT-6.3 Astra and Claude Opus 5.5 each build a first-person planet creation simulator from the same prompt, going from a single spark to a civilization.<br>
+<sub>GPT-6.3 Astra 和 Claude Opus 5.5 用同一条提示词各做一个第一人称行星创造模拟器，从一点火花发展到一个文明。</sub><br>
+<a href="https://x.com/Haruk9an">@Haruk9an</a>
+<br><a href="https://x.com/Haruk9an/status/2134072108829302830">Post</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
 <a id="haleeeemahh-421318"></a>
@@ -1100,6 +1159,15 @@ A 33-second comparison where both models built a coffee-making scene in Three.js
 <br><a href="https://x.com/hsprafrique/status/2132029003305504974">Post</a> · 2026-12-13
 </td>
 <td width="33%" valign="top">
+<a id="iryhacodex-962419"></a>
+<a href="https://x.com/IryhaCodex/status/2134369708509962419"><img src="https://pbs.twimg.com/amplify_video_thumb/2134367178186960896/img/VPk_BorIlovveS_4.jpg" width="240" alt="Floating island village: GPT-6.3 Astra vs Opus 5.5"></a><br>
+<b><a href="https://x.com/IryhaCodex/status/2134369708509962419">Floating island village: GPT-6.3 Astra vs Opus 5.5</a></b><br>
+GPT-6.3 Astra and Opus 5.5 each create an interactive 3D floating island with a cozy village from the same prompt, with cost and time reported for each.<br>
+<sub>GPT-6.3 Astra 和 Opus 5.5 用同一条提示词各做一个带温馨村庄的交互式 3D 浮空岛，并给出了各自的花费和耗时。</sub><br>
+<a href="https://x.com/IryhaCodex">@IryhaCodex</a>
+<br><a href="https://x.com/IryhaCodex/status/2134369708509962419">Post</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
 <a id="finiyang-336608"></a>
 <a href="https://x.com/FiniYang/status/2130237984490336608"><img src="https://pbs.twimg.com/amplify_video_thumb/2130236973361049601/img/panIqu6JyXRLyaoW.jpg" width="240" alt="Kunlun sky palace: GPT-6.3 Astra vs Gemini 4 Neon"></a><br>
 <b><a href="https://x.com/FiniYang/status/2130237984490336608">Kunlun sky palace: GPT-6.3 Astra vs Gemini 4 Neon</a></b><br>
@@ -1107,75 +1175,6 @@ A floating palace on Kunlun built by GPT-6.3 Astra on max (1.415M faces, 89 draw
 <sub>同题《昆仑悬空天宫》：Astra（max）141.5 万面、89 次 Draw Call；Gemini 4 Neon（XHigh）49.3 万面、554 次。</sub><br>
 <a href="https://x.com/FiniYang">@FiniYang</a>
 <br><a href="https://x.com/FiniYang/status/2130237984490336608">Post</a> · 2026-12-08
-</td>
-<td width="33%" valign="top">
-<a id="noclipepe-556637"></a>
-<a href="https://x.com/noclipepe/status/2130420357626556637"><img src="https://pbs.twimg.com/amplify_video_thumb/2130419252679069696/img/ruS6SaMRBy1i0IEg.jpg" width="240" alt="Santa's sleigh pulled by pelicans on bikes: Astra vs Fable 5.2"></a><br>
-<b><a href="https://x.com/noclipepe/status/2130420357626556637">Santa's sleigh pulled by pelicans on bikes: Astra vs Fable 5.2</a></b><br>
-Same prompt for both: Santa's sleigh with pelicans on bicycles as reindeer. The author says Fable 5.2 took 43 minutes and $17.96, Astra 26 minutes.<br>
-<sub>同一提示词：圣诞老人的雪橇，驯鹿换成骑自行车的鹈鹕。作者说 Fable 5.2 用 43 分钟、17.96 美元，Astra 用 26 分钟。</sub><br>
-<a href="https://x.com/noclipepe">@noclipepe</a>
-<br><a href="https://x.com/noclipepe/status/2130420357626556637">Post</a> · 2026-12-08
-<details><summary>Prompt</summary><p>Santa's sleigh, but the reindeer are pelicans on bicycles</p></details>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="dain0x-329984"></a>
-<a href="https://x.com/Dain0x/status/2130730848345329984"><img src="https://pbs.twimg.com/amplify_video_thumb/2130720856204611584/img/dYTXzESQJzTaxd-k.jpg" width="240" alt="Same prompt in pure Three.js: Astra vs Fable 5.2"></a><br>
-<b><a href="https://x.com/Dain0x/status/2130730848345329984">Same prompt in pure Three.js: Astra vs Fable 5.2</a></b><br>
-A 24-second pure Three.js scene with no assets, from the same prompt that was given to Claude Fable 5.2.<br>
-<sub>一段 24 秒的纯 Three.js 场景，不用素材，提示词与给 Claude Fable 5.2 的相同。</sub><br>
-<a href="https://x.com/Dain0x">@Dain0x</a>
-<br><a href="https://x.com/Dain0x/status/2130730848345329984">Post</a> · 2026-12-09
-</td>
-<td width="33%" valign="top">
-<a id="aipulseda1ly-559172"></a>
-<a href="https://x.com/aipulseda1ly/status/2131482124171559172"><img src="https://pbs.twimg.com/amplify_video_thumb/2131481863231266816/img/XswyRoEur-oqqZnN.jpg" width="240" alt="A New York test against Opus 5.5 and Astra 6.2"></a><br>
-<b><a href="https://x.com/aipulseda1ly/status/2131482124171559172">A New York test against Opus 5.5 and Astra 6.2</a></b><br>
-A 19-second New York City scene test; the author says Astra 6.3 narrowed its distance to Claude Opus 5.5, and GPT-6.2 Astra is also compared.<br>
-<sub>一段 19 秒的纽约场景测试，作者说 Astra 6.3 缩小了与 Claude Opus 5.5 的距离，同时对照了 GPT-6.2 Astra。</sub><br>
-<a href="https://x.com/aipulseda1ly">@aipulseda1ly</a>
-<br><a href="https://x.com/aipulseda1ly/status/2131482124171559172">Post</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="athensxbt-787857"></a>
-<a href="https://x.com/athensxbt/status/2131704275696787857"><img src="https://pbs.twimg.com/amplify_video_thumb/2131704208151748608/img/ztqW8QUjXqWvpI5S.jpg" width="240" alt="Santa's sleigh over a city: Astra vs Claude Opus 5.6"></a><br>
-<b><a href="https://x.com/athensxbt/status/2131704275696787857">Santa's sleigh over a city: Astra vs Claude Opus 5.6</a></b><br>
-Both models got the same Three.js prompt for a Christmas-night sleigh above a city; the author shows a 20-second result.<br>
-<sub>两个模型拿到同一条 Three.js 提示词：圣诞夜城市上空的雪橇；作者展示 20 秒的结果。</sub><br>
-<a href="https://x.com/athensxbt">@athensxbt</a>
-<br><a href="https://x.com/athensxbt/status/2131704275696787857">Post</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="maogeng-284349"></a>
-<a href="https://x.com/_maogeng/status/2131737478881284349"><img src="https://pbs.twimg.com/amplify_video_thumb/2131735757245308928/img/FusQb6TO6gdgPI94.jpg" width="240" alt="Image to Three.js 3D model: Astra vs Gemini 4 Neon"></a><br>
-<b><a href="https://x.com/_maogeng/status/2131737478881284349">Image to Three.js 3D model: Astra vs Gemini 4 Neon</a></b><br>
-Both models got a single instruction to turn a given image into a 3D model that runs in Three.js; the author says Astra's result clearly stood out.<br>
-<sub>两个模型只拿到一句指令：根据给定图片做一个能在 Three.js 里运行的 3D 模型，作者认为 Astra 明显更强。</sub><br>
-<a href="https://x.com/_maogeng">@_maogeng</a>
-<br><a href="https://x.com/_maogeng/status/2131737478881284349">Post</a> · 2026-12-12
-<details><summary>Prompt</summary><p>与えられた画像を元にthree.jsで動作する３Dモデルを作って</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="0xorionvega-840757"></a>
-<a href="https://x.com/0xOrionVega/status/2130744517254840757"><img src="https://pbs.twimg.com/amplify_video_thumb/2130744319212490752/img/5beoSyp8LCRp3RbH.jpg" width="240" alt="A Three.js crystal ball vs Claude Opus 5.6"></a><br>
-<b><a href="https://x.com/0xOrionVega/status/2130744517254840757">A Three.js crystal ball vs Claude Opus 5.6</a></b><br>
-Both models got the same prompt for a Three.js crystal ball with no images; the author shows GPT-6.3 Astra's 20-second result with no retries.<br>
-<sub>两个模型拿到同一条提示词：用 Three.js 做水晶球、不用图片。作者展示了 GPT-6.3 Astra 未重试的 20 秒成果。</sub><br>
-<a href="https://x.com/0xOrionVega">@0xOrionVega</a>
-<br><a href="https://x.com/0xOrionVega/status/2130744517254840757">Post</a> · 2026-12-09
-</td>
-<td width="33%" valign="top">
-<a id="anvisha-613064"></a>
-<a href="https://x.com/anvisha/status/2131595896202613064"><img src="https://pbs.twimg.com/amplify_video_thumb/2131594572081819648/img/FcNgEUv-TbFtdEL-.jpg" width="240" alt="Water and focal blur: Vork against Blender"></a><br>
-<b><a href="https://x.com/anvisha/status/2131595896202613064">Water and focal blur: Vork against Blender</a></b><br>
-A 30-second side-by-side of a water scene with focal blur; the author says the same clip was made with Vork instead of Blender.<br>
-<sub>一段 30 秒的并排对比，水面带焦外虚化；作者说同一段画面改用 Vork 而不是 Blender 制作。</sub><br>
-<a href="https://x.com/anvisha">@anvisha</a>
-<br><a href="https://x.com/anvisha/status/2131595896202613064">Post</a> · 2026-12-12
 </td>
 </tr>
 </table>

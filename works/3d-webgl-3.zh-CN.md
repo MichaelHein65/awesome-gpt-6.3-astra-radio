@@ -4,11 +4,158 @@
 
 三维场景、WebGL 和空间作品。
 
-共 610 条。本页 120 条。
+共 690 条。本页 120 条。
 
 [上一页](3d-webgl-2.zh-CN.md) · 3 / 6 · [下一页](3d-webgl-4.zh-CN.md) · [English](3d-webgl-3.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="pr0mptcat-431079"></a>
+<a href="https://x.com/pr0mptcat/status/2131467865983431079"><img src="https://pbs.twimg.com/amplify_video_thumb/2131467456090611712/img/UbS9JwM7X6cGuvY6.jpg" width="240" alt="Tripo 3D 模型与模型联用"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2131467865983431079">Tripo 3D 模型与模型联用</a></b><br>
+一段 30 秒的演示，结合 Tripo 和该模型制作，附演示链接；帖子夸两者搭配，没说具体内容。<br>
+<sub>A 30-second demo made with Tripo and the model, with a demo link; the post praises the pairing but does not say what it shows.</sub><br>
+<a href="https://x.com/pr0mptcat">@pr0mptcat</a>
+<br><a href="https://x.com/pr0mptcat/status/2131467865983431079">原帖</a> · <a href="https://studio.tripo3d.ai/?invite_code=3UPJM4&amp;irpid=8389352&amp;im_ref=&amp;sharedid=&amp;irgwc=1&amp;afsrc=1">演示</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="ctgptlb-117844"></a>
+<a href="https://x.com/ctgptlb/status/2131551499302117844"><img src="https://pbs.twimg.com/amplify_video_thumb/2131550038551912448/img/s7d5ovPlMtH2jqpD.jpg" width="240" alt="一次生成的快速 3D 作品"></a><br>
+<b><a href="https://x.com/ctgptlb/status/2131551499302117844">一次生成的快速 3D 作品</a></b><br>
+一段 2 分 13 秒的演示；作者说实现只用了 2 分 59 秒，比以前的模型快，一次生成的质量很高。<br>
+<sub>A 2:13 demo; the author says implementation took 2 min 59 s, faster than earlier models, with high one-shot quality.</sub><br>
+<a href="https://x.com/ctgptlb">@ctgptlb</a>
+<br><a href="https://x.com/ctgptlb/status/2131551499302117844">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="masahirochaen-025589"></a>
+<a href="https://x.com/masahirochaen/status/2131649283263025589"><img src="https://pbs.twimg.com/amplify_video_thumb/2131649252904624128/img/Mx_H4suDU9HiJr20.jpg" width="240" alt="在 Blender 里复原旧金山苏特罗浴场"></a><br>
+<b><a href="https://x.com/masahirochaen/status/2131649283263025589">在 Blender 里复原旧金山苏特罗浴场</a></b><br>
+1966 年毁于大火的苏特罗浴场，模型找来图纸和数百张老照片在 Blender 里复原；作者只说了「复原」和「改到逼真为止」。<br>
+<sub>San Francisco's Sutro Baths, lost to fire in 1966, rebuilt in Blender from blueprints and hundreds of old photos the model found; the author gave just two instructions.</sub><br>
+<a href="https://x.com/masahirochaen">@masahirochaen</a>
+<br><a href="https://x.com/masahirochaen/status/2131649283263025589">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>「再現して」「写実的になるまで改良し続けて」</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="vib3coded-514657"></a>
+<a href="https://x.com/vib3coded/status/2130988305311514657"><img src="https://pbs.twimg.com/amplify_video_thumb/2130987856919240705/img/_HFpnpoPaXRWWyAv.jpg" width="240" alt="果冻做的大白鲨"></a><br>
+<b><a href="https://x.com/vib3coded/status/2130988305311514657">果冻做的大白鲨</a></b><br>
+一段 19 秒的视频，一条会晃动的果冻大白鲨；作者说用了 17 分钟、花费 5.75 美元。<br>
+<sub>A 19-second clip of a wobbling jelly great white shark; the author says it took 17 minutes and cost $5.75, and asks which model would do the wobble better.</sub><br>
+<a href="https://x.com/vib3coded">@vib3coded</a>
+<br><a href="https://x.com/vib3coded/status/2130988305311514657">原帖</a> · 2026-12-10
+</td>
+<td width="33%" valign="top">
+<a id="rezait00-700094"></a>
+<a href="https://x.com/RezAIT00/status/2131486393125700094"><img src="https://pbs.twimg.com/amplify_video_thumb/2131485264962879488/img/EBm-5tiVb6MM9GgF.jpg" width="240" alt="40 分钟做出的弹珠台城市"></a><br>
+<b><a href="https://x.com/RezAIT00/status/2131486393125700094">40 分钟做出的弹珠台城市</a></b><br>
+一段 40 秒的场景，把城市做成弹珠台；作者说是模型 40 分钟的成果。<br>
+<sub>A 40-second scene of a city built as a pinball machine; the author says it is what the model made in 40 minutes.</sub><br>
+<a href="https://x.com/RezAIT00">@RezAIT00</a>
+<br><a href="https://x.com/RezAIT00/status/2131486393125700094">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="abyzonn-536831"></a>
+<a href="https://x.com/Abyzonn/status/2131749351701536831"><img src="https://pbs.twimg.com/amplify_video_thumb/2131747363647549440/img/lDuo7dOlmpdxWPdI.jpg" width="240" alt="会实时换季的活 3D 岛屿"></a><br>
+<b><a href="https://x.com/Abyzonn/status/2131749351701536831">会实时换季的活 3D 岛屿</a></b><br>
+一段 38 秒的 3D 岛屿，季节实时变化，以每秒 30 帧实时绘制，池里有锦鲤；这是别人转发的。<br>
+<sub>A 38-second 3D island whose seasons change live, drawn at 30 frames a second with koi in the pond; someone else shared it.</sub><br>
+<a href="https://x.com/Abyzonn">@Abyzonn</a>
+<br><a href="https://x.com/Abyzonn/status/2131749351701536831">原帖</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="adilinthewild-401053"></a>
+<a href="https://x.com/adilinthewild/status/2131668873032401053"><img src="https://pbs.twimg.com/amplify_video_thumb/2131668684326486016/img/DzVUbow8TxkFvXYf.jpg" width="240" alt="借助 Higgsfield 用代码搭的汽车镜头"></a><br>
+<b><a href="https://x.com/adilinthewild/status/2131668873032401053">借助 Higgsfield 用代码搭的汽车镜头</a></b><br>
+一段 23 秒的汽车镜头，车漆细节丰富，作者说整个镜头由代码搭建，并用了 Higgsfield。<br>
+<sub>A 23-second car shot with detailed paint, built entirely in code with Higgsfield, per the author.</sub><br>
+<a href="https://x.com/adilinthewild">@adilinthewild</a>
+<br><a href="https://x.com/adilinthewild/status/2131668873032401053">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="hajimetwi3-964619"></a>
+<a href="https://x.com/hajimetwi3/status/2131486529419964619"><img src="https://pbs.twimg.com/amplify_video_thumb/2131485659596759041/img/AhvN6dqdrJi3FZje.jpg" width="240" alt="把海当乐器来演奏的 3D 作品"></a><br>
+<b><a href="https://x.com/hajimetwi3/status/2131486529419964619">把海当乐器来演奏的 3D 作品</a></b><br>
+一件 Three.js 3D 原创作品，光和声音随操作变化，海本身就是乐器；作者说在 Codex 用 Max 约 30 分钟完成。<br>
+<sub>An original Three.js 3D piece where light and sound respond to input and the sea is the instrument; the author says it took about 30 minutes in Codex on Max.</sub><br>
+<a href="https://x.com/hajimetwi3">@hajimetwi3</a>
+<br><a href="https://x.com/hajimetwi3/status/2131486529419964619">原帖</a> · 2026-12-11
+<details><summary>提示词</summary><p>凄さを最大限伝えるための何かを作って！！</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="doomdave-424718"></a>
+<a href="https://x.com/doomdave/status/2131814818164424718"><img src="https://pbs.twimg.com/amplify_video_thumb/2131809880172642304/img/GcVbawLELBlcbd3n.jpg" width="240" alt="在 Apple Vision Pro 上实时运行的场景"></a><br>
+<b><a href="https://x.com/doomdave/status/2131814818164424718">在 Apple Vision Pro 上实时运行的场景</a></b><br>
+一个用 Blender 和 Xcode 制作的场景，可在 Apple Vision Pro 上实时运行；视频约 80 秒。<br>
+<sub>A scene made with Blender and Xcode that runs in real time on Apple Vision Pro; the clip is about 80 seconds.</sub><br>
+<a href="https://x.com/doomdave">@doomdave</a>
+<br><a href="https://x.com/doomdave/status/2131814818164424718">原帖</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="harshithlucky3-338879"></a>
+<a href="https://x.com/HarshithLucky3/status/2131504703234338879"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504365408288768/img/zW0qKkzUTGoLDTzZ.jpg" width="240" alt="一个提示词做出的体素版星耀樟宜"></a><br>
+<b><a href="https://x.com/HarshithLucky3/status/2131504703234338879">一个提示词做出的体素版星耀樟宜</a></b><br>
+一段 30 秒的体素风星耀樟宜；作者说一个提示词完成，没有额外编辑。<br>
+<sub>A 30-second voxel-style model of Jewel Changi; the author says it came from a single prompt with no extra editing.</sub><br>
+<a href="https://x.com/HarshithLucky3">@HarshithLucky3</a>
+<br><a href="https://x.com/HarshithLucky3/status/2131504703234338879">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="akshikaw-886272"></a>
+<a href="https://x.com/AkshikaW/status/2131841432574886272"><img src="https://pbs.twimg.com/amplify_video_thumb/2131841246351998977/img/fUJBhu0jgUNP3XcK.jpg" width="240" alt="复原的狮子岩"></a><br>
+<b><a href="https://x.com/AkshikaW/status/2131841432574886272">复原的狮子岩</a></b><br>
+一段 54 秒的狮子岩复原，作者让模型把它还原；帖子没说用了什么工具。<br>
+<sub>A 54-second recreation of Sigiriya that the author asked the model to bring back to life; the post does not say what tools it used.</sub><br>
+<a href="https://x.com/AkshikaW">@AkshikaW</a>
+<br><a href="https://x.com/AkshikaW/status/2131841432574886272">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="ufo2002616-261344"></a>
+<a href="https://x.com/UFO2002616/status/2131621542480261344"><img src="https://pbs.twimg.com/amplify_video_thumb/2131597527770451968/img/8ElL8I7S_SXqOKc1.jpg" width="240" alt="17 分钟复刻的《寻梦环游记》名场面"></a><br>
+<b><a href="https://x.com/UFO2002616/status/2131621542480261344">17 分钟复刻的《寻梦环游记》名场面</a></b><br>
+《寻梦环游记》的一个经典场景被复刻成 3D；作者说用了 17 分钟，第一眼以为是原片。<br>
+<sub>A famous scene from Coco recreated in 3D; the author says it took 17 minutes and first looked like the original.</sub><br>
+<a href="https://x.com/UFO2002616">@UFO2002616</a>
+<br><a href="https://x.com/UFO2002616/status/2131621542480261344">原帖</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="hm0429-842362"></a>
+<a href="https://x.com/hm0429/status/2131973866037842362"><img src="https://pbs.twimg.com/amplify_video_thumb/2131973750082146305/img/p1qWMt-_bmG5dkIp.jpg" width="240" alt="可以走进去的茅崎 3D 小镇"></a><br>
+<b><a href="https://x.com/hm0429/status/2131973866037842362">可以走进去的茅崎 3D 小镇</a></b><br>
+一段 30 秒的视频，模型重建了日本的茅崎，可以在里面走动；作者预计几个月内个人就能做出以假乱真的数字孪生。<br>
+<sub>A 30-second clip of the Japanese town Chigasaki rebuilt by the model so you can walk around it; the author expects lifelike digital twins within months.</sub><br>
+<a href="https://x.com/hm0429">@hm0429</a>
+<br><a href="https://x.com/hm0429/status/2131973866037842362">原帖</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="keviduk-215265"></a>
+<a href="https://x.com/keviduk/status/2132112061614215265"><img src="https://pbs.twimg.com/amplify_video_thumb/2132110151997882368/img/k80cjPIbakImTble.jpg" width="240" alt="受 Astra 画面启发的 WebGL 作品"></a><br>
+<b><a href="https://x.com/keviduk/status/2132112061614215265">受 Astra 画面启发的 WebGL 作品</a></b><br>
+一段 26 秒的 WebGL 作品，灵感来自模型的一幅画面；帖子没说内容。<br>
+<sub>A 26-second WebGL piece inspired by a visual shown from the model; the post doesn't say what it depicts.</sub><br>
+<a href="https://x.com/keviduk">@keviduk</a>
+<br><a href="https://x.com/keviduk/status/2132112061614215265">原帖</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="artisan-honest-070787"></a>
+<a href="https://x.com/Artisan_Honest/status/2131644073044070787"><img src="https://pbs.twimg.com/amplify_video_thumb/2131643949324619776/img/pTk3SbRQFbhMhoQF.jpg" width="240" alt="玩 3D 时意外做出的作品"></a><br>
+<b><a href="https://x.com/Artisan_Honest/status/2131644073044070787">玩 3D 时意外做出的作品</a></b><br>
+一段 70 秒的 3D 作品，作者在模型发布后随手玩出来，觉得很出色；帖子没说具体内容。<br>
+<sub>A 70-second 3D piece the author made while playing around after the release and found remarkable; the post does not say what it shows.</sub><br>
+<a href="https://x.com/Artisan_Honest">@Artisan_Honest</a>
+<br><a href="https://x.com/Artisan_Honest/status/2131644073044070787">原帖</a> · 2026-12-12
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="superalesha-573447"></a>
@@ -282,6 +429,15 @@
 <br><a href="https://x.com/afrop_afr/status/2131907185756229668">原帖</a> · 2026-12-13
 </td>
 <td width="33%" valign="top">
+<a id="safinazelhadry-549219"></a>
+<a href="https://x.com/Safinazelhadry/status/2134379672796549219"><img src="https://pbs.twimg.com/amplify_video_thumb/2134377739360653312/img/ym9BUIMf32Db_rWA.jpg" width="240" alt="大图书馆仍在时的亚历山大城"></a><br>
+<b><a href="https://x.com/Safinazelhadry/status/2134379672796549219">大图书馆仍在时的亚历山大城</a></b><br>
+GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在时作者家乡的样子。<br>
+<sub>A 3D recreation in Blender, built by GPT-6.3 Astra, of the author's hometown of Alexandria as it was when the Great Library still stood.</sub><br>
+<a href="https://x.com/Safinazelhadry">@Safinazelhadry</a>
+<br><a href="https://x.com/Safinazelhadry/status/2134379672796549219">原帖</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
 <a id="stevenqian-992693"></a>
 <a href="https://x.com/stevenqian/status/2131949132201992693"><img src="https://pbs.twimg.com/amplify_video_thumb/2131948648061878273/img/ZuKteejfAE_ji4Lu.jpg" width="240" alt="由三张参考照片做的 3D 模型"></a><br>
 <b><a href="https://x.com/stevenqian/status/2131949132201992693">由三张参考照片做的 3D 模型</a></b><br>
@@ -290,6 +446,8 @@
 <a href="https://x.com/stevenqian">@stevenqian</a>
 <br><a href="https://x.com/stevenqian/status/2131949132201992693">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hayashimon1-728953"></a>
 <a href="https://x.com/hayashimon1/status/2131535987293728953"><img src="https://pbs.twimg.com/amplify_video_thumb/2131535882754928641/img/Sb0pRElBHRV5nWq-.jpg" width="240" alt="通过 Blender MCP 做的点唱机动画"></a><br>
@@ -299,8 +457,6 @@
 <a href="https://x.com/hayashimon1">@hayashimon1</a>
 <br><a href="https://x.com/hayashimon1/status/2131535987293728953">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="amypretzel-427815"></a>
 <a href="https://x.com/amypretzel/status/2131640382660427815"><img src="https://pbs.twimg.com/amplify_video_thumb/2131640164674048000/img/6e_I3idjym7HJV8q.jpg" width="240" alt="在 text-to-cad 里做的可运转太阳系仪"></a><br>
@@ -319,6 +475,8 @@
 <a href="https://x.com/qingzhoucloud">@qingzhoucloud</a>
 <br><a href="https://x.com/qingzhoucloud/status/2129488949894852788">原帖</a> · 2026-12-06
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="sahilpanhotra-117595"></a>
 <a href="https://x.com/SahilPanhotra/status/2131706622993117595"><img src="https://pbs.twimg.com/amplify_video_thumb/2131705854038863872/img/oozVBGQRQz-17L8x.jpg" width="240" alt="宇宙巨龟背上的整个世界"></a><br>
@@ -328,8 +486,6 @@
 <a href="https://x.com/SahilPanhotra">@SahilPanhotra</a>
 <br><a href="https://x.com/SahilPanhotra/status/2131706622993117595">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nft-chen-811787"></a>
 <a href="https://x.com/NFT_Chen/status/2131474037880811787"><img src="https://pbs.twimg.com/amplify_video_thumb/2131473608929374209/img/TI_3QauRLZqwIjY5.jpg" width="240" alt="还原成 3D 轨迹的网球对打"></a><br>
@@ -348,6 +504,8 @@
 <a href="https://x.com/dave392750">@dave392750</a>
 <br><a href="https://x.com/dave392750/status/2131635488050368783">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="robinebers-726327"></a>
 <a href="https://x.com/robinebers/status/2131542467845726327"><img src="https://pbs.twimg.com/amplify_video_thumb/2131542380931395584/img/_jlgziqBY2ndYmuM.jpg" width="240" alt="可漫步的写实迪拜"></a><br>
@@ -358,8 +516,6 @@
 <br><a href="https://x.com/robinebers/status/2131542467845726327">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>i want you to build a true-to-life Dubai walkthrough, quite realistic. with the most up-to-date information stores. i want to be able to walk around</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xdeliriumm-689845"></a>
 <a href="https://x.com/0xDeliriumm/status/2132049088673689845"><img src="https://pbs.twimg.com/amplify_video_thumb/2132048978090856448/img/O8REl33a_mYLkQxo.jpg" width="240" alt="用代码渲染的有机自然场景"></a><br>
@@ -378,6 +534,8 @@
 <a href="https://x.com/IzharHussan53">@IzharHussan53</a>
 <br><a href="https://x.com/IzharHussan53/status/2131961106595786950">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="evanpunk2077-794332"></a>
 <a href="https://x.com/evanpunk2077/status/2133433508026794332"><img src="https://pbs.twimg.com/amplify_video_thumb/2132662580200267776/img/JToioqqjbHYOclLp.jpg" width="240" alt="浏览器里的雪中杭州西湖"></a><br>
@@ -387,8 +545,6 @@
 <a href="https://x.com/evanpunk2077">@evanpunk2077</a>
 <br><a href="https://x.com/evanpunk2077/status/2133433508026794332">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="himupreti-526423"></a>
 <a href="https://x.com/HimUpreti/status/2131766026706526423"><img src="https://pbs.twimg.com/media/HZVb0keacAEu8DO.jpg" width="240" alt="用 Codex 复原的凯达尔纳特神庙"></a><br>
@@ -408,6 +564,8 @@
 <br><a href="https://x.com/trentct/status/2131689800948420682">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>让画面真正摆脱游戏感，接近真实摄影。自己研究如何让场景更加真实</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="maxt3chno-433486"></a>
 <a href="https://x.com/maxt3chno/status/2131172317036433486"><img src="https://pbs.twimg.com/amplify_video_thumb/2131171987900760064/img/vRwWOi3H_TIOJXC5.jpg" width="240" alt="Blender 里的赛博朋克摩托（GPT-6.2 测试）"></a><br>
@@ -417,8 +575,6 @@
 <a href="https://x.com/maxt3chno">@maxt3chno</a>
 <br><a href="https://x.com/maxt3chno/status/2131172317036433486">原帖</a> · 2026-12-10
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="imagineart-x-183072"></a>
 <a href="https://x.com/ImagineArt_X/status/2131518868980183072"><img src="https://pbs.twimg.com/amplify_video_thumb/2131518811878965248/img/6CECPNK3chet23jo.jpg" width="240" alt="可交互的 3D PS5 手柄"></a><br>
@@ -437,6 +593,8 @@
 <a href="https://x.com/lucian__03">@lucian__03</a>
 <br><a href="https://x.com/lucian__03/status/2131695712278819034">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="thebuggeddev-682219"></a>
 <a href="https://x.com/thebuggeddev/status/2131791788654682219"><img src="https://pbs.twimg.com/amplify_video_thumb/2131790377749483520/img/Y5hO8EzosSplt8AY.jpg" width="240" alt="附演示链接的 1 分钟 3D 作品"></a><br>
@@ -446,8 +604,6 @@
 <a href="https://x.com/thebuggeddev">@thebuggeddev</a>
 <br><a href="https://x.com/thebuggeddev/status/2131791788654682219">原帖</a> · <a href="https://ink-valley.thebuggeddev.chatgpt.site/">演示</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="argofowl-246978"></a>
 <a href="https://x.com/argofowl/status/2131788938046246978"><img src="https://pbs.twimg.com/amplify_video_thumb/2131788885445451776/img/vD8UXbnMcqgx0B5H.jpg" width="240" alt="可拆开探索的东京雨巷照片"></a><br>
@@ -466,6 +622,8 @@
 <a href="https://x.com/lemomo_ai">@lemomo_ai</a>
 <br><a href="https://x.com/lemomo_ai/status/2131968231044948433">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="irs-mcvr-754171"></a>
 <a href="https://x.com/irs_mcvr/status/2132000836515754171"><img src="https://pbs.twimg.com/amplify_video_thumb/2132000742190051328/img/RJfkUW_jwhvFxqxe.jpg" width="240" alt="用 Astra 做的 Blender 场景"></a><br>
@@ -475,8 +633,6 @@
 <a href="https://x.com/irs_mcvr">@irs_mcvr</a>
 <br><a href="https://x.com/irs_mcvr/status/2132000836515754171">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kanaworks-ai-252534"></a>
 <a href="https://x.com/KanaWorks_AI/status/2132079941500252534"><img src="https://pbs.twimg.com/amplify_video_thumb/2132078144308097024/img/OhcDuHz6ppbHYqnh.jpg" width="240" alt="对照 135 帧实拍复现的猫咪踩奶"></a><br>
@@ -495,6 +651,8 @@
 <a href="https://x.com/midori_tatsuta">@midori_tatsuta</a>
 <br><a href="https://x.com/midori_tatsuta/status/2131536175278305510">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="timjayas-104667"></a>
 <a href="https://x.com/TimJayas/status/2131494412199104667"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493717102280705/img/eTIYREw22oRUar1H.jpg" width="240" alt="纯代码做出的岩浆怪物"></a><br>
@@ -504,8 +662,6 @@
 <a href="https://x.com/TimJayas">@TimJayas</a>
 <br><a href="https://x.com/TimJayas/status/2131494412199104667">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kanaworks-ai-794954"></a>
 <a href="https://x.com/KanaWorks_AI/status/2132125489657794954"><img src="https://pbs.twimg.com/amplify_video_thumb/2132124061622992896/img/4m76lxbNG5b0UUdP.jpg" width="240" alt="《终电之后》：虚幻引擎 5.9 的修理店一镜到底"></a><br>
@@ -524,6 +680,8 @@
 <a href="https://x.com/alina_aalx">@alina_aalx</a>
 <br><a href="https://x.com/alina_aalx/status/2131513993315406069">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="andreysuperior-905929"></a>
 <a href="https://x.com/andreysuperior/status/2131892022847905929"><img src="https://pbs.twimg.com/amplify_video_thumb/2131887991509458944/img/xKC_s1738yJ5me-Y.jpg" width="240" alt="在 Blender 里上色的蘑菇巫师"></a><br>
@@ -533,8 +691,6 @@
 <a href="https://x.com/andreysuperior">@andreysuperior</a>
 <br><a href="https://x.com/andreysuperior/status/2131892022847905929">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="liuhua-663524"></a>
 <a href="https://x.com/Liuhua/status/2131767279247663524"><img src="https://pbs.twimg.com/amplify_video_thumb/2131760878727172096/img/k0pt4Qu9rgIi57tM.jpg" width="240" alt="作者觉得退步了的 Three.js 动画"></a><br>
@@ -553,6 +709,8 @@
 <a href="https://x.com/AIiswonder">@AIiswonder</a>
 <br><a href="https://x.com/AIiswonder/status/2132037140984860883">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="gavinpurcell-911318"></a>
 <a href="https://x.com/gavinpurcell/status/2131545110831911318"><img src="https://pbs.twimg.com/amplify_video_thumb/2131544800595959808/img/BxDRN1kCHstsQFNu.jpg" width="240" alt="按共享提示词在 Blender 里生成的场景"></a><br>
@@ -562,8 +720,6 @@
 <a href="https://x.com/gavinpurcell">@gavinpurcell</a>
 <br><a href="https://x.com/gavinpurcell/status/2131545110831911318">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ohmahahm-224214"></a>
 <a href="https://x.com/ohmahahm/status/2131602523828224214"><img src="https://pbs.twimg.com/amplify_video_thumb/2131602337592668160/img/WeRjNnadstI0D4aC.jpg" width="240" alt="牙钻工作时口腔内部的 3D 动画"></a><br>
@@ -582,6 +738,8 @@
 <a href="https://x.com/princess414141">@princess414141</a>
 <br><a href="https://x.com/princess414141/status/2131771811931238722">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="sahilpanhotra-925516"></a>
 <a href="https://x.com/SahilPanhotra/status/2131803875627925516"><img src="https://pbs.twimg.com/amplify_video_thumb/2131802945360674816/img/Nqdm7v78G36G3XRa.jpg" width="240" alt="横跨 3D 广场楼群的错视壁画"></a><br>
@@ -591,8 +749,6 @@
 <a href="https://x.com/SahilPanhotra">@SahilPanhotra</a>
 <br><a href="https://x.com/SahilPanhotra/status/2131803875627925516">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kanaworks-ai-950264"></a>
 <a href="https://x.com/KanaWorks_AI/status/2131946503723950264"><img src="https://pbs.twimg.com/amplify_video_thumb/2131946309871706112/img/5eYDtsCkylpjw9NA.jpg" width="240" alt="全靠代码搭成的 24 秒飞车追逐"></a><br>
@@ -611,6 +767,8 @@
 <a href="https://x.com/neil_xbt">@neil_xbt</a>
 <br><a href="https://x.com/neil_xbt/status/2132131931617907196">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nft-chen-144816"></a>
 <p><em>无静帧预览</em></p>
@@ -620,8 +778,6 @@ GPT-6.3 Astra 灰测生成的中国古镇：飞檐斗拱、红柱青瓦，晨雾
 <a href="https://x.com/NFT_Chen">@NFT_Chen</a>
 <br><a href="https://x.com/NFT_Chen/status/2129661460620144816">原帖</a> · 2026-12-06
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="anikacodes-753782"></a>
 <a href="https://x.com/AnikaCodes/status/2131977596644753782"><img src="https://pbs.twimg.com/media/HZZOUW6bgAA9d7p.jpg" width="240" alt="Blender 与 UE5 做的风景"></a><br>
@@ -640,6 +796,8 @@ GPT-6.3 Astra 灰测生成的中国古镇：飞檐斗拱、红柱青瓦，晨雾
 <a href="https://x.com/Jackson77li">@Jackson77li</a>
 <br><a href="https://x.com/Jackson77li/status/2131969865795674217">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="positronx-618058"></a>
 <a href="https://x.com/positronx_/status/2132041537068618058"><img src="https://pbs.twimg.com/amplify_video_thumb/2132036540050378752/img/nnoZJQpBseIXPzM4.jpg" width="240" alt="在 Blender 里花 15 小时复原的路线"></a><br>
@@ -649,8 +807,15 @@ GPT-6.3 Astra 灰测生成的中国古镇：飞檐斗拱、红柱青瓦，晨雾
 <a href="https://x.com/positronx_">@positronx_</a>
 <br><a href="https://x.com/positronx_/status/2132041537068618058">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="0xclodex-349983"></a>
+<a href="https://x.com/0xClodex/status/2134355054660349983"><img src="https://pbs.twimg.com/amplify_video_thumb/2134354480724410368/img/idn9rdJ8uYU_2sIe.jpg" width="240" alt="液压机压表：两次提示"></a><br>
+<b><a href="https://x.com/0xClodex/status/2134355054660349983">液压机压表：两次提示</a></b><br>
+让 GPT-6.3 Astra 用液压机压碎一块机械表，不用 Blender 或 Cinema 4D。作者把第一次提示放在上面、最终提示放在下面，并说差别很大。<br>
+<sub>GPT-6.3 Astra was asked to crush a mechanical watch with a hydraulic press, with no Blender or Cinema 4D. The author stacks the first prompt on top and the final prompt below, and…</sub><br>
+<a href="https://x.com/0xClodex">@0xClodex</a>
+<br><a href="https://x.com/0xClodex/status/2134355054660349983">原帖</a> · 2026-12-19
+</td>
 <td width="33%" valign="top">
 <a id="mylesbaim-751797"></a>
 <p><em>无静帧预览</em></p>
@@ -660,6 +825,8 @@ GPT-6.3 Astra 一段提示词做出的电影感 3D 场景，风暴海面上一�
 <a href="https://x.com/mylesBaiM">@mylesBaiM</a>
 <br><a href="https://x.com/mylesBaiM/status/2129841902631751797">原帖</a> · 2026-12-07
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aprilzz423-354217"></a>
 <a href="https://x.com/Aprilzz423/status/2131662439364354217"><img src="https://pbs.twimg.com/amplify_video_thumb/2131661363693105153/img/SD1fonRjJA_E77JT.jpg" width="240" alt="浏览器里带声音的纯代码 3D 场景"></a><br>
@@ -678,8 +845,6 @@ GPT-6.3 Astra 一段提示词做出的电影感 3D 场景，风暴海面上一�
 <a href="https://x.com/EARL_med_tw">@EARL_med_tw</a>
 <br><a href="https://x.com/EARL_med_tw/status/2131750697611989453">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="anikacodes-682072"></a>
 <a href="https://x.com/AnikaCodes/status/2131720984864682072"><img src="https://pbs.twimg.com/media/HZVk7TBbEAAFMg8.jpg" width="240" alt="Three.js 里的火箭发射与回收"></a><br>
@@ -689,6 +854,8 @@ GPT-6.3 Astra 一段提示词做出的电影感 3D 场景，风暴海面上一�
 <a href="https://x.com/AnikaCodes">@AnikaCodes</a>
 <br><a href="https://x.com/AnikaCodes/status/2131720984864682072">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="liyue-ai-921218"></a>
 <a href="https://x.com/liyue_ai/status/2131612240549921218"><img src="https://pbs.twimg.com/amplify_video_thumb/2131611192821182464/img/vP1HQMa4EgsQgVaI.jpg" width="240" alt="长城御敌 3D 动画"></a><br>
@@ -707,8 +874,6 @@ GPT-6.3 Astra 一段提示词做出的电影感 3D 场景，风暴海面上一�
 <a href="https://x.com/TAbrodi">@TAbrodi</a>
 <br><a href="https://x.com/TAbrodi/status/2131858945832833108">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="itsmeajaykv-456556"></a>
 <a href="https://x.com/ItsmeAjayKV/status/2131581467738456556"><img src="https://pbs.twimg.com/amplify_video_thumb/2131580662822092800/img/OlwhHCriHdgyQRxv.jpg" width="240" alt="Three.js 做的山间湖畔小木屋"></a><br>
@@ -718,6 +883,8 @@ GPT-6.3 Astra 一段提示词做出的电影感 3D 场景，风暴海面上一�
 <a href="https://x.com/ItsmeAjayKV">@ItsmeAjayKV</a>
 <br><a href="https://x.com/ItsmeAjayKV/status/2131581467738456556">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="n1njacodex-290747"></a>
 <a href="https://x.com/N1njaCodex/status/2131789493057290747"><img src="https://pbs.twimg.com/amplify_video_thumb/2131789406579089408/img/whdcqrVXWqbGORId.jpg" width="240" alt="小行星里的水下世界"></a><br>
@@ -736,8 +903,6 @@ GPT-6.3 Astra 一段提示词做出的电影感 3D 场景，风暴海面上一�
 <a href="https://x.com/_mtrx_">@_mtrx_</a>
 <br><a href="https://x.com/_mtrx_/status/2131504916921225414">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="anikacodes-812082"></a>
 <a href="https://x.com/AnikaCodes/status/2131702614626812082"><img src="https://pbs.twimg.com/media/HZVUONZbEAAQ1kY.jpg" width="240" alt="Three.js 里龙卷风摧毁小镇"></a><br>
@@ -747,6 +912,8 @@ GPT-6.3 Astra 一段提示词做出的电影感 3D 场景，风暴海面上一�
 <a href="https://x.com/AnikaCodes">@AnikaCodes</a>
 <br><a href="https://x.com/AnikaCodes/status/2131702614626812082">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ezheng66099-158174"></a>
 <a href="https://x.com/EZheng66099/status/2131746391349158174"><img src="https://pbs.twimg.com/amplify_video_thumb/2131744723551293440/img/WP4N-9H2QGGLePTD.jpg" width="240" alt="全靠代码做成的路径追踪场景"></a><br>
@@ -765,8 +932,6 @@ GPT-6.3 Astra 一段提示词做出的电影感 3D 场景，风暴海面上一�
 <a href="https://x.com/Michaelzsguo">@Michaelzsguo</a>
 <br><a href="https://x.com/Michaelzsguo/status/2131867205138587722">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xorionvega-408827"></a>
 <p><em>无静帧预览</em></p>
@@ -776,6 +941,8 @@ GPT-6.3 Astra 一段提示词做出的电影感 3D 场景，风暴海面上一�
 <a href="https://x.com/0xOrionVega">@0xOrionVega</a>
 <br><a href="https://x.com/0xOrionVega/status/2130387708866408827">原帖</a> · 2026-12-08
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="arsh-goyal-333536"></a>
 <a href="https://x.com/arsh_goyal/status/2131691881562333536"><img src="https://pbs.twimg.com/amplify_video_thumb/2131691800318668800/img/xtDxfwAWFugEndW8.jpg" width="240" alt="用代码重建的金庙 3D"></a><br>
@@ -794,8 +961,6 @@ GPT-6.3 Astra 一段提示词做出的电影感 3D 场景，风暴海面上一�
 <a href="https://x.com/Deepusleepy">@Deepusleepy</a>
 <br><a href="https://x.com/Deepusleepy/status/2131826423770095971">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hakmgpt-138159"></a>
 <a href="https://x.com/hakmgpt/status/2131546873773138159"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546736870973440/img/GAuy6ljjl6H4R1yA.jpg" width="240" alt="13 个模型中最好的体素场景"></a><br>
@@ -805,6 +970,8 @@ GPT-6.3 Astra 一段提示词做出的电影感 3D 场景，风暴海面上一�
 <a href="https://x.com/hakmgpt">@hakmgpt</a>
 <br><a href="https://x.com/hakmgpt/status/2131546873773138159">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="finiyang-940443"></a>
 <p><em>无静帧预览</em></p>
@@ -823,8 +990,6 @@ GPT-6.3 Astra 一份提示词纯代码做出的 DeepSeek 鲸鱼透明果冻手�
 <a href="https://x.com/AI_Screening">@AI_Screening</a>
 <br><a href="https://x.com/AI_Screening/status/2131476818129789149">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="gogofly23-462602"></a>
 <a href="https://x.com/GoGoFly23/status/2131638864691462602"><img src="https://pbs.twimg.com/amplify_video_thumb/2131638451842002944/img/CH1RhtDNmBi4624Y.jpg" width="240" alt="在 Blender 里做的三维建模"></a><br>
@@ -834,6 +999,8 @@ GPT-6.3 Astra 一份提示词纯代码做出的 DeepSeek 鲸鱼透明果冻手�
 <a href="https://x.com/GoGoFly23">@GoGoFly23</a>
 <br><a href="https://x.com/GoGoFly23/status/2131638864691462602">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="leviwoyun-836545"></a>
 <a href="https://x.com/Leviwoyun/status/2131683780322836545"><img src="https://pbs.twimg.com/amplify_video_thumb/2131683272400969728/img/hCegfORisxqZ3VtL.jpg" width="240" alt="纯 Python 做的瑞士陀飞轮腕表"></a><br>
@@ -852,8 +1019,6 @@ GPT-6.3 Astra 一份提示词纯代码做出的 DeepSeek 鲸鱼透明果冻手�
 <a href="https://x.com/virgilerietsch">@virgilerietsch</a>
 <br><a href="https://x.com/virgilerietsch/status/2131767113584967729">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cfenghub-362688"></a>
 <a href="https://x.com/cfenghub/status/2131982334375362688"><img src="https://pbs.twimg.com/amplify_video_thumb/2131980387647995904/img/wY0PQpFtbaDgVk9T.jpg" width="240" alt="1:1 复原的圆明园三大件"></a><br>
@@ -863,6 +1028,8 @@ GPT-6.3 Astra 一份提示词纯代码做出的 DeepSeek 鲸鱼透明果冻手�
 <a href="https://x.com/cfenghub">@cfenghub</a>
 <br><a href="https://x.com/cfenghub/status/2131982334375362688">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="cfenghub-919373"></a>
 <a href="https://x.com/cfenghub/status/2131969611901919373"><img src="https://pbs.twimg.com/amplify_video_thumb/2131761552344899584/img/MY28ExqkbIuy9fOo.jpg" width="240" alt="一顿饭时间做成的 Three.js 实时场景"></a><br>
@@ -871,6 +1038,15 @@ GPT-6.3 Astra 一份提示词纯代码做出的 DeepSeek 鲸鱼透明果冻手�
 <sub>A 32-second Three.js scene rendered in real time in the browser, shared by someone else; they say it was built in about a mealtime.</sub><br>
 <a href="https://x.com/cfenghub">@cfenghub</a>
 <br><a href="https://x.com/cfenghub/status/2131969611901919373">原帖</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="manganow_ai-274094"></a>
+<a href="https://x.com/manganow_ai/status/2134244685619274094"><img src="https://pbs.twimg.com/amplify_video_thumb/2134244020042002432/img/uS_SUHeF2Aa3JRnv.jpg" width="240" alt="LUNE：可以走进去的漫画"></a><br>
+<b><a href="https://x.com/manganow_ai/status/2134244685619274094">LUNE：可以走进去的漫画</a></b><br>
+LUNE 是用 GPT-6.3 Astra 制作的可漫游漫画世界，墨线会变成彩色，其中有在天空鲸鱼背上敲钟等场景。<br>
+<sub>LUNE, a walkable manga world built with GPT-6.3 Astra where ink turns to color, with moments such as ringing a bell on a sky whale's back.</sub><br>
+<a href="https://x.com/manganow_ai">@manganow_ai</a>
+<br><a href="https://x.com/manganow_ai/status/2134244685619274094">原帖</a> · <a href="https://manganow.ai/lune">演示</a> · 2026-12-19
 </td>
 <td width="33%" valign="top">
 <a id="zdz4vr-826188"></a>
@@ -998,183 +1174,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/kunal_twts">@kunal_twts</a>
 <br><a href="https://x.com/kunal_twts/status/2131724956014711037">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>The twin 75 m lattice headframes of Fosse no 15-15 bis at Loos-en-Gohelle, first intact as built in 1909</p></details>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="pulkit-kudiwal-103109"></a>
-<a href="https://x.com/Pulkit_Kudiwal/status/2131599769500103109"><img src="https://pbs.twimg.com/amplify_video_thumb/2131599748016836608/img/czLT3g_-DnSKZshq.jpg" width="240" alt="一小时内在 Blender 里做的场景"></a><br>
-<b><a href="https://x.com/Pulkit_Kudiwal/status/2131599769500103109">一小时内在 Blender 里做的场景</a></b><br>
-一段 8 秒的 Blender 渲染，作者说模型不到一小时就做完（不算渲染），帖子没说画面内容。<br>
-<sub>An 8-second Blender render; the author says the model built it in under an hour, not counting render time. The post doesn't say what it shows.</sub><br>
-<a href="https://x.com/Pulkit_Kudiwal">@Pulkit_Kudiwal</a>
-<br><a href="https://x.com/Pulkit_Kudiwal/status/2131599769500103109">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="rainandust-835011"></a>
-<a href="https://x.com/Rainandust/status/2131701062138835011"><img src="https://pbs.twimg.com/amplify_video_thumb/2131694933832773633/img/ubue-ED81JNZWupN.jpg" width="240" alt="《千里江山图》的渲染初版"></a><br>
-<b><a href="https://x.com/Rainandust/status/2131701062138835011">《千里江山图》的渲染初版</a></b><br>
-一段 60 秒的《千里江山图》3D 渲染初版；作者说无限模式渲染了 4 小时，完整 4K 还要 10.5 小时。<br>
-<sub>A 60-second first draft of A Thousand Li of Rivers and Mountains in 3D; the author says it took 4 hours of rendering in unlimited mode and full 4K needs 10.5 more.</sub><br>
-<a href="https://x.com/Rainandust">@Rainandust</a>
-<br><a href="https://x.com/Rainandust/status/2131701062138835011">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="shashin-bhaskar-669851"></a>
-<a href="https://x.com/shashin_bhaskar/status/2131581310162669851"><img src="https://pbs.twimg.com/amplify_video_thumb/2131581177886863360/img/PT4F2Hz9OjjsupSc.jpg" width="240" alt="一次生成的 Blender 场景"></a><br>
-<b><a href="https://x.com/shashin_bhaskar/status/2131581310162669851">一次生成的 Blender 场景</a></b><br>
-一段 8 秒的 Blender 场景，作者说 GPT-6.3 Astra 一次生成，帖子没说内容。<br>
-<sub>An 8-second Blender scene that the author says GPT-6.3 Astra made in one shot; the post doesn't say what it shows.</sub><br>
-<a href="https://x.com/shashin_bhaskar">@shashin_bhaskar</a>
-<br><a href="https://x.com/shashin_bhaskar/status/2131581310162669851">原帖</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="zdz4vr-301715"></a>
-<a href="https://x.com/zdz4vr/status/2131601771957301715"><img src="https://pbs.twimg.com/amplify_video_thumb/2131601688494845952/img/9irtbYoomDYZmbUf.jpg" width="240" alt="纯代码生成的黑独山"></a><br>
-<b><a href="https://x.com/zdz4vr/status/2131601771957301715">纯代码生成的黑独山</a></b><br>
-一段 20 秒的黑独山场景，作者说仅由代码生成，用了 11 分钟。<br>
-<sub>A 20-second scene of Mount Heidu that the author says was generated by code only, in 11 minutes.</sub><br>
-<a href="https://x.com/zdz4vr">@zdz4vr</a>
-<br><a href="https://x.com/zdz4vr/status/2131601771957301715">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="n1njacodex-174136"></a>
-<a href="https://x.com/N1njaCodex/status/2132129897611174136"><img src="https://pbs.twimg.com/amplify_video_thumb/2132129107974447104/img/r2HqBCenzx3JYMz5.jpg" width="240" alt="玻璃方块里的赛博朋克城市"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2132129897611174136">玻璃方块里的赛博朋克城市</a></b><br>
-一段 18 秒的视频，玻璃方块里有一座赛博朋克城市；作者说用了 10 分钟、2.57 美元。<br>
-<sub>An 18-second clip of a cyberpunk city in a glass cube; the author says it took 10 minutes and cost $2.57.</sub><br>
-<a href="https://x.com/N1njaCodex">@N1njaCodex</a>
-<br><a href="https://x.com/N1njaCodex/status/2132129897611174136">原帖</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="hajimetwi3-399138"></a>
-<a href="https://x.com/hajimetwi3/status/2131660409761399138"><img src="https://pbs.twimg.com/amplify_video_thumb/2131660049726738432/img/q0O6gVQorT8iwQqY.jpg" width="240" alt="单个 HTML 里的 3A 级篝火"></a><br>
-<b><a href="https://x.com/hajimetwi3/status/2131660409761399138">单个 HTML 里的 3A 级篝火</a></b><br>
-一段 33 秒的 Three.js 篝火，要求 3A 级品质；作者说在 Codex Cloud 用 Max 档一次完成，共一小时，只有一个 HTML 文件。<br>
-<sub>A 33-second Three.js campfire asked for as AAA quality; the author says it took one shot and one hour in Codex Cloud on Max, in a single HTML file.</sub><br>
-<a href="https://x.com/hajimetwi3">@hajimetwi3</a>
-<br><a href="https://x.com/hajimetwi3/status/2131660409761399138">原帖</a> · 2026-12-12
-<details><summary>提示词</summary><p>AAA級のたき火が見たい！！</p></details>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="half-of-snow-811761"></a>
-<a href="https://x.com/half_of_snow/status/2131692091889811761"><img src="https://pbs.twimg.com/amplify_video_thumb/2131691944560799744/img/iWLlGyx7Don3NfWX.jpg" width="240" alt="纯代码建模的哈基米娘"></a><br>
-<b><a href="https://x.com/half_of_snow/status/2131692091889811761">纯代码建模的哈基米娘</a></b><br>
-一段 16 秒的哈基米娘 3D 模型，作者说是纯代码建模，附演示链接。<br>
-<sub>A 16-second 3D model of the character Hakimi-chan that the author says is modeled in pure code; a demo link is included.</sub><br>
-<a href="https://x.com/half_of_snow">@half_of_snow</a>
-<br><a href="https://x.com/half_of_snow/status/2131692091889811761">原帖</a> · <a href="https://gnejjvcq-python-half-box.apps-2.websson.cloud/app">演示</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="thexsami-245705"></a>
-<a href="https://x.com/TheXSami/status/2131667096740245705"><img src="https://pbs.twimg.com/amplify_video_thumb/2131666918297759745/img/CfaIRZMOM7whW-Ae.jpg" width="240" alt="一个 503 KB HTML 文件里的“爱的样子”"></a><br>
-<b><a href="https://x.com/TheXSami/status/2131667096740245705">一个 503 KB HTML 文件里的“爱的样子”</a></b><br>
-一段 48 秒的作品，提示是不用文字展示爱；作者说是单个 HTML 文件、无库，WebGL 2 里有 205,200 个 GPU 粒子，配乐用 Web Audio。<br>
-<sub>A 48-second piece from the prompt to show love without words; the author says it is one HTML file, no libraries, with 205,200 GPU particles in WebGL 2 and Web Audio score.</sub><br>
-<a href="https://x.com/TheXSami">@TheXSami</a>
-<br><a href="https://x.com/TheXSami/status/2131667096740245705">原帖</a> · 2026-12-12
-<details><summary>提示词</summary><p>show me what love looks like without words</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="alexmichael-451596"></a>
-<a href="https://x.com/alexmichael/status/2131523768304451596"><img src="https://pbs.twimg.com/amplify_video_thumb/2131521949377478656/img/avsI7clb6XtjvIC6.jpg" width="240" alt="45 分钟做出的 Blender 作品"></a><br>
-<b><a href="https://x.com/alexmichael/status/2131523768304451596">45 分钟做出的 Blender 作品</a></b><br>
-一段 60 秒的 Blender 作品，作者说用了 45 分钟，帖子没说画面内容。<br>
-<sub>A 60-second piece made in Blender; the author says it took 45 minutes, but the post doesn't say what it shows.</sub><br>
-<a href="https://x.com/alexmichael">@alexmichael</a>
-<br><a href="https://x.com/alexmichael/status/2131523768304451596">原帖</a> · 2026-12-11
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="linlin454136-939077"></a>
-<a href="https://x.com/linlin454136/status/2131774073734939077"><img src="https://pbs.twimg.com/amplify_video_thumb/2131753644211290112/img/7mW0k84hDsMR3D_E.jpg" width="240" alt="Three.js 与 Blender 版《桃花源记》"></a><br>
-<b><a href="https://x.com/linlin454136/status/2131774073734939077">Three.js 与 Blender 版《桃花源记》</a></b><br>
-一段 55 秒的《桃花源记》三维对比：作者说 Three.js 版用了 20 分钟，Blender 版用了 5 小时、自查 5 轮。<br>
-<sub>A 55-second side-by-side 3D version of Peach Blossom Spring; the author says Three.js took 20 minutes and Blender 5 hours with 5 rounds of self-review.</sub><br>
-<a href="https://x.com/linlin454136">@linlin454136</a>
-<br><a href="https://x.com/linlin454136/status/2131774073734939077">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="skynet-tiantian-044427"></a>
-<a href="https://x.com/skynet_tiantian/status/2131707291863044427"><img src="https://pbs.twimg.com/amplify_video_thumb/2131706616273879041/img/jRelw2T9qF-kmZrJ.jpg" width="240" alt="Blender 里的雪后长城无人机航拍"></a><br>
-<b><a href="https://x.com/skynet_tiantian/status/2131707291863044427">Blender 里的雪后长城无人机航拍</a></b><br>
-一段 21 秒的模拟无人机航拍，雪后的万里长城；作者说一次完成、15 分钟，用了 4% 额度，素材由模型自己找。<br>
-<sub>A 21-second simulated drone flyover of the Great Wall after snowfall; the author says it took 15 minutes in one pass, used 4% of quota, and the model found its own materials.</sub><br>
-<a href="https://x.com/skynet_tiantian">@skynet_tiantian</a>
-<br><a href="https://x.com/skynet_tiantian/status/2131707291863044427">原帖</a> · 2026-12-12
-<details><summary>提示词</summary><p>模拟无人机航拍，做一个下雪后万里长城的视频，使用Blender ，要求震撼一下我，惊艳一下我。</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="tetumemo-036717"></a>
-<a href="https://x.com/tetumemo/status/2131717251414036717"><img src="https://pbs.twimg.com/amplify_video_thumb/2131642205052022784/img/mkTqdde75J1dLogm.jpg" width="240" alt="在取景工具里生成的整个地球"></a><br>
-<b><a href="https://x.com/tetumemo/status/2131717251414036717">在取景工具里生成的整个地球</a></b><br>
-一段 42 秒的视频，在漫画背景工具里按地形数据重建整个地球，可从太空拉近到涩谷；帖子说用了周额度约 70%。<br>
-<sub>A 42-second view of Earth rebuilt from terrain data in a manga-background tool, zooming from space to Shibuya; the post says it used about 70% of a weekly quota.</sub><br>
-<a href="https://x.com/tetumemo">@tetumemo</a>
-<br><a href="https://x.com/tetumemo/status/2131717251414036717">原帖</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="cfenghub-159426"></a>
-<a href="https://x.com/cfenghub/status/2132069405270159426"><img src="https://pbs.twimg.com/amplify_video_thumb/2131911145485463552/img/WQm04VZGEQX73W_G.jpg" width="240" alt="Midjourney 参考图做的 Blender 场景"></a><br>
-<b><a href="https://x.com/cfenghub/status/2132069405270159426">Midjourney 参考图做的 Blender 场景</a></b><br>
-一段 8 秒的 Blender 场景，用一张 Midjourney 参考图和两条提示词完成；作者说建模、贴图、材质和灯光都在 Blender 里做。<br>
-<sub>An 8-second Blender scene made from one Midjourney reference image and two prompts; the author says modeling, texturing, shading and lighting were all done in Blender.</sub><br>
-<a href="https://x.com/cfenghub">@cfenghub</a>
-<br><a href="https://x.com/cfenghub/status/2132069405270159426">原帖</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="finiyang-016167"></a>
-<a href="https://x.com/FiniYang/status/2129754671460016167"><img src="https://pbs.twimg.com/amplify_video_thumb/2129616815764500480/img/sPEnsjSsps1-rqKk.jpg" width="240" alt="570 KB WebGL 2 单文件里的水母"></a><br>
-<b><a href="https://x.com/FiniYang/status/2129754671460016167">570 KB WebGL 2 单文件里的水母</a></b><br>
-一段 26 秒的水母，由单个 570 KB 文件用 WebGL 2 实时渲染，没有外部模型和贴图；作者说此前只有 Claude Fable 5.2 做到过。<br>
-<sub>A 26-second jellyfish rendered live in WebGL 2 from a single 570 KB file with no external models or textures; the author says only Claude Fable 5.2 managed it before.</sub><br>
-<a href="https://x.com/FiniYang">@FiniYang</a>
-<br><a href="https://x.com/FiniYang/status/2129754671460016167">原帖</a> · 2026-12-07
-</td>
-<td width="33%" valign="top">
-<a id="zhang-baoqing-022765"></a>
-<a href="https://x.com/zhang_baoqing/status/2131515578599022765"><img src="https://pbs.twimg.com/amplify_video_thumb/2131515226524934144/img/X5NhRjm-Odsoty3Q.jpg" width="240" alt="西湖雪景，1080p 与 4K 双版本"></a><br>
-<b><a href="https://x.com/zhang_baoqing/status/2131515578599022765">西湖雪景，1080p 与 4K 双版本</a></b><br>
-一段 24 秒的西湖雪景，用 MAX 档，同时给出 1080p 和 4K 两版。作者说用掉 Plus 5 小时额度的 30% 多。<br>
-<sub>A 24-second snowy West Lake scene on the MAX setting, delivered in 1080p and 4K. The author says it used just over 30% of the Plus 5-hour quota.</sub><br>
-<a href="https://x.com/zhang_baoqing">@zhang_baoqing</a>
-<br><a href="https://x.com/zhang_baoqing/status/2131515578599022765">原帖</a> · 2026-12-11
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="haileyailabs-713222"></a>
-<a href="https://x.com/HaileyAILabs/status/2131620194858713222"><img src="https://pbs.twimg.com/amplify_video_thumb/2131619655106318336/img/wy0kVY8y0nnor8u3.jpg" width="240" alt="562 KB 单个 HTML 里的电影感 3D 动画"></a><br>
-<b><a href="https://x.com/HaileyAILabs/status/2131620194858713222">562 KB 单个 HTML 里的电影感 3D 动画</a></b><br>
-一段 20 秒的 3D 动画，作者说纯代码写成，只有一个 562 KB 的 HTML 文件。<br>
-<sub>A 20-second 3D animation that the author says was written in pure code and fits in one 562 KB HTML file.</sub><br>
-<a href="https://x.com/HaileyAILabs">@HaileyAILabs</a>
-<br><a href="https://x.com/HaileyAILabs/status/2131620194858713222">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="lionman888888-499639"></a>
-<a href="https://x.com/lionman888888/status/2131652965874499639"><img src="https://pbs.twimg.com/amplify_video_thumb/2131650085280952320/img/8wWMuEltoC37t74-.jpg" width="240" alt="58 KB 单文件 HTML 的 24 秒动画"></a><br>
-<b><a href="https://x.com/lionman888888/status/2131652965874499639">58 KB 单文件 HTML 的 24 秒动画</a></b><br>
-一段 24 秒的 Three.js 动画，单个 58 KB HTML 文件；作者说在 Codex 跑了 18 分 25 秒、12.5 万 token，配乐换成自己的 Suno 曲。<br>
-<sub>A 24-second Three.js animation in one 58 KB HTML file; the author says it ran 18m25s in Codex on 125K tokens and carries their own Suno track.</sub><br>
-<a href="https://x.com/lionman888888">@lionman888888</a>
-<br><a href="https://x.com/lionman888888/status/2131652965874499639">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="sakatayasha-120295"></a>
-<a href="https://x.com/sakatayasha/status/2131608384076120295"><img src="https://pbs.twimg.com/amplify_video_thumb/2131608222519988224/img/MpL9fDVcQHb33jtz.jpg" width="240" alt="单个 HTML 文件里的日式浮空城堡岛"></a><br>
-<b><a href="https://x.com/sakatayasha/status/2131608384076120295">单个 HTML 文件里的日式浮空城堡岛</a></b><br>
-一座 3D 浮空城堡岛，有五层天守；作者说一个提示词、一个 HTML 文件，用了 1 小时 20 分钟和 6.5 美元 token。<br>
-<sub>A 3D floating castle island with a five-storey castle; the author says it is one prompt, one HTML file, took 1 hour 20 minutes and $6.5 in tokens.</sub><br>
-<a href="https://x.com/sakatayasha">@sakatayasha</a>
-<br><a href="https://x.com/sakatayasha/status/2131608384076120295">原帖</a> · 2026-12-12
 </td>
 </tr>
 </table>

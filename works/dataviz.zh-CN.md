@@ -4,7 +4,7 @@
 
 数据可视化。
 
-共 12 条。本页 12 条。
+共 13 条。本页 13 条。
 
 <table>
 <tr>
@@ -114,6 +114,17 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 <br><a href="https://x.com/us_stock_invest/status/2131662299190698395">原帖</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="elleelledu-863256"></a>
+<a href="https://x.com/Elleelledu/status/2134230655248863256"><img src="https://pbs.twimg.com/media/HZ5PccPboAENh9L.jpg" width="240" alt="可编辑的中国古建筑信息可视化源文件"></a><br>
+<b><a href="https://x.com/Elleelledu/status/2134230655248863256">可编辑的中国古建筑信息可视化源文件</a></b><br>
+用 GPT-6.3 Astra 制作的一组中国古建筑信息可视化源文件，包含分层 SVG、独立矢量素材和可编辑文字，可直接导入 Illustrator。<br>
+<sub>A set of infographic source files on Chinese traditional architecture made with GPT-6.3 Astra, with layered SVGs, separate vector assets and editable text for Illustrator.</sub><br>
+<a href="https://x.com/Elleelledu">@Elleelledu</a>
+<br><a href="https://x.com/Elleelledu/status/2134230655248863256">原帖</a> · 2026-12-19
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="muratcan-815676"></a>
 <a href="https://x.com/muratcan/status/2131772135160815676"><img src="https://pbs.twimg.com/amplify_video_thumb/2131770229000736768/img/qqvJ_lMsWDDPRTCu.jpg" width="240" alt="做成 3D 信息空间的阿波罗 11 号档案"></a><br>
 <b><a href="https://x.com/muratcan/status/2131772135160815676">做成 3D 信息空间的阿波罗 11 号档案</a></b><br>
@@ -122,5 +133,7 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 <a href="https://x.com/muratcan">@muratcan</a>
 <br><a href="https://x.com/muratcan/status/2131772135160815676">原帖</a> · 2026-12-12
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
