@@ -4,12 +4,60 @@
 
 游戏和可玩的交互。
 
-共 512 条。本页 120 条。
+共 603 条。本页 120 条。
 
-[上一页](games.zh-CN.md) · 2 / 5 · [下一页](games-3.zh-CN.md) · [English](games-2.md)
+[上一页](games.zh-CN.md) · 2 / 6 · [下一页](games-3.zh-CN.md) · [English](games-2.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="oguzsai-477135"></a>
+<a href="https://x.com/oguzsai/status/2131534827887477135"><img src="https://pbs.twimg.com/amplify_video_thumb/2131534279599415296/img/ut3gvv50lVzrXCBn.jpg" width="240" alt="一段模型做的游戏玩法视频"></a><br>
+<b><a href="https://x.com/oguzsai/status/2131534827887477135">一段模型做的游戏玩法视频</a></b><br>
+一段 40 秒的游戏玩法视频，帖子只有话题标签，没描述游戏内容。<br>
+<sub>A 40-second gameplay video posted with hashtags; the post does not describe the game.</sub><br>
+<a href="https://x.com/oguzsai">@oguzsai</a>
+<br><a href="https://x.com/oguzsai/status/2131534827887477135">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="donpudgy-880091"></a>
+<a href="https://x.com/DonPudgy/status/2133817155258880091"><img src="https://pbs.twimg.com/amplify_video_thumb/2133817095884255232/img/W92ERI6u6lZaAP4G.jpg" width="240" alt="小型关卡跑酷游戏测试版"></a><br>
+<b><a href="https://x.com/DonPudgy/status/2133817155258880091">小型关卡跑酷游戏测试版</a></b><br>
+一款用 GPT-6.3 Astra 制作的小型关卡跑酷游戏，以未完成的测试版发布。<br>
+<sub>A small level-based runner created with GPT-6.3 Astra, released as an unfinished beta.</sub><br>
+<a href="https://x.com/DonPudgy">@DonPudgy</a>
+<br><a href="https://x.com/DonPudgy/status/2133817155258880091">原帖</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="lucian-03-426604"></a>
+<a href="https://x.com/lucian__03/status/2131674140650426604"><img src="https://pbs.twimg.com/amplify_video_thumb/2131673659756716032/img/2niblWv8OenoyKkI.jpg" width="240" alt="一行提示词做出的 Three.js 游戏"></a><br>
+<b><a href="https://x.com/lucian__03/status/2131674140650426604">一行提示词做出的 Three.js 游戏</a></b><br>
+一款 Three.js 游戏的 32 秒演示，单个 HTML 文件，没有图片和外部模型；作者说一次成型，用了 24 分钟。<br>
+<sub>A 32-second Three.js game in one HTML file with no images or external models; the author says one shot, 24 minutes.</sub><br>
+<a href="https://x.com/lucian__03">@lucian__03</a>
+<br><a href="https://x.com/lucian__03/status/2131674140650426604">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>Three.js로 네가 가장 자신 있는 게임 하나 제대로 만들어줘. 단일 html으로. 너의 모든 능력을 전부 사용해서.</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="jl19831113-591658"></a>
+<a href="https://x.com/jl19831113/status/2132043204392591658"><img src="https://pbs.twimg.com/amplify_video_thumb/2132043166119550976/img/kqJASeryiPNPfr3q.jpg" width="240" alt="设想中的法国工作室越战游戏"></a><br>
+<b><a href="https://x.com/jl19831113/status/2132043204392591658">设想中的法国工作室越战游戏</a></b><br>
+一段 15 秒的越战题材写实风游戏视频；帖子是假设性的说法，没说怎么做的。<br>
+<sub>A 15-second clip of a realistic-looking Vietnam War game; the post is a what-if and doesn't say how it was made.</sub><br>
+<a href="https://x.com/jl19831113">@jl19831113</a>
+<br><a href="https://x.com/jl19831113/status/2132043204392591658">原帖</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="wilhelmsenchris-590394"></a>
+<a href="https://x.com/wilhelmsenchris/status/2131694005788590394"><img src="https://pbs.twimg.com/amplify_video_thumb/2131693598840356864/img/Pi5pqtzsAOoJuWxZ.jpg" width="240" alt="多人城市拆楼游戏"></a><br>
+<b><a href="https://x.com/wilhelmsenchris/status/2131694005788590394">多人城市拆楼游戏</a></b><br>
+一款多人在市中心搞破坏的游戏，作者说 Astra 在 RYFT 上一次做成。<br>
+<sub>A multiplayer game of wrecking a downtown, which the author says Astra one-shotted on RYFT.</sub><br>
+<a href="https://x.com/wilhelmsenchris">@wilhelmsenchris</a>
+<br><a href="https://x.com/wilhelmsenchris/status/2131694005788590394">原帖</a> · 2026-12-12
+</td>
 <td width="33%" valign="top">
 <a id="forab-106414"></a>
 <a href="https://x.com/_FORAB/status/2131572464107106414"><img src="https://pbs.twimg.com/amplify_video_thumb/2131571782893379584/img/Uo6-5bE1ZeW3usqg.jpg" width="240" alt="可破坏场景并会被水淹的游戏"></a><br>
@@ -19,6 +67,8 @@
 <a href="https://x.com/_FORAB">@_FORAB</a>
 <br><a href="https://x.com/_FORAB/status/2131572464107106414">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="imjustnewatai-737316"></a>
 <a href="https://x.com/imjustnewatai/status/2131632384143737316"><img src="https://pbs.twimg.com/amplify_video_thumb/2131632230468313088/img/xJxjKI8WK_q7yHjX.jpg" width="240" alt="复刻一小时的 GTA 6 驾驶画面"></a><br>
@@ -37,8 +87,6 @@
 <a href="https://x.com/jl19831113">@jl19831113</a>
 <br><a href="https://x.com/jl19831113/status/2132033559129096556">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="intheworldofai-193714"></a>
 <a href="https://x.com/intheworldofai/status/2131619101118193714"><img src="https://pbs.twimg.com/amplify_video_thumb/2131618660464676864/img/mrxWp30ta45UFRzD.jpg" width="240" alt="在浏览器里重做的《时之笛》"></a><br>
@@ -47,6 +95,17 @@
 <sub>The author says the model built The Legend of Zelda: Ocarina of Time from scratch; it runs in the browser on Three.js, shown in a 167-second video.</sub><br>
 <a href="https://x.com/intheworldofai">@intheworldofai</a>
 <br><a href="https://x.com/intheworldofai/status/2131619101118193714">原帖</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="vib3coded-946239"></a>
+<a href="https://x.com/vib3coded/status/2134754926500946239"><img src="https://pbs.twimg.com/amplify_video_thumb/2134751528208490496/img/47WV_pPXe0hzCEaU.jpg" width="240" alt="1.5 MB 的柴油朋克空战"></a><br>
+<b><a href="https://x.com/vib3coded/status/2134754926500946239">1.5 MB 的柴油朋克空战</a></b><br>
+作者说 GPT-6.3 Astra 用 25 分钟、11.46 美元做成的柴油朋克三维空战。作者列出 3 架飞机、4 种模式、可破坏地面和飞艇首领，模型和声音由代码生成，装在一个 1.5 MB、可离线运行的 HTML 文件里。<br>
+<sub>A dieselpunk 3D aerial shooter the author says GPT-6.3 Astra built in 25 minutes for $11.46. They list 3 planes, 4 modes, destructible ground and an airship boss, with models and…</sub><br>
+<a href="https://x.com/vib3coded">@vib3coded</a>
+<br><a href="https://x.com/vib3coded/status/2134754926500946239">原帖</a> · 2026-12-20
 </td>
 <td width="33%" valign="top">
 <a id="zuohai-965632"></a>
@@ -620,6 +679,15 @@ GPT-6.3 Astra 用 JavaScript 和 Three.js 制作的 3D 摩托战斗竞速游戏�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="satyaxbt-972254"></a>
+<a href="https://x.com/satyaXBT/status/2134585851937972254"><img src="https://pbs.twimg.com/amplify_video_thumb/2134482277535248384/img/Zrgk7NdNz7JmhwOa.jpg" width="240" alt="KIDUL：爪哇南海下的可玩王国"></a><br>
+<b><a href="https://x.com/satyaXBT/status/2134585851937972254">KIDUL：爪哇南海下的可玩王国</a></b><br>
+KIDUL 是用 GPT-6.3 Astra 在 Codex 里做的可玩三维世界，灵感来自南海女王传说。作者说可以游过海流、骑上巨大的蝠鲼，并去见南海女王。<br>
+<sub>KIDUL is a playable 3D world built with GPT-6.3 Astra in Codex, inspired by the legend of Ratu Kidul. The author says you swim through currents, ride a giant manta and seek an aud…</sub><br>
+<a href="https://x.com/satyaXBT">@satyaXBT</a>
+<br><a href="https://x.com/satyaXBT/status/2134585851937972254">原帖</a> · <a href="https://satyaxbt.github.io/kidul-play/">演示</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
 <a id="n1njacodex-588796"></a>
 <a href="https://x.com/N1njaCodex/status/2130261947807588796"><img src="https://pbs.twimg.com/amplify_video_thumb/2130261287430995969/img/Mj6yHSbCNGy3TEQ3.jpg" width="240" alt="带 Tripo 赛车的砾石拉力游戏"></a><br>
 <b><a href="https://x.com/N1njaCodex/status/2130261947807588796">带 Tripo 赛车的砾石拉力游戏</a></b><br>
@@ -637,6 +705,8 @@ GPT-6.3 Astra 用 JavaScript 和 Three.js 制作的 3D 摩托战斗竞速游戏�
 <a href="https://x.com/dom_scholz">@dom_scholz</a>
 <br><a href="https://x.com/dom_scholz/status/2131536944001602043">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aiiii498-353818"></a>
 <a href="https://x.com/aiiii498/status/2131676905854353818"><img src="https://pbs.twimg.com/amplify_video_thumb/2131676278772363264/img/LfJbUv-I5Ds2rPgq.jpg" width="240" alt="24 字提示做出的纯代码小游戏"></a><br>
@@ -646,8 +716,6 @@ GPT-6.3 Astra 用 JavaScript 和 Three.js 制作的 3D 摩托战斗竞速游戏�
 <a href="https://x.com/aiiii498">@aiiii498</a>
 <br><a href="https://x.com/aiiii498/status/2131676905854353818">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="angelbrodin-908369"></a>
 <a href="https://x.com/angelbrodin/status/2131849794754908369"><img src="https://pbs.twimg.com/amplify_video_thumb/2131849740958547968/img/AzjoH21rxNwde4bE.jpg" width="240" alt="独立游戏 Eternity Mart 及其预告片"></a><br>
@@ -666,6 +734,17 @@ Farline 是用 Three.js 制作的浏览器第一人称跑酷竞速游戏，有 7
 <a href="https://x.com/ombrageplays">@ombrageplays</a>
 <br><a href="https://x.com/ombrageplays/status/2133922724364124357">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="stefan_3d_ai-352117"></a>
+<a href="https://x.com/Stefan_3D_AI/status/2134662848278352117"><img src="https://pbs.twimg.com/amplify_video_thumb/2134656043267526656/img/7ylXCwfNDSINKgoD.jpg" width="240" alt="三款试验游戏，再加一款 24 小时海盗游戏"></a><br>
+<b><a href="https://x.com/Stefan_3D_AI/status/2134662848278352117">三款试验游戏，再加一款 24 小时海盗游戏</a></b><br>
+作者用 GPT-6.3 Astra 做了三款游戏来比较流程：城堡破坏、赛车，以及虚幻引擎里的海盗战。最后一次测试花了 24 小时做海盗游戏，有船、炮、岛、损伤和修理，并记录了 token 和素材花费。<br>
+<sub>The author built three games with GPT-6.3 Astra to compare workflows: castle destruction, racing, and a pirate battle in Unreal Engine. For the last test they spent 24 hours on a…</sub><br>
+<a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a>
+<br><a href="https://x.com/Stefan_3D_AI/status/2134662848278352117">原帖</a> · <a href="https://youtu.be/16DEaqVG92U">演示</a> · 2026-12-20
+</td>
 <td width="33%" valign="top">
 <a id="blackgirlbytes-918988"></a>
 <a href="https://x.com/blackgirlbytes/status/2131533677779918988"><img src="https://pbs.twimg.com/amplify_video_thumb/2131533274698690560/img/5nWEqc38GsXcM_91.jpg" width="240" alt="现场开发的语音版 Diner Dash"></a><br>
@@ -675,8 +754,6 @@ Farline 是用 Three.js 制作的浏览器第一人称跑酷竞速游戏，有 7
 <a href="https://x.com/blackgirlbytes">@blackgirlbytes</a>
 <br><a href="https://x.com/blackgirlbytes/status/2131533677779918988">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="haiz-ai-273370"></a>
 <a href="https://x.com/haiz_ai/status/2132124044703273370"><img src="https://pbs.twimg.com/amplify_video_thumb/2132121647658545152/img/uOiDe3Nflv7aNsKc.jpg" width="240" alt="用吸尘器吸光秋叶原的游戏演示"></a><br>
@@ -686,6 +763,8 @@ Farline 是用 Three.js 制作的浏览器第一人称跑酷竞速游戏，有 7
 <a href="https://x.com/haiz_ai">@haiz_ai</a>
 <br><a href="https://x.com/haiz_ai/status/2132124044703273370">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="shenfanlaogou-209366"></a>
 <a href="https://x.com/shenfanlaogou/status/2131521655793209366"><img src="https://pbs.twimg.com/amplify_video_thumb/2131521498208980992/img/6znI-0ZBvsY-cEnk.jpg" width="240" alt="第一人称联机射击游戏"></a><br>
@@ -704,8 +783,6 @@ Farline 是用 Three.js 制作的浏览器第一人称跑酷竞速游戏，有 7
 <a href="https://x.com/KadriJibraan">@KadriJibraan</a>
 <br><a href="https://x.com/KadriJibraan/status/2133717197000417585">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="riyadinhoo-648747"></a>
 <a href="https://x.com/riyadinhoo_/status/2131825489463648747"><img src="https://pbs.twimg.com/amplify_video_thumb/2131825314565140480/img/3iP6pVJP2s7w04Fx.jpg" width="240" alt="一条关于 12 小时做成游戏的快讯"></a><br>
@@ -715,6 +792,8 @@ Farline 是用 Three.js 制作的浏览器第一人称跑酷竞速游戏，有 7
 <a href="https://x.com/riyadinhoo_">@riyadinhoo_</a>
 <br><a href="https://x.com/riyadinhoo_/status/2131825489463648747">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="gamefilabs-082055"></a>
 <a href="https://x.com/GameFiLabs/status/2131565432868082055"><img src="https://pbs.twimg.com/amplify_video_thumb/2131565391856259072/img/T8ZBo7y2xRk0QB8o.jpg" width="240" alt="呼吁游戏开发者的游戏片段"></a><br>
@@ -733,8 +812,6 @@ Farline 是用 Three.js 制作的浏览器第一人称跑酷竞速游戏，有 7
 <a href="https://x.com/swqtjn">@swqtjn</a>
 <br><a href="https://x.com/swqtjn/status/2131669567072039314">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xgoldtooth-350157"></a>
 <a href="https://x.com/0xGoldTooth/status/2132566060050350157"><img src="https://pbs.twimg.com/amplify_video_thumb/2132546847579267072/img/6dwMCQuOjihrqMCj.jpg" width="240" alt="雪景中的第一个游戏"></a><br>
@@ -744,6 +821,8 @@ Farline 是用 Three.js 制作的浏览器第一人称跑酷竞速游戏，有 7
 <a href="https://x.com/0xGoldTooth">@0xGoldTooth</a>
 <br><a href="https://x.com/0xGoldTooth/status/2132566060050350157">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="k2sbhai-796487"></a>
 <a href="https://x.com/k2sbhai/status/2131773419624796487"><img src="https://pbs.twimg.com/amplify_video_thumb/2131773044159033344/img/utzn4oxsyI0EgACl.jpg" width="240" alt="Paper Snow：作者觉得不及预期的游戏"></a><br>
@@ -762,8 +841,6 @@ Farline 是用 Three.js 制作的浏览器第一人称跑酷竞速游戏，有 7
 <a href="https://x.com/samaote">@samaote</a>
 <br><a href="https://x.com/samaote/status/2132839960680300790">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="secrethacubi_-938676"></a>
 <a href="https://x.com/secrethacubi_/status/2133736326549938676"><img src="https://pbs.twimg.com/amplify_video_thumb/2133735729687941122/img/FzFVO0JyI8MI0nQp.jpg" width="240" alt="悬浮山冒险游戏"></a><br>
@@ -773,6 +850,8 @@ Farline 是用 Three.js 制作的浏览器第一人称跑酷竞速游戏，有 7
 <a href="https://x.com/secrethacubi_">@secrethacubi_</a>
 <br><a href="https://x.com/secrethacubi_/status/2133736326549938676">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="random-9a3f2-733063"></a>
 <a href="https://x.com/random_9a3f2/status/2131517822991733063"><img src="https://pbs.twimg.com/amplify_video_thumb/2131517531517075456/img/0sSRwHU86qAa2RzR.jpg" width="240" alt="FPS 游戏实机视频"></a><br>
@@ -791,8 +870,6 @@ Farline 是用 Three.js 制作的浏览器第一人称跑酷竞速游戏，有 7
 <a href="https://x.com/kloss_xyz">@kloss_xyz</a>
 <br><a href="https://x.com/kloss_xyz/status/2132729783993946162">原帖</a> · <a href="https://ridgeline.lol/">演示</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="starpeakresort-952425"></a>
 <a href="https://x.com/starpeakresort/status/2134161773095952425"><img src="https://pbs.twimg.com/amplify_video_thumb/2134161713704366080/img/OBsx1yiFlKTPjb7i.jpg" width="240" alt="双手各控一只雪板的滑雪游戏"></a><br>
@@ -801,6 +878,17 @@ Farline 是用 Three.js 制作的浏览器第一人称跑酷竞速游戏，有 7
 <sub>A ski game built with GPT-6.3 Astra where each hand controls one ski, using 1,658 square miles of Montana elevation data in a custom C++ engine, with a filmed run and Rachmaninoff…</sub><br>
 <a href="https://x.com/starpeakresort">@starpeakresort</a>
 <br><a href="https://x.com/starpeakresort/status/2134161773095952425">原帖</a> · 2026-12-19
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="ccell21-073730"></a>
+<a href="https://x.com/ccell21/status/2134509621369073730"><img src="https://pbs.twimg.com/amplify_video_thumb/2134505187738025984/img/LiMNv-Wjvs34GxaH.jpg" width="240" alt="能走进去的雪国住宅区，用 Godot"></a><br>
+<b><a href="https://x.com/ccell21/status/2134509621369073730">能走进去的雪国住宅区，用 Godot</a></b><br>
+一个可以走进去的雪国市营住宅区演示，角色和建筑用 GPT-6.3 Astra 建模。作者说游戏引擎是 Godot。<br>
+<sub>A walking demo of a snowy municipal-housing block, with characters and buildings modeled with GPT-6.3 Astra. The author says the game engine is Godot.</sub><br>
+<a href="https://x.com/ccell21">@ccell21</a>
+<br><a href="https://x.com/ccell21/status/2134509621369073730">原帖</a> · 2026-12-20
 </td>
 <td width="33%" valign="top">
 <a id="chongdashu-584773"></a>
@@ -999,6 +1087,15 @@ GPT-6.3 Astra 用持续模式，把作者先前用 Fable 5.2 做的《雾锁山�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="alfincodes-670646"></a>
+<a href="https://x.com/AlfinCodes/status/2134311648550670646"><img src="https://pbs.twimg.com/amplify_video_thumb/2134310611857354753/img/bRIgwemPli7W8sh0.jpg" width="240" alt="The Labyrinth: Beyond the Walls"></a><br>
+<b><a href="https://x.com/AlfinCodes/status/2134311648550670646">The Labyrinth: Beyond the Walls</a></b><br>
+用 GPT-6.3 Astra 做的生存游戏，作者说受 Maze Runner 启发。帖子列出日落前 15 分钟、会移动的墙、要恢复的三个信号、8 个迷宫区、7 章故事和 6 种模式，并用 Three.js、Blender、Python 和 WebGL 制作。<br>
+<sub>A Maze Runner-inspired survival game made with GPT-6.3 Astra. The author lists 15 minutes before sunset, shifting walls, three signals to restore, 8 maze sectors, 7 story chapters…</sub><br>
+<a href="https://x.com/AlfinCodes">@AlfinCodes</a>
+<br><a href="https://x.com/AlfinCodes/status/2134311648550670646">原帖</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
 <a id="haribote0073-186585"></a>
 <a href="https://x.com/haribote0073/status/2131869094098186585"><img src="https://pbs.twimg.com/amplify_video_thumb/2131867770623336448/img/EKAUBlzlU15FBjs3.jpg" width="240" alt="用剩余额度随手做的游戏"></a><br>
 <b><a href="https://x.com/haribote0073/status/2131869094098186585">用剩余额度随手做的游戏</a></b><br>
@@ -1016,6 +1113,8 @@ GPT-6.3 Astra 用持续模式，把作者先前用 Fable 5.2 做的《雾锁山�
 <a href="https://x.com/IndependentEco">@IndependentEco</a>
 <br><a href="https://x.com/IndependentEco/status/2131569783653191790">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nolejn-688565"></a>
 <a href="https://x.com/nolejn/status/2134251084302688565"><img src="https://pbs.twimg.com/amplify_video_thumb/2134250941125734400/img/4j_-wJxoS_gFsQOX.jpg" width="240" alt="SECTOR 07：科幻 FPS"></a><br>
@@ -1025,8 +1124,6 @@ SECTOR 07 是一款完全用 GPT-6.3 Astra 制作的科幻 FPS，从渲染引擎
 <a href="https://x.com/nolejn">@nolejn</a>
 <br><a href="https://x.com/nolejn/status/2134251084302688565">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xrishi-507293"></a>
 <a href="https://x.com/0xRishi/status/2131805386512507293"><img src="https://pbs.twimg.com/amplify_video_thumb/2131803869256593408/img/P_OgNkzEFjwZ46Q4.jpg" width="240" alt="把 OG Snipes 改编成两款新游戏"></a><br>
@@ -1045,6 +1142,8 @@ SECTOR 07 是一款完全用 GPT-6.3 Astra 制作的科幻 FPS，从渲染引擎
 <a href="https://x.com/Buildwahab">@Buildwahab</a>
 <br><a href="https://x.com/Buildwahab/status/2131773833447375315">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="magdiel-rb-431280"></a>
 <a href="https://x.com/magdiel_rb/status/2131778637204431280"><img src="https://pbs.twimg.com/amplify_video_thumb/2131778276708274176/img/vpOJnRZWpvu5F5xJ.jpg" width="240" alt="Rio Theft Auto：GTA 式游戏"></a><br>
@@ -1054,8 +1153,6 @@ SECTOR 07 是一款完全用 GPT-6.3 Astra 制作的科幻 FPS，从渲染引擎
 <a href="https://x.com/magdiel_rb">@magdiel_rb</a>
 <br><a href="https://x.com/magdiel_rb/status/2131778637204431280">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ninjasurprise-358141"></a>
 <a href="https://x.com/Ninjasurprise_/status/2131811193526358141"><img src="https://pbs.twimg.com/amplify_video_thumb/2131811146067800064/img/vMlHyXEf1ibhI44I.jpg" width="240" alt="10 小时内做成的梦想宝可梦游戏"></a><br>
@@ -1074,103 +1171,7 @@ SECTOR 07 是一款完全用 GPT-6.3 Astra 制作的科幻 FPS，从渲染引擎
 <a href="https://x.com/N1njaCodex">@N1njaCodex</a>
 <br><a href="https://x.com/N1njaCodex/status/2133896955474423833">原帖</a> · 2026-12-18
 </td>
-<td width="33%" valign="top">
-<a id="leo114119-437207"></a>
-<a href="https://x.com/leo114119/status/2131731543391437207"><img src="https://pbs.twimg.com/amplify_video_thumb/2131716396354813952/img/CqmVtSsgTLKGOIIP.jpg" width="240" alt="30 分钟做出的肉鸽动作网页游戏"></a><br>
-<b><a href="https://x.com/leo114119/status/2131731543391437207">30 分钟做出的肉鸽动作网页游戏</a></b><br>
-一款 DNF 式肉鸽动作网页游戏，有四种武器、连击、完美闪避、两阶段 Boss 和全屏大招；作者说 30 分钟直出。<br>
-<sub>A DNF-style roguelike web game with four weapons, combos, perfect dodges, a two-phase boss and a full-screen ultimate; the author says it came out in 30 minutes.</sub><br>
-<a href="https://x.com/leo114119">@leo114119</a>
-<br><a href="https://x.com/leo114119/status/2131731543391437207">原帖</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="nolarth-722498"></a>
-<a href="https://x.com/nolarth/status/2131652314821722498"><img src="https://pbs.twimg.com/amplify_video_thumb/2131651062100639744/img/uYnxweBkSjGHrezD.jpg" width="240" alt="50 分钟做出的游戏"></a><br>
-<b><a href="https://x.com/nolarth/status/2131652314821722498">50 分钟做出的游戏</a></b><br>
-一段 24 秒的游戏视频；作者说用了 50 分钟，花掉 Plus 周额度的 8%。<br>
-<sub>A 24-second clip of a game; the author says it took 50 minutes and 8% of the Plus weekly limit.</sub><br>
-<a href="https://x.com/nolarth">@nolarth</a>
-<br><a href="https://x.com/nolarth/status/2131652314821722498">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="navidrad9-409637"></a>
-<a href="https://x.com/NavidRad9/status/2132070686898409637"><img src="https://pbs.twimg.com/amplify_video_thumb/2132070645047709696/img/3qXZrvP4YSq1yRVX.jpg" width="240" alt="类 GTA 的开放世界游戏"></a><br>
-<b><a href="https://x.com/NavidRad9/status/2132070686898409637">类 GTA 的开放世界游戏</a></b><br>
-一段 15 秒的类 GTA 开放世界游戏演示：有活的城市、豪车、警察追逐和可破坏的环境；作者另有其人。<br>
-<sub>A 15-second clip of an open-world game in the style of GTA: a living city, luxury cars, police chases and destructible surroundings. Someone else made it.</sub><br>
-<a href="https://x.com/NavidRad9">@NavidRad9</a>
-<br><a href="https://x.com/NavidRad9/status/2132070686898409637">原帖</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="uru9un-792893"></a>
-<a href="https://x.com/uru9un/status/2132034466457792893"><img src="https://pbs.twimg.com/amplify_video_thumb/2132034399613165568/img/Ug1YM7miCtlt3nEf.jpg" width="240" alt="一句话要求做出的占卜风游戏"></a><br>
-<b><a href="https://x.com/uru9un/status/2132034466457792893">一句话要求做出的占卜风游戏</a></b><br>
-一段 57 秒的游戏视频；作者说只要求做一款占卜风格的游戏。<br>
-<sub>A 57-second game; the author says they only asked for a fortune-telling style game.</sub><br>
-<a href="https://x.com/uru9un">@uru9un</a>
-<br><a href="https://x.com/uru9un/status/2132034466457792893">原帖</a> · 2026-12-13
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="n1njacodex-565920"></a>
-<a href="https://x.com/N1njaCodex/status/2134357914374565920"><img src="https://pbs.twimg.com/amplify_video_thumb/2134357803569418240/img/pbPWRMpef-xm-ue6.jpg" width="240" alt="雪夜城市中的保时捷 911 驾驶模拟"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2134357914374565920">雪夜城市中的保时捷 911 驾驶模拟</a></b><br>
-GPT-6.3 Astra 制作的写实 3D 驾驶模拟，保时捷 911 行驶在雪夜城市中，耗时 45 分钟、花费 28.54 美元。<br>
-<sub>A realistic 3D driving simulator with a Porsche 911 in a snowy city at night, built by GPT-6.3 Astra in 45 minutes for $28.54.</sub><br>
-<a href="https://x.com/N1njaCodex">@N1njaCodex</a>
-<br><a href="https://x.com/N1njaCodex/status/2134357914374565920">原帖</a> · 2026-12-19
-</td>
-<td width="33%" valign="top">
-<a id="jl19831113-515518"></a>
-<a href="https://x.com/jl19831113/status/2131710380787515518"><img src="https://pbs.twimg.com/amplify_video_thumb/2131710347329552384/img/xZWjuUzosEBdTsb1.jpg" width="240" alt="未来开放世界机器人 RPG 概念"></a><br>
-<b><a href="https://x.com/jl19831113/status/2131710380787515518">未来开放世界机器人 RPG 概念</a></b><br>
-一段 15 秒的未来开放世界机器人 RPG 玩法概念，作者说由模型设计；帖子没说能不能玩。<br>
-<sub>A 15-second gameplay concept for a futuristic open-world robot RPG, which the author says the model designed; the post doesn't say if it is playable.</sub><br>
-<a href="https://x.com/jl19831113">@jl19831113</a>
-<br><a href="https://x.com/jl19831113/status/2131710380787515518">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="midori-tatsuta-288062"></a>
-<a href="https://x.com/midori_tatsuta/status/2131616322828288062"><img src="https://pbs.twimg.com/amplify_video_thumb/2131615030307397632/img/ySifufDn1W3DtGG2.jpg" width="240" alt="夜里在 Blender 里搭出的游戏基础"></a><br>
-<b><a href="https://x.com/midori_tatsuta/status/2131616322828288062">夜里在 Blender 里搭出的游戏基础</a></b><br>
-一段 30 秒的游戏基础测试，作者说是模型在他睡觉时在 Blender 里做好的，附演示链接。<br>
-<sub>A 30-second test of a game foundation that the author says the model built in Blender while they slept; a demo link is included.</sub><br>
-<a href="https://x.com/midori_tatsuta">@midori_tatsuta</a>
-<br><a href="https://x.com/midori_tatsuta/status/2131616322828288062">原帖</a> · <a href="https://astra63-3d-worlds.midori-tatsuta.workers.dev/">演示</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="op7418-680877"></a>
-<a href="https://x.com/op7418/status/2131779460785680877"><img src="https://pbs.twimg.com/amplify_video_thumb/2131778790607257600/img/Z3C19XlbBZtv2oFF.jpg" width="240" alt="中式机甲游戏演示"></a><br>
-<b><a href="https://x.com/op7418/status/2131779460785680877">中式机甲游戏演示</a></b><br>
-一段 45 秒的中式风格机甲游戏演示。<br>
-<sub>A 45-second demo of a mecha game with a Chinese visual style.</sub><br>
-<a href="https://x.com/op7418">@op7418</a>
-<br><a href="https://x.com/op7418/status/2131779460785680877">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="jigyodebug-975433"></a>
-<a href="https://x.com/jigyodebug/status/2131909098488975433"><img src="https://pbs.twimg.com/amplify_video_thumb/2131909046802485248/img/6P0NYUesomiZi42C.jpg" width="240" alt="约一小时做出的游戏"></a><br>
-<b><a href="https://x.com/jigyodebug/status/2131909098488975433">约一小时做出的游戏</a></b><br>
-作者用模型做的一款游戏，说连调整在内约一小时，附试玩链接，但帖子没介绍玩法。<br>
-<sub>A game the author made with the model; they say it took about an hour including tuning, and a playable demo is linked, but the post doesn't describe it.</sub><br>
-<a href="https://x.com/jigyodebug">@jigyodebug</a>
-<br><a href="https://x.com/jigyodebug/status/2131909098488975433">原帖</a> · <a href="https://heisei-game-castle.pages.dev/">演示</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="alex_vainshtein-949889"></a>
-<a href="https://x.com/Alex_Vainshtein/status/2132465792406949889"><img src="https://pbs.twimg.com/amplify_video_thumb/2132465478664601600/img/IvfzYMkp4zp4II1J.jpg" width="240" alt="可玩的浏览器 FPS Demo"></a><br>
-<b><a href="https://x.com/Alex_Vainshtein/status/2132465792406949889">可玩的浏览器 FPS Demo</a></b><br>
-一个可在浏览器里玩的第一人称射击 Demo，用 GPT-6.3 Astra 经过多轮迭代、花了几个小时做成。<br>
-<sub>A playable first-person shooter demo in the browser, built with GPT-6.3 Astra over multiple iterations in a couple of hours.</sub><br>
-<a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a>
-<br><a href="https://x.com/Alex_Vainshtein/status/2132465792406949889">原帖</a> · <a href="https://glassdistrict.freesoul.games/">演示</a> · 2026-12-14
-</td>
 </tr>
 </table>
 
-[上一页](games.zh-CN.md) · 2 / 5 · [下一页](games-3.zh-CN.md) · [English](games-2.md)
+[上一页](games.zh-CN.md) · 2 / 6 · [下一页](games-3.zh-CN.md) · [English](games-2.md)

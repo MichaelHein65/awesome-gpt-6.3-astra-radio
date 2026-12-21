@@ -4,9 +4,9 @@
 
 动画、影像和带声音的作品。
 
-共 1032 条。本页 120 条。
+共 1096 条。本页 120 条。
 
-1 / 9 · [下一页](animation-video-2.zh-CN.md) · [English](animation-video.md)
+1 / 10 · [下一页](animation-video-2.zh-CN.md) · [English](animation-video.md)
 
 <table>
 <tr>
@@ -1070,6 +1070,15 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="linus_k_ai-520204"></a>
+<a href="https://x.com/Linus_K_AI/status/2134659825686520204"><img src="https://pbs.twimg.com/amplify_video_thumb/2134659412350345217/img/jsRysZ3D71dgKlC0.jpg" width="240" alt="Rage Room 是怎样在 Three.js 里做成的"></a><br>
+<b><a href="https://x.com/Linus_K_AI/status/2134659825686520204">Rage Room 是怎样在 Three.js 里做成的</a></b><br>
+作者拆解如何用 GPT-6.3 Astra 在 Three.js 里做 Rage Room：从生成 133 段物体破碎视频，到模拟不同材料每次被击中的反应。<br>
+<sub>A breakdown of how the author built Rage Room in Three.js with GPT-6.3 Astra, from generating 133 videos of things breaking to simulating how different materials react to each hit.</sub><br>
+<a href="https://x.com/Linus_K_AI">@Linus_K_AI</a>
+<br><a href="https://x.com/Linus_K_AI/status/2134659825686520204">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
 <a id="aug5thmusic-946922"></a>
 <a href="https://x.com/aug5thmusic/status/2131504597432946922"><img src="https://pbs.twimg.com/amplify_video_thumb/2131503781724737536/img/cjVpI0Yv3Fpd7Xh8.jpg" width="240" alt="把福雷作品的演奏录音转成乐谱"></a><br>
 <b><a href="https://x.com/aug5thmusic/status/2131504597432946922">把福雷作品的演奏录音转成乐谱</a></b><br>
@@ -1087,6 +1096,8 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/amritwt">@amritwt</a>
 <br><a href="https://x.com/amritwt/status/2131607820596613532">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="viticci-278683"></a>
 <a href="https://x.com/viticci/status/2131481874816278683"><img src="https://pbs.twimg.com/amplify_video_thumb/2131481831010660352/img/smnZ3TixdA9T2LAj.jpg" width="240" alt="键盘与听写应用的宣传视频"></a><br>
@@ -1096,8 +1107,6 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/viticci">@viticci</a>
 <br><a href="https://x.com/viticci/status/2131481874816278683">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="daniel-mac8-548266"></a>
 <a href="https://x.com/daniel_mac8/status/2131466932339548266"><img src="https://pbs.twimg.com/amplify_video_thumb/2131466642785771520/img/8ARiNECqNgnE_45R.jpg" width="240" alt="画面和声音全由模型生成的视频"></a><br>
@@ -1116,6 +1125,8 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/chetaslua">@chetaslua</a>
 <br><a href="https://x.com/chetaslua/status/2131480885203710069">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="justalexoki-557052"></a>
 <a href="https://x.com/justalexoki/status/2132104260523557052"><img src="https://pbs.twimg.com/amplify_video_thumb/2132103880150245376/img/4qywlr-H4Xtbvo9u.jpg" width="240" alt="一段失控的 xQc AI 剪辑"></a><br>
@@ -1125,8 +1136,6 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/justalexoki">@justalexoki</a>
 <br><a href="https://x.com/justalexoki/status/2132104260523557052">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="averyrunsai-695689"></a>
 <a href="https://x.com/AveryRunsAI/status/2132042866725695689"><img src="https://pbs.twimg.com/amplify_video_thumb/2132041732866928641/img/3MAFQrBkSpGPee0L.jpg" width="240" alt="完全用代码做的视频"></a><br>
@@ -1146,6 +1155,8 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <br><a href="https://x.com/aug5thmusic/status/2131526219766358397">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>In LilyPond, write a mazurka for piano in the style of Chopin.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kdnbmb-213388"></a>
 <a href="https://x.com/kdnbmb/status/2131493724316213388"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493506392707073/img/ilToOk7B08fX7VoA.jpg" width="240" alt="不用图像生成做的 3D 动画"></a><br>
@@ -1156,8 +1167,6 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <br><a href="https://x.com/kdnbmb/status/2131493724316213388">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>Shock me in 3D and Animation without imagegen</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="midori-tatsuta-446262"></a>
 <a href="https://x.com/midori_tatsuta/status/2132086464129446262"><img src="https://pbs.twimg.com/amplify_video_thumb/2132086152744288256/img/PDeaWXTIgCBbvcFz.jpg" width="240" alt="纯代码剪辑的 MV"></a><br>
@@ -1177,16 +1186,7 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <br><a href="https://x.com/0xBenniee/status/2131980677218509107">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>Create a launch video for @Apple.Make no mistakes.</p></details>
 </td>
-<td width="33%" valign="top">
-<a id="turingou-456097"></a>
-<a href="https://x.com/turingou/status/2131568180229456097"><img src="https://pbs.twimg.com/amplify_video_thumb/2131568133664305152/img/8OXztPj8ve_vEUwN.jpg" width="240" alt="为一首 Suno 歌曲配的 MV"></a><br>
-<b><a href="https://x.com/turingou/status/2131568180229456097">为一首 Suno 歌曲配的 MV</a></b><br>
-为测试模型理解音频的能力，作者把啵啵用 Suno 做的歌交给它，让它做一支风格相符的 MV，作者说一次就成。<br>
-<sub>To test how well the model understands audio, the author gave it a song Bobo made with Suno and asked for a music video in its style; the author says it was one shot.</sub><br>
-<a href="https://x.com/turingou">@turingou</a>
-<br><a href="https://x.com/turingou/status/2131568180229456097">原帖</a> · 2026-12-12
-</td>
 </tr>
 </table>
 
-1 / 9 · [下一页](animation-video-2.zh-CN.md) · [English](animation-video.md)
+1 / 10 · [下一页](animation-video-2.zh-CN.md) · [English](animation-video.md)

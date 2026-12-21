@@ -4,7 +4,7 @@
 
 客户端、SDK 和集成。
 
-共 22 条。本页 22 条。
+共 23 条。本页 23 条。
 
 <table>
 <tr>
@@ -85,6 +85,17 @@ Unsaid 是一个用于无声片段的唇读审阅台，包含放大的嘴部检�
 <br><a href="https://x.com/xinyao27/status/2132840601259278435">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="kof97ai-012383"></a>
+<a href="https://x.com/KOF97AI/status/2134664334400012383"><img src="https://pbs.twimg.com/media/HZ_Zt2TboAAOMar.jpg" width="240" alt="给 Astra 打包的十六套 Codex 技能"></a><br>
+<b><a href="https://x.com/KOF97AI/status/2134664334400012383">给 Astra 打包的十六套 Codex 技能</a></b><br>
+一套 MIT 开源包，包含 16 个 Codex 技能、一段精简 AGENTS.md 和名为 astra 的配置，面向 GPT-6.3 Astra。作者说小任务不加载技能，九个高级技能只在用 $astra- 指令点名时加载。<br>
+<sub>An MIT-licensed kit of 16 Codex skills, a short AGENTS.md and an astra profile for GPT-6.3 Astra. The author says small tasks load no skill, and nine advanced skills load only whe…</sub><br>
+<a href="https://x.com/KOF97AI">@KOF97AI</a>
+<br><a href="https://x.com/KOF97AI/status/2134664334400012383">原帖</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="codewithoreanu-026130"></a>
 <a href="https://x.com/codewithoreanu/status/2133941003489026130"><img src="https://pbs.twimg.com/amplify_video_thumb/2133940981804277761/img/eqnvhVf4-M76GlJi.jpg" width="240" alt="把任意网站变成 3D 游戏的工具"></a><br>
 <b><a href="https://x.com/codewithoreanu/status/2133941003489026130">把任意网站变成 3D 游戏的工具</a></b><br>
@@ -93,8 +104,6 @@ Unsaid 是一个用于无声片段的唇读审阅台，包含放大的嘴部检�
 <a href="https://x.com/codewithoreanu">@codewithoreanu</a>
 <br><a href="https://x.com/codewithoreanu/status/2133941003489026130">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="a-fable-of-codexes"></a>
 <p><em>无静帧预览</em></p>
@@ -113,6 +122,8 @@ Unsaid 是一个用于无声片段的唇读审阅台，包含放大的嘴部检�
 @lbc9168
 <br><a href="https://github.com/lbc9168/antigravity-codex-worker">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="chatgpt"></a>
 <p><em>无静帧预览</em></p>
@@ -122,8 +133,6 @@ Unsaid 是一个用于无声片段的唇读审阅台，包含放大的嘴部检�
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chatgpt-codex"></a>
 <p><em>无静帧预览</em></p>
@@ -142,6 +151,8 @@ ChatGPT 中的 Codex 产品页。<br>
 @HarleyCoops
 <br><a href="https://github.com/HarleyCoops/Math-To-Manim">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="openai-codex-cli"></a>
 <p><em>无静帧预览</em></p>
@@ -151,8 +162,6 @@ OpenAI 开源的编程 Agent；0.177.3 版起默认模型就是 GPT‑6.3 Astra�
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://github.com/openai/codex">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="openai-node"></a>
 <p><em>无静帧预览</em></p>
@@ -171,6 +180,8 @@ API 示例使用的官方 Python SDK。<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-python">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rezait00-agent-demos"></a>
 <p><em>无静帧预览</em></p>
@@ -180,8 +191,6 @@ API 示例使用的官方 Python SDK。<br>
 @RezAIT00
 <br><a href="https://github.com/RezAIT00/agent-demos">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="codex-cli-0-177-3"></a>
 <p><em>无静帧预览</em></p>
@@ -200,6 +209,8 @@ API 示例使用的官方 Python SDK。<br>
 <a href="https://x.com/HerozaZhang">@HerozaZhang</a>
 <br><a href="https://x.com/HerozaZhang/status/2133878849872265482">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="meowtastic77547-280272"></a>
 <a href="https://x.com/Meowtastic77547/status/2133879975820280272"><img src="https://pbs.twimg.com/amplify_video_thumb/2133395305257451520/img/-G-qjXlEri8434Sg.jpg" width="240" alt="Meow-O 桌面猫咪"></a><br>
@@ -209,8 +220,6 @@ Meow-O 是一只 Windows 桌面 3D 猫咪，模型用 GPT-6.3 Astra 在 Codex �
 <a href="https://x.com/Meowtastic77547">@Meowtastic77547</a>
 <br><a href="https://x.com/Meowtastic77547/status/2133879975820280272">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="otheomiranda-076409"></a>
 <a href="https://x.com/oTheomiranda/status/2133992400444076409"><img src="https://pbs.twimg.com/amplify_video_thumb/2133991934049865728/img/UshkiBG5Hgu5EsDN.jpg" width="240" alt="Motion Studio 二三维动效应用"></a><br>
@@ -220,7 +229,6 @@ Motion Studio 是用 GPT-6.3 Astra 制作的 2D/3D 动效设计应用，可以�
 <a href="https://x.com/oTheomiranda">@oTheomiranda</a>
 <br><a href="https://x.com/oTheomiranda/status/2133992400444076409">原帖</a> · 2026-12-18
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

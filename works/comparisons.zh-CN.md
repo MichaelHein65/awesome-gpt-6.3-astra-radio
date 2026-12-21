@@ -4,7 +4,7 @@
 
 同一任务、多个模型的对照。
 
-共 406 条。本页 120 条。
+共 418 条。本页 120 条。
 
 1 / 4 · [下一页](comparisons-2.zh-CN.md) · [English](comparisons.md)
 
@@ -1025,6 +1025,17 @@ Astra、Fable 5.2、Gemini 4 Neon、DeepSeek、Qwen4 在作者自制应用里用
 <br><a href="https://x.com/IndependentEco/status/2131485588503081238">原帖</a> · 2026-12-11
 </td>
 <td width="33%" valign="top">
+<a id="kurodatech-764708"></a>
+<a href="https://x.com/KurodaTech/status/2134593827352764708"><img src="https://pbs.twimg.com/amplify_video_thumb/2134592995723038720/img/huto_tU6OI46urIx.jpg" width="240" alt="体素星球：Astra High 对 Muse Glimmer"></a><br>
+<b><a href="https://x.com/KurodaTech/status/2134593827352764708">体素星球：Astra High 对 Muse Glimmer</a></b><br>
+同一道编程题，让 GPT-6.3 Astra（High）和 Meta Muse Glimmer 1.5 30B 做一颗带生态系统的微型三维体素星球。<br>
+<sub>The same coding challenge asks GPT-6.3 Astra (High) and Meta Muse Glimmer 1.5 30B to build a miniature 3D voxel planet with its own ecosystem.</sub><br>
+<a href="https://x.com/KurodaTech">@KurodaTech</a>
+<br><a href="https://x.com/KurodaTech/status/2134593827352764708">原帖</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="vib3coded-826036"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://x.com/vib3coded/status/2130349898570826036">果冻双髻鲨 · GPT-6.3 Astra 对比 GPT-6.2 Astra</a></b><br>
@@ -1033,8 +1044,6 @@ Astra、Fable 5.2、Gemini 4 Neon、DeepSeek、Qwen4 在作者自制应用里用
 <a href="https://x.com/vib3coded">@vib3coded</a>
 <br><a href="https://x.com/vib3coded/status/2130349898570826036">原帖</a> · 2026-12-08
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-2129305583815729182"></a>
 <p><em>无静帧预览</em></p>
@@ -1053,6 +1062,17 @@ Astra、Fable 5.2、Gemini 4 Neon、DeepSeek、Qwen4 在作者自制应用里用
 <a href="https://x.com/pr0mptcat">@pr0mptcat</a>
 <br><a href="https://x.com/pr0mptcat/status/2130421837179806111">原帖</a> · 2026-12-08
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="envoldev-877938"></a>
+<a href="https://x.com/EnvolDev/status/2134410330956877938"><img src="https://pbs.twimg.com/amplify_video_thumb/2134410268889509888/img/4QesCWX_ELHtqOjb.jpg" width="240" alt="空中花园：Astra、Fable 与 Opus"></a><br>
+<b><a href="https://x.com/EnvolDev/status/2134410330956877938">空中花园：Astra、Fable 与 Opus</a></b><br>
+同一段空中花园提示，一次出图，只用代码。作者列出 GPT-6.3 Astra 花费 10.22 美元、54 分钟，Fable 5.2 花费 171.79 美元，Opus 5.5 花费 103.19 美元，并说 Fable 和 Opus 还拿到了三张参考图。<br>
+<sub>Same Hanging Gardens prompt, one shot, code only. The author lists GPT-6.3 Astra at $10.22 and 54 minutes, Fable 5.2 at $171.79, and Opus 5.5 at $103.19, and says Fable and Opus a…</sub><br>
+<a href="https://x.com/EnvolDev">@EnvolDev</a>
+<br><a href="https://x.com/EnvolDev/status/2134410330956877938">原帖</a> · 2026-12-19
+</td>
 <td width="33%" valign="top">
 <a id="positronx-650923"></a>
 <a href="https://x.com/positronx_/status/2129726155628650923"><img src="https://pbs.twimg.com/amplify_video_thumb/2129725841605378048/img/O6rYonVSBEn6ivLc.jpg" width="240" alt="与 Claude Fable 对照的工作区成果"></a><br>
@@ -1062,8 +1082,6 @@ Astra、Fable 5.2、Gemini 4 Neon、DeepSeek、Qwen4 在作者自制应用里用
 <a href="https://x.com/positronx_">@positronx_</a>
 <br><a href="https://x.com/positronx_/status/2129726155628650923">原帖</a> · 2026-12-06
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xmurasame-130051"></a>
 <a href="https://x.com/0xmurasame/status/2131919148603130051"><img src="https://pbs.twimg.com/amplify_video_thumb/2131898665807556608/img/t7MW9JVqo4IlCNrH.jpg" width="240" alt="Grok、Astra 与 Gemini 同题对比"></a><br>
@@ -1073,6 +1091,8 @@ Astra、Fable 5.2、Gemini 4 Neon、DeepSeek、Qwen4 在作者自制应用里用
 <a href="https://x.com/0xmurasame">@0xmurasame</a>
 <br><a href="https://x.com/0xmurasame/status/2131919148603130051">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="sergeybunas-464877"></a>
 <a href="https://x.com/sergeybunas/status/2131525423385464877"><img src="https://pbs.twimg.com/amplify_video_thumb/2131524112178900992/img/dUO_tuItwHdSx073.jpg" width="240" alt="GPT-6.3 Astra 对比 Opus 5.5"></a><br>
@@ -1092,8 +1112,6 @@ Astra、Fable 5.2、Gemini 4 Neon、DeepSeek、Qwen4 在作者自制应用里用
 <br><a href="https://x.com/jan_volad/status/2131540127071564158">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Build a huge haunted vampire cathedral</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="369serena-180169"></a>
 <a href="https://x.com/369Serena/status/2131626759481180169"><img src="https://pbs.twimg.com/amplify_video_thumb/2131625669700313088/img/VbUQEmHD8mwrqTxW.jpg" width="240" alt="给口播视频匹配动态图形"></a><br>
@@ -1104,6 +1122,8 @@ Astra、Fable 5.2、Gemini 4 Neon、DeepSeek、Qwen4 在作者自制应用里用
 <br><a href="https://x.com/369Serena/status/2131626759481180169">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>根据这段口播视频的表达内容和情绪，帮我匹配合适的 MG 动画</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="super-nius-789752"></a>
 <a href="https://x.com/Super_Nius/status/2131625297623789752"><img src="https://pbs.twimg.com/amplify_video_thumb/2131625223799918592/img/ExD7-5wXUCgXeY8-.jpg" width="240" alt="同一提示词下 6.3 与 6.2 的对比"></a><br>
@@ -1122,8 +1142,6 @@ Astra、Fable 5.2、Gemini 4 Neon、DeepSeek、Qwen4 在作者自制应用里用
 <a href="https://x.com/mylesBaiM">@mylesBaiM</a>
 <br><a href="https://x.com/mylesBaiM/status/2129233484325720386">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aurora0x3f-648076"></a>
 <a href="https://x.com/Aurora0x3f/status/2129268725140648076"><img src="https://pbs.twimg.com/amplify_video_thumb/2129268084657758208/img/7V9nQhyLCF9gNTSB.jpg" width="240" alt="前端风格：6.3 对比 6.2"></a><br>
@@ -1133,6 +1151,8 @@ Astra、Fable 5.2、Gemini 4 Neon、DeepSeek、Qwen4 在作者自制应用里用
 <a href="https://x.com/Aurora0x3f">@Aurora0x3f</a>
 <br><a href="https://x.com/Aurora0x3f/status/2129268725140648076">原帖</a> · 2026-12-05
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ldt0545-856665"></a>
 <a href="https://x.com/LDT0545/status/2131484542577856665"><img src="https://pbs.twimg.com/amplify_video_thumb/2131484194291265536/img/JAF8ibogDUycp-cq.jpg" width="240" alt="GPT-6.3 Astra 对比 GPT-6.2 Astra"></a><br>
@@ -1151,8 +1171,6 @@ Astra、Fable 5.2、Gemini 4 Neon、DeepSeek、Qwen4 在作者自制应用里用
 <a href="https://x.com/remoteugur">@remoteugur</a>
 <br><a href="https://x.com/remoteugur/status/2131513264068772335">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="halukik-0520-148615"></a>
 <a href="https://x.com/halukik_0520/status/2131628132365148615"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131628071568707584/pu/img/88kjOorVMEg2HPzs.jpg" width="240" alt="花店落地页：Astra 对比 Fable 5.2"></a><br>
@@ -1161,24 +1179,6 @@ Astra 与 Claude Fable 5.2 拿到同一条提示，各做一个花店落地页�
 <sub>Both Astra and Claude Fable 5.2 were given the same prompt to make a landing page for a flower shop, shown side by side in 24 seconds.</sub><br>
 <a href="https://x.com/halukik_0520">@halukik_0520</a>
 <br><a href="https://x.com/halukik_0520/status/2131628132365148615">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="codezilla-207399"></a>
-<a href="https://x.com/codezilla_/status/2131573945518207399"><img src="https://pbs.twimg.com/amplify_video_thumb/2131573236261351424/img/6iASCM7g8sf2Rle-.jpg" width="240" alt="用 Astra 重做的飞机原理讲解"></a><br>
-<b><a href="https://x.com/codezilla_/status/2131573945518207399">用 Astra 重做的飞机原理讲解</a></b><br>
-作者用 Astra 重做了此前用 Opus 5.5 为儿子讲解飞机原理的视频，视频 178 秒；他觉得差别不大。<br>
-<sub>The author remade a video explaining to their son how planes fly, earlier made with Opus 5.5, using Astra; a 178-second clip, and they saw no big difference.</sub><br>
-<a href="https://x.com/codezilla_">@codezilla_</a>
-<br><a href="https://x.com/codezilla_/status/2131573945518207399">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="x-2129398917817381027"></a>
-<p><em>无静帧预览</em></p>
-<b><a href="https://x.com/VeknQAQ/status/2129398917817381027">卫星被撕碎成星环 · GPT-6.3 Astra 对比 GPT-6.2 Astra、MiniMax M4、Neon</a></b><br>
-一道高难提示词：纯代码模拟卫星被行星引力撕碎、碎片逐渐形成星环的全过程，配乐和音效也要代码生成；分别用 MiniMax M4、GPT-6.2 Astra、GPT-6.3 Astra 和谷歌 Neon 跑了一遍<br>
-<sub>A demanding prompt to simulate in pure code a satellite being torn apart by a planet's gravity and its debris forming a ring, with music and sound effects also generated in code;…</sub><br>
-<a href="https://x.com/VeknQAQ">@VeknQAQ</a>
-<br><a href="https://x.com/VeknQAQ/status/2129398917817381027">原帖</a>
 </td>
 </tr>
 </table>

@@ -4,11 +4,175 @@
 
 动画、影像和带声音的作品。
 
-共 1032 条。本页 120 条。
+共 1096 条。本页 120 条。
 
-[上一页](animation-video-4.zh-CN.md) · 5 / 9 · [下一页](animation-video-6.zh-CN.md) · [English](animation-video-5.md)
+[上一页](animation-video-4.zh-CN.md) · 5 / 10 · [下一页](animation-video-6.zh-CN.md) · [English](animation-video-5.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="lemomo-ai-786749"></a>
+<a href="https://x.com/lemomo_ai/status/2132042191417786749"><img src="https://pbs.twimg.com/amplify_video_thumb/2132041364972126208/img/vt3K3kLEXq3sfoSY.jpg" width="240" alt="纯代码做的动画短片"></a><br>
+<b><a href="https://x.com/lemomo_ai/status/2132042191417786749">纯代码做的动画短片</a></b><br>
+一支 72 秒的动画短片；作者说纯代码制作，迭代了六轮。<br>
+<sub>A 72-second animated short; the author says it was made in pure code over six rounds of iteration.</sub><br>
+<a href="https://x.com/lemomo_ai">@lemomo_ai</a>
+<br><a href="https://x.com/lemomo_ai/status/2132042191417786749">原帖</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="yhslgg-770557"></a>
+<a href="https://x.com/yhslgg/status/2132038471665770557"><img src="https://pbs.twimg.com/amplify_video_thumb/2132038134561140736/img/3ghaRGTZzs3FF3sG.jpg" width="240" alt="湘西文旅宣传片《山有回音》"></a><br>
+<b><a href="https://x.com/yhslgg/status/2132038471665770557">湘西文旅宣传片《山有回音》</a></b><br>
+一支 103 秒的家乡湘西文旅宣传片《山有回音》，作者借建模与动画的热潮做了自己的版本。<br>
+<sub>A 103-second tourism promo for the author's home region of Western Hunan, titled Mountains Echo, made as the author's own take on the modeling and animation trend.</sub><br>
+<a href="https://x.com/yhslgg">@yhslgg</a>
+<br><a href="https://x.com/yhslgg/status/2132038471665770557">原帖</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="nokosu-kansoku-180831"></a>
+<a href="https://x.com/Nokosu_kansoku/status/2131598923903180831"><img src="https://pbs.twimg.com/media/HZT34Gsb0AAg6Tp.jpg" width="240" alt="由一张图和一首歌做的 30 秒 MV"></a><br>
+<b><a href="https://x.com/Nokosu_kansoku/status/2131598923903180831">由一张图和一首歌做的 30 秒 MV</a></b><br>
+一支 30 秒的 MV，作者给了一张难度较高的图和一首歌后要求做出来。<br>
+<sub>A 30-second music video the author asked for after handing over a demanding image and a song.</sub><br>
+<a href="https://x.com/Nokosu_kansoku">@Nokosu_kansoku</a>
+<br><a href="https://x.com/Nokosu_kansoku/status/2131598923903180831">原帖</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="rascal8023-939182"></a>
+<a href="https://x.com/rascal8023/status/2131996429979939182"><img src="https://pbs.twimg.com/amplify_video_thumb/2131996169467523073/img/MbnvNvt8MJgjxFbg.jpg" width="240" alt="Seira 的 MV 第二弹"></a><br>
+<b><a href="https://x.com/rascal8023/status/2131996429979939182">Seira 的 MV 第二弹</a></b><br>
+以角色 Seira 为主角的第二支 MV，约 89 秒，作者说几乎是放着不管就做出来了。<br>
+<sub>An 89-second music video, the second starring the character Seira; the author says it came together mostly hands-off.</sub><br>
+<a href="https://x.com/rascal8023">@rascal8023</a>
+<br><a href="https://x.com/rascal8023/status/2131996429979939182">原帖</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="betomoedano-126112"></a>
+<a href="https://x.com/betomoedano/status/2131484795138126112"><img src="https://pbs.twimg.com/amplify_video_thumb/2131484503415672832/img/vBA60m4Qzsqb4EDi.jpg" width="240" alt="用 HyperFrames 15 分钟剪出的视频"></a><br>
+<b><a href="https://x.com/betomoedano/status/2131484795138126112">用 HyperFrames 15 分钟剪出的视频</a></b><br>
+一段 49 秒视频，作者说 Astra 用 HyperFrames 在 15 分钟内剪成。<br>
+<sub>A 49-second video that the author says Astra edited in 15 minutes using HyperFrames.</sub><br>
+<a href="https://x.com/betomoedano">@betomoedano</a>
+<br><a href="https://x.com/betomoedano/status/2131484795138126112">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="karyabangjumawa-274535"></a>
+<a href="https://x.com/karyabangjumawa/status/2131666078208274535"><img src="https://pbs.twimg.com/amplify_video_thumb/2131665751715246080/img/J5LQQRcjVui2kXB-.jpg" width="240" alt="挑战极限的光线追踪与海洋视频"></a><br>
+<b><a href="https://x.com/karyabangjumawa/status/2131666078208274535">挑战极限的光线追踪与海洋视频</a></b><br>
+一段 2 分 24 秒的视频；团队说模型写了光线追踪器、用代码做了海洋，还检查了 17,885 个姿势来排查手套穿模。<br>
+<sub>A 2:24 video; the team says the model wrote a ray tracer, coded an ocean and checked 17,885 poses for a clipping glove.</sub><br>
+<a href="https://x.com/karyabangjumawa">@karyabangjumawa</a>
+<br><a href="https://x.com/karyabangjumawa/status/2131666078208274535">原帖</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="rrranyu-ai-352452"></a>
+<a href="https://x.com/RRRanyu_ai/status/2131737573668352452"><img src="https://pbs.twimg.com/amplify_video_thumb/2131737391211880448/img/1RIdvpG6_nc5TgAy.jpg" width="240" alt="由提示词、图片和 Suno 音频做的对口型 MV"></a><br>
+<b><a href="https://x.com/RRRanyu_ai/status/2131737573668352452">由提示词、图片和 Suno 音频做的对口型 MV</a></b><br>
+一支 3 分 29 秒的 MV；作者说只给了提示词、图片、Suno 音频和对口型视频。<br>
+<sub>A 3:29 music video; the author says they gave only a prompt, an image, Suno audio and a lip-sync video.</sub><br>
+<a href="https://x.com/RRRanyu_ai">@RRRanyu_ai</a>
+<br><a href="https://x.com/RRRanyu_ai/status/2131737573668352452">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="rudrank-496863"></a>
+<a href="https://x.com/rudrank/status/2131849085787496863"><img src="https://pbs.twimg.com/amplify_video_thumb/2131849050542710784/img/uCA3_S5AbMB58WLg.jpg" width="240" alt="GPT-6.3 Astra 的动态视频试做"></a><br>
+<b><a href="https://x.com/rudrank/status/2131849085787496863">GPT-6.3 Astra 的动态视频试做</a></b><br>
+作者试用 GPT-6.3 Astra 做的一段 10 秒动态视频，帖子没说明内容。<br>
+<sub>A 10-second motion video the author made while trying out GPT-6.3 Astra; the post doesn't say what it shows.</sub><br>
+<a href="https://x.com/rudrank">@rudrank</a>
+<br><a href="https://x.com/rudrank/status/2131849085787496863">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="sorenxet-721968"></a>
+<a href="https://x.com/sorenxet/status/2134398361897721968"><img src="https://pbs.twimg.com/amplify_video_thumb/2134393443564634112/img/nz2unFxa77XMrCQM.jpg" width="240" alt="Jade Passage：穿越石灰岩峡谷的写实短片"></a><br>
+<b><a href="https://x.com/sorenxet/status/2134398361897721968">Jade Passage：穿越石灰岩峡谷的写实短片</a></b><br>
+Jade Passage 是一部乘船穿越石灰岩峡谷的写实短片，用 GPT-6.3 Astra、Blender、C++ 和 Three.js 制作；作者公开了完整提示词。<br>
+<sub>Jade Passage, a photoreal short film of a boat trip through a limestone gorge, built with GPT-6.3 Astra, Blender, C++ and Three.js; the author shared the full prompt.</sub><br>
+<a href="https://x.com/sorenxet">@sorenxet</a>
+<br><a href="https://x.com/sorenxet/status/2134398361897721968">原帖</a> · 2026-12-19
+<details><summary>提示词</summary><p>1. The idea
+
+Create Jade Passage, a photoreal trip through a limestone gorge.
+
+Start close enough to count the planks in the hull, then pull back until the cliffs can be measured in boat lengths.
+
+Take the opening angle from the first reference image and the gaps between the peaks from the second.
+
+2. Camera path
+
+16:9, 24 fps, 26 mm lens.
+
+0:00 -&gt; A wooden skiff leaves the shade and enters a ribbon of turquoise water.
+0:04 -&gt; The camera glides beside the rower and frames the waterfall over the passenger's shoulder.
+0:06 -&gt; It drops to 70 cm above the river as fish flash silver under the ripples.
+0:10 -&gt; The boat pulls ahead, and two white egrets take off half a second apart.
+0:12 -&gt; The camera follows the second bird up as its wing sweeps past the lens.
+0:17 -&gt; The boat stays low in the frame, and a lone pine appears on a limestone tower.
+
+3. Light and detail
+
+&gt; The rower wears indigo and the passenger wears vermilion, with fabric bunching at the elbow on each pull.
+&gt; The planks show wet seams, the rope is frayed, and the wood is worn smooth by years of rowing.
+&gt; Each of the six other boats gets its own cargo and rhythm, with swifts crossing the gap above.
+&gt; Wind-bent pines grow from cracks in the rock, and single trees stay visible on the far ridges.
+&gt; Sun turns the right wall pale gold, and the left bank stays cool with blue haze between the peaks.
+
+4. Sound
+
+The waterfall is heard before it is seen, and it breaks over two ledges as the boat rounds the bend.
+
+Every splash lands on the frame where the oar meets the water, soft enough to hear the seat creak.
+
+Wingbeats cross the stereo field as the camera rises, with no music and no dialogue.
+
+5. Production
+
+Three.js -&gt; Camera and choreography
+C++ -&gt; Limestone, waves and wakes
+Blender -&gt; Modeling and lighting
+Python -&gt; Stereo sound synthesis
+Cycles -&gt; NVIDIA L40S via Higgsfield
+
+Agents work in parallel on the landscape, the boats, the people and the wildlife.
+
+Review the shot in motion at full resolution, check the nearest leaves, the farthest crews and the frame where the blade touches the river, then refine and replay.
+
+Full source code, storyboard and 4K film ↓</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="mgeorgi-242365"></a>
+<a href="https://x.com/mgeorgi/status/2131537823153242365"><img src="https://pbs.twimg.com/amplify_video_thumb/2131536600026722304/img/M-y6lTAVdaUSsCkm.jpg" width="240" alt="模型写歌并用 Blender 配画面"></a><br>
+<b><a href="https://x.com/mgeorgi/status/2131537823153242365">模型写歌并用 Blender 配画面</a></b><br>
+63 秒音乐视频：作者说模型自己写了歌、用 Blender 做画面，音乐在 90 秒内谱好并渲染完成。<br>
+<sub>A 63-second music video; the author says the model wrote the song and used Blender for the visuals, and the music was composed and rendered in 90 seconds.</sub><br>
+<a href="https://x.com/mgeorgi">@mgeorgi</a>
+<br><a href="https://x.com/mgeorgi/status/2131537823153242365">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="creaa-ai-630486"></a>
+<a href="https://x.com/Creaa_ai/status/2131793202298630486"><img src="https://pbs.twimg.com/amplify_video_thumb/2131792516785807360/img/s2C7qsaeI61d3RaL.jpg" width="240" alt="一个提示词做出的 32 秒视频"></a><br>
+<b><a href="https://x.com/Creaa_ai/status/2131793202298630486">一个提示词做出的 32 秒视频</a></b><br>
+一段 32 秒的视频，作者说一个提示词生成；帖子没说内容。<br>
+<sub>A 32-second video that the author says came from one prompt; the post doesn't say what it shows.</sub><br>
+<a href="https://x.com/Creaa_ai">@Creaa_ai</a>
+<br><a href="https://x.com/Creaa_ai/status/2131793202298630486">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="rei080717689-695168"></a>
+<a href="https://x.com/rei080717689/status/2131744970285695168"><img src="https://pbs.twimg.com/amplify_video_thumb/2131744015238463489/img/bYEOdH3Kedd6PC-L.jpg" width="240" alt="发布当天为 Suno 歌曲做的 MV"></a><br>
+<b><a href="https://x.com/rei080717689/status/2131744970285695168">发布当天为 Suno 歌曲做的 MV</a></b><br>
+一支近 2 分钟的 MV，配的是作者之前用 Suno 做的歌，在 6.3 发布当天完成。<br>
+<sub>A 2-minute music video for a song the author made earlier in Suno, produced on the day 6.3 came out.</sub><br>
+<a href="https://x.com/rei080717689">@rei080717689</a>
+<br><a href="https://x.com/rei080717689/status/2131744970285695168">原帖</a> · 2026-12-12
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="taa0802-760157"></a>
@@ -1064,124 +1228,6 @@ Astra 根据作者早先写的一首歌做出的约 3.5 分钟像素风音乐视
 <br><a href="https://x.com/akramcodez/status/2131599278074446214">原帖</a> · 2026-12-12
 </td>
 </tr>
-<tr>
-<td width="33%" valign="top">
-<a id="aliromman-677650"></a>
-<a href="https://x.com/aliromman/status/2131879518440677650"><img src="https://pbs.twimg.com/amplify_video_thumb/2131872643741622273/img/YXKOyp2V8q9HEwEy.jpg" width="240" alt="为 Carti 的《2024》做的视频"></a><br>
-<b><a href="https://x.com/aliromman/status/2131879518440677650">为 Carti 的《2024》做的视频</a></b><br>
-作者为 Playboi Carti 的歌曲《2024》做的一段 70 秒视频，帖子没说画面内容。<br>
-<sub>A 70-second video the author made for the track 2024 by Playboi Carti; the post doesn't say what the visuals are.</sub><br>
-<a href="https://x.com/aliromman">@aliromman</a>
-<br><a href="https://x.com/aliromman/status/2131879518440677650">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="ddjcxx-350494"></a>
-<a href="https://x.com/DDJCXX/status/2131667354585350494"><img src="https://pbs.twimg.com/amplify_video_thumb/2131667318233341952/img/yE9WJHUgXax0rAAR.jpg" width="240" alt="用代码硬渲染的短片，不是视频模型"></a><br>
-<b><a href="https://x.com/DDJCXX/status/2131667354585350494">用代码硬渲染的短片，不是视频模型</a></b><br>
-一段 15 秒的短片，由他人转发，作为人们用模型写代码渲染短片、而不是用视频生成模型的例子。<br>
-<sub>A 15-second short shared by someone else, as an example of people using the model to write code that renders short films instead of using video generators.</sub><br>
-<a href="https://x.com/DDJCXX">@DDJCXX</a>
-<br><a href="https://x.com/DDJCXX/status/2131667354585350494">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="fab-world-works-061109"></a>
-<a href="https://x.com/FAB_WORLD_WORKS/status/2131736937665061109"><img src="https://pbs.twimg.com/amplify_video_thumb/2131736769897123840/img/lTsEhwGiwSKhvSGu.jpg" width="240" alt="把吉他段落和独奏转成谱"></a><br>
-<b><a href="https://x.com/FAB_WORLD_WORKS/status/2131736937665061109">把吉他段落和独奏转成谱</a></b><br>
-作者把自己旧曲里的吉他段落和独奏交给 Astra，从音频分析并转写成六线谱；视频 37 秒。<br>
-<sub>A guitar riff and solo from the author's own old song, which Astra analyzed from audio and transcribed into tablature; a 37-second clip.</sub><br>
-<a href="https://x.com/FAB_WORLD_WORKS">@FAB_WORLD_WORKS</a>
-<br><a href="https://x.com/FAB_WORLD_WORKS/status/2131736937665061109">原帖</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="hajime2ai-624635"></a>
-<a href="https://x.com/hajime2ai/status/2131611274706624635"><img src="https://pbs.twimg.com/amplify_video_thumb/2131610658697539584/img/_-LNExBsT0xXQSY0.jpg" width="240" alt="模型造钢琴弹《月光》"></a><br>
-<b><a href="https://x.com/hajime2ai/status/2131611274706624635">模型造钢琴弹《月光》</a></b><br>
-一段近 6 分钟的视频：模型先造出一架钢琴，再用它弹奏《月光》。<br>
-<sub>A nearly six-minute video in which the model builds a piano and then plays the Moonlight Sonata on it.</sub><br>
-<a href="https://x.com/hajime2ai">@hajime2ai</a>
-<br><a href="https://x.com/hajime2ai/status/2131611274706624635">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="raing999-607767"></a>
-<a href="https://x.com/RainG999/status/2131554335557607767"><img src="https://pbs.twimg.com/amplify_video_thumb/2131551947132145664/img/hdHEQ8XW5fBBHZ3k.jpg" width="240" alt="纯代码做成的 2 分 12 秒短片《护火者》"></a><br>
-<b><a href="https://x.com/RainG999/status/2131554335557607767">纯代码做成的 2 分 12 秒短片《护火者》</a></b><br>
-3D 动画短片《护火者》，时长 2 分 12 秒；作者说纯代码完成，建议戴耳机观看。<br>
-<sub>A 2-minute-12-second 3D animated short, Guardian of the Flame, that the author says was made purely in code and is best watched with headphones.</sub><br>
-<a href="https://x.com/RainG999">@RainG999</a>
-<br><a href="https://x.com/RainG999/status/2131554335557607767">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="sandbaseai-510239"></a>
-<a href="https://x.com/SandbaseAI/status/2131682762457510239"><img src="https://pbs.twimg.com/amplify_video_thumb/2131682669868335105/img/xsWXK2J6WCrrk-gr.jpg" width="240" alt="模型给自己做的 20 秒广告"></a><br>
-<b><a href="https://x.com/SandbaseAI/status/2131682762457510239">模型给自己做的 20 秒广告</a></b><br>
-一支 20 秒的自我推销广告，SandBase 说脚本、画面、动画和配乐都由模型完成。<br>
-<sub>A 20-second ad in which the model pitches itself; SandBase says it wrote the script, visuals, animation and soundtrack.</sub><br>
-<a href="https://x.com/SandbaseAI">@SandbaseAI</a>
-<br><a href="https://x.com/SandbaseAI/status/2131682762457510239">原帖</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="suzacque-339094"></a>
-<a href="https://x.com/Suzacque/status/2131677079234339094"><img src="https://pbs.twimg.com/amplify_video_thumb/2131676738891796480/img/SvIsO0XGfAG42bTy.jpg" width="240" alt="用朱雀图标做的现实无法拍摄的画面"></a><br>
-<b><a href="https://x.com/Suzacque/status/2131677079234339094">用朱雀图标做的现实无法拍摄的画面</a></b><br>
-一段 26 秒视频，提示词是用朱雀图标做出现实中拍不出来的画面，由作者在 Codex 里搭的视频工具链完成。<br>
-<sub>A 26-second video from the prompt to use the Suzaku icon and make footage impossible to shoot in reality, made with the author's own video harness in Codex.</sub><br>
-<a href="https://x.com/Suzacque">@Suzacque</a>
-<br><a href="https://x.com/Suzacque/status/2131677079234339094">原帖</a> · 2026-12-12
-<details><summary>提示词</summary><p>朱雀アイコンを使って現実には絶対に撮影できない映像を作って。</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="wholeye22302-543340"></a>
-<a href="https://x.com/WholeYe22302/status/2131747112010543340"><img src="https://pbs.twimg.com/amplify_video_thumb/2131746431971299329/img/d0rBjOJoUK7nAzEZ.jpg" width="240" alt="全由代码做成的短视频"></a><br>
-<b><a href="https://x.com/WholeYe22302/status/2131747112010543340">全由代码做成的短视频</a></b><br>
-一段 15 秒的视频，作者说全是代码，帖子没说内容。<br>
-<sub>A 15-second video that the author says is all code; the post doesn't say what it shows.</sub><br>
-<a href="https://x.com/WholeYe22302">@WholeYe22302</a>
-<br><a href="https://x.com/WholeYe22302/status/2131747112010543340">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="xsuchanti-238023"></a>
-<a href="https://x.com/xsuchanti/status/2131811832839238023"><img src="https://pbs.twimg.com/amplify_video_thumb/2131811492446261248/img/DJHy-6NKKhkKDlxi.jpg" width="240" alt="尝试做的黑客帝国风视频"></a><br>
-<b><a href="https://x.com/xsuchanti/status/2131811832839238023">尝试做的黑客帝国风视频</a></b><br>
-一段 10 秒、尝试黑客帝国风格的视频，帖子没有更多说明。<br>
-<sub>A 10-second video that tries a Matrix style; the post says nothing more.</sub><br>
-<a href="https://x.com/xsuchanti">@xsuchanti</a>
-<br><a href="https://x.com/xsuchanti/status/2131811832839238023">原帖</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="xaipilled-822167"></a>
-<a href="https://x.com/xAIpilled/status/2129597324980822167"><img src="https://pbs.twimg.com/amplify_video_thumb/2129597277354520576/img/O2L5o6x6VKKwKKWl.jpg" width="240" alt="《星际穿越》卡冈图雅与库珀空间站片段"></a><br>
-<b><a href="https://x.com/xAIpilled/status/2129597324980822167">《星际穿越》卡冈图雅与库珀空间站片段</a></b><br>
-按一句提示词用代码做出《星际穿越》的卡冈图雅黑洞和库珀圆柱空间站，未导入模型贴图，模型自己渲染修图，管风琴配乐由代码实时生成。<br>
-<sub>Gargantua and Cooper's cylindrical station from Interstellar, coded from one prompt with no imported assets; the model rendered and retouched it, and code plays the organ score.</sub><br>
-<a href="https://x.com/xAIpilled">@xAIpilled</a>
-<br><a href="https://x.com/xAIpilled/status/2129597324980822167">原帖</a> · 2026-12-06
-</td>
-<td width="33%" valign="top">
-<a id="februar-dd-142470"></a>
-<a href="https://x.com/Februar_dd/status/2131772714818142470"><img src="https://pbs.twimg.com/amplify_video_thumb/2131772594714210305/img/o0D4tXHsJKD7kkGY.jpg" width="240" alt="稻泽步实啦啦队装插画的绘制延时"></a><br>
-<b><a href="https://x.com/Februar_dd/status/2131772714818142470">稻泽步实啦啦队装插画的绘制延时</a></b><br>
-作者借用别人的提示词，先让模型画出穿啦啦队服的稻泽步实，再据此生成一段手绘过程的延时视频。<br>
-<sub>Using a prompt borrowed from another post, the model first drew Inazawa Ayumi in a cheer outfit, then made a timelapse of that picture being drawn by hand.</sub><br>
-<a href="https://x.com/Februar_dd">@Februar_dd</a>
-<br><a href="https://x.com/Februar_dd/status/2131772714818142470">原帖</a> · 2026-12-12
-<details><summary>提示词</summary><p>まず画像生成で稲沢歩実のチア衣装の膝から上のイラストを生成してください。</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="javimgomez-252206"></a>
-<a href="https://x.com/JaviMGomez/status/2131823813650252206"><img src="https://pbs.twimg.com/amplify_video_thumb/2131823477808082945/img/7ejJhFd5OwV8WJCT.jpg" width="240" alt="UCAM 的非官方圣诞视频"></a><br>
-<b><a href="https://x.com/JaviMGomez/status/2131823813650252206">UCAM 的非官方圣诞视频</a></b><br>
-一段 60 秒的 UCAM 非官方圣诞视频，作者试用 GPT-6.3 Astra 做成。<br>
-<sub>A 60-second unofficial Christmas video for UCAM, which the author made while trying out GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/JaviMGomez">@JaviMGomez</a>
-<br><a href="https://x.com/JaviMGomez/status/2131823813650252206">原帖</a> · 2026-12-12
-</td>
-</tr>
 </table>
 
-[上一页](animation-video-4.zh-CN.md) · 5 / 9 · [下一页](animation-video-6.zh-CN.md) · [English](animation-video-5.md)
+[上一页](animation-video-4.zh-CN.md) · 5 / 10 · [下一页](animation-video-6.zh-CN.md) · [English](animation-video-5.md)

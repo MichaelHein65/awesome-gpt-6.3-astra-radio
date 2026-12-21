@@ -4,7 +4,7 @@
 
 网页、界面和前端。
 
-共 105 条。本页 105 条。
+共 111 条。本页 111 条。
 
 <table>
 <tr>
@@ -895,6 +895,26 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <br><a href="https://x.com/theadnaankhan/status/2131524364034056318">原帖</a> · <a href="https://github.com/adukhan98/aetheria-mac">演示</a> · 2026-12-11
 </td>
 <td width="33%" valign="top">
+<a id="marconoiz-478230"></a>
+<a href="https://x.com/marconoiz/status/2134590884809478230"><img src="https://pbs.twimg.com/amplify_video_thumb/2134490425167953920/img/T7UAfjcRlOQ56mYN.jpg" width="240" alt="一段提示做出的三维网站"></a><br>
+<b><a href="https://x.com/marconoiz/status/2134590884809478230">一段提示做出的三维网站</a></b><br>
+作者展示一个他们说由 GPT-6.3 Astra 用一段提示做成的三维网站，并附上提示。除了称它为三维网站，帖子没有再描述这个站点。<br>
+<sub>The author shows a 3D website they say GPT-6.3 Astra made from one prompt, and links the prompts. The post does not describe the site beyond calling it a 3D website.</sub><br>
+<a href="https://x.com/marconoiz">@marconoiz</a>
+<br><a href="https://x.com/marconoiz/status/2134590884809478230">原帖</a> · <a href="https://sceneai.art">演示</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="gladikoss-587526"></a>
+<a href="https://x.com/Gladikoss/status/2134671328552587526"><img src="https://pbs.twimg.com/amplify_video_thumb/2134670307155644418/img/CVOeNMXLoNT9Zw4Z.jpg" width="240" alt="作者说 52 秒做成的网站"></a><br>
+<b><a href="https://x.com/Gladikoss/status/2134671328552587526">作者说 52 秒做成的网站</a></b><br>
+作者说 GPT-6.3 Astra 用一段提示、52 秒做成的网站，带布局、动画和交互。帖子没有写出网站名，也没有说明主题。<br>
+<sub>A website the author says GPT-6.3 Astra built in 52 seconds from one prompt, with layout, animation and interaction. The post does not name the site or describe its subject.</sub><br>
+<a href="https://x.com/Gladikoss">@Gladikoss</a>
+<br><a href="https://x.com/Gladikoss/status/2134671328552587526">原帖</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="ayushkumar82274-570631"></a>
 <a href="https://x.com/AYUSHKUMAR82274/status/2131510756663570631"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510446377295872/img/cCDQRDEQvo4UM9Do.jpg" width="240" alt="可交互的家具店"></a><br>
 <b><a href="https://x.com/AYUSHKUMAR82274/status/2131510756663570631">可交互的家具店</a></b><br>
@@ -912,8 +932,6 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/Phatlines_">@Phatlines_</a>
 <br><a href="https://x.com/Phatlines_/status/2133269197517922749">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="juanjosc-676667"></a>
 <a href="https://x.com/JuanjoSC/status/2131496757951676667"><img src="https://pbs.twimg.com/amplify_video_thumb/2131496068030308352/img/dpCWmMZH_VPOKfC8.jpg" width="240" alt="以帕德尔球为主题的演示"></a><br>
@@ -923,6 +941,8 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/JuanjoSC">@JuanjoSC</a>
 <br><a href="https://x.com/JuanjoSC/status/2131496757951676667">原帖</a> · <a href="https://que-pareja-padel.juanjosc.chatgpt.site/">演示</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xkaiai-808130"></a>
 <a href="https://x.com/0xkaiai/status/2133354571774808130"><img src="https://pbs.twimg.com/amplify_video_thumb/2133354374327898112/img/HWfi4R2puMU0G1Wl.jpg" width="240" alt="一条提示词做出的 3D Supra MK4 网站"></a><br>
@@ -941,8 +961,6 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/engrmejbaahmed">@engrmejbaahmed</a>
 <br><a href="https://x.com/engrmejbaahmed/status/2133367290121121985">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aljndrmrc-454565"></a>
 <a href="https://x.com/aljndrmrc/status/2134004798756454565"><img src="https://pbs.twimg.com/media/HZ2B_XNW0AEm_Eh.jpg" width="240" alt="现实版宝可梦图鉴"></a><br>
@@ -952,6 +970,8 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <a href="https://x.com/aljndrmrc">@aljndrmrc</a>
 <br><a href="https://x.com/aljndrmrc/status/2134004798756454565">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="riottersdesign-118798"></a>
 <a href="https://x.com/riottersdesign/status/2134010786859118798"><img src="https://pbs.twimg.com/amplify_video_thumb/2134010460970135552/img/oXCAQ47KZ1aCA_RK.jpg" width="240" alt="riotthand：摄像头手势控制网站"></a><br>
@@ -962,6 +982,26 @@ riotthand 用 GPT-6.3 Astra 制作，不用鼠标键盘，只用手和摄像头�
 <br><a href="https://x.com/riottersdesign/status/2134010786859118798">原帖</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
+<a id="ceolympics-078992"></a>
+<a href="https://x.com/ceolympics/status/2134671300237078992"><img src="https://pbs.twimg.com/media/HZ_gHC6WsAAAU47.jpg" width="240" alt="帮你找长相相近的人的网站"></a><br>
+<b><a href="https://x.com/ceolympics/status/2134671300237078992">帮你找长相相近的人的网站</a></b><br>
+作者做的网站，由 GPT 6.3 Astra 帮你找到长相相近的人。帖子没有说明如何选定匹配。<br>
+<sub>A website the author made where GPT 6.3 Astra connects you with a looks match. The post does not describe how the match is chosen.</sub><br>
+<a href="https://x.com/ceolympics">@ceolympics</a>
+<br><a href="https://x.com/ceolympics/status/2134671300237078992">原帖</a> · <a href="https://looksmatch.you">演示</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="tricko3d-007262"></a>
+<a href="https://x.com/tricko3D/status/2134638774395007262"><img src="https://pbs.twimg.com/amplify_video_thumb/2134637764251361280/img/dT5fq--wuo1S7pJz.jpg" width="240" alt="个人网站里的玩具操作系统"></a><br>
+<b><a href="https://x.com/tricko3D/status/2134638774395007262">个人网站里的玩具操作系统</a></b><br>
+作者个人网站里的玩具操作系统，用一周时间，借助 GPT 6.3 Astra、Blender、Python、Qwen Image 2.1 和本地 ComfyUI 做成。<br>
+<sub>A toy operating system inside the author's personal website, built over one week with GPT 6.3 Astra, Blender, Python, Qwen Image 2.1 and local ComfyUI.</sub><br>
+<a href="https://x.com/tricko3D">@tricko3D</a>
+<br><a href="https://x.com/tricko3D/status/2134638774395007262">原帖</a> · <a href="https://space.rodriguespatrick.com">演示</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="petlew1-359647"></a>
 <a href="https://x.com/petlew1/status/2133626054338359647"><img src="https://pbs.twimg.com/media/HZwpgY2XIAAsrVZ.jpg" width="240" alt="关于刷手机浪费时间的互动故事"></a><br>
 <b><a href="https://x.com/petlew1/status/2133626054338359647">关于刷手机浪费时间的互动故事</a></b><br>
@@ -970,8 +1010,6 @@ riotthand 用 GPT-6.3 Astra 制作，不用鼠标键盘，只用手和摄像头�
 <a href="https://x.com/petlew1">@petlew1</a>
 <br><a href="https://x.com/petlew1/status/2133626054338359647">原帖</a> · <a href="https://getwhoa.app/scrolling">演示</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="poliklot-140272"></a>
 <a href="https://x.com/poliklot/status/2133607289257140272"><img src="https://pbs.twimg.com/amplify_video_thumb/2133607141541834753/img/r232VVUGi93WqJHK.jpg" width="240" alt="带巨大眼睛的作品集网站"></a><br>
@@ -990,6 +1028,8 @@ riotthand 用 GPT-6.3 Astra 制作，不用鼠标键盘，只用手和摄像头�
 <a href="https://x.com/tripaw_eth">@tripaw_eth</a>
 <br><a href="https://x.com/tripaw_eth/status/2133363422016454827">原帖</a> · <a href="https://wish.zz.place/">演示</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="clarapetramusic-454378"></a>
 <a href="https://x.com/clarapetramusic/status/2133759219606454378"><img src="https://pbs.twimg.com/media/HZyis2TXoAA3jeC.jpg" width="240" alt="音乐盒互动音乐视频"></a><br>
@@ -999,8 +1039,6 @@ riotthand 用 GPT-6.3 Astra 制作，不用鼠标键盘，只用手和摄像头�
 <a href="https://x.com/clarapetramusic">@clarapetramusic</a>
 <br><a href="https://x.com/clarapetramusic/status/2133759219606454378">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jhon_maurilio-837822"></a>
 <a href="https://x.com/Jhon_Maurilio/status/2133908262667837822"><img src="https://pbs.twimg.com/amplify_video_thumb/2133677100280242176/img/GMS8e72fR0p63nqH.jpg" width="240" alt="像预告片一样的纳尼亚粉丝网站"></a><br>
@@ -1019,6 +1057,17 @@ riotthand 用 GPT-6.3 Astra 制作，不用鼠标键盘，只用手和摄像头�
 <a href="https://x.com/yingchixia">@yingchixia</a>
 <br><a href="https://x.com/yingchixia/status/2133831279892394403">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="anovaceo-590417"></a>
+<a href="https://x.com/AnovaCEO/status/2134351231317590417"><img src="https://pbs.twimg.com/amplify_video_thumb/2134351188103405568/img/SDLCGkHjqEGvD1l2.jpg" width="240" alt="由 Astra 写脚本并做成的网站动画"></a><br>
+<b><a href="https://x.com/AnovaCEO/status/2134351231317590417">由 Astra 写脚本并做成的网站动画</a></b><br>
+作者说这支视频由 GPT 6.3 Astra 根据一段提示写脚本并做成，画面来自自己的网站。作者说另外只用了经 OpenRouter 调用的 Fish Audio 做旁白。<br>
+<sub>A video the author says GPT 6.3 Astra scripted and created from one prompt, taken from their own website. They say the only other tool was Fish Audio through OpenRouter, for narra…</sub><br>
+<a href="https://x.com/AnovaCEO">@AnovaCEO</a>
+<br><a href="https://x.com/AnovaCEO/status/2134351231317590417">原帖</a> · 2026-12-19
+</td>
 <td width="33%" valign="top">
 <a id="entropicengine-724388"></a>
 <a href="https://x.com/entropicEngine/status/2134454062921724388"><img src="https://pbs.twimg.com/amplify_video_thumb/2134453598914301952/img/m0de7m43Lk3Aaz5t.jpg" width="240" alt="有花朵和蝴蝶的饮食记录应用"></a><br>
@@ -1027,6 +1076,15 @@ riotthand 用 GPT-6.3 Astra 制作，不用鼠标键盘，只用手和摄像头�
 <sub>A food tracker built with GPT-6.3 Astra where a flower bud blooms for each day food is logged, and missing a day or two still leaves a sprig.</sub><br>
 <a href="https://x.com/entropicEngine">@entropicEngine</a>
 <br><a href="https://x.com/entropicEngine/status/2134454062921724388">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="smardio-306919"></a>
+<a href="https://x.com/smardio/status/2134668519795306919"><img src="https://pbs.twimg.com/amplify_video_thumb/2134667199331934208/img/NX5l-lruSntmCETI.jpg" width="240" alt="大约 300 KB 的语音应用官网"></a><br>
+<b><a href="https://x.com/smardio/status/2134668519795306919">大约 300 KB 的语音应用官网</a></b><br>
+作者用 GPT-6.3 Astra、Max 推理重做的语音应用官网。作者说整个站点连同特效和交互只有 300 多 KB，并且只用 JavaScript、WebGL 和 SVG 这类代码来做。<br>
+<sub>A redesigned site for the author's voice app, made with GPT-6.3 Astra at Max reasoning. The author says the whole site, with effects and interaction, is a little over 300 KB, buil…</sub><br>
+<a href="https://x.com/smardio">@smardio</a>
+<br><a href="https://x.com/smardio/status/2134668519795306919">原帖</a> · <a href="https://aecoo.co/">演示</a> · 2026-12-20
 </td>
 </tr>
 </table>

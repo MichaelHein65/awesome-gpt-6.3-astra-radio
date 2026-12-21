@@ -4,7 +4,7 @@
 
 智能体和自动化流程。
 
-共 102 条。本页 102 条。
+共 108 条。本页 108 条。
 
 <table>
 <tr>
@@ -503,6 +503,15 @@ GPT-6.3 Astra 在持续模式下从头到尾重建了 Yuhe-chan 的 Live2D 头�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="birmeya-637908"></a>
+<a href="https://x.com/birmeya/status/2134756885542637908"><img src="https://pbs.twimg.com/amplify_video_thumb/2134756794794676224/img/z308G_ARr-S48sFv.jpg" width="240" alt="4-3-3 阵型的十一个智能体，合并的人只有一个"></a><br>
+<b><a href="https://x.com/birmeya/status/2134756885542637908">4-3-3 阵型的十一个智能体，合并的人只有一个</a></b><br>
+Astra 上的十一人首发智能体。作者说 GPT-6.3 Astra 跑第一队，更便宜的模型坐在替补席，并列出从测试门将到冒烟测试的分工，唯一的人是负责合并的那个人。<br>
+<sub>A starting eleven of AI agents on Astra. The author says GPT-6.3 Astra runs the first team and cheaper models wait on the bench, and lists roles from a test-runner goalkeeper to s…</sub><br>
+<a href="https://x.com/birmeya">@birmeya</a>
+<br><a href="https://x.com/birmeya/status/2134756885542637908">原帖</a> · <a href="https://developers.openai.com/api/docs/pricing">演示</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
 <a id="xmyttle-731912"></a>
 <a href="https://x.com/xmyttle/status/2131754019743731912"><img src="https://pbs.twimg.com/amplify_video_thumb/2131753462274646016/img/Q2CyI4zpmFmQSYko.jpg" width="240" alt="拆成四个代理通宵开发"></a><br>
 <b><a href="https://x.com/xmyttle/status/2131754019743731912">拆成四个代理通宵开发</a></b><br>
@@ -520,6 +529,8 @@ GPT-6.3 Astra 在持续模式下从头到尾重建了 Yuhe-chan 的 Live2D 头�
 <a href="https://x.com/levinstanley">@levinstanley</a>
 <br><a href="https://x.com/levinstanley/status/2134042530387996980">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="shotaasanosnow1-202301"></a>
 <a href="https://x.com/ShotaAsanoSnow1/status/2131512322309202301"><img src="https://pbs.twimg.com/amplify_video_thumb/2131511941449592832/img/0_4UoNPuMnSKRDwa.jpg" width="240" alt="用视频当输入来编程的演示"></a><br>
@@ -529,8 +540,6 @@ GPT-6.3 Astra 在持续模式下从头到尾重建了 Yuhe-chan 的 Live2D 头�
 <a href="https://x.com/ShotaAsanoSnow1">@ShotaAsanoSnow1</a>
 <br><a href="https://x.com/ShotaAsanoSnow1/status/2131512322309202301">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="yatorodogg-405796"></a>
 <a href="https://x.com/yatorodogg/status/2131494003598405796"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493732394430464/img/bQvd6PbsfEmtNWAp.jpg" width="240" alt="奥尔特曼谈 Astra 的采访回顾"></a><br>
@@ -549,6 +558,8 @@ Droneforge 发布的一段 13 秒演示，使用 GPT-6.3 Astra 和单摄像头 F
 <a href="https://x.com/taziku_co">@taziku_co</a>
 <br><a href="https://x.com/taziku_co/status/2131965170302009733">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hexbloomx-711991"></a>
 <a href="https://x.com/hexbloomx/status/2131772210796711991"><img src="https://pbs.twimg.com/amplify_video_thumb/2131771554417541121/img/Mj_GJ5bzniER-lC8.jpg" width="240" alt="审查 Matthew Berman 应用里的全部提示词"></a><br>
@@ -558,8 +569,6 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/hexbloomx">@hexbloomx</a>
 <br><a href="https://x.com/hexbloomx/status/2131772210796711991">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="pigeon-s-907822"></a>
 <a href="https://x.com/pigeon__s/status/2131685988170907822"><img src="https://pbs.twimg.com/amplify_video_thumb/2131684753686609920/img/fiAs-NEIDpF48v01.jpg" width="240" alt="BananaBench：在 Bloons TD 6 里攒钱"></a><br>
@@ -578,6 +587,8 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/lucian__03">@lucian__03</a>
 <br><a href="https://x.com/lucian__03/status/2132117497143050627">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bei351009016-090632"></a>
 <a href="https://x.com/bei351009016/status/2132117645290090632"><img src="https://pbs.twimg.com/amplify_video_thumb/2132096143483891713/img/VqVfysCmYlUuWLyH.jpg" width="240" alt="用 Tripo 与 Blender MCP 做的数字人"></a><br>
@@ -587,8 +598,6 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/bei351009016">@bei351009016</a>
 <br><a href="https://x.com/bei351009016/status/2132117645290090632">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jaymehoffman-517498"></a>
 <a href="https://x.com/jaymehoffman/status/2131948690302517498"><img src="https://pbs.twimg.com/amplify_video_thumb/2131946274156883968/img/gnkWHSQ7FFRSb9-p.jpg" width="240" alt="唱国歌的声乐教练"></a><br>
@@ -607,6 +616,8 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/farhadnoorzay">@farhadnoorzay</a>
 <br><a href="https://x.com/farhadnoorzay/status/2131609007517467054">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jerrod-lew-517287"></a>
 <a href="https://x.com/jerrod_lew/status/2131558758761517287"><img src="https://pbs.twimg.com/amplify_video_thumb/2131558649650974720/img/uQZ2fWnVgQypqDaL.jpg" width="240" alt="通过 Magnific MCP 搭的 3D 场景"></a><br>
@@ -616,8 +627,6 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/jerrod_lew">@jerrod_lew</a>
 <br><a href="https://x.com/jerrod_lew/status/2131558758761517287">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tao100086-289453"></a>
 <a href="https://x.com/Tao100086/status/2131507973969289453"><img src="https://pbs.twimg.com/amplify_video_thumb/2131505455042318336/img/1WJCg5mK2uvixstQ.jpg" width="240" alt="Astra 版百变鹈鹕"></a><br>
@@ -636,6 +645,8 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/glasshourxbt">@glasshourxbt</a>
 <br><a href="https://x.com/glasshourxbt/status/2131785185255358830">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kawaiisamizu-648825"></a>
 <a href="https://x.com/KawaiiSamizu/status/2131710962956648825"><img src="https://pbs.twimg.com/amplify_video_thumb/2131700975698100224/img/88Z2larwxVBFxx0T.jpg" width="240" alt="持续模式下六小时自迭代的成果"></a><br>
@@ -645,8 +656,6 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/KawaiiSamizu">@KawaiiSamizu</a>
 <br><a href="https://x.com/KawaiiSamizu/status/2131710962956648825">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="atomicagent-io-441641"></a>
 <a href="https://x.com/atomicagent_io/status/2131471866619441641"><img src="https://pbs.twimg.com/amplify_video_thumb/2131470348939837440/img/oBnIXTA615iA6kVW.jpg" width="240" alt="Astra 规划、本地 Qwen 4 搭建的场景"></a><br>
@@ -665,6 +674,8 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/renoiseai">@renoiseai</a>
 <br><a href="https://x.com/renoiseai/status/2131701748222005388">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="akira-papa-it-482343"></a>
 <a href="https://x.com/akira_papa_IT/status/2131564640400482343"><img src="https://pbs.twimg.com/amplify_video_thumb/2131563970326843392/img/FDhGE-wGPprb23Bg.jpg" width="240" alt="模型用电脑操控自己跑测试"></a><br>
@@ -674,8 +685,6 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/akira_papa_IT">@akira_papa_IT</a>
 <br><a href="https://x.com/akira_papa_IT/status/2131564640400482343">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="pridgenmd-341835"></a>
 <a href="https://x.com/pridgenmd/status/2131540283368341835"><img src="https://pbs.twimg.com/amplify_video_thumb/2131535831353671680/img/Vkd-lMgMg-hGrpKC.jpg" width="240" alt="手术训练模拟里两只机械臂传方块"></a><br>
@@ -694,6 +703,8 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <a href="https://x.com/hylarucoder">@hylarucoder</a>
 <br><a href="https://x.com/hylarucoder/status/2131766497068675205">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="majin-appsheet-584247"></a>
 <a href="https://x.com/Majin_AppSheet/status/2131646494197584247"><img src="https://pbs.twimg.com/amplify_video_thumb/2131645427934244864/img/ccX_kbnoZDlUrvkR.jpg" width="240" alt="一轮就打磨顺滑的角色动作"></a><br>
@@ -704,8 +715,6 @@ Matthew Berman 让模型逐条审查他自己应用里用到的提示词，录�
 <br><a href="https://x.com/Majin_AppSheet/status/2131646494197584247">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>アバターの動きをブラッシュアップして</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="muratcan-218298"></a>
 <a href="https://x.com/muratcan/status/2134236757147218298"><img src="https://pbs.twimg.com/amplify_video_thumb/2134232563602366465/img/q1eyL4uLcJG_dHh-.jpg" width="240" alt="Soundings：带语音导览的阿波罗 11 号博物馆"></a><br>
@@ -724,6 +733,8 @@ Soundings 是用 1,361 张照片建成的阿波罗 11 号博物馆，加入了�
 <a href="https://x.com/BuildYusuf">@BuildYusuf</a>
 <br><a href="https://x.com/BuildYusuf/status/2131819428572778530">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="majidmanzarpour-452278"></a>
 <a href="https://x.com/majidmanzarpour/status/2131928116293452278"><img src="https://pbs.twimg.com/amplify_video_thumb/2131927861602697217/img/-BopZrXCTfNkGo0z.jpg" width="240" alt="太阳朋克世界里的蒸汽朋克养蜂人"></a><br>
@@ -733,8 +744,6 @@ Soundings 是用 1,361 张照片建成的阿波罗 11 号博物馆，加入了�
 <a href="https://x.com/majidmanzarpour">@majidmanzarpour</a>
 <br><a href="https://x.com/majidmanzarpour/status/2131928116293452278">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="abdullah-ops1-171149"></a>
 <a href="https://x.com/Abdullah_Ops1/status/2131684276404171149"><img src="https://pbs.twimg.com/amplify_video_thumb/2131684021914451968/img/bI8eQrDGkI_WX0XB.jpg" width="240" alt="沙特方言语音销售助手"></a><br>
@@ -753,6 +762,8 @@ Soundings 是用 1,361 张照片建成的阿波罗 11 号博物馆，加入了�
 <a href="https://x.com/egebese">@egebese</a>
 <br><a href="https://x.com/egebese/status/2131807874665877734">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hypergdkf-827453"></a>
 <a href="https://x.com/hypergdkf/status/2131716081970827453"><img src="https://pbs.twimg.com/amplify_video_thumb/2131715888743407616/img/j6aZiaIGyuqyPS9X.jpg" width="240" alt="自主编码并渲染的 42 秒 3D 动态短片"></a><br>
@@ -762,8 +773,6 @@ Soundings 是用 1,361 张照片建成的阿波罗 11 号博物馆，加入了�
 <a href="https://x.com/hypergdkf">@hypergdkf</a>
 <br><a href="https://x.com/hypergdkf/status/2131716081970827453">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="old-pgmrs-will-069262"></a>
 <a href="https://x.com/old_pgmrs_will/status/2131764580431069262"><img src="https://pbs.twimg.com/amplify_video_thumb/2131761007051894784/img/w0jAVszGLLmmhJYg.jpg" width="240" alt="企划完全交给 Astra 的视频作品"></a><br>
@@ -782,6 +791,8 @@ Soundings 是用 1,361 张照片建成的阿波罗 11 号博物馆，加入了�
 <a href="https://x.com/Arm4x">@Arm4x</a>
 <br><a href="https://x.com/Arm4x/status/2131532273795408077">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mirochill-804229"></a>
 <a href="https://x.com/mirochill/status/2132087433797804229"><img src="https://pbs.twimg.com/amplify_video_thumb/2132087317590351872/img/IBsxxKc8dbM7kI0u.jpg" width="240" alt="Persistent 模式下一次做成的 Blender 动物"></a><br>
@@ -791,8 +802,6 @@ Soundings 是用 1,361 张照片建成的阿波罗 11 号博物馆，加入了�
 <a href="https://x.com/mirochill">@mirochill</a>
 <br><a href="https://x.com/mirochill/status/2132087433797804229">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nima2qisi2-874695"></a>
 <a href="https://x.com/nima2qisi2/status/2131922048452874695"><img src="https://pbs.twimg.com/amplify_video_thumb/2131716126954651648/img/TkB8sBQkiJgY5ONq.jpg" width="240" alt="15 分钟做完的全流程短片"></a><br>
@@ -811,6 +820,8 @@ Soundings 是用 1,361 张照片建成的阿波罗 11 号博物馆，加入了�
 <a href="https://x.com/RJasonHA">@RJasonHA</a>
 <br><a href="https://x.com/RJasonHA/status/2132020202032521404">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="teddyaisi-759940"></a>
 <a href="https://x.com/teddyaisi/status/2131965753234759940"><img src="https://pbs.twimg.com/amplify_video_thumb/2131955292867072000/img/8IYfkwTVu1SLEtdn.jpg" width="240" alt="跑了七小时的 Three.js 与 Blender 项目"></a><br>
@@ -820,8 +831,6 @@ Soundings 是用 1,361 张照片建成的阿波罗 11 号博物馆，加入了�
 <a href="https://x.com/teddyaisi">@teddyaisi</a>
 <br><a href="https://x.com/teddyaisi/status/2131965753234759940">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tlakomy-208489"></a>
 <a href="https://x.com/tlakomy/status/2131551614444208489"><img src="https://pbs.twimg.com/amplify_video_thumb/2131551532378103808/img/9XvR9EZIVaKy4sYm.jpg" width="240" alt="通过 Runway MCP 做的 2 分钟视频"></a><br>
@@ -840,6 +849,8 @@ Soundings 是用 1,361 张照片建成的阿波罗 11 号博物馆，加入了�
 <a href="https://x.com/fiyalkin">@fiyalkin</a>
 <br><a href="https://x.com/fiyalkin/status/2131739649181663569">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="recastaixyz-038409"></a>
 <a href="https://x.com/recastaixyz/status/2131734387226038409"><img src="https://pbs.twimg.com/amplify_video_thumb/2131733954940067840/img/QeCODdHYIp8pjMBu.jpg" width="240" alt="接入 Recast AI MCP 的 Astra 自己做片"></a><br>
@@ -849,8 +860,6 @@ Soundings 是用 1,361 张照片建成的阿波罗 11 号博物馆，加入了�
 <a href="https://x.com/recastaixyz">@recastaixyz</a>
 <br><a href="https://x.com/recastaixyz/status/2131734387226038409">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="p-rabtsevich-305092"></a>
 <a href="https://x.com/p_rabtsevich/status/2131502822831305092"><img src="https://pbs.twimg.com/amplify_video_thumb/2131488666606268416/img/p9lXHAZnXyvmvyZF.jpg" width="240" alt="在 Codex 里对比两段游戏录像"></a><br>
@@ -869,6 +878,8 @@ Soundings 是用 1,361 张照片建成的阿波罗 11 号博物馆，加入了�
 <a href="https://x.com/shuut_ai">@shuut_ai</a>
 <br><a href="https://x.com/shuut_ai/status/2131652356962197785">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kmushegi-784422"></a>
 <a href="https://x.com/kmushegi/status/2131472645778784422"><img src="https://pbs.twimg.com/amplify_video_thumb/2131472109763485696/img/W_l7xsWnKM-sgo2z.jpg" width="240" alt="给家用机器人准备的公寓 MuJoCo 仿真"></a><br>
@@ -878,8 +889,6 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/kmushegi">@kmushegi</a>
 <br><a href="https://x.com/kmushegi/status/2131472645778784422">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="irinatoxi-060301"></a>
 <a href="https://x.com/irinatoxi/status/2132050622929060301"><img src="https://pbs.twimg.com/amplify_video_thumb/2132048315906756609/img/d9hbKvtmWzYoGNZ1.jpg" width="240" alt="三个 Astra 智能体推演事件发生前的经过"></a><br>
@@ -898,6 +907,8 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/Madhav_goyal_">@Madhav_goyal_</a>
 <br><a href="https://x.com/Madhav_goyal_/status/2131958446065098783">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="infernoxbt-933203"></a>
 <a href="https://x.com/infernoxbt/status/2132019686409933203"><img src="https://pbs.twimg.com/amplify_video_thumb/2131846017381191680/img/Zh-Vw0H9aK7Eh8Nz.jpg" width="240" alt="在 ChatGPT 里做的动态设计作品"></a><br>
@@ -907,8 +918,6 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/infernoxbt">@infernoxbt</a>
 <br><a href="https://x.com/infernoxbt/status/2132019686409933203">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="intimacylabx-812371"></a>
 <a href="https://x.com/IntimacyLabX/status/2131766119123812371"><img src="https://pbs.twimg.com/amplify_video_thumb/2131765881214803970/img/EOAy59Y1cgTZsXBh.jpg" width="240" alt="六个 Astra 并行做出 27 秒动画"></a><br>
@@ -927,6 +936,8 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/mikefutia">@mikefutia</a>
 <br><a href="https://x.com/mikefutia/status/2131548458892812633">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bamitav-624741"></a>
 <a href="https://x.com/bamitav/status/2131914076498624741"><img src="https://pbs.twimg.com/amplify_video_thumb/2131914051634728960/img/f2AygDDJEZEmDUvl.jpg" width="240" alt="Astra 结合视频、音频与物理仿真"></a><br>
@@ -936,8 +947,15 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/bamitav">@bamitav</a>
 <br><a href="https://x.com/bamitav/status/2131914076498624741">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="celinemadethis-845015"></a>
+<a href="https://x.com/celinemadethis/status/2134358437886845015"><img src="https://pbs.twimg.com/amplify_video_thumb/2134358338280570880/img/LULzRmyHJEZKLzTG.jpg" width="240" alt="戴在 Galaxy Watch 上的名片"></a><br>
+<b><a href="https://x.com/celinemadethis/status/2134358437886845015">戴在 Galaxy Watch 上的名片</a></b><br>
+做在 Galaxy Watch 上的可穿戴名片，用 GPT-6.3 Astra 和 fal 智能体做成。作者说这是给开会场合用的。除此之外，帖子没有描述表盘。<br>
+<sub>A wearable business card on a Galaxy Watch, made with GPT-6.3 Astra and a fal agent. The author says it is meant for conferences. The post does not describe the watch face beyond…</sub><br>
+<a href="https://x.com/celinemadethis">@celinemadethis</a>
+<br><a href="https://x.com/celinemadethis/status/2134358437886845015">原帖</a> · 2026-12-19
+</td>
 <td width="33%" valign="top">
 <a id="huagechen-198805"></a>
 <a href="https://x.com/huagechen/status/2132055910596198805"><img src="https://pbs.twimg.com/amplify_video_thumb/2131607858836021248/img/SAOxLp-jksItvUsZ.jpg" width="240" alt="可运行 13 条线路的东京地铁模拟器"></a><br>
@@ -947,6 +965,8 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/huagechen">@huagechen</a>
 <br><a href="https://x.com/huagechen/status/2132055910596198805">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mika-systems-515655"></a>
 <a href="https://x.com/mika_systems/status/2131505029903515655"><img src="https://pbs.twimg.com/amplify_video_thumb/2131502438431559680/img/15YGhwlZOTIxNfyl.jpg" width="240" alt="四个模型协作做出的 iOS 应用"></a><br>
@@ -965,6 +985,15 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <sub>A 40-second clip of experiments combining the model with a Runway MCP; the post doesn't say what they produce.</sub><br>
 <a href="https://x.com/tlakomy">@tlakomy</a>
 <br><a href="https://x.com/tlakomy/status/2131544982393925922">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="virginia01x-828193"></a>
+<a href="https://x.com/Virginia01x/status/2134690948579828193"><img src="https://pbs.twimg.com/amplify_video_thumb/2134689908648230913/img/DqxrA8ueR4wvuZjH.jpg" width="240" alt="一块屏幕上的六个交易智能体"></a><br>
+<b><a href="https://x.com/Virginia01x/status/2134690948579828193">一块屏幕上的六个交易智能体</a></b><br>
+作者用 GPT-6.3 Astra 做的自动交易演示。作者说六个智能体看着 24 个市场的 34 路数据，并声称 365 美元在没有人工决定的情况下变成 9381.52 美元。这些收益是作者的说法，本清单没有核对。<br>
+<sub>An autonomous trading demo the author built with GPT-6.3 Astra. They say six agents watch 34 data feeds across 24 markets, and claim $365 became $9,381.52 with no human decision.…</sub><br>
+<a href="https://x.com/Virginia01x">@Virginia01x</a>
+<br><a href="https://x.com/Virginia01x/status/2134690948579828193">原帖</a> · 2026-12-20
 </td>
 </tr>
 <tr>
@@ -994,6 +1023,35 @@ Box 让模型读取存放在 Box 里的交易资料室，以账簿和发票为�
 <sub>A Mirage demo made with GPT-6.3 Astra where the author walks up to a Codex thread and talks to it, asking it to change pillows and a rug. Voiced by Caramel-2.</sub><br>
 <a href="https://x.com/diptohq">@diptohq</a>
 <br><a href="https://x.com/diptohq/status/2133241571004858493">原帖</a> · 2026-12-17
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="brandonwie-122853"></a>
+<a href="https://x.com/BrandonWie/status/2134423433501122853"><img src="https://pbs.twimg.com/media/HZ7-yGbbMAApOUA.jpg" width="240" alt="Relay：几个智能体共用一个聊天"></a><br>
+<b><a href="https://x.com/BrandonWie/status/2134423433501122853">Relay：几个智能体共用一个聊天</a></b><br>
+作者看过别人的帖子后自己做的 Relay。作者说它把多个智能体放进同一个聊天，用 T3 Code、GPT-6.3 Astra 和子智能体做成，八个里已有七个在线，包括 Claude、Codex 和 Grok Bot。<br>
+<sub>A Relay app the author built after seeing another person's post. They say it puts their agents in one chat, was made in T3 Code with GPT-6.3 Astra and subagents, and that seven of…</sub><br>
+<a href="https://x.com/BrandonWie">@BrandonWie</a>
+<br><a href="https://x.com/BrandonWie/status/2134423433501122853">原帖</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="cd_10001-125953"></a>
+<a href="https://x.com/Cd_10001/status/2134336458832125953"><img src="https://pbs.twimg.com/amplify_video_thumb/2134334698348564481/img/EUkHy7ypZjiKmLT6.jpg" width="240" alt="Lie Studio：从代码到音乐的工作站"></a><br>
+<b><a href="https://x.com/Cd_10001/status/2134336458832125953">Lie Studio：从代码到音乐的工作站</a></b><br>
+Lie Studio 是开源工作站：智能体听参考音频，写出能编译成多轨 MIDI 和效果器的乐谱。作者列出按小节修改、8 槽效果链、A/B 对比，以及导出 MIDI、WAV、PDF 和 MusicXML。<br>
+<sub>Lie Studio is an open-source workstation where an agent listens to reference audio and writes a score that compiles to multitrack MIDI and studio effects. The author lists bar-lev…</sub><br>
+<a href="https://x.com/Cd_10001">@Cd_10001</a>
+<br><a href="https://x.com/Cd_10001/status/2134336458832125953">原帖</a> · <a href="https://lie-landingpage.vercel.app">演示</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="teflonnas-075190"></a>
+<a href="https://x.com/TefloNNas/status/2134805648567075190"><img src="https://pbs.twimg.com/amplify_video_thumb/2134805580967489536/img/aeb6T4sxvKqLeeUX.jpg" width="240" alt="AREA WARS：民俗与格斗"></a><br>
+<b><a href="https://x.com/TefloNNas/status/2134805648567075190">AREA WARS：民俗与格斗</a></b><br>
+AREA WARS 是用 GPT-6.3 Astra 做的浏览器格斗游戏。作者展示两分钟实机，并写了写实格斗、尼日利亚民俗和一个持续工作的工程智能体。不用下载。<br>
+<sub>AREA WARS is a browser fighting game built with GPT-6.3 Astra. The author shows two minutes of gameplay and describes photorealistic fighting, Nigerian folklore and a persistent e…</sub><br>
+<a href="https://x.com/TefloNNas">@TefloNNas</a>
+<br><a href="https://x.com/TefloNNas/status/2134805648567075190">原帖</a> · <a href="https://areawars.vercel.app">演示</a> · 2026-12-21
 </td>
 </tr>
 </table>

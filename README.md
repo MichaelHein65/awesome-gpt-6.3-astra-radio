@@ -84,7 +84,7 @@ Works you can open or watch. Each shelf below shows a short list and links to th
 
 ### Websites & UI
 
-Sites, interfaces, and front-end work. Showing 9 of 105.
+Sites, interfaces, and front-end work. Showing 9 of 111.
 
 <table>
 <tr>
@@ -176,13 +176,13 @@ A 14-second design from one prompt in the motion_so harness; the author says Ast
 </tr>
 </table>
 
-[All 105](works/websites-ui.md)
+[All 111](works/websites-ui.md)
 
 <a id="games"></a>
 
 ### Games
 
-Games and other playable pieces. Showing 9 of 512.
+Games and other playable pieces. Showing 9 of 603.
 
 <table>
 <tr>
@@ -275,13 +275,13 @@ A Three.js game in which pirate ships trade cannon fire, built from a one-line r
 </tr>
 </table>
 
-[All 512](works/games.md)
+[All 603](works/games.md)
 
 <a id="3d-webgl"></a>
 
 ### 3D & WebGL
 
-3D scenes, WebGL, and spatial work. Showing 9 of 617.
+3D scenes, WebGL, and spatial work. Showing 9 of 690.
 
 <table>
 <tr>
@@ -373,13 +373,13 @@ A 60-second film of 19 cuts and about 32.4M polygons, written in C++ with no liv
 </tr>
 </table>
 
-[All 617](works/3d-webgl.md)
+[All 690](works/3d-webgl.md)
 
 <a id="animation-video"></a>
 
 ### Animation & Video
 
-Animation, video, and pieces with sound. Showing 9 of 1032.
+Animation, video, and pieces with sound. Showing 9 of 1096.
 
 <table>
 <tr>
@@ -472,7 +472,7 @@ A real-time browser simulation of Eddie Van Halen's Beat It solo, played as his 
 </tr>
 </table>
 
-[All 1032](works/animation-video.md)
+[All 1096](works/animation-video.md)
 
 <a id="dataviz"></a>
 
@@ -576,7 +576,7 @@ A 65-second sheet music visualization made with GPT-6.3 Astra; the post gives no
 
 ### Agents & Automation
 
-Agents and automation. Showing 9 of 102.
+Agents and automation. Showing 9 of 108.
 
 <table>
 <tr>
@@ -668,13 +668,13 @@ A 34-second result from Persistent mode; the author says it ran about 3 hours fr
 </tr>
 </table>
 
-[All 102](works/agents-automation.md)
+[All 108](works/agents-automation.md)
 
 <a id="creative-coding"></a>
 
 ### Creative coding
 
-Creative coding, plus code works that did not fit a narrower shelf. Showing 9 of 478.
+Creative coding, plus code works that did not fit a narrower shelf. Showing 9 of 582.
 
 <table>
 <tr>
@@ -726,6 +726,17 @@ A 27-second video the author made in Codex one morning to mark GPT-6.3's launch;
 <br><a href="https://x.com/ydmdv/status/2131747260471922905">Post</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="kazegogogo-237914"></a>
+<a href="https://x.com/kazegogogo/status/2134525934208237914"><img src="assets/previews/kazegogogo-237914.gif" width="240" alt="Frame-by-frame gaze on a Fallon interview"></a><br>
+<b><a href="https://x.com/kazegogogo/status/2134525934208237914">Frame-by-frame gaze on a Fallon interview</a></b><br>
+A frame-by-frame gaze analysis of an interview, made with GPT-6.3 Astra. The author says Fallon's eyes barely stay still.<br>
+<sub>用 GPT-6.3 Astra 对一段采访做的逐帧视线分析。作者说法伦的眼睛几乎停不下来。</sub><br>
+<a href="https://x.com/kazegogogo">@kazegogogo</a>
+<br><a href="https://x.com/kazegogogo/status/2134525934208237914">Post</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="soyukke-game-368373"></a>
 <a href="https://x.com/soyukke_game/status/2131515043137368373"><img src="assets/previews/soyukke-game-368373.gif" width="240" alt="A 36-second clip the author found baffling"></a><br>
 <b><a href="https://x.com/soyukke_game/status/2131515043137368373">A 36-second clip the author found baffling</a></b><br>
@@ -734,8 +745,6 @@ A 36-second video; the Japanese post is only a laughing reaction and doesn't say
 <a href="https://x.com/soyukke_game">@soyukke_game</a>
 <br><a href="https://x.com/soyukke_game/status/2131515043137368373">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="petergostev-322476"></a>
 <a href="https://x.com/petergostev/status/2131487507871322476"><img src="assets/previews/petergostev-322476.gif" width="240" alt="Craig Federighi rendered in C++"></a><br>
@@ -754,19 +763,10 @@ A 1-minute video showing the whole process of drawing Goku in his Super Saiyan 3
 <a href="https://x.com/teKa088">@teKa088</a>
 <br><a href="https://x.com/teKa088/status/2131741919051137442">Post</a> · 2026-12-12
 </td>
-<td width="33%" valign="top">
-<a id="damianonotes-305428"></a>
-<a href="https://x.com/DamianoNotes/status/2132060145362305428"><img src="assets/previews/damianonotes-305428.gif" width="240" alt="Something built in 3 minutes from a free starter file"></a><br>
-<b><a href="https://x.com/DamianoNotes/status/2132060145362305428">Something built in 3 minutes from a free starter file</a></b><br>
-A 10-second demo; the author says one prompt, 3 minutes, no outside assets, starting from a free file on damkit.pages.dev. Demo linked.<br>
-<sub>一段 10 秒演示；作者说一句提示、3 分钟，没有外部素材，起点是 damkit.pages.dev 的免费文件，带演示链接。</sub><br>
-<a href="https://x.com/DamianoNotes">@DamianoNotes</a>
-<br><a href="https://x.com/DamianoNotes/status/2132060145362305428">Post</a> · <a href="https://damkit.pages.dev/">Demo</a> · 2026-12-13
-</td>
 </tr>
 </table>
 
-[All 478](works/creative-coding.md)
+[All 582](works/creative-coding.md)
 
 <a id="use-cases"></a>
 
@@ -872,7 +872,7 @@ A 2-minute video explaining how the first 30 seconds of Everything in Its Right 
 
 ## Prompts
 
-Entries that include a public prompt. They also stay in their topic category. Showing 9 of 228.
+Entries that include a public prompt. They also stay in their topic category. Showing 9 of 245.
 
 <table>
 <tr>
@@ -973,13 +973,13 @@ A 26-second video of a first-person shooter plus a trailer, from a prompt asking
 </tr>
 </table>
 
-[All 228](works/prompts.md)
+[All 245](works/prompts.md)
 
 <a id="tutorials"></a>
 
 ## Tutorials & Guides
 
-Tutorials, migration notes, and how-to writeups. Showing 9 of 9.
+Tutorials, migration notes, and how-to writeups. Showing 9 of 12.
 
 <table>
 <tr>
@@ -1000,6 +1000,35 @@ A 25-minute walkthrough of building a landing page with GPT-6.3 Astra where scro
 <sub>一段 25 分钟的讲解，介绍如何用 GPT-6.3 Astra 制作落地页：滚动浏览葡萄酒标签后进入完整的 3D 葡萄园。</sub><br>
 <a href="https://x.com/SammmAing">@SammmAing</a>
 <br><a href="https://x.com/SammmAing/status/2134005648677609801">Post</a> · <a href="https://sam1983aing.github.io/clos-ardelle/">Demo</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="0xinsiderf5-438282"></a>
+<a href="https://x.com/0xInsiderf5/status/2134348618077438282"><img src="assets/previews/0xinsiderf5-438282.gif" width="240" alt="Same Witcher-style game, three AIs"></a><br>
+<b><a href="https://x.com/0xInsiderf5/status/2134348618077438282">Same Witcher-style game, three AIs</a></b><br>
+The same story and 3D models, given to three AIs. The author says GPT-6.3 Astra built its version of their Witcher-style game in 8 minutes for $1.46, and Claude Fable 5.2 took an…<br>
+<sub>同一段故事、同一套三维模型，交给三个 AI。作者说 GPT-6.3 Astra 用 8 分钟、1.46 美元做出自己那版巫师风格游戏，Claude Fable 5.2 用了一个晚上。</sub><br>
+<a href="https://x.com/0xInsiderf5">@0xInsiderf5</a>
+<br><a href="https://x.com/0xInsiderf5/status/2134348618077438282">Post</a> · 2026-12-19
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="kanta13jp1-477126"></a>
+<a href="https://x.com/kanta13jp1/status/2134289605650477126"><img src="https://pbs.twimg.com/media/HZ6Eq8NagAEUynk.jpg" width="240" alt="A coast-at-dusk scene from a 3D studio brief"></a><br>
+<b><a href="https://x.com/kanta13jp1/status/2134289605650477126">A coast-at-dusk scene from a 3D studio brief</a></b><br>
+The author ran a published list of 20 GitHub repos for a GPT-6.3 Astra 3D studio, then briefed Codex to build a coast-at-dusk scene. They report 5 minutes 31 seconds, no external…<br>
+<sub>作者实跑了一份 GPT-6.3 Astra 三维工作室的 20 个 GitHub 仓库，再让 Codex 按简报做「海岸的夕景」。作者记录构建 5 分 31 秒、不用外部素材，并在复查后修正了崖影和过平的海面。</sub><br>
+<a href="https://x.com/kanta13jp1">@kanta13jp1</a>
+<br><a href="https://x.com/kanta13jp1/status/2134289605650477126">Post</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="kanta13jp1-918165"></a>
+<a href="https://x.com/kanta13jp1/status/2134368354005918165"><img src="assets/previews/kanta13jp1-918165.gif" width="240" alt="A Rattle rendering claim, checked on one PC"></a><br>
+<b><a href="https://x.com/kanta13jp1/status/2134368354005918165">A Rattle rendering claim, checked on one PC</a></b><br>
+The author checked a claim that GPT-6.3 Astra and Anthropic's Rattle made a GPU renderer. They found the public Rattle repo, but no GPU or shader modules, and reproduced a similar…<br>
+<sub>作者核对「GPT-6.3 Astra 加 Anthropic 的 Rattle 做出 GPU 渲染器」的说法。他们确认仓库公开存在，但没找到 GPU 或着色器模块，并用 GLSL 和 Python 复现了相近的 4K、12 秒场景。</sub><br>
+<a href="https://x.com/kanta13jp1">@kanta13jp1</a>
+<br><a href="https://x.com/kanta13jp1/status/2134368354005918165">Post</a> · <a href="https://github.com/anthropics/rattle">Demo</a> · 2026-12-19
 </td>
 <td width="33%" valign="top">
 <a id="cpp-3d-styles"></a>
@@ -1040,44 +1069,15 @@ How Chat Completions maps onto Responses. The examples use gpt-6.3-astra.<br>
 <br><a href="https://developers.openai.com/api/docs/guides/migrate-to-responses">Post</a>
 </td>
 </tr>
-<tr>
-<td width="33%" valign="top">
-<a id="migration-guide-audit-prompt"></a>
-<p><em>No still preview</em></p>
-<b><a href="https://x.com/Voxyz_ai/status/2131467351472365956">OpenAI’s 6.3 guide in short, with a prompt to audit your setup</a></b><br>
-The migration guide boiled down (persistent mode, audio and video, the removed Pro and Ultrafast modes) and a prompt that checks your setup against it.<br>
-<sub>把官方迁移指南浓缩成要点（持续模式、音视频、去掉的 Pro 和 Ultrafast 模式），再给一段对照它检查你现有配置的提示词。</sub><br>
-@Vox
-<br><a href="https://x.com/Voxyz_ai/status/2131467351472365956">Post</a>
-</td>
-<td width="33%" valign="top">
-<a id="music-practice-with-audio-video"></a>
-<p><em>No still preview</em></p>
-<b><a href="https://x.com/sound4movement/status/2131466762399162531">Using 6.3’s hearing for music practice</a></b><br>
-An article by a musician from the early test group: practice feedback, ear-training tools he built, and Blender animations of hands and piano action made from performance video.<br>
-<sub>早期测试组里一位音乐人的长文：练琴反馈、他自己做的练耳工具，以及根据演奏视频做的手部和钢琴机械 Blender 动画。</sub><br>
-@Michael Wall
-<br><a href="https://x.com/sound4movement/status/2131466762399162531">Post</a>
-</td>
-<td width="33%" valign="top">
-<a id="two-prompts-sutro-baths"></a>
-<p><em>No still preview</em></p>
-<b><a href="https://x.com/sharifshameem/status/2131472455046930477">The two prompts behind the Sutro Baths Blender scene</a></b><br>
-The author explains the method: one prompt to recreate the building, a second telling the model to keep improving it until it looked photorealistic. His X bio says he works at Ope…<br>
-<sub>作者讲做法：一句让模型复原建筑，第二句让它一直改到像照片为止。他的 X 简介写着在 OpenAI 工作。</sub><br>
-@Sharif Shameem
-<br><a href="https://x.com/sharifshameem/status/2131472455046930477">Post</a>
-</td>
-</tr>
 </table>
 
-[All 9](works/tutorials.md)
+[All 12](works/tutorials.md)
 
 <a id="benchmarks"></a>
 
 ## Benchmarks & Evaluations
 
-Evaluations and benchmarks. Scores belong to the publisher, not to this list. Showing 9 of 12.
+Evaluations and benchmarks. Scores belong to the publisher, not to this list. Showing 9 of 15.
 
 <table>
 <tr>
@@ -1089,6 +1089,35 @@ Andon Labs gave GPT-6.3 Astra $5k to build 5 real-world companies; it made no sa
 <sub>Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有卖出任何东西，花掉 790 美元，在 Make Me a Million-Bench 上排名第 2。</sub><br>
 <a href="https://x.com/andonlabs">@andonlabs</a>
 <br><a href="https://x.com/andonlabs/status/2134336134989992272">Post</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="anxuanng-072185"></a>
+<a href="https://x.com/anxuanng/status/2134272546556072185"><img src="assets/previews/anxuanng-072185.gif" width="240" alt="A brick-knockdown physics benchmark"></a><br>
+<b><a href="https://x.com/anxuanng/status/2134272546556072185">A brick-knockdown physics benchmark</a></b><br>
+A physics benchmark for GPT-6.3 Astra, Claude Opus 5.5 and Gemini 4 Neon: pull one brick and knock down as many others as you can. The author says a random number generator won th…<br>
+<sub>给 GPT-6.3 Astra、Claude Opus 5.5 和 Gemini 4 Neon 做的物理基准：抽掉一块砖，尽量撞倒更多砖。作者说第一轮是随机数生成器赢了。</sub><br>
+<a href="https://x.com/anxuanng">@anxuanng</a>
+<br><a href="https://x.com/anxuanng/status/2134272546556072185">Post</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="xuyang_liu16-347759"></a>
+<a href="https://x.com/xuyang_liu16/status/2134307053619347759"><img src="https://pbs.twimg.com/media/HZ6Uy52agAAEXcG.png" width="240" alt="Astra leads an omni-modal video benchmark"></a><br>
+<b><a href="https://x.com/xuyang_liu16/status/2134307053619347759">Astra leads an omni-modal video benchmark</a></b><br>
+On the authors' omni-modal video grounding and understanding benchmark, they say GPT-6.3 Astra is first on both tracks and leads the Gemini 4 series, Seed-2.1-Pro, Kimi-K3.1-Pro a…<br>
+<sub>作者说，在他们提出的全模态视频定位与理解基准上，GPT-6.3 Astra 两条赛道都是第一，并领先 Gemini 4 系列、Seed-2.1-Pro、Kimi-K3.1-Pro 和 Qwen4-Max。</sub><br>
+<a href="https://x.com/xuyang_liu16">@xuyang_liu16</a>
+<br><a href="https://x.com/xuyang_liu16/status/2134307053619347759">Post</a> · <a href="https://omnicompass.netlify.app">Demo</a> · 2026-12-19
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="hypeorhelp-990866"></a>
+<a href="https://x.com/hypeorhelp/status/2134774793580990866"><img src="assets/previews/hypeorhelp-990866.gif" width="240" alt="Secret Santa as a Terminal-Bench follow-up"></a><br>
+<b><a href="https://x.com/hypeorhelp/status/2134774793580990866">Secret Santa as a Terminal-Bench follow-up</a></b><br>
+After OpenAI's chart put GPT-6.3 Astra 1.5 points ahead of Claude Opus 5.5 on Terminal-Bench, the author gave both a Secret Santa app. They report 0 wrong draws each across 4.6 mi…<br>
+<sub>OpenAI 的图把 GPT-6.3 Astra 在 Terminal-Bench 上排在 Claude Opus 5.5 前面 1.5 分之后，作者让两边各做了一个 Secret Santa 应用。他们报告 460 万次测试里两边都没有抽错，并指出 Opus 抽取样本时有一个平时看不见的缺口。</sub><br>
+<a href="https://x.com/hypeorhelp">@hypeorhelp</a>
+<br><a href="https://x.com/hypeorhelp/status/2134774793580990866">Post</a> · 2026-12-20
 </td>
 <td width="33%" valign="top">
 <a id="arena-webdev-6-3"></a>
@@ -1138,44 +1167,15 @@ A review test on 69 known open-source bugs: it caught 65.2% and 72.5% in two run
 <br><a href="https://www.coderabbit.ai/blog/gpt-6-3-astra-code-review">Post</a>
 </td>
 </tr>
-<tr>
-<td width="33%" valign="top">
-<a id="lechmazur-nyt-connections"></a>
-<p><em>No still preview</em></p>
-<b><a href="https://github.com/lechmazur/nyt-connections">NYT Connections benchmark</a></b><br>
-940 NYT Connections puzzles with extra trick words; GPT‑6.3 Astra (high) scores 98.58%.<br>
-<sub>940 道加了干扰词的 NYT Connections 谜题；GPT‑6.3 Astra（high）得分 98.58%。</sub><br>
-@Lech Mazur
-<br><a href="https://github.com/lechmazur/nyt-connections">Post</a>
-</td>
-<td width="33%" valign="top">
-<a id="lechmazur-writing"></a>
-<p><em>No still preview</em></p>
-<b><a href="https://github.com/lechmazur/writing">Creative-writing benchmark</a></b><br>
-Stories must use ten required elements; GPT‑6.3 Astra (high) ranks first.<br>
-<sub>故事必须用上 10 个指定元素；GPT‑6.3 Astra（high）排第一。</sub><br>
-@Lech Mazur
-<br><a href="https://github.com/lechmazur/writing">Post</a>
-</td>
-<td width="33%" valign="top">
-<a id="nagi-bench"></a>
-<p><em>No still preview</em></p>
-<b><a href="https://github.com/nagi-studio/nagi-bench">NAGI Bench: one prompt, many models</a></b><br>
-The same prompt across models and harnesses, with runnable outputs side by side, including 35 GPT‑6.3 Astra runs in Codex CLI.<br>
-<sub>同一段提示词交给不同模型和框架，产出可以直接打开对比，其中有 35 次 GPT‑6.3 Astra 在 Codex CLI 里的运行。</sub><br>
-@NAGI STUDIO
-<br><a href="https://github.com/nagi-studio/nagi-bench">Post</a>
-</td>
-</tr>
 </table>
 
-[All 12](works/benchmarks.md)
+[All 15](works/benchmarks.md)
 
 <a id="comparisons"></a>
 
 ## Comparisons
 
-The same task across more than one model. Showing 9 of 406.
+The same task across more than one model. Showing 9 of 418.
 
 <table>
 <tr>
@@ -1268,13 +1268,13 @@ A one-shot Blender modeling comparison in which each model renders, reviews and 
 </tr>
 </table>
 
-[All 406](works/comparisons.md)
+[All 418](works/comparisons.md)
 
 <a id="tools"></a>
 
 ## Tools & Integrations
 
-Clients, SDKs, and integrations. Showing 9 of 22.
+Clients, SDKs, and integrations. Showing 9 of 23.
 
 <table>
 <tr>
@@ -1355,18 +1355,18 @@ AtAt 2.7, built with GPT-6.3 Astra and rebuilt natively on AppKit, brings Claude
 <br><a href="https://x.com/xinyao27/status/2132840601259278435">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
-<a id="codewithoreanu-026130"></a>
-<a href="https://x.com/codewithoreanu/status/2133941003489026130"><img src="assets/previews/codewithoreanu-026130.gif" width="240" alt="A site that turns any website into a 3D game"></a><br>
-<b><a href="https://x.com/codewithoreanu/status/2133941003489026130">A site that turns any website into a 3D game</a></b><br>
-A website built with GPT-6.3 Astra that turns any website into a playable 3D game.<br>
-<sub>一个用 GPT-6.3 Astra 制作的网站，可以把任意网站变成可玩的 3D 游戏。</sub><br>
-<a href="https://x.com/codewithoreanu">@codewithoreanu</a>
-<br><a href="https://x.com/codewithoreanu/status/2133941003489026130">Post</a> · 2026-12-18
+<a id="kof97ai-012383"></a>
+<a href="https://x.com/KOF97AI/status/2134664334400012383"><img src="https://pbs.twimg.com/media/HZ_Zt2TboAAOMar.jpg" width="240" alt="Sixteen Codex skills packed for Astra"></a><br>
+<b><a href="https://x.com/KOF97AI/status/2134664334400012383">Sixteen Codex skills packed for Astra</a></b><br>
+An MIT-licensed kit of 16 Codex skills, a short AGENTS.md and an astra profile for GPT-6.3 Astra. The author says small tasks load no skill, and nine advanced skills load only whe…<br>
+<sub>一套 MIT 开源包，包含 16 个 Codex 技能、一段精简 AGENTS.md 和名为 astra 的配置，面向 GPT-6.3 Astra。作者说小任务不加载技能，九个高级技能只在用 $astra- 指令点名时加载。</sub><br>
+<a href="https://x.com/KOF97AI">@KOF97AI</a>
+<br><a href="https://x.com/KOF97AI/status/2134664334400012383">Post</a> · 2026-12-20
 </td>
 </tr>
 </table>
 
-[All 22](works/tools.md)
+[All 23](works/tools.md)
 
 <a id="official"></a>
 

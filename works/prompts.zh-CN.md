@@ -4,9 +4,9 @@
 
 带有公开提示词的条目。它们同时出现在各自的主题分类里。
 
-共 228 条。本页 120 条。
+共 245 条。本页 120 条。
 
-1 / 2 · [下一页](prompts-2.zh-CN.md) · [English](prompts.md)
+1 / 3 · [下一页](prompts-2.zh-CN.md) · [English](prompts.md)
 
 <table>
 <tr>
@@ -1016,6 +1016,20 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <details><summary>提示词</summary><p>30秒尺、BGM付き、メディア生成系ツールは使わずにプロシージャルに実装</p></details>
 </td>
 <td width="33%" valign="top">
+<a id="voxyz_ai-202004"></a>
+<a href="https://x.com/Voxyz_ai/status/2134280086455202004"><img src="https://pbs.twimg.com/media/HZ48KemXUAApV6a.jpg" width="240" alt="补上 Codex 规则后，漏报阻塞少了"></a><br>
+<b><a href="https://x.com/Voxyz_ai/status/2134280086455202004">补上 Codex 规则后，漏报阻塞少了</a></b><br>
+作者引用 OpenAI 图表：在真实编码任务上，GPT-6.3 Astra 在没有 Codex 完整提示时，有 21.57% 漏报或说错阻塞；加上之后是 7.46%。帖子贴了 OpenAI Codex 仓库里的三条系统提示规则。<br>
+<sub>The author cites an OpenAI chart: on realistic coding tasks, GPT-6.3 Astra left out or misstated blockers 21.57% of the time without Codex's full prompt, and 7.46% with it. The po…</sub><br>
+<a href="https://x.com/Voxyz_ai">@Voxyz_ai</a>
+<br><a href="https://x.com/Voxyz_ai/status/2134280086455202004">原帖</a> · 2026-12-19
+<details><summary>提示词</summary><p>In your final answer back to the user, mention any relevant flaws in your work or any decisions you made without explicit guidance from the user, so that the user can verify your approach and work. Disclosure in commentary alone is not enough. You MUST repeat any such disclosures in the final answer.
+
+Before ending a turn or calling your work complete, check that your work fully satisfies what the user asked for. If any steps remain or any part of the result still needs verification, follow through on this work before finishing.
+
+End the turn due to the blocker only if no authorized step can advance the task or if the user asks. In that case, clearly state the specific blocker that caused you to end the turn and what work remains.</p></details>
+</td>
+<td width="33%" valign="top">
 <a id="mixededits1-247013"></a>
 <a href="https://x.com/mixededits1/status/2131770319195247013"><img src="https://pbs.twimg.com/amplify_video_thumb/2131769036467826688/img/Q0tEDDn2RBhFhfLC.jpg" width="240" alt="维斯塔潘阿布扎比超车分析视频"></a><br>
 <b><a href="https://x.com/mixededits1/status/2131770319195247013">维斯塔潘阿布扎比超车分析视频</a></b><br>
@@ -1025,6 +1039,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <br><a href="https://x.com/mixededits1/status/2131770319195247013">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Abu Dhabi Verstappenin geçişinin analizini video yap</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kuga-rage-966995"></a>
 <a href="https://x.com/kuga_rage/status/2131864402873966995"><img src="https://pbs.twimg.com/amplify_video_thumb/2131864350457827328/img/sDWbQMvFT0t3xqh9.jpg" width="240" alt="一句话要求做出的催泪 MV"></a><br>
@@ -1035,8 +1051,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <br><a href="https://x.com/kuga_rage/status/2131864402873966995">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>人が涙するようなMVを作ってください</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="robinebers-726327"></a>
 <a href="https://x.com/robinebers/status/2131542467845726327"><img src="https://pbs.twimg.com/amplify_video_thumb/2131542380931395584/img/_jlgziqBY2ndYmuM.jpg" width="240" alt="可漫步的写实迪拜"></a><br>
@@ -1057,6 +1071,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <br><a href="https://x.com/trentct/status/2131689800948420682">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>让画面真正摆脱游戏感，接近真实摄影。自己研究如何让场景更加真实</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="finiyang-706037"></a>
 <a href="https://x.com/FiniYang/status/2131974820321706037"><img src="https://pbs.twimg.com/amplify_video_thumb/2131973574693130240/img/55_4OMtM1sndWOBQ.jpg" width="240" alt="一滴墨落入茶盏的水墨短片"></a><br>
@@ -1067,8 +1083,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <br><a href="https://x.com/FiniYang/status/2131974820321706037">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>请用纯代码创作一支 20 秒的中国水墨艺术短片《山河入盏》</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="red8358-497205"></a>
 <a href="https://x.com/REd8358/status/2131902168026497205"><img src="https://pbs.twimg.com/amplify_video_thumb/2131717071797198848/img/oo1W78OYzcZlEL-V.jpg" width="240" alt="为早先 Suno 歌曲做的 MV"></a><br>
@@ -1089,6 +1103,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <br><a href="https://x.com/founder_kai/status/2131700621841772943">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>we’ve never seen before</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lanzhiai-904142"></a>
 <a href="https://x.com/LanzhiAI/status/2132009158559904142"><img src="https://pbs.twimg.com/amplify_video_thumb/2132008047660748800/img/DwcUlTGVeEzPfSEI.jpg" width="240" alt="许飞《父亲写的散文诗》完整 MV"></a><br>
@@ -1099,8 +1115,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <br><a href="https://x.com/LanzhiAI/status/2132009158559904142">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>给我生成一个许飞父亲写的散文诗，音频你自行下载，要有歌词字幕</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="reach-vb-933283"></a>
 <a href="https://x.com/reach_vb/status/2131796916425933283"><img src="https://pbs.twimg.com/amplify_video_thumb/2131796516809363456/img/WdYkuAaloRwa1LqN.jpg" width="240" alt="关于鹈鹕骑车基准的 AI 粗制视频"></a><br>
@@ -1121,6 +1135,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <br><a href="https://x.com/JuanjoSC/status/2131678778355077358">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>MAKE AN FPS, EVERYTHING ULTRA REALISTIC then make a beautiful trailer mp4</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="av1dlive-878972"></a>
 <a href="https://x.com/Av1dlive/status/2132106300284878972"><img src="https://pbs.twimg.com/amplify_video_thumb/2132105984630005760/img/KnO5ZsLb98HLTxzU.jpg" width="240" alt="一条提示词做出的 Warframe 风格游戏"></a><br>
@@ -1131,8 +1147,15 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <br><a href="https://x.com/Av1dlive/status/2132106300284878972">原帖</a> · <a href="https://vesperborn.vercel.app/">演示</a> · 2026-12-13
 <details><summary>提示词</summary><p>Want you to make a Warframe-style game using Unreal Engine, Blender, your image capabilities, and GPT images.</p></details>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="lunarresearcher-453954"></a>
+<a href="https://x.com/LunarResearcher/status/2134635582999453954"><img src="https://pbs.twimg.com/amplify_video_thumb/2134635270825705472/img/ymOlqh8NtyRc__Nt.jpg" width="240" alt="做 Three.js 短片的八段提示"></a><br>
+<b><a href="https://x.com/LunarResearcher/status/2134635582999453954">做 Three.js 短片的八段提示</a></b><br>
+用 GPT-6.3 Astra 做电影感三维短片的八段提示。作者说每一帧都是 Three.js 和 GLSL，连声音也是代码，并从线框山谷讲到灯光、材质、镜头和成片。<br>
+<sub>An eight-prompt system for cinematic 3D films with GPT-6.3 Astra. The author says every frame is Three.js and GLSL, including the sound, and walks from a wireframe valley through…</sub><br>
+<a href="https://x.com/LunarResearcher">@LunarResearcher</a>
+<br><a href="https://x.com/LunarResearcher/status/2134635582999453954">原帖</a> · 2026-12-20
+</td>
 <td width="33%" valign="top">
 <a id="abhinavflac-394753"></a>
 <a href="https://x.com/abhinavflac/status/2131933857918394753"><img src="https://pbs.twimg.com/amplify_video_thumb/2131933323958308864/img/s21K85a1exSSeUky.jpg" width="240" alt="骑车鹈鹕动画 SVG 双模型对比"></a><br>
@@ -1143,6 +1166,8 @@ GPT-6.3 Astra 和 Claude Fable 5.2 都开到 Max，用同一个经典提示词�
 <br><a href="https://x.com/abhinavflac/status/2131933857918394753">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>generate an animated svg of pelican riding a bicycle realistic an detailed as much as you can</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0chob-774155"></a>
 <a href="https://x.com/0chob/status/2131510805732774155"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510481441484800/img/mkTdGBazhXGKAPFg.jpg" width="240" alt="雪中高架桥上的蒸汽火车：Astra 对比 Fable 5.2"></a><br>
@@ -1163,8 +1188,6 @@ GPT-6.3 Astra 和 Claude Fable 5.2 都开到 Max，用同一个经典提示词�
 <br><a href="https://x.com/nayuengin/status/2131482349670166902">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>単一の HTML ファイルだけで動く、映画のようなコードアニメーションを作ってください。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="sofadaoxyz-291335"></a>
 <a href="https://x.com/sofadaoxyz/status/2131650535879291335"><img src="https://pbs.twimg.com/amplify_video_thumb/2131650275534573569/img/dHgQc14voCqOppV8.jpg" width="240" alt="一句话生成的雪落故宫航拍"></a><br>
@@ -1175,6 +1198,8 @@ GPT-6.3 Astra 和 Claude Fable 5.2 都开到 Max，用同一个经典提示词�
 <br><a href="https://x.com/sofadaoxyz/status/2131650535879291335">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>雪落故宫，北京变北平</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tsyn18-793053"></a>
 <a href="https://x.com/tsyn18/status/2131690534204793053"><img src="https://pbs.twimg.com/amplify_video_thumb/2131522195646259200/img/_DwfWbESNKjpszxt.jpg" width="240" alt="由儿子河边视频做的力学讲解"></a><br>
@@ -1197,8 +1222,6 @@ GPT-6.3 Astra 和 Claude Fable 5.2 都开到 Max，用同一个经典提示词�
 <br><a href="https://x.com/Primee32/status/2132094743731413202">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>Vertical 9:16, 20 seconds, 24 fps, photoreal live-action relationship comedy with real actors. Five shots joined by hard cuts only.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="akiweb8528-025228"></a>
 <a href="https://x.com/akiweb8528/status/2131559428508025228"><img src="https://pbs.twimg.com/amplify_video_thumb/2131559089314615296/img/X3QpxCvkOhrBvAfs.jpg" width="240" alt="请它推荐影像作品得到的和伞"></a><br>
@@ -1209,6 +1232,8 @@ GPT-6.3 Astra 和 Claude Fable 5.2 都开到 Max，用同一个经典提示词�
 <br><a href="https://x.com/akiweb8528/status/2131559428508025228">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>あなたのおすすめの映像作品をひとつ。お願いします。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="oigami-777-773721"></a>
 <a href="https://x.com/oigami_777/status/2131700294593773721"><img src="https://pbs.twimg.com/amplify_video_thumb/2131700077312020480/img/onqMpfzyJL1WfEEV.jpg" width="240" alt="由一张图、一首歌和歌词生成的 MV"></a><br>
@@ -1229,8 +1254,6 @@ GPT-6.3 Astra 和 Claude Fable 5.2 都开到 Max，用同一个经典提示词�
 <br><a href="https://x.com/teddyaisi/status/2131618478054662339">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Build a procedural Three.js WebGPU drawbridge in the rain at dusk, with exposed gears and a counterweight lifting the steel span</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="parasite-man-991920"></a>
 <a href="https://x.com/parasite_man/status/2132037824945991920"><img src="https://pbs.twimg.com/amplify_video_thumb/2131944846579630081/img/LP1Ap2RSPo2OOmpu.jpg" width="240" alt="根据角色设定图和音源做的 MV"></a><br>
@@ -1241,6 +1264,8 @@ GPT-6.3 Astra 和 Claude Fable 5.2 都开到 Max，用同一个经典提示词�
 <br><a href="https://x.com/parasite_man/status/2132037824945991920">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>添付の音源ファイル『The Subscription Drugger Family』のMVを作って！</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rohoqinai-590311"></a>
 <a href="https://x.com/RohoQinAI/status/2131908207232590311"><img src="https://pbs.twimg.com/amplify_video_thumb/2131822101715939328/img/x4_sGiLJQ5db3Kn5.jpg" width="240" alt="仿热门圆弧风格的深圳宣传片"></a><br>
@@ -1261,86 +1286,16 @@ GPT-6.3 Astra 和 Claude Fable 5.2 都开到 Max，用同一个经典提示词�
 <br><a href="https://x.com/vincent_ddup/status/2131626576554987698">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>给我展现一下你最强的 3D 能力，做一个 15 秒钟的东西，所有的你自己定。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a id="sorenxet-721968"></a>
-<a href="https://x.com/sorenxet/status/2134398361897721968"><img src="https://pbs.twimg.com/amplify_video_thumb/2134393443564634112/img/nz2unFxa77XMrCQM.jpg" width="240" alt="Jade Passage：穿越石灰岩峡谷的写实短片"></a><br>
-<b><a href="https://x.com/sorenxet/status/2134398361897721968">Jade Passage：穿越石灰岩峡谷的写实短片</a></b><br>
-Jade Passage 是一部乘船穿越石灰岩峡谷的写实短片，用 GPT-6.3 Astra、Blender、C++ 和 Three.js 制作；作者公开了完整提示词。<br>
-<sub>Jade Passage, a photoreal short film of a boat trip through a limestone gorge, built with GPT-6.3 Astra, Blender, C++ and Three.js; the author shared the full prompt.</sub><br>
-<a href="https://x.com/sorenxet">@sorenxet</a>
-<br><a href="https://x.com/sorenxet/status/2134398361897721968">原帖</a> · 2026-12-19
-<details><summary>提示词</summary><p>1. The idea
-
-Create Jade Passage, a photoreal trip through a limestone gorge.
-
-Start close enough to count the planks in the hull, then pull back until the cliffs can be measured in boat lengths.
-
-Take the opening angle from the first reference image and the gaps between the peaks from the second.
-
-2. Camera path
-
-16:9, 24 fps, 26 mm lens.
-
-0:00 -&gt; A wooden skiff leaves the shade and enters a ribbon of turquoise water.
-0:04 -&gt; The camera glides beside the rower and frames the waterfall over the passenger's shoulder.
-0:06 -&gt; It drops to 70 cm above the river as fish flash silver under the ripples.
-0:10 -&gt; The boat pulls ahead, and two white egrets take off half a second apart.
-0:12 -&gt; The camera follows the second bird up as its wing sweeps past the lens.
-0:17 -&gt; The boat stays low in the frame, and a lone pine appears on a limestone tower.
-
-3. Light and detail
-
-&gt; The rower wears indigo and the passenger wears vermilion, with fabric bunching at the elbow on each pull.
-&gt; The planks show wet seams, the rope is frayed, and the wood is worn smooth by years of rowing.
-&gt; Each of the six other boats gets its own cargo and rhythm, with swifts crossing the gap above.
-&gt; Wind-bent pines grow from cracks in the rock, and single trees stay visible on the far ridges.
-&gt; Sun turns the right wall pale gold, and the left bank stays cool with blue haze between the peaks.
-
-4. Sound
-
-The waterfall is heard before it is seen, and it breaks over two ledges as the boat rounds the bend.
-
-Every splash lands on the frame where the oar meets the water, soft enough to hear the seat creak.
-
-Wingbeats cross the stereo field as the camera rises, with no music and no dialogue.
-
-5. Production
-
-Three.js -&gt; Camera and choreography
-C++ -&gt; Limestone, waves and wakes
-Blender -&gt; Modeling and lighting
-Python -&gt; Stereo sound synthesis
-Cycles -&gt; NVIDIA L40S via Higgsfield
-
-Agents work in parallel on the landscape, the boats, the people and the wildlife.
-
-Review the shot in motion at full resolution, check the nearest leaves, the farthest crews and the frame where the blade touches the river, then refine and replay.
-
-Full source code, storyboard and 4K film ↓</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="cagkankantarci-670977"></a>
-<a href="https://x.com/cagkankantarci/status/2131752683010670977"><img src="https://pbs.twimg.com/amplify_video_thumb/2131737512221487105/img/AoW2HbOZyR4ePUGd.jpg" width="240" alt="一句话做出的博斯普鲁斯渡轮场景"></a><br>
-<b><a href="https://x.com/cagkankantarci/status/2131752683010670977">一句话做出的博斯普鲁斯渡轮场景</a></b><br>
-博斯普鲁斯海峡上的渡轮场景，有少女塔、大桥和抢食面包圈的海鸥；作者说只写了一句话、没写代码，15 分钟做好。<br>
-<sub>A Bosphorus ferry scene with Maiden's Tower, the bridge and gulls snatching simit; the author says it took one sentence, no code and 15 minutes.</sub><br>
-<a href="https://x.com/cagkankantarci">@cagkankantarci</a>
-<br><a href="https://x.com/cagkankantarci/status/2131752683010670977">原帖</a> · 2026-12-12
-<details><summary>提示词</summary><p>Boğaz'da vapur kaptanıyım, martılar peşimde, yolcular simit atıyor.</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="kunal-twts-711037"></a>
-<a href="https://x.com/kunal_twts/status/2131724956014711037"><img src="https://pbs.twimg.com/amplify_video_thumb/2131724541898674176/img/ulE8N4V6C3JFTe48.jpg" width="240" alt="1909 年矿井塔架遗址的电影式镜头"></a><br>
-<b><a href="https://x.com/kunal_twts/status/2131724956014711037">1909 年矿井塔架遗址的电影式镜头</a></b><br>
-一段 18 秒的电影式镜头：卢斯昂戈埃勒的双塔架，先是 1909 年建成时的样子，再低飞穿过战时毁损，最后推近修复后的现场。<br>
-<sub>An 18-second cinematic shot of the twin headframes at Loos-en-Gohelle, intact as built in 1909, then flown through wartime destruction to the restored site.</sub><br>
-<a href="https://x.com/kunal_twts">@kunal_twts</a>
-<br><a href="https://x.com/kunal_twts/status/2131724956014711037">原帖</a> · 2026-12-12
-<details><summary>提示词</summary><p>The twin 75 m lattice headframes of Fosse no 15-15 bis at Loos-en-Gohelle, first intact as built in 1909</p></details>
+<a id="antisleepmode-937590"></a>
+<a href="https://x.com/antisleepmode/status/2134695337935937590"><img src="https://pbs.twimg.com/amplify_video_thumb/2134610084286103552/img/TBAR9VGg9VTgv16k.jpg" width="240" alt="同一座 3D 场景的十二句灯光提示"></a><br>
+<b><a href="https://x.com/antisleepmode/status/2134695337935937590">同一座 3D 场景的十二句灯光提示</a></b><br>
+给 GPT-6.3 Astra 的十二句灯光提示。作者用同一座雪人、同一排树和同一机位，只改光、天空和雾。<br>
+<sub>Twelve one-line lighting prompts for GPT-6.3 Astra. The author relights the same snowman, trees and camera, and asks the model to change only light, sky and fog.</sub><br>
+<a href="https://x.com/antisleepmode">@antisleepmode</a>
+<br><a href="https://x.com/antisleepmode/status/2134695337935937590">原帖</a> · 2026-12-20
 </td>
 </tr>
 </table>
 
-1 / 2 · [下一页](prompts-2.zh-CN.md) · [English](prompts.md)
+1 / 3 · [下一页](prompts-2.zh-CN.md) · [English](prompts.md)

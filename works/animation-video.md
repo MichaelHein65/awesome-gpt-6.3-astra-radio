@@ -4,9 +4,9 @@
 
 Animation, video, and pieces with sound.
 
-1032 works. This page shows 120.
+1096 works. This page shows 120.
 
-1 / 9 · [Next](animation-video-2.md) · [简体中文](animation-video.zh-CN.md)
+1 / 10 · [Next](animation-video-2.md) · [简体中文](animation-video.zh-CN.md)
 
 <table>
 <tr>
@@ -1070,6 +1070,15 @@ A 64-second Vocaloid song made for Sonic and featuring Hatsune Miku, composed by
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="linus_k_ai-520204"></a>
+<a href="https://x.com/Linus_K_AI/status/2134659825686520204"><img src="https://pbs.twimg.com/amplify_video_thumb/2134659412350345217/img/jsRysZ3D71dgKlC0.jpg" width="240" alt="How Rage Room was built in Three.js"></a><br>
+<b><a href="https://x.com/Linus_K_AI/status/2134659825686520204">How Rage Room was built in Three.js</a></b><br>
+A breakdown of how the author built Rage Room in Three.js with GPT-6.3 Astra, from generating 133 videos of things breaking to simulating how different materials react to each hit.<br>
+<sub>作者拆解如何用 GPT-6.3 Astra 在 Three.js 里做 Rage Room：从生成 133 段物体破碎视频，到模拟不同材料每次被击中的反应。</sub><br>
+<a href="https://x.com/Linus_K_AI">@Linus_K_AI</a>
+<br><a href="https://x.com/Linus_K_AI/status/2134659825686520204">Post</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
 <a id="aug5thmusic-946922"></a>
 <a href="https://x.com/aug5thmusic/status/2131504597432946922"><img src="https://pbs.twimg.com/amplify_video_thumb/2131503781724737536/img/cjVpI0Yv3Fpd7Xh8.jpg" width="240" alt="Transcribing a Faure piece from a recording"></a><br>
 <b><a href="https://x.com/aug5thmusic/status/2131504597432946922">Transcribing a Faure piece from a recording</a></b><br>
@@ -1087,6 +1096,8 @@ An 18-second piece made when the author asked the model to show how it sees the 
 <a href="https://x.com/amritwt">@amritwt</a>
 <br><a href="https://x.com/amritwt/status/2131607820596613532">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="viticci-278683"></a>
 <a href="https://x.com/viticci/status/2131481874816278683"><img src="https://pbs.twimg.com/amplify_video_thumb/2131481831010660352/img/smnZ3TixdA9T2LAj.jpg" width="240" alt="A promo video for a keyboard and dictation app"></a><br>
@@ -1096,8 +1107,6 @@ A 30-second promo for the author's upcoming keyboard and dictation app; the auth
 <a href="https://x.com/viticci">@viticci</a>
 <br><a href="https://x.com/viticci/status/2131481874816278683">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="daniel-mac8-548266"></a>
 <a href="https://x.com/daniel_mac8/status/2131466932339548266"><img src="https://pbs.twimg.com/amplify_video_thumb/2131466642785771520/img/8ARiNECqNgnE_45R.jpg" width="240" alt="A video where the model made all the picture and sound"></a><br>
@@ -1116,6 +1125,8 @@ A 6-second pure-code pelican-on-a-bike test, noting the pelican changes when the
 <a href="https://x.com/chetaslua">@chetaslua</a>
 <br><a href="https://x.com/chetaslua/status/2131480885203710069">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="justalexoki-557052"></a>
 <a href="https://x.com/justalexoki/status/2132104260523557052"><img src="https://pbs.twimg.com/amplify_video_thumb/2132103880150245376/img/4qywlr-H4Xtbvo9u.jpg" width="240" alt="A chaotic edit of AI xQc clips"></a><br>
@@ -1125,8 +1136,6 @@ A 69-second edit of AI-made xQc clips that the author pushed to go even further 
 <a href="https://x.com/justalexoki">@justalexoki</a>
 <br><a href="https://x.com/justalexoki/status/2132104260523557052">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="averyrunsai-695689"></a>
 <a href="https://x.com/AveryRunsAI/status/2132042866725695689"><img src="https://pbs.twimg.com/amplify_video_thumb/2132041732866928641/img/3MAFQrBkSpGPee0L.jpg" width="240" alt="Videos made entirely with code"></a><br>
@@ -1146,6 +1155,8 @@ A Chopin-style piano mazurka written in LilyPond, with Python rendering the reco
 <br><a href="https://x.com/aug5thmusic/status/2131526219766358397">Post</a> · 2026-12-11
 <details><summary>Prompt</summary><p>In LilyPond, write a mazurka for piano in the style of Chopin.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kdnbmb-213388"></a>
 <a href="https://x.com/kdnbmb/status/2131493724316213388"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493506392707073/img/ilToOk7B08fX7VoA.jpg" width="240" alt="A 3D animation made without image generation"></a><br>
@@ -1156,8 +1167,6 @@ A 20-second 3D animation from the prompt asking for something shocking in 3D and
 <br><a href="https://x.com/kdnbmb/status/2131493724316213388">Post</a> · 2026-12-11
 <details><summary>Prompt</summary><p>Shock me in 3D and Animation without imagegen</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="midori-tatsuta-446262"></a>
 <a href="https://x.com/midori_tatsuta/status/2132086464129446262"><img src="https://pbs.twimg.com/amplify_video_thumb/2132086152744288256/img/PDeaWXTIgCBbvcFz.jpg" width="240" alt="A music video edited entirely in code"></a><br>
@@ -1177,16 +1186,7 @@ A 34-second launch video for Apple made from a one-line prompt; the author says 
 <br><a href="https://x.com/0xBenniee/status/2131980677218509107">Post</a> · 2026-12-13
 <details><summary>Prompt</summary><p>Create a launch video for @Apple.Make no mistakes.</p></details>
 </td>
-<td width="33%" valign="top">
-<a id="turingou-456097"></a>
-<a href="https://x.com/turingou/status/2131568180229456097"><img src="https://pbs.twimg.com/amplify_video_thumb/2131568133664305152/img/8OXztPj8ve_vEUwN.jpg" width="240" alt="A music video made to match a Suno song"></a><br>
-<b><a href="https://x.com/turingou/status/2131568180229456097">A music video made to match a Suno song</a></b><br>
-To test how well the model understands audio, the author gave it a song Bobo made with Suno and asked for a music video in its style; the author says it was one shot.<br>
-<sub>为测试模型理解音频的能力，作者把啵啵用 Suno 做的歌交给它，让它做一支风格相符的 MV，作者说一次就成。</sub><br>
-<a href="https://x.com/turingou">@turingou</a>
-<br><a href="https://x.com/turingou/status/2131568180229456097">Post</a> · 2026-12-12
-</td>
 </tr>
 </table>
 
-1 / 9 · [Next](animation-video-2.md) · [简体中文](animation-video.zh-CN.md)
+1 / 10 · [Next](animation-video-2.md) · [简体中文](animation-video.zh-CN.md)
